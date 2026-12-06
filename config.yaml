@@ -17,7 +17,7 @@ platforms:
     # Bis das TikTok-Audit durch ist, ist nur SELF_ONLY (privat) erlaubt.
     privacy: SELF_ONLY       # PUBLIC_TO_EVERYONE | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR | SELF_ONLY
   instagram:
-    enabled: true
+    enabled: false
     api_version: v23.0
     share_to_feed: true
 

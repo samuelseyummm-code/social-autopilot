@@ -8,6 +8,6 @@
   title: "Mein erstes automatisches Video"
   description: "Kurze Beschreibung für YouTube und Caption für Instagram/TikTok."
   hashtags: ["#shorts", "#automation"]
-  platforms: [youtube, tiktok, instagram]
+  platforms: [youtube, tiktok]
   publish_at: "2030-01-01 18:00"   # Beispiel – liegt in der Zukunft, wird also noch nicht gepostet
   approved: false

@@ -18,6 +18,9 @@ platforms:
     category_id: "22"        # 22 = People & Blogs
   tiktok:
     enabled: true
+    # draft  = Video landet als Entwurf in deiner TikTok-App (Benachrichtigung), du tippst auf "Posten"
+    # direct = wird direkt gepostet (erst nach dem TikTok-Audit sinnvoll)
+    mode: draft
     # Bis das TikTok-Audit durch ist, ist nur SELF_ONLY (privat) erlaubt.
     privacy: SELF_ONLY       # PUBLIC_TO_EVERYONE | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR | SELF_ONLY
   instagram:

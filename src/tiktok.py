@@ -69,30 +69,39 @@ def _chunking(size: int) -> tuple[int, int]:
 
 
 def post(item: dict) -> dict:
-    wanted = config()["platforms"]["tiktok"].get("privacy", "SELF_ONLY")
-    creator = _call("/post/publish/creator_info/query/")
-    options = creator.get("privacy_level_options", [])
-    privacy = wanted if wanted in options else "SELF_ONLY"
+    cfg = config()["platforms"]["tiktok"]
+    draft = cfg.get("mode", "draft") == "draft"
+    privacy = None
+    if not draft:
+        wanted = cfg.get("privacy", "SELF_ONLY")
+        creator = _call("/post/publish/creator_info/query/")
+        options = creator.get("privacy_level_options", [])
+        privacy = wanted if wanted in options else "SELF_ONLY"
 
     path = fetch_video(item)
     try:
         size = path.stat().st_size
         chunk, count = _chunking(size)
-        init = _call("/post/publish/video/init/", {
-            "post_info": {
-                "title": caption(item, 2200),
-                "privacy_level": privacy,
-                "disable_duet": False,
-                "disable_comment": False,
-                "disable_stitch": False,
-            },
-            "source_info": {
-                "source": "FILE_UPLOAD",
-                "video_size": size,
-                "chunk_size": chunk,
-                "total_chunk_count": count,
-            },
-        })
+        source = {
+            "source": "FILE_UPLOAD",
+            "video_size": size,
+            "chunk_size": chunk,
+            "total_chunk_count": count,
+        }
+        if draft:
+            # Entwurf landet in der TikTok-App (Posteingang) – du tippst dort auf "Posten".
+            init = _call("/post/publish/inbox/video/init/", {"source_info": source})
+        else:
+            init = _call("/post/publish/video/init/", {
+                "post_info": {
+                    "title": caption(item, 2200),
+                    "privacy_level": privacy,
+                    "disable_duet": False,
+                    "disable_comment": False,
+                    "disable_stitch": False,
+                },
+                "source_info": source,
+            })
         publish_id, upload_url = init["publish_id"], init["upload_url"]
         with path.open("rb") as f:
             for i in range(count):
@@ -112,7 +121,7 @@ def post(item: dict) -> dict:
     status = {}
     for _ in range(60):
         status = _call("/post/publish/status/fetch/", {"publish_id": publish_id})
-        if status.get("status") in ("PUBLISH_COMPLETE", "FAILED"):
+        if status.get("status") in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX", "FAILED"):
             break
         time.sleep(10)
     if status.get("status") == "FAILED":
@@ -120,6 +129,9 @@ def post(item: dict) -> dict:
     # Feldname ist in der TikTok-API tatsächlich so geschrieben.
     ids = status.get("publicaly_available_post_id") or []
     remote_id = str(ids[0]) if ids else None
+    if draft:
+        return {"remote_id": None, "publish_id": publish_id, "draft": True,
+                "url": None, "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"}
     return {
         "remote_id": remote_id,
         "publish_id": publish_id,

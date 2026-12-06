@@ -7,7 +7,7 @@ import traceback
 
 import learn
 import notify
-from common import (LOG_FILE, POSTS_FILE, STATE_FILE, config, has_env, load_json,
+from common import (caption as post_caption, LOG_FILE, POSTS_FILE, STATE_FILE, config, has_env, load_json,
                     load_yaml, now, parse_local, save_json)
 
 REQUIRED = {
@@ -96,8 +96,14 @@ def main() -> None:
             try:
                 result = module.post(with_learned_hashtags(item))
                 entry.update(status="ok", **result)
-                notify.send(f"✅ {LABEL[p]}: gepostet", f"„{item['title']}“", tags=["white_check_mark"],
-                            click=result.get("url"))
+                if result.get("draft"):
+                    notify.send(f"📥 {LABEL[p]}: Entwurf bereit",
+                                f"„{item['title']}“ liegt in deiner {LABEL[p]}-App. Öffnen, Caption "
+                                f"einfügen und auf Posten tippen:\n{post_caption(item)}",
+                                tags=["inbox_tray"], priority=4)
+                else:
+                    notify.send(f"✅ {LABEL[p]}: gepostet", f"„{item['title']}“", tags=["white_check_mark"],
+                                click=result.get("url"))
                 print(f"[{p}] {pid} gepostet: {result}")
             except Exception as e:  # noqa: BLE001 – jede Plattform unabhängig
                 traceback.print_exc()

@@ -15,5 +15,17 @@
     "at": "2026-12-06T22:10:26.632376+01:00",
     "status": "error",
     "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
+  },
+  {
+    "id": "test-001",
+    "platform": "tiktok",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:11:33.478271+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7716301570534672406",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
   }
 ]

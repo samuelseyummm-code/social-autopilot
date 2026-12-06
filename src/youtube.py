@@ -8,7 +8,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from common import caption, config, download_video, env
+from common import caption, config, fetch_video, env
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
@@ -30,7 +30,7 @@ def _client():
 
 def post(item: dict) -> dict:
     cfg = config()["platforms"]["youtube"]
-    path = download_video(item["video_url"])
+    path = fetch_video(item)
     try:
         body = {
             "snippet": {

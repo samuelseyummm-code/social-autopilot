@@ -83,6 +83,7 @@ def main() -> dict:
         "videos": videos,
         "hours": hours,
         "report": report,
+        "insights": load_json(DATA / "insights.json", None),
         "errors": [e for e in log if e["status"] == "error"][-10:],
     }
     save_json(DOCS / os.environ.get("DASHBOARD_FILE", "data.json"), data)

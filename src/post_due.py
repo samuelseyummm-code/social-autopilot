@@ -5,6 +5,7 @@ import importlib
 import os
 import traceback
 
+import learn
 import notify
 from common import (LOG_FILE, POSTS_FILE, STATE_FILE, config, has_env, load_json,
                     load_yaml, now, parse_local, save_json)
@@ -25,6 +26,25 @@ def approve_url(post_id: str) -> str | None:
     return f"https://github.com/{repo}/actions/workflows/approve.yml"
 
 
+def due_time(item: dict):
+    """publish_at "2026-12-08 18:00" = feste Zeit; nur "2026-12-08" = beste gelernte Uhrzeit."""
+    raw = str(item["publish_at"]).strip()
+    if len(raw) == 10:
+        hour = learn.best_hour(item.get("platforms", []), config().get("default_hour", 18))
+        raw = f"{raw} {hour:02d}:00"
+    return parse_local(raw)
+
+
+def with_learned_hashtags(item: dict) -> dict:
+    """'auto' in den Hashtags wird durch die bisher stärksten Hashtags ersetzt."""
+    tags = list(item.get("hashtags", []))
+    if "auto" not in tags:
+        return item
+    tags = [t for t in tags if t != "auto"]
+    tags += [t for t in learn.best_hashtags(item.get("platforms", [])) if t not in tags]
+    return {**item, "hashtags": tags}
+
+
 def main() -> None:
     cfg = config()
     posts = load_yaml(POSTS_FILE, []) or []
@@ -38,7 +58,7 @@ def main() -> None:
 
     for item in posts:
         pid = item["id"]
-        if parse_local(item["publish_at"]) > current:
+        if due_time(item) > current:
             continue
 
         todo = []
@@ -74,7 +94,7 @@ def main() -> None:
             module = importlib.import_module(p)
             entry = {"id": pid, "platform": p, "title": item["title"], "at": current.isoformat()}
             try:
-                result = module.post(item)
+                result = module.post(with_learned_hashtags(item))
                 entry.update(status="ok", **result)
                 notify.send(f"✅ {LABEL[p]}: gepostet", f"„{item['title']}“", tags=["white_check_mark"],
                             click=result.get("url"))

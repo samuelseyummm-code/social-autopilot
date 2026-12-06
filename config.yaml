@@ -6,11 +6,15 @@ timezone: Europe/Berlin
 # Auf false stellen, wenn alles automatisch live gehen soll.
 require_approval: true
 
+# Uhrzeit, wenn bei publish_at nur ein Datum steht und noch nichts gelernt wurde
+default_hour: 18
+
 platforms:
   youtube:
     enabled: true
     # Bis das YouTube-API-Audit durch ist, erzwingt YouTube ohnehin "private".
-    privacy: public          # public | unlisted | private
+    # Danach auf public stellen.
+    privacy: private         # public | unlisted | private
     category_id: "22"        # 22 = People & Blogs
   tiktok:
     enabled: true

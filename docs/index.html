@@ -103,6 +103,11 @@
   </section>
 
   <section class="card" style="margin-top:16px">
+    <h2>Was der Autopilot gelernt hat</h2>
+    <div class="report" id="learned"></div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
     <h2>Alle Videos</h2>
     <div class="tablewrap"><table id="table"></table></div>
   </section>
@@ -291,6 +296,23 @@ function md(text) {
   return html + (inList ? "</ul>" : "");
 }
 
+function learned(d) {
+  const ins = d.insights || {}, el = document.getElementById("learned");
+  const parts = [];
+  for (const [p, i] of Object.entries(ins.platforms || {})) {
+    if (!i.rated && !i.ready) continue;
+    if (!i.ready) { parts.push(`<p><b>${LABEL[p]}</b>: ${i.rated} von 4 Videos bewertet – danach lerne ich mit.</p>`); continue; }
+    const list = (a, f) => a?.length ? a.map(f).join(", ") : "noch unklar";
+    parts.push(`<h3><i class="dot" style="background:${col(p)}"></i> ${LABEL[p]}</h3><ul>
+      <li>Beste Uhrzeit: ${list(i.best_hours, h => `${h.key} Uhr (${h.score.toLocaleString("de-DE")}×)`)}</li>
+      <li>Beste Tage: ${list(i.best_weekdays, h => `${h.key} (${h.score.toLocaleString("de-DE")}×)`)}</li>
+      <li>Starke Hashtags: ${list(i.best_hashtags, h => esc(h.key))}</li>
+      <li>Hits: ${i.hits.length} · schwache Videos: ${i.flops.length}</li></ul>`);
+  }
+  if (ins.learnings?.length) parts.push(`<h3>Merkzettel</h3><ul>${ins.learnings.slice(0, 8).map(l => `<li>${esc(l.text)} <span class="sub">(${new Date(l.date).toLocaleDateString("de-DE")})</span></li>`).join("")}</ul>`);
+  el.innerHTML = parts.length ? parts.join("") : `<div class="empty">Sobald die ersten Videos ein paar Tage online sind, siehst du hier, was bei dir funktioniert.</div>`;
+}
+
 let sortKey = "views", sortDir = -1;
 function table(d) {
   const cols = [["title", "Video"], ["platform", "Plattform"], ["posted_at", "Gepostet"], ["views", "Aufrufe", 1],
@@ -317,6 +339,7 @@ fetch(location.search.includes("demo") ? "demo.json" : "data.json", {cache: "no-
     document.getElementById("report").innerHTML = md(d.report.text);
     document.getElementById("report-date").textContent = "Erstellt am " + new Date(d.report.generated_at).toLocaleDateString("de-DE", {dateStyle: "long"});
   } else document.getElementById("report").innerHTML = `<div class="empty">Der erste Bericht kommt am Montag.</div>`;
+  learned(d);
   if (d.errors?.length) {
     document.getElementById("errors-card").hidden = false;
     document.getElementById("errors").innerHTML = d.errors.map(e => `<li><b>${LABEL[e.platform]}</b> · ${esc(e.title)} – ${esc(e.error)}</li>`).join("");

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 import tempfile
 from datetime import datetime
@@ -91,6 +92,25 @@ def download_video(url: str) -> Path:
             for chunk in r.iter_content(chunk_size=1024 * 1024):
                 f.write(chunk)
     return path
+
+
+def fetch_video(item: dict) -> Path:
+    """Holt das Video eines Eintrags als temporäre Datei.
+
+    Entweder `video: videos/datei.mp4` (Datei liegt im Repo) oder `video_url:` (Direktlink).
+    """
+    local = item.get("video")
+    if local:
+        src = (ROOT / local).resolve()
+        if ROOT.resolve() not in src.parents or not src.is_file():
+            raise FileNotFoundError(f"Video nicht gefunden: {local}")
+        fd, name = tempfile.mkstemp(suffix=src.suffix or ".mp4")
+        os.close(fd)
+        shutil.copyfile(src, name)
+        return Path(name)
+    if item.get("video_url"):
+        return download_video(item["video_url"])
+    raise ValueError("Eintrag hat weder 'video' noch 'video_url'")
 
 
 def caption(post: dict, limit: int | None = None) -> str:

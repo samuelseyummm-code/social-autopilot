@@ -10,7 +10,7 @@ import time
 
 import requests
 
-from common import caption, config, download_video, env, update_secret
+from common import caption, config, fetch_video, env, update_secret
 
 API = "https://open.tiktokapis.com/v2"
 MB = 1024 * 1024
@@ -74,7 +74,7 @@ def post(item: dict) -> dict:
     options = creator.get("privacy_level_options", [])
     privacy = wanted if wanted in options else "SELF_ONLY"
 
-    path = download_video(item["video_url"])
+    path = fetch_video(item)
     try:
         size = path.stat().st_size
         chunk, count = _chunking(size)

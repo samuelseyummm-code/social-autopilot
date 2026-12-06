@@ -5,6 +5,7 @@ import json
 import os
 
 import build_dashboard
+import learn
 import notify
 from common import config, now, save_json
 
@@ -13,7 +14,13 @@ SYSTEM = (
     "für YouTube, TikTok und Instagram als JSON. Schreibe auf Deutsch, in einfacher Sprache, "
     "einen kurzen Wochenbericht in Markdown mit genau diesen Abschnitten:\n"
     "## Kurz gesagt (2 Sätze)\n## Was gut läuft\n## Was schlecht läuft\n"
-    "## 3 konkrete Tipps für nächste Woche\n"
+    "## 3 konkrete Tipps für nächste Woche\n## Was ich mir merke\n"
+    "Im letzten Abschnitt 2–5 kurze Stichpunkte (je eine Zeile, beginnend mit '- '): "
+    "dauerhafte Erkenntnisse, was bei diesem Creator funktioniert und was nicht. "
+    "Du bekommst unter 'bisher_gelernt' deine früheren Erkenntnisse: prüfe sie mit den neuen "
+    "Zahlen, bestätige oder korrigiere sie, und wiederhole nichts wörtlich. "
+    "Unter 'auswertung' steht, welche Uhrzeiten, Wochentage und Hashtags im Vergleich zum "
+    "Median (score 1.0 = Durchschnitt) am besten laufen, und welche Videos Hits und Flops waren.\n"
     "Nenne Videos beim Titel und belege jede Aussage mit Zahlen aus den Daten. "
     "Erfinde keine Zahlen. Wenn es noch zu wenig Daten gibt, sag das ehrlich."
 )
@@ -26,7 +33,16 @@ def summary_for_model(data: dict) -> dict:
         "top_videos": data["videos"][:10],
         "schwaechste_videos": data["videos"][-5:] if len(data["videos"]) > 10 else [],
         "aufrufe_nach_posting_stunde": data["hours"],
+        "auswertung": (data.get("insights") or {}).get("platforms", {}),
+        "bisher_gelernt": (data.get("insights") or {}).get("learnings", []),
     }
+
+
+def learned_points(text: str) -> list[str]:
+    if "## Was ich mir merke" not in text:
+        return []
+    part = text.split("## Was ich mir merke", 1)[1].split("\n## ", 1)[0]
+    return [l.strip()[2:].strip() for l in part.splitlines() if l.strip().startswith("- ")][:5]
 
 
 def ask_claude(payload: dict) -> str:
@@ -59,6 +75,7 @@ def fallback_text(data: dict) -> str:
 
 
 def main() -> None:
+    learn.main()
     data = build_dashboard.main()
     if os.environ.get("ANTHROPIC_API_KEY"):
         try:
@@ -68,6 +85,7 @@ def main() -> None:
             text = fallback_text(data)
     else:
         text = fallback_text(data)
+    learn.remember(learned_points(text))
     save_json(build_dashboard.REPORT_FILE, {"generated_at": now().isoformat(timespec="minutes"), "text": text})
     build_dashboard.main()
 

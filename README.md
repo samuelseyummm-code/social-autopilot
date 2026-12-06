@@ -30,8 +30,15 @@ zeigt alles im Dashboard und schickt Push-Nachrichten an Handy und Mac (ntfy).
    Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, Variable `DASHBOARD_URL`.
 
 ## Videos einplanen
-Video als öffentlichen Direktlink hochladen (z. B. Cloudflare R2) und in `posts.yaml` eintragen.
+Video in den Ordner `videos/` legen und in `posts.yaml` eintragen (Vorlage steht oben in der Datei).
+Nur ein Datum bei `publish_at` = beste gelernte Uhrzeit; `auto` bei den Hashtags = deine stärksten Hashtags.
 Mit `require_approval: true` (Standard) kommt vor jedem Post eine Freigabe-Nachricht.
+
+## Selbst-Verbesserung
+Jeden Morgen bewertet `src/learn.py` jedes Video nach 3 Tagen im Vergleich zu deinem Durchschnitt:
+🔥-Nachricht bei Hits (≥2×), 📉-Nachricht mit Hinweis bei schwachen Videos (≤0,5×).
+Daraus lernt es beste Uhrzeiten, Wochentage und Hashtags (`data/insights.json`, sichtbar im Dashboard).
+Der Wochenbericht prüft frühere Erkenntnisse und schreibt neue auf einen Merkzettel.
 
 ## Lokal ansehen
 ```

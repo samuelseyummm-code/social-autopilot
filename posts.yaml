@@ -1,13 +1,29 @@
 # Posting-Liste. Jeder Eintrag = ein Video.
-# video_url muss ein öffentlich erreichbarer Direktlink auf die .mp4-Datei sein
-# (Instagram lädt das Video selbst von dort herunter).
-# publish_at in deiner Zeitzone (siehe config.yaml).
+#
+# So planst du ein Video ein:
+#   1. Video-Datei in den Ordner  videos/  legen (max. ~95 MB pro Datei)
+#   2. Hier einen Eintrag anlegen (Vorlage unten kopieren)
+#
+# publish_at:  "2026-12-08 18:00"  = genau zu dieser Zeit
+#              "2026-12-08"        = an diesem Tag zur besten gelernten Uhrzeit
+# hashtags:    "auto" hinzufügen   = deine bisher stärksten Hashtags werden ergänzt
+# approved:    false = du bekommst vorher eine Freigabe-Nachricht, true = geht direkt raus
+#
+# Vorlage:
+# - id: mein-video-002
+#   video: videos/mein-video.mp4
+#   title: "Titel des Videos"
+#   description: "Beschreibung / Caption"
+#   hashtags: ["#shorts", auto]
+#   platforms: [youtube, tiktok]
+#   publish_at: "2026-12-10"
+#   approved: false
 
-- id: beispiel-001
-  video_url: https://example.com/videos/beispiel-001.mp4
-  title: "Mein erstes automatisches Video"
-  description: "Kurze Beschreibung für YouTube und Caption für Instagram/TikTok."
-  hashtags: ["#shorts", "#automation"]
+- id: test-001
+  video: videos/test-001.mp4
+  title: "Social Autopilot – Testvideo"
+  description: "Automatischer Test-Upload. Kann gelöscht werden."
+  hashtags: ["#test"]
   platforms: [youtube, tiktok]
-  publish_at: "2030-01-01 18:00"   # Beispiel – liegt in der Zukunft, wird also noch nicht gepostet
-  approved: false
+  publish_at: "2026-12-06 22:00"
+  approved: true

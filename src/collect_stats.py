@@ -5,6 +5,7 @@ import importlib
 import statistics
 
 import build_dashboard
+import learn
 import notify
 from common import (LOG_FILE, PLATFORMS, STATE_FILE, STATS_FILE, has_env, load_json, now,
                     save_json)
@@ -46,6 +47,7 @@ def main() -> None:
     save_json(STATS_FILE, stats)
     alert_hits(stats, log, state)
     save_json(STATE_FILE, state)
+    learn.main()
     build_dashboard.main()
 
 

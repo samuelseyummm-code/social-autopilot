@@ -58,7 +58,7 @@ def youtube() -> None:
         "https://www.googleapis.com/auth/youtube.upload",
         "https://www.googleapis.com/auth/youtube.readonly",
     ])
-    creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
+    creds = flow.run_local_server(host="127.0.0.1", port=0, open_browser=True, access_type="offline", prompt="consent")
     save_env({"YT_CLIENT_ID": creds.client_id, "YT_CLIENT_SECRET": creds.client_secret,
               "YT_REFRESH_TOKEN": creds.refresh_token})
 
@@ -66,7 +66,11 @@ def youtube() -> None:
 def tiktok() -> None:
     key = input("TikTok Client Key: ").strip()
     secret = getpass.getpass("TikTok Client Secret (wird nicht angezeigt): ").strip()
-    redirect = input("Redirect-URI (genau wie in der TikTok-App eingetragen): ").strip()
+    if "•" in key + secret or not key.isascii() or not secret.isascii():
+        sys.exit("Da wurden nur Punkte (•••) kopiert. Erst auf den Pfeil neben dem Feld klicken, "
+                 "damit der echte Wert erscheint, dann kopieren.")
+    default = "https://samuelseyummm-code.github.io/autopilot-legal/callback.html"
+    redirect = input(f"Redirect-URI [Enter = {default}]: ").strip() or default
     state = secrets.token_urlsafe(16)
     url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
         "client_key": key, "response_type": "code", "redirect_uri": redirect, "state": state,

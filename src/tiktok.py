@@ -159,6 +159,13 @@ def video_stats(remote_ids: list[str]) -> dict[str, dict]:
     return out
 
 
+def recent_videos(max_count: int = 20) -> list[dict]:
+    """Die neuesten eigenen Videos (id, Beschreibung, Erstellzeit)."""
+    data = _call("/video/list/", {"max_count": max_count},
+                 params={"fields": "id,title,video_description,create_time"})
+    return data.get("videos", [])
+
+
 def followers() -> int | None:
     data = _call("/user/info/", params={"fields": "follower_count"}, method="GET")
     return data.get("user", {}).get("follower_count")

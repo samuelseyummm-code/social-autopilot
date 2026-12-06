@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import importlib
 import statistics
+from datetime import datetime
 
 import build_dashboard
 import learn
@@ -25,6 +26,8 @@ def main() -> None:
         module = importlib.import_module(p)
         if p == "instagram":
             module.refresh_token()
+        if p == "tiktok":
+            link_tiktok_drafts(module, log)
         ids = sorted({e["remote_id"] for e in log
                       if e["platform"] == p and e["status"] == "ok" and e.get("remote_id")})
         try:
@@ -49,6 +52,33 @@ def main() -> None:
     save_json(STATE_FILE, state)
     learn.main()
     build_dashboard.main()
+
+
+def link_tiktok_drafts(module, log: list) -> None:
+    """Entwürfe haben erst nach dem Posten in der App eine Video-ID: hier zuordnen."""
+    open_drafts = [e for e in log if e["platform"] == "tiktok" and e["status"] == "ok"
+                   and e.get("draft") and not e.get("remote_id")]
+    if not open_drafts:
+        return
+    try:
+        videos = module.recent_videos()
+    except Exception as e:  # noqa: BLE001
+        print(f"[tiktok] Entwürfe nicht zuordenbar: {e}")
+        return
+    taken = {e.get("remote_id") for e in log if e["platform"] == "tiktok"}
+    for entry in sorted(open_drafts, key=lambda e: e["at"]):
+        since = datetime.fromisoformat(entry["at"]).timestamp() - 60
+        title = entry["title"].lower()[:30]
+        cands = [v for v in videos if str(v["id"]) not in taken and v.get("create_time", 0) >= since]
+        match = next((v for v in cands if title and title in
+                      (v.get("video_description", "") + " " + v.get("title", "")).lower()), None)
+        match = match or (min(cands, key=lambda v: v["create_time"]) if cands else None)
+        if match:
+            entry["remote_id"] = str(match["id"])
+            entry["url"] = f"https://www.tiktok.com/video/{match['id']}"
+            taken.add(entry["remote_id"])
+            print(f"[tiktok] Entwurf „{entry['title']}“ zugeordnet: {entry['remote_id']}")
+    save_json(LOG_FILE, log)
 
 
 def alert_hits(stats: dict, log: list, state: dict) -> None:

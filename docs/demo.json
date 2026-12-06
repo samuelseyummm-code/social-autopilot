@@ -1,0 +1,616 @@
+{
+  "generated_at": "2026-12-06T19:02+01:00",
+  "platforms": {
+    "youtube": {
+      "followers": 2140,
+      "followers_7d": 207,
+      "views_7d": 10841,
+      "views_prev_7d": 13161,
+      "posts": 10
+    },
+    "tiktok": {
+      "followers": 5830,
+      "followers_7d": 168,
+      "views_7d": 14792,
+      "views_prev_7d": 23890,
+      "posts": 10
+    },
+    "instagram": {
+      "followers": 3091,
+      "followers_7d": 236,
+      "views_7d": 10590,
+      "views_prev_7d": 15180,
+      "posts": 10
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-11-07",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-08",
+      "youtube": 2527,
+      "tiktok": 4943,
+      "instagram": 1362
+    },
+    {
+      "date": "2026-11-09",
+      "youtube": 1914,
+      "tiktok": 2757,
+      "instagram": 573
+    },
+    {
+      "date": "2026-11-10",
+      "youtube": 781,
+      "tiktok": 1663,
+      "instagram": 417
+    },
+    {
+      "date": "2026-11-11",
+      "youtube": 1363,
+      "tiktok": 3609,
+      "instagram": 2565
+    },
+    {
+      "date": "2026-11-12",
+      "youtube": 838,
+      "tiktok": 2183,
+      "instagram": 1655
+    },
+    {
+      "date": "2026-11-13",
+      "youtube": 429,
+      "tiktok": 1124,
+      "instagram": 880
+    },
+    {
+      "date": "2026-11-14",
+      "youtube": 937,
+      "tiktok": 9596,
+      "instagram": 1834
+    },
+    {
+      "date": "2026-11-15",
+      "youtube": 508,
+      "tiktok": 6347,
+      "instagram": 955
+    },
+    {
+      "date": "2026-11-16",
+      "youtube": 241,
+      "tiktok": 3311,
+      "instagram": 594
+    },
+    {
+      "date": "2026-11-17",
+      "youtube": 1460,
+      "tiktok": 5151,
+      "instagram": 2425
+    },
+    {
+      "date": "2026-11-18",
+      "youtube": 889,
+      "tiktok": 2805,
+      "instagram": 1056
+    },
+    {
+      "date": "2026-11-19",
+      "youtube": 507,
+      "tiktok": 1537,
+      "instagram": 682
+    },
+    {
+      "date": "2026-11-20",
+      "youtube": 1339,
+      "tiktok": 3248,
+      "instagram": 1813
+    },
+    {
+      "date": "2026-11-21",
+      "youtube": 829,
+      "tiktok": 2007,
+      "instagram": 1173
+    },
+    {
+      "date": "2026-11-22",
+      "youtube": 530,
+      "tiktok": 887,
+      "instagram": 505
+    },
+    {
+      "date": "2026-11-23",
+      "youtube": 2847,
+      "tiktok": 4901,
+      "instagram": 1598
+    },
+    {
+      "date": "2026-11-24",
+      "youtube": 1323,
+      "tiktok": 3744,
+      "instagram": 713
+    },
+    {
+      "date": "2026-11-25",
+      "youtube": 916,
+      "tiktok": 1609,
+      "instagram": 519
+    },
+    {
+      "date": "2026-11-26",
+      "youtube": 3372,
+      "tiktok": 3600,
+      "instagram": 5015
+    },
+    {
+      "date": "2026-11-27",
+      "youtube": 1906,
+      "tiktok": 2084,
+      "instagram": 2756
+    },
+    {
+      "date": "2026-11-28",
+      "youtube": 857,
+      "tiktok": 1210,
+      "instagram": 1604
+    },
+    {
+      "date": "2026-11-29",
+      "youtube": 1940,
+      "tiktok": 6742,
+      "instagram": 2975
+    },
+    {
+      "date": "2026-11-30",
+      "youtube": 1129,
+      "tiktok": 3081,
+      "instagram": 1572
+    },
+    {
+      "date": "2026-12-01",
+      "youtube": 647,
+      "tiktok": 1702,
+      "instagram": 1035
+    },
+    {
+      "date": "2026-12-02",
+      "youtube": 3475,
+      "tiktok": 3290,
+      "instagram": 3861
+    },
+    {
+      "date": "2026-12-03",
+      "youtube": 1867,
+      "tiktok": 1546,
+      "instagram": 1928
+    },
+    {
+      "date": "2026-12-04",
+      "youtube": 1314,
+      "tiktok": 1015,
+      "instagram": 900
+    },
+    {
+      "date": "2026-12-05",
+      "youtube": 1530,
+      "tiktok": 2672,
+      "instagram": 806
+    },
+    {
+      "date": "2026-12-06",
+      "youtube": 879,
+      "tiktok": 1486,
+      "instagram": 488
+    }
+  ],
+  "videos": [
+    {
+      "id": "demo-002",
+      "title": "Mein Setup 2026",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-14T17:00:41.026575+01:00",
+      "views": 21097,
+      "likes": 1265,
+      "comments": 168,
+      "shares": 84,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-007",
+      "title": "Ein Tag im Studio",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-29T18:00:41.026575+01:00",
+      "views": 12313,
+      "likes": 738,
+      "comments": 98,
+      "shares": 49,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-000",
+      "title": "Morgenroutine in 60 Sekunden",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-08T17:00:41.026575+01:00",
+      "views": 11214,
+      "likes": 672,
+      "comments": 89,
+      "shares": 44,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-005",
+      "title": "Vorher/Nachher Edit",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-23T08:00:41.026575+01:00",
+      "views": 11128,
+      "likes": 667,
+      "comments": 89,
+      "shares": 44,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-006",
+      "title": "5 Tipps für mehr Reichweite",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-26T21:00:41.026575+01:00",
+      "views": 10477,
+      "likes": 628,
+      "comments": 83,
+      "shares": 41,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-003",
+      "title": "So plane ich meine Woche",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-17T21:00:41.026575+01:00",
+      "views": 7900,
+      "likes": 474,
+      "comments": 63,
+      "shares": 31,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-008",
+      "title": "Die beste Kamera-Einstellung",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-12-02T19:00:41.026575+01:00",
+      "views": 6879,
+      "likes": 412,
+      "comments": 55,
+      "shares": 27,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-001",
+      "title": "3 Fehler beim Schneiden",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-11T18:00:41.026575+01:00",
+      "views": 6553,
+      "likes": 393,
+      "comments": 52,
+      "shares": 26,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-006",
+      "title": "5 Tipps für mehr Reichweite",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-26T21:00:41.026575+01:00",
+      "views": 6469,
+      "likes": 388,
+      "comments": 51,
+      "shares": 25,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-008",
+      "title": "Die beste Kamera-Einstellung",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-12-02T19:00:41.026575+01:00",
+      "views": 6396,
+      "likes": 383,
+      "comments": 51,
+      "shares": 25,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-000",
+      "title": "Morgenroutine in 60 Sekunden",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-08T17:00:41.026575+01:00",
+      "views": 6383,
+      "likes": 382,
+      "comments": 51,
+      "shares": 25,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-006",
+      "title": "5 Tipps für mehr Reichweite",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-26T21:00:41.026575+01:00",
+      "views": 6245,
+      "likes": 374,
+      "comments": 49,
+      "shares": 24,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-001",
+      "title": "3 Fehler beim Schneiden",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-11T18:00:41.026575+01:00",
+      "views": 5580,
+      "likes": 334,
+      "comments": 44,
+      "shares": 22,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-005",
+      "title": "Vorher/Nachher Edit",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-23T08:00:41.026575+01:00",
+      "views": 5576,
+      "likes": 334,
+      "comments": 44,
+      "shares": 22,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-004",
+      "title": "Reaktion auf eure Kommentare",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-11-20T12:00:41.026575+01:00",
+      "views": 5486,
+      "likes": 329,
+      "comments": 43,
+      "shares": 21,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-007",
+      "title": "Ein Tag im Studio",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-29T18:00:41.026575+01:00",
+      "views": 4978,
+      "likes": 298,
+      "comments": 39,
+      "shares": 19,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-008",
+      "title": "Die beste Kamera-Einstellung",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-02T19:00:41.026575+01:00",
+      "views": 4339,
+      "likes": 260,
+      "comments": 34,
+      "shares": 17,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-003",
+      "title": "So plane ich meine Woche",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-17T21:00:41.026575+01:00",
+      "views": 4289,
+      "likes": 257,
+      "comments": 34,
+      "shares": 17,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-004",
+      "title": "Reaktion auf eure Kommentare",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-20T12:00:41.026575+01:00",
+      "views": 3401,
+      "likes": 204,
+      "comments": 27,
+      "shares": 13,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-009",
+      "title": "Q&A Teil 1",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-05T18:00:41.026575+01:00",
+      "views": 3351,
+      "likes": 201,
+      "comments": 26,
+      "shares": 13,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-007",
+      "title": "Ein Tag im Studio",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-29T18:00:41.026575+01:00",
+      "views": 3227,
+      "likes": 193,
+      "comments": 25,
+      "shares": 12,
+      "engagement": 7.1
+    },
+    {
+      "id": "demo-002",
+      "title": "Mein Setup 2026",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-14T17:00:41.026575+01:00",
+      "views": 3110,
+      "likes": 186,
+      "comments": 24,
+      "shares": 12,
+      "engagement": 7.1
+    },
+    {
+      "id": "demo-003",
+      "title": "So plane ich meine Woche",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-17T21:00:41.026575+01:00",
+      "views": 3037,
+      "likes": 182,
+      "comments": 24,
+      "shares": 12,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-004",
+      "title": "Reaktion auf eure Kommentare",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-20T12:00:41.026575+01:00",
+      "views": 2815,
+      "likes": 168,
+      "comments": 22,
+      "shares": 11,
+      "engagement": 7.1
+    },
+    {
+      "id": "demo-000",
+      "title": "Morgenroutine in 60 Sekunden",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-08T17:00:41.026575+01:00",
+      "views": 2809,
+      "likes": 168,
+      "comments": 22,
+      "shares": 11,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-005",
+      "title": "Vorher/Nachher Edit",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-11-23T08:00:41.026575+01:00",
+      "views": 2702,
+      "likes": 162,
+      "comments": 21,
+      "shares": 10,
+      "engagement": 7.1
+    },
+    {
+      "id": "demo-001",
+      "title": "3 Fehler beim Schneiden",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-11T18:00:41.026575+01:00",
+      "views": 1942,
+      "likes": 116,
+      "comments": 15,
+      "shares": 7,
+      "engagement": 7.1
+    },
+    {
+      "id": "demo-009",
+      "title": "Q&A Teil 1",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-12-05T18:00:41.026575+01:00",
+      "views": 1500,
+      "likes": 90,
+      "comments": 12,
+      "shares": 6,
+      "engagement": 7.2
+    },
+    {
+      "id": "demo-002",
+      "title": "Mein Setup 2026",
+      "platform": "youtube",
+      "url": null,
+      "posted_at": "2026-11-14T17:00:41.026575+01:00",
+      "views": 1490,
+      "likes": 89,
+      "comments": 11,
+      "shares": 5,
+      "engagement": 7.0
+    },
+    {
+      "id": "demo-009",
+      "title": "Q&A Teil 1",
+      "platform": "instagram",
+      "url": null,
+      "posted_at": "2026-12-05T18:00:41.026575+01:00",
+      "views": 517,
+      "likes": 31,
+      "comments": 4,
+      "shares": 2,
+      "engagement": 7.2
+    }
+  ],
+  "hours": [
+    {
+      "hour": 8,
+      "avg_views": 6469,
+      "posts": 3
+    },
+    {
+      "hour": 12,
+      "avg_views": 3901,
+      "posts": 3
+    },
+    {
+      "hour": 17,
+      "avg_views": 7684,
+      "posts": 6
+    },
+    {
+      "hour": 18,
+      "avg_views": 4440,
+      "posts": 9
+    },
+    {
+      "hour": 19,
+      "avg_views": 5871,
+      "posts": 3
+    },
+    {
+      "hour": 21,
+      "avg_views": 6403,
+      "posts": 6
+    }
+  ],
+  "report": {
+    "generated_at": "2026-12-06T19:02:41.026575+01:00",
+    "text": "## Kurz gesagt\nBeispielbericht mit Demo-Daten. TikTok bringt die meisten Aufrufe, Posts zwischen 17 und 19 Uhr laufen deutlich besser.\n## Was gut läuft\n- **TikTok** liefert die meisten Aufrufe pro Video.\n- Videos, die zwischen 17 und 19 Uhr gepostet wurden, haben im Schnitt mehr Aufrufe.\n## Was schlecht läuft\n- Posts am Vormittag (8 Uhr) bleiben klar unter dem Durchschnitt.\n- Ein TikTok-Upload ist fehlgeschlagen.\n## 3 konkrete Tipps für nächste Woche\n1. Alle Posts auf 17–19 Uhr legen.\n2. Das Format vom Top-Video wiederholen.\n3. Kommentare in der ersten Stunde beantworten."
+  },
+  "errors": [
+    {
+      "id": "demo-010",
+      "platform": "tiktok",
+      "title": "Q&A Teil 2",
+      "at": "2026-12-06T19:02:41.026575+01:00",
+      "status": "error",
+      "error": "Beispiel: TikTok-App noch nicht freigegeben (Audit läuft)"
+    }
+  ]
+}

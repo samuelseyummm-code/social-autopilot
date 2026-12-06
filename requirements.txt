@@ -1,0 +1,6 @@
+requests>=2.32
+pyyaml>=6.0
+google-api-python-client>=2.150
+google-auth>=2.35
+google-auth-oauthlib>=1.2
+anthropic>=1.0

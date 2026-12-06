@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-12-06T19:02+01:00",
+  "platforms": {
+    "youtube": {
+      "followers": null,
+      "followers_7d": null,
+      "views_7d": 0,
+      "views_prev_7d": 0,
+      "posts": 0
+    },
+    "tiktok": {
+      "followers": null,
+      "followers_7d": null,
+      "views_7d": 0,
+      "views_prev_7d": 0,
+      "posts": 0
+    },
+    "instagram": {
+      "followers": null,
+      "followers_7d": null,
+      "views_7d": 0,
+      "views_prev_7d": 0,
+      "posts": 0
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-11-07",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-08",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-09",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-10",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-11",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-12",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-13",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-14",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-15",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-16",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-17",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-18",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-19",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-20",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-21",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-22",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-23",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-24",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-25",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-26",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-27",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-28",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-29",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-11-30",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-01",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-02",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-03",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-04",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-05",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-06",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
+    }
+  ],
+  "videos": [],
+  "hours": [],
+  "report": null,
+  "errors": []
+}

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Autopilot – Dashboard</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface-1: #ffffff;
+    --text-primary: #191919; --text-secondary: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+    --youtube: #257de0; --tiktok: #f47230; --instagram: #00b894;
+    --good: #006c10; --bad: #dc3c3d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface-1: #191919;
+      --text-primary: #efefef; --text-secondary: #9c9c9c;
+      --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+      --youtube: #338ced; --tiktok: #e76624; --instagram: #00a888;
+      --good: #53c556; --bad: #eb6263;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .viz-root {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--page); color: var(--text-primary); min-height: 100vh;
+    padding: 24px clamp(12px, 4vw, 40px) 48px;
+  }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 20px; }
+  h1 { font-size: 22px; margin: 0; }
+  h2 { font-size: 15px; margin: 0 0 4px; }
+  .sub { color: var(--text-secondary); font-size: 13px; }
+  .grid { display: grid; gap: 16px; }
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-bottom: 16px; }
+  .two { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); margin-top: 16px; }
+  .card { background: var(--surface-1); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; min-width: 0; }
+  .tile .name { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .tile .big { font-size: 30px; font-weight: 650; margin: 8px 0 2px; }
+  .tile .row { display: flex; justify-content: space-between; font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
+  .up { color: var(--good); } .down { color: var(--bad); }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--text-secondary); margin: 6px 0 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg text { font-size: 11px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  .tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+         border: 1px solid var(--ring); border-radius: 8px; padding: 8px 10px; font-size: 12px;
+         box-shadow: 0 4px 16px rgba(0,0,0,.15); display: none; z-index: 10; max-width: 260px; }
+  .tip b { display: block; margin-bottom: 4px; }
+  .tip div { display: flex; align-items: center; gap: 6px; }
+  .report { line-height: 1.55; font-size: 14px; }
+  .report h3 { font-size: 14px; margin: 14px 0 4px; }
+  .report ul { margin: 4px 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--grid); }
+  th { color: var(--text-secondary); font-weight: 500; cursor: pointer; white-space: nowrap; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .tablewrap { overflow-x: auto; }
+  a { color: inherit; }
+  .empty { color: var(--text-secondary); font-size: 13px; padding: 24px 0; text-align: center; }
+  .err { font-size: 13px; color: var(--text-secondary); }
+  .err li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <header>
+    <h1>Social Autopilot</h1>
+    <span class="sub" id="updated"></span>
+  </header>
+
+  <section class="grid tiles" id="tiles"></section>
+
+  <section class="card">
+    <h2>Neue Aufrufe pro Tag</h2>
+    <div class="sub">Letzte 30 Tage, je Plattform</div>
+    <div class="legend" id="legend-daily"></div>
+    <div id="chart-daily"></div>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>Top 10 Videos</h2>
+      <div class="sub">Nach Aufrufen insgesamt</div>
+      <div class="legend" id="legend-top"></div>
+      <div id="chart-top"></div>
+    </div>
+    <div class="card">
+      <h2>Beste Posting-Zeit</h2>
+      <div class="sub">Ø Aufrufe je Video nach Uhrzeit des Posts</div>
+      <div id="chart-hours" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Wochenbericht</h2>
+    <div class="sub" id="report-date"></div>
+    <div class="report" id="report"></div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Alle Videos</h2>
+    <div class="tablewrap"><table id="table"></table></div>
+  </section>
+
+  <section class="card" style="margin-top:16px" id="errors-card" hidden>
+    <h2>Letzte Fehler</h2>
+    <ul class="err" id="errors"></ul>
+  </section>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const P = ["youtube", "tiktok", "instagram"];
+const LABEL = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram" };
+const col = p => `var(--${p})`;
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("de-DE");
+const compact = n => n >= 1e6 ? (n / 1e6).toLocaleString("de-DE", {maximumFractionDigits: 1}) + " Mio."
+  : n >= 1e4 ? Math.round(n / 1e3).toLocaleString("de-DE") + " Tsd." : fmt(n);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const NS = "http://www.w3.org/2000/svg";
+const tip = document.getElementById("tip");
+
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  const y = Math.min(ev.clientY + 14, innerHeight - tip.offsetHeight - 8);
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => tip.style.display = "none";
+function niceMax(v) {
+  if (v <= 0) return 10;
+  const p = Math.pow(10, Math.floor(Math.log10(v)));
+  for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p;
+}
+function legend(id, keys) {
+  document.getElementById(id).innerHTML = keys.map(p =>
+    `<span><i class="dot" style="background:${col(p)}"></i>${LABEL[p]}</span>`).join("");
+}
+function delta(cur, prev, suffix = "") {
+  if (cur == null || prev == null) return "";
+  const d = cur - prev;
+  const cls = d > 0 ? "up" : d < 0 ? "down" : "";
+  const arrow = d > 0 ? "▲" : d < 0 ? "▼" : "•";
+  return `<span class="${cls}">${arrow} ${fmt(Math.abs(d))}${suffix}</span>`;
+}
+
+function tiles(d) {
+  document.getElementById("tiles").innerHTML = P.map(p => {
+    const s = d.platforms[p] || {};
+    return `<div class="card tile">
+      <div class="name"><i class="dot" style="background:${col(p)}"></i>${LABEL[p]}</div>
+      <div class="big">${compact(s.views_7d || 0)}</div>
+      <div class="sub">Aufrufe letzte 7 Tage ${delta(s.views_7d, s.views_prev_7d)}</div>
+      <div class="row"><span>Follower</span><span>${fmt(s.followers)} ${s.followers_7d != null ? delta(s.followers_7d, 0) : ""}</span></div>
+      <div class="row"><span>Videos gepostet</span><span>${fmt(s.posts)}</span></div>
+    </div>`;
+  }).join("");
+}
+
+function lineChart(d) {
+  const box = document.getElementById("chart-daily");
+  const rows = d.daily;
+  const W = 900, H = 280, m = {l: 48, r: 90, t: 10, b: 26};
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const max = niceMax(Math.max(1, ...rows.flatMap(r => P.map(p => r[p]))));
+  const x = i => m.l + (rows.length > 1 ? i * iw / (rows.length - 1) : iw / 2);
+  const y = v => m.t + ih - v / max * ih;
+  const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Neue Aufrufe pro Tag je Plattform"});
+  for (let i = 0; i <= 4; i++) {
+    const v = max * i / 4;
+    el("line", {x1: m.l, x2: m.l + iw, y1: y(v), y2: y(v), stroke: i ? "var(--grid)" : "var(--axis)", "stroke-width": 1}, svg);
+    el("text", {x: m.l - 8, y: y(v) + 4, "text-anchor": "end"}, svg).textContent = compact(v);
+  }
+  rows.forEach((r, i) => {
+    if (i % 7 === rows.length % 7 || i === rows.length - 1) {
+      const t = el("text", {x: x(i), y: H - 6, "text-anchor": "middle"}, svg);
+      t.textContent = new Date(r.date).toLocaleDateString("de-DE", {day: "2-digit", month: "2-digit"});
+    }
+  });
+  const ends = [];
+  P.forEach(p => {
+    el("path", {d: rows.map((r, i) => `${i ? "L" : "M"}${x(i)},${y(r[p])}`).join(""), fill: "none",
+      stroke: col(p), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"}, svg);
+    ends.push({p, y: y(rows[rows.length - 1][p])});
+  });
+  // Direkte Beschriftung am Linienende, Überlappung vermeiden
+  ends.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+  ends.forEach(e => {
+    const t = el("text", {x: m.l + iw + 8, y: e.y + 4}, svg);
+    t.textContent = LABEL[e.p]; t.style.fill = "var(--text-primary)";
+  });
+  const cross = el("line", {y1: m.t, y2: m.t + ih, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden"}, svg);
+  const dots = P.map(p => el("circle", {r: 4, fill: col(p), stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden"}, svg));
+  const hit = el("rect", {x: m.l, y: m.t, width: iw, height: ih, fill: "transparent"}, svg);
+  hit.addEventListener("mousemove", ev => {
+    const pt = svg.getBoundingClientRect();
+    const rel = (ev.clientX - pt.left) / pt.width * W;
+    const i = Math.max(0, Math.min(rows.length - 1, Math.round((rel - m.l) / iw * (rows.length - 1))));
+    const r = rows[i];
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    P.forEach((p, k) => { dots[k].setAttribute("cx", x(i)); dots[k].setAttribute("cy", y(r[p])); dots[k].setAttribute("visibility", "visible"); });
+    showTip(`<b>${new Date(r.date).toLocaleDateString("de-DE", {weekday: "short", day: "numeric", month: "long"})}</b>` +
+      P.map(p => `<div><i class="dot" style="background:${col(p)}"></i>${LABEL[p]}: ${fmt(r[p])}</div>`).join(""), ev);
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); dots.forEach(c => c.setAttribute("visibility", "hidden")); });
+  box.replaceChildren(svg);
+  legend("legend-daily", P);
+}
+
+function topChart(d) {
+  const box = document.getElementById("chart-top");
+  const vids = d.videos.slice(0, 10);
+  if (!vids.length) { box.innerHTML = `<div class="empty">Noch keine Videos gepostet.</div>`; return; }
+  const W = 520, bh = 22, gap = 8, labelW = 190, H = vids.length * (bh + gap) + 4;
+  const max = Math.max(...vids.map(v => v.views), 1);
+  const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Top 10 Videos nach Aufrufen"});
+  vids.forEach((v, i) => {
+    const y0 = i * (bh + gap);
+    const t = el("text", {x: labelW - 8, y: y0 + bh / 2 + 4, "text-anchor": "end"}, svg);
+    t.textContent = v.title.length > 28 ? v.title.slice(0, 27) + "…" : v.title;
+    t.style.fill = "var(--text-primary)";
+    const w = Math.max(4, (W - labelW - 60) * v.views / max);
+    el("path", {d: `M${labelW},${y0} h${w - 4} a4,4 0 0 1 4,4 v${bh - 8} a4,4 0 0 1 -4,4 h${-(w - 4)} z`, fill: col(v.platform)}, svg);
+    el("text", {x: labelW + w + 6, y: y0 + bh / 2 + 4}, svg).textContent = compact(v.views);
+    const hit = el("rect", {x: 0, y: y0 - gap / 2, width: W, height: bh + gap, fill: "transparent"}, svg);
+    hit.addEventListener("mousemove", ev => showTip(`<b>${esc(v.title)}</b>
+      <div><i class="dot" style="background:${col(v.platform)}"></i>${LABEL[v.platform]}</div>
+      <div>Aufrufe: ${fmt(v.views)}</div><div>Likes: ${fmt(v.likes)} · Kommentare: ${fmt(v.comments)}</div>
+      <div>Interaktionsrate: ${v.engagement.toLocaleString("de-DE")} %</div>`, ev));
+    hit.addEventListener("mouseleave", hideTip);
+    if (v.url) { hit.style.cursor = "pointer"; hit.addEventListener("click", () => open(v.url, "_blank")); }
+  });
+  box.replaceChildren(svg);
+  legend("legend-top", P.filter(p => vids.some(v => v.platform === p)));
+}
+
+function hoursChart(d) {
+  const box = document.getElementById("chart-hours");
+  const byHour = Object.fromEntries(d.hours.map(h => [h.hour, h]));
+  if (!d.hours.length) { box.innerHTML = `<div class="empty">Noch zu wenige Daten.</div>`; return; }
+  const W = 520, H = 220, m = {l: 44, r: 8, t: 10, b: 24};
+  const iw = W - m.l - m.r, ih = H - m.t - m.b, bw = iw / 24;
+  const max = niceMax(Math.max(...d.hours.map(h => h.avg_views), 1));
+  const best = d.hours.reduce((a, b) => b.avg_views > a.avg_views ? b : a);
+  const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Durchschnittliche Aufrufe nach Posting-Uhrzeit"});
+  for (let i = 0; i <= 4; i++) {
+    const yy = m.t + ih - ih * i / 4;
+    el("line", {x1: m.l, x2: m.l + iw, y1: yy, y2: yy, stroke: i ? "var(--grid)" : "var(--axis)"}, svg);
+    el("text", {x: m.l - 6, y: yy + 4, "text-anchor": "end"}, svg).textContent = compact(max * i / 4);
+  }
+  for (let h = 0; h < 24; h++) {
+    if (h % 3 === 0) el("text", {x: m.l + h * bw + bw / 2, y: H - 6, "text-anchor": "middle"}, svg).textContent = h + "h";
+    const e = byHour[h]; if (!e) continue;
+    const bh = Math.max(4, ih * e.avg_views / max), x0 = m.l + h * bw + 1, w = bw - 2, y0 = m.t + ih - bh;
+    el("path", {d: `M${x0},${m.t + ih} v${-(bh - 4)} a4,4 0 0 1 4,-4 h${w - 8} a4,4 0 0 1 4,4 v${bh - 4} z`,
+      fill: "var(--youtube)", opacity: e === best ? 1 : 0.55}, svg);
+    const hit = el("rect", {x: m.l + h * bw, y: m.t, width: bw, height: ih, fill: "transparent"}, svg);
+    hit.addEventListener("mousemove", ev => showTip(`<b>${h}:00–${h}:59 Uhr</b><div>Ø ${fmt(e.avg_views)} Aufrufe</div><div>${e.posts} Video(s)</div>`, ev));
+    hit.addEventListener("mouseleave", hideTip);
+  }
+  const bx = m.l + best.hour * bw + bw / 2;
+  const lbl = el("text", {x: bx, y: m.t + ih - ih * best.avg_views / max - 6, "text-anchor": "middle"}, svg);
+  lbl.textContent = "Beste Zeit"; lbl.style.fill = "var(--text-primary)";
+  box.replaceChildren(svg);
+}
+
+function md(text) {
+  const lines = esc(text).split("\n"); let html = "", inList = false;
+  for (const raw of lines) {
+    const l = raw.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    if (/^\s*[-*]\s+/.test(l) || /^\s*\d+\.\s+/.test(l)) {
+      if (!inList) { html += "<ul>"; inList = true; }
+      html += `<li>${l.replace(/^\s*([-*]|\d+\.)\s+/, "")}</li>`; continue;
+    }
+    if (inList) { html += "</ul>"; inList = false; }
+    if (/^#{1,3}\s/.test(l)) html += `<h3>${l.replace(/^#+\s/, "")}</h3>`;
+    else if (l.trim()) html += `<p>${l}</p>`;
+  }
+  return html + (inList ? "</ul>" : "");
+}
+
+let sortKey = "views", sortDir = -1;
+function table(d) {
+  const cols = [["title", "Video"], ["platform", "Plattform"], ["posted_at", "Gepostet"], ["views", "Aufrufe", 1],
+                ["likes", "Likes", 1], ["comments", "Kommentare", 1], ["shares", "Geteilt", 1], ["engagement", "Interaktion %", 1]];
+  const rows = [...d.videos].sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+  const t = document.getElementById("table");
+  if (!rows.length) { t.innerHTML = `<tr><td class="empty">Noch keine Videos.</td></tr>`; return; }
+  t.innerHTML = `<thead><tr>${cols.map(([k, l, n]) => `<th class="${n ? "n" : ""}" data-k="${k}">${l}${k === sortKey ? (sortDir < 0 ? " ▼" : " ▲") : ""}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(v => `<tr>
+      <td>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>` : esc(v.title)}</td>
+      <td><i class="dot" style="background:${col(v.platform)}"></i> ${LABEL[v.platform]}</td>
+      <td>${new Date(v.posted_at).toLocaleString("de-DE", {dateStyle: "short", timeStyle: "short"})}</td>
+      <td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.likes)}</td><td class="n">${fmt(v.comments)}</td>
+      <td class="n">${fmt(v.shares)}</td><td class="n">${v.engagement.toLocaleString("de-DE")}</td></tr>`).join("")}</tbody>`;
+  t.querySelectorAll("th").forEach(th => th.onclick = () => {
+    const k = th.dataset.k; sortDir = k === sortKey ? -sortDir : -1; sortKey = k; table(d);
+  });
+}
+
+fetch(location.search.includes("demo") ? "demo.json" : "data.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  document.getElementById("updated").textContent = "Stand: " + new Date(d.generated_at).toLocaleString("de-DE", {dateStyle: "medium", timeStyle: "short"});
+  tiles(d); lineChart(d); topChart(d); hoursChart(d); table(d);
+  if (d.report) {
+    document.getElementById("report").innerHTML = md(d.report.text);
+    document.getElementById("report-date").textContent = "Erstellt am " + new Date(d.report.generated_at).toLocaleDateString("de-DE", {dateStyle: "long"});
+  } else document.getElementById("report").innerHTML = `<div class="empty">Der erste Bericht kommt am Montag.</div>`;
+  if (d.errors?.length) {
+    document.getElementById("errors-card").hidden = false;
+    document.getElementById("errors").innerHTML = d.errors.map(e => `<li><b>${LABEL[e.platform]}</b> · ${esc(e.title)} – ${esc(e.error)}</li>`).join("");
+  }
+}).catch(() => { document.getElementById("tiles").innerHTML = `<div class="card empty">data.json konnte nicht geladen werden.</div>`; });
+</script>
+</body>
+</html>

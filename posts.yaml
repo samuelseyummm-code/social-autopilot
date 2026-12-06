@@ -1,0 +1,13 @@
+# Posting-Liste. Jeder Eintrag = ein Video.
+# video_url muss ein öffentlich erreichbarer Direktlink auf die .mp4-Datei sein
+# (Instagram lädt das Video selbst von dort herunter).
+# publish_at in deiner Zeitzone (siehe config.yaml).
+
+- id: beispiel-001
+  video_url: https://example.com/videos/beispiel-001.mp4
+  title: "Mein erstes automatisches Video"
+  description: "Kurze Beschreibung für YouTube und Caption für Instagram/TikTok."
+  hashtags: ["#shorts", "#automation"]
+  platforms: [youtube, tiktok, instagram]
+  publish_at: "2030-01-01 18:00"   # Beispiel – liegt in der Zukunft, wird also noch nicht gepostet
+  approved: false

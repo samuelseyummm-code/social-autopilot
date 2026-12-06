@@ -1,0 +1,152 @@
+"""TikTok: Content Posting API (Direct Post, FILE_UPLOAD) + Display API für Zahlen.
+
+Secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN (scripts/auth_tiktok.py)
+Scopes: user.info.basic, user.info.stats, video.publish, video.upload, video.list
+"""
+from __future__ import annotations
+
+import math
+import time
+
+import requests
+
+from common import caption, config, download_video, env, update_secret
+
+API = "https://open.tiktokapis.com/v2"
+MB = 1024 * 1024
+_token_cache: dict[str, str] = {}
+
+
+def _access_token() -> str:
+    if "access" in _token_cache:
+        return _token_cache["access"]
+    r = requests.post(
+        f"{API}/oauth/token/",
+        data={
+            "client_key": env("TT_CLIENT_KEY"),
+            "client_secret": env("TT_CLIENT_SECRET"),
+            "grant_type": "refresh_token",
+            "refresh_token": env("TT_REFRESH_TOKEN"),
+        },
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        timeout=30,
+    )
+    r.raise_for_status()
+    data = r.json()
+    if "access_token" not in data:
+        raise RuntimeError(f"TikTok-Token-Fehler: {data}")
+    new_refresh = data.get("refresh_token")
+    if new_refresh and new_refresh != env("TT_REFRESH_TOKEN"):
+        update_secret("TT_REFRESH_TOKEN", new_refresh)
+    _token_cache["access"] = data["access_token"]
+    return data["access_token"]
+
+
+def _call(path: str, json_body: dict | None = None, params: dict | None = None, method: str = "POST") -> dict:
+    r = requests.request(
+        method,
+        f"{API}{path}",
+        params=params,
+        json=json_body,
+        headers={
+            "Authorization": f"Bearer {_access_token()}",
+            "Content-Type": "application/json; charset=UTF-8",
+        },
+        timeout=60,
+    )
+    data = r.json()
+    err = data.get("error", {})
+    if r.status_code >= 400 or (err.get("code") not in (None, "ok")):
+        raise RuntimeError(f"TikTok {path}: {r.status_code} {err}")
+    return data.get("data", {})
+
+
+def _chunking(size: int) -> tuple[int, int]:
+    if size <= 64 * MB:
+        return size, 1
+    chunk = 10 * MB
+    return chunk, math.floor(size / chunk)  # letzter Chunk nimmt den Rest auf
+
+
+def post(item: dict) -> dict:
+    wanted = config()["platforms"]["tiktok"].get("privacy", "SELF_ONLY")
+    creator = _call("/post/publish/creator_info/query/")
+    options = creator.get("privacy_level_options", [])
+    privacy = wanted if wanted in options else "SELF_ONLY"
+
+    path = download_video(item["video_url"])
+    try:
+        size = path.stat().st_size
+        chunk, count = _chunking(size)
+        init = _call("/post/publish/video/init/", {
+            "post_info": {
+                "title": caption(item, 2200),
+                "privacy_level": privacy,
+                "disable_duet": False,
+                "disable_comment": False,
+                "disable_stitch": False,
+            },
+            "source_info": {
+                "source": "FILE_UPLOAD",
+                "video_size": size,
+                "chunk_size": chunk,
+                "total_chunk_count": count,
+            },
+        })
+        publish_id, upload_url = init["publish_id"], init["upload_url"]
+        with path.open("rb") as f:
+            for i in range(count):
+                start = i * chunk
+                end = size - 1 if i == count - 1 else start + chunk - 1
+                f.seek(start)
+                part = f.read(end - start + 1)
+                requests.put(upload_url, data=part, timeout=300, headers={
+                    "Content-Type": "video/mp4",
+                    "Content-Length": str(len(part)),
+                    "Content-Range": f"bytes {start}-{end}/{size}",
+                }).raise_for_status()
+    finally:
+        path.unlink(missing_ok=True)
+
+    # Auf Verarbeitung warten (max. ~10 Min.)
+    status = {}
+    for _ in range(60):
+        status = _call("/post/publish/status/fetch/", {"publish_id": publish_id})
+        if status.get("status") in ("PUBLISH_COMPLETE", "FAILED"):
+            break
+        time.sleep(10)
+    if status.get("status") == "FAILED":
+        raise RuntimeError(f"TikTok-Upload fehlgeschlagen: {status.get('fail_reason')}")
+    # Feldname ist in der TikTok-API tatsächlich so geschrieben.
+    ids = status.get("publicaly_available_post_id") or []
+    remote_id = str(ids[0]) if ids else None
+    return {
+        "remote_id": remote_id,
+        "publish_id": publish_id,
+        "privacy": privacy,
+        "url": f"https://www.tiktok.com/video/{remote_id}" if remote_id else None,
+    }
+
+
+def video_stats(remote_ids: list[str]) -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    ids = [i for i in remote_ids if i]
+    for i in range(0, len(ids), 20):
+        data = _call(
+            "/video/query/",
+            {"filters": {"video_ids": ids[i:i + 20]}},
+            params={"fields": "id,view_count,like_count,comment_count,share_count"},
+        )
+        for v in data.get("videos", []):
+            out[str(v["id"])] = {
+                "views": v.get("view_count", 0),
+                "likes": v.get("like_count", 0),
+                "comments": v.get("comment_count", 0),
+                "shares": v.get("share_count", 0),
+            }
+    return out
+
+
+def followers() -> int | None:
+    data = _call("/user/info/", params={"fields": "follower_count"}, method="GET")
+    return data.get("user", {}).get("follower_count")

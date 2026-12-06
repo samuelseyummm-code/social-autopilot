@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "test-001",
+    "platform": "youtube",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:10:26.632376+01:00",
+    "status": "ok",
+    "remote_id": "rf-UxMomjO4",
+    "url": "https://youtu.be/rf-UxMomjO4"
+  },
+  {
+    "id": "test-001",
+    "platform": "tiktok",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:10:26.632376+01:00",
+    "status": "error",
+    "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
+  }
+]

@@ -63,6 +63,11 @@ def tts(text, voice, style, model):
                 print(f'  {e.code}, neuer Versuch in {20 * (attempt + 1)}s', file=sys.stderr)
                 time.sleep(20 * (attempt + 1)); continue
             sys.exit(f'Gemini-Fehler {e.code}: {msg}')
+        except (TimeoutError, urllib.error.URLError, ConnectionError) as e:
+            if attempt < 4:
+                print(f'  {type(e).__name__}, neuer Versuch', file=sys.stderr)
+                time.sleep(10); continue
+            raise
 
 
 def main():

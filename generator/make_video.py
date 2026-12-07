@@ -70,16 +70,17 @@ def gemini_json(prompt, temperature=0.9):
         req = urllib.request.Request(url, json.dumps(body).encode(),
                                      {'Content-Type': 'application/json', 'x-goog-api-key': api_key()})
         try:
-            r = json.load(urllib.request.urlopen(req, timeout=180))
+            r = json.load(urllib.request.urlopen(req, timeout=240))
             txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
             return json.loads(txt)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 503) and attempt < 4:
                 time.sleep(20 * (attempt + 1)); continue
             raise SystemExit(f'Gemini-Fehler {e.code}: {e.read().decode()[:300]}')
-        except (json.JSONDecodeError, KeyError):
+        except (json.JSONDecodeError, KeyError, TimeoutError, urllib.error.URLError, ConnectionError) as e:
+            print(f'  Gemini: {type(e).__name__}, neuer Versuch', file=sys.stderr)
             if attempt < 4:
-                continue
+                time.sleep(10); continue
             raise
 
 

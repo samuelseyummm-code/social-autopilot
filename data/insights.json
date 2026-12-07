@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-07T17:42+01:00",
+  "platforms": {
+    "youtube": {
+      "rated": 0,
+      "ready": false
+    },
+    "tiktok": {
+      "rated": 0,
+      "ready": false
+    },
+    "instagram": {
+      "rated": 0,
+      "ready": false
+    }
+  },
+  "learnings": []
+}

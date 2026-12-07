@@ -1,5 +1,15 @@
 {
-  "videos": [],
+  "videos": [
+    {
+      "date": "2026-12-07",
+      "platform": "youtube",
+      "remote_id": "rf-UxMomjO4",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
   "accounts": [
     {
       "date": "2026-12-06",
@@ -8,6 +18,16 @@
     },
     {
       "date": "2026-12-06",
+      "platform": "tiktok",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-07",
+      "platform": "youtube",
+      "followers": 0
+    },
+    {
+      "date": "2026-12-07",
       "platform": "tiktok",
       "followers": 0
     }

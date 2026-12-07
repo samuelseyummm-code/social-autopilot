@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-06T22:02+01:00",
+  "generated_at": "2026-12-07T17:42+01:00",
   "platforms": {
     "youtube": {
       "followers": 0,
       "followers_7d": 0,
       "views_7d": 0,
       "views_prev_7d": 0,
-      "posts": 0
+      "posts": 1
     },
     "tiktok": {
       "followers": 0,
       "followers_7d": 0,
       "views_7d": 0,
       "views_prev_7d": 0,
-      "posts": 0
+      "posts": 1
     },
     "instagram": {
       "followers": null,
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-07",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-08",
       "youtube": 0,
@@ -203,10 +197,74 @@
       "youtube": 0,
       "tiktok": 0,
       "instagram": 0
+    },
+    {
+      "date": "2026-12-07",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
     }
   ],
-  "videos": [],
-  "hours": [],
+  "videos": [
+    {
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "youtube",
+      "url": "https://youtu.be/rf-UxMomjO4",
+      "posted_at": "2026-12-06T22:10:26.632376+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-06T22:11:33.478271+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    }
+  ],
+  "hours": [
+    {
+      "hour": 22,
+      "avg_views": 0,
+      "posts": 2
+    }
+  ],
   "report": null,
-  "errors": []
+  "insights": {
+    "updated": "2026-12-07T17:42+01:00",
+    "platforms": {
+      "youtube": {
+        "rated": 0,
+        "ready": false
+      },
+      "tiktok": {
+        "rated": 0,
+        "ready": false
+      },
+      "instagram": {
+        "rated": 0,
+        "ready": false
+      }
+    },
+    "learnings": []
+  },
+  "errors": [
+    {
+      "id": "test-001",
+      "platform": "tiktok",
+      "title": "Social Autopilot – Testvideo",
+      "at": "2026-12-06T22:10:26.632376+01:00",
+      "status": "error",
+      "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
+    }
+  ]
 }

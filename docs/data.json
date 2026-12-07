@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:42+01:00",
+  "generated_at": "2026-12-07T19:28+01:00",
   "platforms": {
     "youtube": {
       "followers": 0,
@@ -238,9 +238,12 @@
       "posts": 2
     }
   ],
-  "report": null,
+  "report": {
+    "generated_at": "2026-12-07T19:28+01:00",
+    "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
+  },
   "insights": {
-    "updated": "2026-12-07T17:42+01:00",
+    "updated": "2026-12-07T19:28+01:00",
     "platforms": {
       "youtube": {
         "rated": 0,

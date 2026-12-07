@@ -211,7 +211,11 @@ def transcribe_faster(wav):
     from faster_whisper import WhisperModel
     if 'm' not in _FW:
         _FW['m'] = WhisperModel(os.environ.get('FW_MODEL', 'small'), device='cpu', compute_type='int8')
-    segs, _ = _FW['m'].transcribe(wav, language='de', word_timestamps=True, vad_filter=False)
+    import numpy as np  # Audio selbst dekodieren (unabhängig von PyAV-Versionen)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'],
+                         check=True, capture_output=True).stdout
+    audio = np.frombuffer(raw, dtype=np.float32)
+    segs, _ = _FW['m'].transcribe(audio, language='de', word_timestamps=True, vad_filter=False)
     return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words if w.word.strip()]
 
 

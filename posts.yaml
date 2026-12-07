@@ -27,3 +27,33 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-06 22:00"
   approved: true
+
+- id: wohin-mit-deinen-sorgen
+  niche: glaube
+  video: videos/wohin-mit-deinen-sorgen.mp4
+  title: "Wohin mit deinen Sorgen?"
+  description: "Du musst deine Sorgen nicht allein durch die Nacht tragen. Welcher Gedanke raubt dir aktuell am meisten den Schlaf?"
+  hashtags: ["#christlichertiktok", "#glaube", "#jesusliebtnachfolger", "#bibelvers", "#segen", "#hoffnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-07 21:30"
+  approved: false
+
+- id: der-geheime-tastatur-trick
+  niche: lifehack
+  video: videos/der-geheime-tastatur-trick.mp4
+  title: "Der geheime Tastatur-Trick"
+  description: "Deine Handytastatur hat ein verstecktes Trackpad für punktgenaues Korrigieren. Kanntest du diesen Trick schon oder hast du bisher immer mühsam mit dem Finger gezielt?"
+  hashtags: ["#lifehacks", "#handytricks", "#tippsundtricks", "#alltagstipps", "#smartphone", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-08"
+  approved: false
+
+- id: optimale-satzpausen-fur-muskelaufbau
+  niche: gym
+  video: videos/optimale-satzpausen-fur-muskelaufbau.mp4
+  title: "Optimale Satzpausen für Muskelaufbau"
+  description: "Längere Pausen bedeuten mehr Kraft, bessere Technik und letztlich mehr Muskelaufbau. Wie viele Minuten pausierst du aktuell zwischen schweren Sätzen?"
+  hashtags: ["#muskelaufbau", "#fitnesstipps", "#gymtipps", "#krafttraining", "#trainingsplan", "#jedentageinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09"
+  approved: false

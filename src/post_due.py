@@ -20,6 +20,9 @@ LABEL = {"youtube": "YouTube", "tiktok": "TikTok", "instagram": "Instagram"}
 
 
 def approve_url(post_id: str) -> str | None:
+    app = notify.dashboard_url()
+    if app:
+        return app.split("#")[0] + "#approvals"
     repo = os.environ.get("GITHUB_REPOSITORY")
     if not repo:
         return None
@@ -58,7 +61,7 @@ def main() -> None:
 
     for item in posts:
         pid = item["id"]
-        if due_time(item) > current:
+        if item.get("skip") or due_time(item) > current:
             continue
 
         todo = []
@@ -83,7 +86,7 @@ def main() -> None:
                 notify.send(
                     "Freigabe nötig",
                     f"„{item['title']}“ ist fällig für {', '.join(LABEL[p] for p in todo)}.\n"
-                    f"Zum Freigeben den Workflow „Freigeben“ mit ID {pid} starten.",
+                    "Tippe hier, um es in der App zu genehmigen oder abzulehnen.",
                     tags=["hourglass"], priority=4, click=url,
                     actions=[{"action": "view", "label": "Freigeben", "url": url}] if url else None,
                 )

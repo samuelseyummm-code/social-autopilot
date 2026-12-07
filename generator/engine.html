@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}
+/* Auf dem Mac die echte Impact, in der Cloud (Linux) die freie Anton als Ersatz */
+@font-face{font-family:"Impact";src:local("Impact"),url("fonts/Anton-Regular.ttf")}</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Generic scene engine: draws any timeline produced by make_video.py.
+const W = 1080, H = 1920;
+const ctx = document.getElementById('c').getContext('2d');
+let DATA = null;
+
+const THEMES = {
+  glaube:   { c1: '#3b2a6b', c2: '#07040f', accent: '#ffd36b', accent2: '#b9a4ff', particle: '#ffe7a8' },
+  gym:      { c1: '#6b1e14', c2: '#0c0302', accent: '#ff5a36', accent2: '#ffc23d', particle: '#ffb199' },
+  lifehack: { c1: '#123a6b', c2: '#020814', accent: '#ffd400', accent2: '#4fb6ff', particle: '#9fd8ff' },
+};
+const RED = '#ff3b4f', GREEN = '#2fe39a';
+const FONT_EMOJI = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+
+// ---------- helpers ----------
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const easeOut = x => 1 - Math.pow(1 - x, 3);
+const easeInOut = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+function rng(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+function glow(c, b) { ctx.shadowColor = c; ctx.shadowBlur = b; }
+function noGlow() { ctx.shadowBlur = 0; ctx.shadowColor = 'transparent'; }
+
+function bg(t, th, seed) {
+  const g = ctx.createRadialGradient(W / 2, H * 0.4, 50, W / 2, H * 0.5, H * 0.78);
+  g.addColorStop(0, th.c1); g.addColorStop(1, th.c2);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const r = rng(7 + seed);
+  for (let i = 0; i < 55; i++) {
+    const x = r() * W, y = ((r() * H) - t * (20 + r() * 40)) % H;
+    ctx.globalAlpha = 0.12 + r() * 0.25; ctx.fillStyle = th.particle;
+    ctx.beginPath(); ctx.arc(x, y < 0 ? y + H : y, 1.5 + r() * 3, 0, 7); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function emoji(e, x, y, size, p = 1, wobble = 0) {
+  if (!e) return;
+  ctx.save(); ctx.translate(x, y); const s = back(p); ctx.scale(s, s); ctx.rotate(wobble);
+  ctx.font = `${size}px ${FONT_EMOJI}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  glow('rgba(0,0,0,0.45)', 40); ctx.fillText(e, 0, size * 0.05); noGlow();
+  ctx.restore();
+}
+
+function fitFont(txt, maxW, size, family) {
+  ctx.font = `${size}px ${family}`;
+  const w = ctx.measureText(txt).width;
+  return w > maxW ? size * maxW / w : size;
+}
+
+function bigText(txt, x, y, size, p, color = '#fff', maxW = 960) {
+  if (!txt) return;
+  txt = txt.toUpperCase();
+  const fam = 'Impact, "Avenir Next Condensed", sans-serif';
+  const fs = fitFont(txt, maxW, size, fam);
+  ctx.save(); ctx.translate(x, y); const s = back(p); ctx.scale(s, s); ctx.globalAlpha = clamp(p * 3);
+  ctx.font = `${fs}px ${fam}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.lineWidth = fs * 0.14; ctx.strokeStyle = '#000'; ctx.lineJoin = 'round'; ctx.strokeText(txt, 0, 0);
+  ctx.fillStyle = color; ctx.fillText(txt, 0, 0); ctx.restore();
+}
+
+function bigX(x, y, size, p) {
+  if (p <= 0) return;
+  ctx.save(); ctx.strokeStyle = RED; ctx.lineWidth = size * 0.15; ctx.lineCap = 'round'; glow(RED, 40);
+  const a = clamp(p * 2), b = clamp(p * 2 - 1);
+  ctx.beginPath(); ctx.moveTo(x - size / 2, y - size / 2); ctx.lineTo(x - size / 2 + size * a, y - size / 2 + size * a); ctx.stroke();
+  if (b > 0) { ctx.beginPath(); ctx.moveTo(x + size / 2, y - size / 2); ctx.lineTo(x + size / 2 - size * b, y - size / 2 + size * b); ctx.stroke(); }
+  noGlow(); ctx.restore();
+}
+
+function check(x, y, size, p) {
+  if (p <= 0) return;
+  ctx.save(); ctx.strokeStyle = GREEN; ctx.lineWidth = size * 0.15; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; glow(GREEN, 40);
+  const pts = [[-0.45, 0], [-0.12, 0.33], [0.5, -0.35]];
+  const a = clamp(p * 2), b = clamp(p * 2 - 1);
+  ctx.beginPath(); ctx.moveTo(x + pts[0][0] * size, y + pts[0][1] * size);
+  ctx.lineTo(x + lerp(pts[0][0], pts[1][0], a) * size, y + lerp(pts[0][1], pts[1][1], a) * size);
+  if (b > 0) ctx.lineTo(x + lerp(pts[1][0], pts[2][0], b) * size, y + lerp(pts[1][1], pts[2][1], b) * size);
+  ctx.stroke(); noGlow(); ctx.restore();
+}
+
+function noBadge(x, y, p) { // small red circle with white X
+  const bp = back(p); if (bp <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.scale(bp, bp);
+  ctx.fillStyle = RED; glow(RED, 30); ctx.beginPath(); ctx.arc(0, 0, 70, 0, 7); ctx.fill(); noGlow();
+  ctx.strokeStyle = '#fff'; ctx.lineWidth = 16; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(-28, -28); ctx.lineTo(28, 28); ctx.moveTo(28, -28); ctx.lineTo(-28, 28); ctx.stroke();
+  ctx.restore();
+}
+function halo(x, y, r, color, t) {
+  const g = ctx.createRadialGradient(x, y, 10, x, y, r * (1 + 0.05 * Math.sin(t * 3)));
+  g.addColorStop(0, color); g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 1.1, 0, 7); ctx.fill();
+}
+
+function wrap(text, maxW) {
+  const words = text.split(/\s+/), lines = []; let cur = '';
+  for (const w of words) { const t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur); return lines;
+}
+
+// ---------- scene types ----------
+const float = l => Math.sin(l * 2.2) * 14;
+const SCENES = {
+  hook(v, l, th) {
+    halo(W / 2, 760, 460, th.accent + '55', l);
+    emoji(v.emoji, W / 2, 760 + float(l), 380, prog(l, 0, 0.35), Math.sin(l * 3) * 0.06);
+    bigText(v.text, W / 2, 300, 150, prog(l, 0.15, 0.45), th.accent);
+  },
+  icon(v, l, th) {
+    halo(W / 2, 800, 400, th.accent2 + '44', l);
+    emoji(v.emoji, W / 2, 800 + float(l), 340, prog(l, 0, 0.3));
+    bigText(v.text, W / 2, 330, 120, prog(l, 0.1, 0.4));
+  },
+  dont(v, l, th) {
+    halo(W / 2, 800, 400, '#ff3b4f33', l);
+    emoji(v.emoji, W / 2, 780 + float(l), 320, prog(l, 0, 0.3));
+    // red "no" badge bottom-right so the emoji stays readable
+    const bp = back(prog(l, 0.3, 0.55));
+    if (bp > 0) { ctx.save(); ctx.translate(W / 2 + 220, 1000); ctx.scale(bp, bp);
+      ctx.fillStyle = RED; glow(RED, 40); ctx.beginPath(); ctx.arc(0, 0, 95, 0, 7); ctx.fill(); noGlow(); ctx.restore();
+      ctx.save(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 22; ctx.lineCap = 'round'; const q = 38 * bp;
+      ctx.beginPath(); ctx.moveTo(W / 2 + 220 - q, 1000 - q); ctx.lineTo(W / 2 + 220 + q, 1000 + q);
+      ctx.moveTo(W / 2 + 220 + q, 1000 - q); ctx.lineTo(W / 2 + 220 - q, 1000 + q); ctx.stroke(); ctx.restore(); }
+    bigText(v.text, W / 2, 330, 120, prog(l, 0.1, 0.4), RED);
+  },
+  do(v, l, th) {
+    halo(W / 2, 800, 420, '#2fe39a44', l);
+    emoji(v.emoji, W / 2, 780 + float(l), 320, prog(l, 0, 0.3));
+    check(W / 2 + 230, 1000, 200, prog(l, 0.35, 0.75));
+    bigText(v.text, W / 2, 330, 120, prog(l, 0.1, 0.4), GREEN);
+  },
+  step(v, l, th) {
+    const p = back(prog(l, 0, 0.35));
+    ctx.save(); ctx.translate(W / 2, 330); ctx.scale(p, p);
+    ctx.fillStyle = th.accent; glow(th.accent, 40); ctx.beginPath(); ctx.arc(0, 0, 110, 0, 7); ctx.fill(); noGlow();
+    ctx.fillStyle = '#111'; ctx.font = '150px Impact'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(v.n || 1), 0, 8);
+    ctx.restore();
+    emoji(v.emoji, W / 2, 820 + float(l), 300, prog(l, 0.1, 0.4));
+    bigText(v.text, W / 2, 1110, 110, prog(l, 0.2, 0.5));
+  },
+  number(v, l, th) {
+    const val = Number(v.value) || 0, p = easeOut(prog(l, 0.1, 1.2));
+    const shown = Number.isInteger(val) ? Math.round(val * p) : (val * p).toFixed(1);
+    const cx = W / 2, cy = 780, R = 290;
+    ctx.lineWidth = 34; ctx.strokeStyle = 'rgba(255,255,255,0.12)'; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
+    ctx.strokeStyle = th.accent; glow(th.accent, 40); ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.001, p)); ctx.stroke(); noGlow();
+    bigText(`${shown}${v.unit ? ' ' + v.unit : ''}`, cx, cy, 170, prog(l, 0, 0.3), '#fff', 520);
+    bigText(v.text, W / 2, 330, 110, prog(l, 0.1, 0.4), th.accent);
+  },
+  compare(v, l, th) {
+    const L = v.left || {}, R = v.right || {};
+    ctx.fillStyle = 'rgba(255,59,79,0.12)'; rr(60, 520, 450, 620, 40); ctx.fill();
+    ctx.fillStyle = 'rgba(47,227,154,0.12)'; rr(570, 520, 450, 620, 40); ctx.fill();
+    emoji(L.emoji || '❌', 285, 760, 220, prog(l, 0, 0.3)); noBadge(400, 900, prog(l, 0.3, 0.55));
+    emoji(R.emoji || '✅', 795, 760, 220, prog(l, 0.4, 0.7)); check(910, 900, 140, prog(l, 0.7, 1.0));
+    bigText(L.text, 285, 1030, 70, prog(l, 0.1, 0.4), RED, 400);
+    bigText(R.text, 795, 1030, 70, prog(l, 0.5, 0.8), GREEN, 400);
+    bigText('VS', W / 2, 760, 90, prog(l, 0.2, 0.5), '#fff');
+  },
+  verse(v, l, th) {
+    halo(W / 2, 760, 560, th.accent + '33', l);
+    const p = back(prog(l, 0, 0.45));
+    ctx.save(); ctx.translate(W / 2, 800); ctx.scale(p, p);
+    ctx.font = '600 58px Georgia, "Times New Roman", serif';
+    const lines = wrap('„' + (v.text || '') + '“', 800);
+    const lh = 76, h = lines.length * lh + 220;
+    ctx.fillStyle = 'rgba(255,250,240,0.96)'; glow('rgba(255,211,107,0.6)', 70); rr(-460, -h / 2, 920, h, 40); ctx.fill(); noGlow();
+    ctx.fillStyle = '#2a1d10'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    // reveal line by line
+    const shownLines = Math.ceil(lines.length * clamp(l / Math.max(1, (v._dur || 6) * 0.7)));
+    lines.forEach((ln, i) => { ctx.globalAlpha = i < shownLines ? 1 : 0.15; ctx.fillText(ln, 0, -h / 2 + 100 + i * lh); });
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = '#9a6b1f'; ctx.font = '700 46px "Avenir Next", sans-serif';
+    ctx.fillText(v.ref || '', 0, h / 2 - 70);
+    ctx.restore();
+    emoji('📖', W / 2, 800 - 0.5 * (lines.length * 76 + 220) - 40, 130, prog(l, 0.2, 0.5));
+  },
+  cta(v, l, th) {
+    const pulse = 1 + Math.sin(l * 6) * 0.05;
+    ctx.save(); ctx.translate(W / 2, 760); ctx.scale(pulse, pulse); ctx.translate(-W / 2, -760);
+    halo(W / 2, 760, 420, th.accent + '55', l);
+    emoji(v.emoji || '🔖', W / 2, 760, 320, prog(l, 0, 0.35));
+    ctx.restore();
+    bigText(v.text || 'Speichern!', W / 2, 1100, 140, prog(l, 0.25, 0.6), th.accent);
+  },
+};
+
+// ---------- captions ----------
+function captions(t, th) {
+  const g = DATA.captions.find(g => t >= g[0].s - 0.05 && t < g[g.length - 1].gend);
+  if (!g) return;
+  const p = back(prog(t, g[0].s - 0.05, g[0].s + 0.12));
+  ctx.save(); ctx.translate(W / 2, 1500); ctx.scale(p, p);
+  ctx.font = '108px Impact, sans-serif'; ctx.textBaseline = 'middle';
+  const words = g.map(x => x.w.toUpperCase()), space = 26;
+  const widths = words.map(w => ctx.measureText(w).width);
+  const total = widths.reduce((a, b) => a + b, 0) + space * (words.length - 1);
+  const sc = total > 980 ? 980 / total : 1; ctx.scale(sc, sc);
+  let x = -total / 2;
+  words.forEach((w, i) => {
+    const active = t >= g[i].s && (i === g.length - 1 || t < g[i + 1].s);
+    ctx.lineJoin = 'round'; ctx.lineWidth = 18; ctx.strokeStyle = '#000'; ctx.strokeText(w, x, 0);
+    ctx.fillStyle = active ? th.accent : '#fff'; ctx.fillText(w, x, 0);
+    x += widths[i] + space;
+  });
+  ctx.restore();
+}
+
+// ---------- frame ----------
+window.setData = async d => {
+  await Promise.all([document.fonts.load('108px Impact'), document.fonts.load('150px Impact')]).catch(() => {});
+  DATA = d;
+  DATA.scenes.forEach(s => { s.visual._dur = s.end - s.start; });
+};
+window.draw = function (t) {
+  const th = THEMES[DATA.theme] || THEMES.lifehack;
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
+  let i = DATA.scenes.findIndex(s => t >= s.start && t < s.end);
+  if (i < 0) i = DATA.scenes.length - 1;
+  const sc = DATA.scenes[i], l = t - sc.start;
+  ctx.save();
+  const punch = 1 + 0.06 * (1 - easeOut(prog(l, 0, 0.3)));
+  ctx.translate(W / 2, H / 2); ctx.scale(punch, punch); ctx.translate(-W / 2, -H / 2);
+  bg(t, th, i * 13);
+  (SCENES[sc.visual.type] || SCENES.icon)(sc.visual, l, th);
+  ctx.restore();
+  const fl = 1 - prog(l, 0, 0.12);
+  if (fl > 0 && i > 0) { ctx.fillStyle = `rgba(255,255,255,${fl * 0.3})`; ctx.fillRect(0, 0, W, H); }
+  const v = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75);
+  v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.55)');
+  ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  captions(t, th);
+};
+</script>
+</body></html>

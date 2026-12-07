@@ -48,7 +48,7 @@ def rated_videos(log: list, stats: dict, posts: list) -> list[dict]:
             "id": e["id"], "platform": e["platform"], "title": e["title"],
             "hour": at.hour, "weekday": at.weekday(),
             "hashtags": [h.lower() for h in item.get("hashtags", []) if h != "auto"],
-            "title_len": len(e["title"]), "views": views,
+            "title_len": len(e["title"]), "views": views, "niche": item.get("niche"),
         })
     return out
 
@@ -69,8 +69,10 @@ def analyse(videos: list[dict]) -> dict:
         median = statistics.median(v["views"] for v in vs) or 1
         for v in vs:
             v["score"] = round(v["views"] / median, 2)
-        hours, days, tags, length = (defaultdict(list) for _ in range(4))
+        hours, days, tags, length, niches = (defaultdict(list) for _ in range(5))
         for v in vs:
+            if v.get("niche"):
+                niches[v["niche"]].append(v["score"])
             hours[v["hour"]].append(v["score"])
             days[WEEKDAYS[v["weekday"]]].append(v["score"])
             for t in v["hashtags"]:
@@ -83,6 +85,7 @@ def analyse(videos: list[dict]) -> dict:
             "best_hashtags": _rank(tags)[:5],
             "worst_hashtags": _rank(tags)[-3:][::-1] if len(_rank(tags)) > 5 else [],
             "title_length": _rank(length, 1),
+            "best_niches": _rank(niches, 1),
             "hits": [v for v in vs if v["score"] >= HIT],
             "flops": [v for v in vs if v["score"] <= FLOP],
         }
@@ -132,6 +135,39 @@ def best_hashtags(platforms: list[str], n: int = 3) -> list[str]:
             if t["score"] > 1.0 and t["key"] not in out:
                 out.append(t["key"])
     return out[:n]
+
+
+def niche_scores() -> dict[str, float]:
+    """Durchschnittliche Leistung je Thema (Nische) über alle Plattformen, 1.0 = normal."""
+    ins = load_json(INSIGHTS_FILE, {}).get("platforms", {})
+    acc: dict[str, list] = defaultdict(list)
+    for info in ins.values():
+        for r in info.get("best_niches") or []:
+            acc[r["key"]].extend([r["score"]] * r["n"])
+    return {k: round(statistics.mean(v), 2) for k, v in acc.items() if len(v) >= 2}
+
+
+def hints_for(niche: str) -> str:
+    """Kurze Lern-Hinweise für den Skript-Schreiber (Hits, Flops, Erkenntnisse)."""
+    ins = load_json(INSIGHTS_FILE, {})
+    posts = {p["id"]: p for p in (load_yaml(POSTS_FILE, []) or [])}
+    hits, flops = [], []
+    for info in ins.get("platforms", {}).values():
+        for v in info.get("hits", []):
+            if posts.get(v["id"], {}).get("niche") == niche and v["title"] not in hits:
+                hits.append(v["title"])
+        for v in info.get("flops", []):
+            if posts.get(v["id"], {}).get("niche") == niche and v["title"] not in flops:
+                flops.append(v["title"])
+    parts = []
+    if hits:
+        parts.append("Diese Videos liefen besonders gut – ähnliche Hooks/Themen nutzen: " + "; ".join(hits[:5]))
+    if flops:
+        parts.append("Diese liefen schlecht – anderen Ansatz wählen: " + "; ".join(flops[:5]))
+    learned = [l["text"] for l in ins.get("learnings", [])[:5]]
+    if learned:
+        parts.append("Erkenntnisse aus den Wochenberichten: " + " | ".join(learned))
+    return " ".join(parts)
 
 
 def main() -> dict:

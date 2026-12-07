@@ -1,0 +1,289 @@
+"""Fully automatic short-video generator.
+
+  python3 make_video.py glaube|gym|lifehack [--topic "optional idea"] [--music]
+
+Steps: Gemini writes script + scene plan (JSON)  ->  Bible verses are filled in from a
+public-domain source (Elberfelder 1905)  ->  a second Gemini pass checks facts/safety
+->  Gemini TTS (voice Leda)  ->  whisper word timings, checked against the script
+->  render_auto.mjs draws the scenes + captions  ->  out/<date>_<slug>/video.mp4 + caption.txt
+"""
+import argparse, datetime, difflib, json, os, re, subprocess, sys, time, unicodedata, urllib.request, urllib.error
+
+DIR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, DIR)
+from timing import align, norm, whisper_words  # noqa: E402
+import gemini_tts  # noqa: E402
+
+TEXT_MODEL = 'gemini-flash-latest'
+WHISPER_MODEL = os.environ.get('WHISPER_MODEL') or os.path.expanduser('~/Downloads/friday-tony-stark-demo-main/whisper_models/ggml-small.bin')
+HISTORY = os.environ.get('GEN_HISTORY') or os.path.join(DIR, 'history.json')
+OUT = os.environ.get('GEN_OUT') or os.path.join(DIR, 'out')
+
+NICHES = {
+    'glaube': {
+        'label': 'Christlicher Glaube',
+        'brief': ('Kurze, ehrliche christliche Impulse für junge Leute: ein Bibelvers, der in einer '
+                  'Alltagssituation hilft (Angst, Zweifel, Vergebung, Dankbarkeit, Einsamkeit, Hoffnung). '
+                  'Respektvoll, warm, nicht predigend, keine erfundenen Wunder- oder Heilsversprechen. '
+                  'Genau EINE Szene vom Typ "verse" mit Bibelstelle.'),
+        'style': 'Sag das ruhig, warm und ehrlich, wie jemand, der einem Freund Mut macht',
+        'theme': 'glaube',
+    },
+    'gym': {
+        'label': 'Gym & Fitness',
+        'brief': ('Konkrete Gym-Tipps für Anfänger und Fortgeschrittene: Technikfehler, Trainingsprinzipien, '
+                  'Regeneration, einfache Ernährungsbasics. Nur gut belegtes Mainstream-Wissen, nichts '
+                  'Gefährliches, keine Medikamente/Steroide, keine extremen Diäten, keine Heilversprechen.'),
+        'style': 'Sag das motivierend, energisch und direkt, wie ein guter Trainer im Gym',
+        'theme': 'gym',
+    },
+    'lifehack': {
+        'label': 'Lifehacks',
+        'brief': ('Überraschende, aber WAHRE und sichere Alltagstricks (Haushalt, Handy, Küche, Geld sparen, '
+                  'Reisen, Lernen). Nichts Gefährliches (kein Strom-/Feuer-/Chemie-Basteln), keine Mythen.'),
+        'style': 'Sag das locker, natürlich und zügig wie ein TikTok-Creator, der einem Freund einen Trick verrät',
+        'theme': 'lifehack',
+    },
+}
+
+SCENE_TYPES = """Szenen-Typen für "visual" (wähle passend, wechsle oft, jedes Feld kurz!):
+- {"type":"hook","emoji":"<1 Emoji>","text":"<max 4 Wörter, Knaller>"}      (nur Szene 1)
+- {"type":"icon","emoji":"<1 Emoji>","text":"<max 4 Wörter>"}
+- {"type":"dont","emoji":"<1 Emoji>","text":"<max 4 Wörter>"}              (durchgestrichen = falsch)
+- {"type":"do","emoji":"<1 Emoji>","text":"<max 4 Wörter>"}                (Haken = richtig)
+- {"type":"step","n":<1-5>,"emoji":"<1 Emoji>","text":"<max 4 Wörter>"}
+- {"type":"number","value":<Zahl>,"unit":"<max 6 Zeichen>","text":"<max 4 Wörter>"}
+- {"type":"compare","left":{"emoji":"..","text":".."},"right":{"emoji":"..","text":".."}}  (links falsch, rechts richtig)
+- {"type":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n oder gleich verse>}
+- {"type":"cta","emoji":"📌","text":"<max 3 Wörter>"}                     (nur letzte Szene)"""
+
+
+def api_key():
+    return gemini_tts.api_key()
+
+
+def gemini_json(prompt, temperature=0.9):
+    body = {'contents': [{'parts': [{'text': prompt}]}],
+            'generationConfig': {'temperature': temperature, 'responseMimeType': 'application/json'}}
+    url = f'https://generativelanguage.googleapis.com/v1beta/models/{TEXT_MODEL}:generateContent'
+    for attempt in range(5):
+        req = urllib.request.Request(url, json.dumps(body).encode(),
+                                     {'Content-Type': 'application/json', 'x-goog-api-key': api_key()})
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=180))
+            txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
+            return json.loads(txt)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 503) and attempt < 4:
+                time.sleep(20 * (attempt + 1)); continue
+            raise SystemExit(f'Gemini-Fehler {e.code}: {e.read().decode()[:300]}')
+        except (json.JSONDecodeError, KeyError):
+            if attempt < 4:
+                continue
+            raise
+
+
+def history():
+    try:
+        return json.load(open(HISTORY, encoding='utf8'))
+    except FileNotFoundError:
+        return []
+
+
+def write_script(niche, topic, feedback=None, hints=None):
+    n = NICHES[niche]
+    used = [h['title'] for h in history() if h['niche'] == niche][-60:]
+    # Bible verse cards only in the faith niche
+    scene_types = SCENE_TYPES if niche == 'glaube' else '\n'.join(
+        l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
+    prompt = f"""Du schreibst virale deutsche Kurzvideos (TikTok/Reels, 9:16) für den Kanal "Jeden Tag ein bisschen stärker".
+Bereich: {n['label']}. {n['brief']}
+{f'Thema-Idee: {topic}' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
+Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
+
+Regeln:
+- Gesprochene Länge 25–40 Sekunden (70–105 Wörter insgesamt), Du-Form, Alltagssprache, kurze Sätze.
+- Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
+- 6–10 Szenen. "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
+- Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
+- Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
+- Letzte Szene: Aufforderung zum Speichern/Folgen (Typ "cta").
+- Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in "say".
+- Alles muss sachlich stimmen. Nichts erfinden.
+{scene_types}
+{f'Das hat bei unseren Zuschauern bisher funktioniert bzw. nicht funktioniert (beachten!): {hints}' if hints else ''}
+{f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
+
+Antworte NUR mit JSON:
+{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text, 1–2 Sätze + Frage an die Zuschauer>","hashtags":["#...", "..."]}}"""
+    return gemini_json(prompt)
+
+
+BOOKS_DE = {1: '1. Mose', 2: '2. Mose', 5: '5. Mose', 6: 'Josua', 19: 'Psalm', 20: 'Sprüche', 21: 'Prediger',
+            23: 'Jesaja', 24: 'Jeremia', 25: 'Klagelieder', 40: 'Matthäus', 41: 'Markus', 42: 'Lukas', 43: 'Johannes',
+            44: 'Apostelgeschichte', 45: 'Römer', 46: '1. Korinther', 47: '2. Korinther', 48: 'Galater',
+            49: 'Epheser', 50: 'Philipper', 51: 'Kolosser', 52: '1. Thessalonicher', 54: '1. Timotheus',
+            55: '2. Timotheus', 58: 'Hebräer', 59: 'Jakobus', 60: '1. Petrus', 62: '1. Johannes', 66: 'Offenbarung'}
+
+
+def fetch_verse(v):
+    url = f"https://api.getbible.net/v2/elberfelder1905/{int(v['book_nr'])}/{int(v['chapter'])}.json"
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (video-generator)'})  # default UA gets 403
+    d = json.load(urllib.request.urlopen(req, timeout=30))
+    a, b = int(v['verse']), int(v.get('verse_end') or v['verse'])
+    if b - a > 2:
+        b = a + 2
+    text = ' '.join(x['text'].strip() for x in d['verses'] if a <= x['verse'] <= b)
+    if not text:
+        raise ValueError(f'Vers nicht gefunden: {v}')
+    # gentle spelling modernisation only (no wording changes)
+    for old, new in [('daß', 'dass'), ('muß', 'muss'), ('läßt', 'lässt'), ('Gewißheit', 'Gewissheit')]:
+        text = text.replace(old, new)
+    # verses that start mid-sentence ("indem ihr ...") -> drop the leading conjunction, capitalise
+    if text[:1].islower():
+        text = re.sub(r'^(indem|und|denn|so|aber|daher|darum|auf dass|dass|als)\s+', '', text)
+        text = text[:1].upper() + text[1:]
+    book = BOOKS_DE.get(int(v['book_nr']), d.get('book_name', ''))
+    ref = f"{book} {v['chapter']},{a}" + (f'-{b}' if b > a else '')
+    return text.strip(), ref
+
+
+def fill_verses(script, niche):
+    if niche != 'glaube':
+        script['scenes'] = [s for s in script['scenes'] if s['visual'].get('type') != 'verse']
+    for s in script['scenes']:
+        if s['visual'].get('type') == 'verse':
+            text, ref = fetch_verse(s['visual'])
+            s['say'] = text
+            s['visual']['text'] = text
+            s['visual']['ref'] = ref
+    return script
+
+
+def review(niche, script):
+    prompt = f"""Prüfe dieses Kurzvideo-Skript ({NICHES[niche]['label']}) streng auf:
+1) sachliche Fehler, Mythen oder übertriebene/irreführende Behauptungen (auch im Titel und Hook – Clickbait ja, aber es muss stimmen), 2) gefährliche oder gesundheitlich riskante Tipps,
+3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
+4) ob der Hook in Szene 1 wirklich neugierig macht, 5) ob jedes "visual" zur gesprochenen Szene passt.
+Skript: {json.dumps(script, ensure_ascii=False)}
+Antworte NUR mit JSON: {{"ok": true/false, "problems": ["..."]}}  (ok=false nur bei Punkt 1–3 oder einem schwachen Hook)"""
+    return gemini_json(prompt, temperature=0.2)
+
+
+def slugify(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:40] or 'video'
+
+
+def make_tts(text, style, wav):
+    for attempt in range(3):
+        pcm = gemini_tts.tts_any(text, 'Leda', style)
+        import wave
+        with wave.open(wav, 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+        words = transcribe(wav)
+        a = [norm(x) for x in text.split()]
+        b = [norm(x[2]) for x in words]
+        ratio = difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+        print(f'  Stimme: {len(pcm) / 48000:.1f}s, Übereinstimmung mit Skript {ratio:.0%}', file=sys.stderr)
+        if ratio > 0.8:
+            return words
+    raise SystemExit('Stimme weicht wiederholt vom Skript ab')
+
+
+def transcribe(wav):
+    import shutil
+    if not shutil.which('whisper-cli') or not os.path.exists(WHISPER_MODEL):
+        return transcribe_faster(wav)
+    base = wav[:-4]
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ar', '16000', '-ac', '1', base + '_16k.wav'], check=True)
+    subprocess.run(['whisper-cli', '-m', WHISPER_MODEL, '-f', base + '_16k.wav', '-l', 'de', '-ml', '1', '-sow',
+                    '-oj', '-of', base + '_words'], check=True, capture_output=True)
+    return whisper_words(base + '_words.json')
+
+
+_FW = {}
+
+
+def transcribe_faster(wav):
+    """Cloud-Variante (GitHub Actions): faster-whisper mit Wort-Zeitstempeln."""
+    from faster_whisper import WhisperModel
+    if 'm' not in _FW:
+        _FW['m'] = WhisperModel(os.environ.get('FW_MODEL', 'small'), device='cpu', compute_type='int8')
+    segs, _ = _FW['m'].transcribe(wav, language='de', word_timestamps=True, vad_filter=False)
+    return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words if w.word.strip()]
+
+
+def build_timeline(script, words):
+    tokens, scene_of = [], []
+    for i, s in enumerate(script['scenes']):
+        for w in s['say'].split():
+            tokens.append(w); scene_of.append(i)
+    times = align(tokens, words)
+    scenes = []
+    for i, s in enumerate(script['scenes']):
+        idx = [k for k, sc in enumerate(scene_of) if sc == i]
+        start = 0.0 if i == 0 else times[idx[0]][0] - 0.08
+        scenes.append({'start': max(0.0, start), 'visual': s['visual']})
+    end = times[-1][1] + 1.0
+    for i, sc in enumerate(scenes):
+        sc['end'] = scenes[i + 1]['start'] if i + 1 < len(scenes) else end
+    wl = [{'s': s, 'e': e, 'w': w} for w, (s, e) in zip(tokens, times)]
+    groups, cur = [], []
+    for k, x in enumerate(wl):
+        cur.append(x)
+        last_of_scene = k + 1 == len(wl) or scene_of[k + 1] != scene_of[k]
+        if len(cur) == 3 or x['w'][-1] in '.,:;!?' or last_of_scene or \
+                (len(cur) == 2 and len(cur[0]['w']) + len(cur[1]['w']) > 14):
+            groups.append(cur); cur = []
+    for i, g in enumerate(groups):
+        g[-1]['gend'] = groups[i + 1][0]['s'] if i + 1 < len(groups) else g[-1]['e'] + 0.6
+    # no captions over a verse card (the card already shows the text)
+    verse_ranges = [(sc['start'], sc['end']) for sc in scenes if sc['visual'].get('type') == 'verse']
+    groups = [g for g in groups if not any(a <= g[0]['s'] < b for a, b in verse_ranges)]
+    return scenes, groups, end
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('niche', choices=list(NICHES)); ap.add_argument('--topic'); ap.add_argument('--hints')
+    ap.add_argument('--music', action='store_true', help='synthetic music bed (default: none, add a sound in the app)')
+    a = ap.parse_args()
+    n = NICHES[a.niche]
+
+    feedback = None
+    for attempt in range(3):
+        print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
+        script = fill_verses(write_script(a.niche, a.topic, feedback, a.hints), a.niche)
+        rv = review(a.niche, script)
+        if rv.get('ok'):
+            break
+        feedback = '; '.join(rv.get('problems', []))
+        print(f'  Prüfung: {feedback}', file=sys.stderr)
+    else:
+        raise SystemExit('Skript hat die Prüfung 3x nicht bestanden')
+
+    stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
+    job = os.path.join(OUT, f"{stamp}_{a.niche}_{slugify(script['title'])}")
+    os.makedirs(job, exist_ok=True)
+    json.dump(script, open(os.path.join(job, 'script.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    print(f"Titel: {script['title']}", file=sys.stderr)
+
+    text = ' '.join(s['say'] for s in script['scenes'])
+    words = make_tts(text, n['style'], os.path.join(job, 'voice.wav'))
+    scenes, caps, dur = build_timeline(script, words)
+    json.dump({'theme': n['theme'], 'scenes': scenes, 'captions': caps, 'duration': dur},
+              open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
+
+    cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--music'] if a.music else [])
+    subprocess.run(cmd, check=True)
+
+    caption = script['caption'].strip() + '\n\n' + ' '.join(script.get('hashtags', [])[:8])
+    open(os.path.join(job, 'caption.txt'), 'w', encoding='utf8').write(caption)
+    h = history(); h.append({'niche': a.niche, 'title': script['title'], 'job': os.path.basename(job), 'created': stamp})
+    json.dump(h, open(HISTORY, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    print(os.path.join(job, 'video.mp4'))
+
+
+if __name__ == '__main__':
+    main()

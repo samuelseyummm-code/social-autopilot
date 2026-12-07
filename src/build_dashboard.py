@@ -105,7 +105,7 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
                "type": "Post · " + " + ".join(LABEL[p] for p in plats), "meta": meta,
                "body": "\n".join(x for x in [it.get("description", ""),
                                              " ".join(t for t in it.get("hashtags", []) if t != "auto")] if x),
-               "status": status, "at": when.isoformat()}
+               "status": status, "at": when.isoformat(), "video": it.get("video")}
         if status != "gepostet" and when >= current - timedelta(days=2):
             scheduled.append(row)
         if status == "wartet auf Freigabe" and when <= current + timedelta(days=14):

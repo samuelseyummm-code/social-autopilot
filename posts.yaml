@@ -57,3 +57,13 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-09"
   approved: false
+
+- id: wenn-dir-alles-zu-viel-wird
+  video: videos/wenn-dir-alles-zu-viel-wird.mp4
+  niche: glaube
+  title: "Wenn dir alles zu viel wird"
+  description: "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?"
+  hashtags: ["#glaube", "#mutmacher", "#jesuschristus", "#christlichertiktok", "#hoffnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10"
+  approved: false

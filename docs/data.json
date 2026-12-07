@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:28+01:00",
+  "generated_at": "2026-12-07T20:46+01:00",
   "platforms": {
     "youtube": {
       "followers": 0,
@@ -243,7 +243,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-07T19:28+01:00",
+    "updated": "2026-12-07T20:46+01:00",
     "platforms": {
       "youtube": {
         "rated": 0,
@@ -259,6 +259,148 @@
       }
     },
     "learnings": []
+  },
+  "app": {
+    "demo": false,
+    "kpis": {
+      "reach": 0,
+      "reachDelta": "noch keine Daten",
+      "eng": 0,
+      "engDelta": "noch keine Daten",
+      "followers": 0,
+      "followersDelta": "+0 diese Woche",
+      "planned": 3
+    },
+    "trend": {
+      "labels": [
+        "Di",
+        "Mi",
+        "Do",
+        "Fr",
+        "Sa",
+        "So",
+        "Mo"
+      ],
+      "series": [
+        {
+          "name": "YouTube",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "TikTok",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "good": [
+      "Noch zu wenig Daten – ab 4 Videos pro Plattform lerne ich mit."
+    ],
+    "bad": [
+      "Noch zu wenig Daten – ab 4 Videos pro Plattform lerne ich mit."
+    ],
+    "top": [],
+    "accounts": [
+      {
+        "name": "YouTube",
+        "handle": "bess.erjedentag",
+        "on": true,
+        "sub": "verbunden · Zahlen vom 07.12."
+      },
+      {
+        "name": "TikTok",
+        "handle": "@bess.erjedentag",
+        "on": true,
+        "sub": "verbunden · Zahlen vom 07.12."
+      },
+      {
+        "name": "Instagram",
+        "handle": "@bess.erjedentag",
+        "on": false,
+        "sub": "pausiert"
+      }
+    ],
+    "approvals": [
+      {
+        "id": "wohin-mit-deinen-sorgen",
+        "title": "Wohin mit deinen Sorgen?",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 07.12. 21:30",
+        "body": "Du musst deine Sorgen nicht allein durch die Nacht tragen. Welcher Gedanke raubt dir aktuell am meisten den Schlaf?\n#christlichertiktok #glaube #jesusliebtnachfolger #bibelvers #segen #hoffnung",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-07T21:30:00+01:00",
+        "video": "videos/wohin-mit-deinen-sorgen.mp4"
+      },
+      {
+        "id": "der-geheime-tastatur-trick",
+        "title": "Der geheime Tastatur-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 08.12. 18:00 (beste Zeit)",
+        "body": "Deine Handytastatur hat ein verstecktes Trackpad für punktgenaues Korrigieren. Kanntest du diesen Trick schon oder hast du bisher immer mühsam mit dem Finger gezielt?\n#lifehacks #handytricks #tippsundtricks #alltagstipps #smartphone",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-08T18:00:00+01:00",
+        "video": "videos/der-geheime-tastatur-trick.mp4"
+      },
+      {
+        "id": "optimale-satzpausen-fur-muskelaufbau",
+        "title": "Optimale Satzpausen für Muskelaufbau",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 09.12. 18:00 (beste Zeit)",
+        "body": "Längere Pausen bedeuten mehr Kraft, bessere Technik und letztlich mehr Muskelaufbau. Wie viele Minuten pausierst du aktuell zwischen schweren Sätzen?\n#muskelaufbau #fitnesstipps #gymtipps #krafttraining #trainingsplan #jedentageinbisschenstärker",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-09T18:00:00+01:00",
+        "video": "videos/optimale-satzpausen-fur-muskelaufbau.mp4"
+      }
+    ],
+    "scheduled": [
+      {
+        "id": "wohin-mit-deinen-sorgen",
+        "title": "Wohin mit deinen Sorgen?",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 07.12. 21:30",
+        "body": "Du musst deine Sorgen nicht allein durch die Nacht tragen. Welcher Gedanke raubt dir aktuell am meisten den Schlaf?\n#christlichertiktok #glaube #jesusliebtnachfolger #bibelvers #segen #hoffnung",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-07T21:30:00+01:00",
+        "video": "videos/wohin-mit-deinen-sorgen.mp4"
+      },
+      {
+        "id": "der-geheime-tastatur-trick",
+        "title": "Der geheime Tastatur-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 08.12. 18:00 (beste Zeit)",
+        "body": "Deine Handytastatur hat ein verstecktes Trackpad für punktgenaues Korrigieren. Kanntest du diesen Trick schon oder hast du bisher immer mühsam mit dem Finger gezielt?\n#lifehacks #handytricks #tippsundtricks #alltagstipps #smartphone",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-08T18:00:00+01:00",
+        "video": "videos/der-geheime-tastatur-trick.mp4"
+      },
+      {
+        "id": "optimale-satzpausen-fur-muskelaufbau",
+        "title": "Optimale Satzpausen für Muskelaufbau",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 09.12. 18:00 (beste Zeit)",
+        "body": "Längere Pausen bedeuten mehr Kraft, bessere Technik und letztlich mehr Muskelaufbau. Wie viele Minuten pausierst du aktuell zwischen schweren Sätzen?\n#muskelaufbau #fitnesstipps #gymtipps #krafttraining #trainingsplan #jedentageinbisschenstärker",
+        "status": "wartet auf Freigabe",
+        "at": "2026-12-09T18:00:00+01:00",
+        "video": "videos/optimale-satzpausen-fur-muskelaufbau.mp4"
+      }
+    ],
+    "learned": [],
+    "updated": "2026-12-07T20:46+01:00"
   },
   "errors": [
     {

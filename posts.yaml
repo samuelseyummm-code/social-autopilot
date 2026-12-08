@@ -67,3 +67,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10"
   approved: false
+
+- id: fettige-dosen-sekundenschnell-sauber
+  video: videos/fettige-dosen-sekundenschnell-sauber.mp4
+  niche: lifehack
+  style: pictogram
+  title: "Fettige Dosen sekundenschnell sauber"
+  description: "Nie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?"
+  hashtags: ["#lifehacks", "#küchenhacks", "#haushaltstipps", "#putzhacks", "#ordnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-11"
+  approved: false

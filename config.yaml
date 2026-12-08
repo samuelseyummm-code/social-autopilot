@@ -7,7 +7,7 @@ handle: bess.erjedentag
 
 # Vor jedem Post eine Push-Nachricht mit "Freigeben"-Button schicken.
 # Auf false stellen, wenn alles automatisch live gehen soll.
-require_approval: true
+require_approval: false  # vom Nutzer am 08.12. so gewünscht: Bot postet ohne Freigabe
 
 # Uhrzeit, wenn bei publish_at nur ein Datum steht und noch nichts gelernt wurde
 default_hour: 18

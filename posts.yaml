@@ -78,3 +78,102 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-11 18:30"
   approved: false
+
+- id: das-geheimnis-fur-dickere-arme
+  video: videos/das-geheimnis-fur-dickere-arme.mp4
+  niche: gym
+  style: cartoon
+  title: "Das Geheimnis für dickere Arme"
+  description: "Achte auf diese kleine Änderung bei deinem nächsten Brusttraining. Welcher Übung soll ich das nächste Mal widmen?"
+  hashtags: ["#gymtok", "#trizeps", "#krafttraining", "#fitnessdeutschland", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-08 20:00"
+  approved: true
+
+- id: falsch-verstanden
+  video: videos/falsch-verstanden.mp4
+  niche: glaube
+  style: pictogram
+  title: "Falsch verstanden"
+  description: "Gott liebt dich nicht für das, was du leistest, sondern weil du bist, wer du bist. Welcher Gedanke macht dir im Moment am meisten zu schaffen?"
+  hashtags: ["#Glaube", "#Zuspruch", "#Hoffnung", "#Identität", "#JedenTagEinBisschenStärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-08 21:30"
+  approved: true
+
+- id: bananen-langer-frisch-halten
+  video: videos/bananen-langer-frisch-halten.mp4
+  niche: lifehack
+  style: cartoon
+  title: "Bananen länger frisch halten"
+  description: "Mit diesem einfachen Trick bleiben deine Bananen deutlich länger frisch und es landet weniger im Müll. Wie bewahrst du deine Bananen auf?"
+  hashtags: ["#lifehack", "#haushalttipps", "#küchentricks", "#haltbarkeit", "#alltagstipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 08:00"
+  approved: true
+
+- id: protein-marchen-im-gym
+  video: videos/protein-marchen-im-gym.mp4
+  niche: gym
+  style: pictogram
+  title: "Protein-Märchen im Gym"
+  description: "Vergiss den Stress nach dem Training! Wie viele proteinreiche Mahlzeiten isst du am Tag?"
+  hashtags: ["#fitnessfakten", "#muskelaufbau", "#krafttraining", "#fitnesstipps", "#ernährung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 09:30"
+  approved: true
+
+- id: zweifel-im-alltag
+  video: videos/zweifel-im-alltag.mp4
+  niche: glaube
+  style: cartoon
+  title: "Zweifel im Alltag"
+  description: "Zweifel sind kein Zeichen von fehlendem Glauben, sondern oft der Beginn von einem echten Hinsehen. Kennst du diesen Moment?"
+  hashtags: ["#Glaube", "#Zweifel", "#Hoffnung", "#B Bibelvers", "#JedenTagEinBisschenStärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 11:00"
+  approved: true
+
+- id: kaffee-trick-fur-frische-bohnen
+  video: videos/kaffee-trick-fur-frische-bohnen.mp4
+  niche: lifehack
+  style: pictogram
+  title: "Kaffee-Trick für frische Bohnen"
+  description: "Schluss mit abgestandenem Kaffee in der Küche! Wie bewahrst du deine Kaffeebohnen auf?"
+  hashtags: ["#lifehacks", "#kaffee", "#haushaltstipps", "#alltagstipps", "#küchentipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 12:30"
+  approved: true
+
+- id: der-bankdrucken-fehler
+  video: videos/der-bankdrucken-fehler.mp4
+  niche: gym
+  style: cartoon
+  title: "Der Bankdrücken Fehler"
+  description: "Machst du diesen Fehler beim Bankdrücken auch? Schreib es in die Kommentare!"
+  hashtags: ["#bankdrücken", "#brusttraining", "#fitnesstipps", "#kraftsport", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 14:00"
+  approved: true
+
+- id: keine-angst-im-dunkeln
+  video: videos/keine-angst-im-dunkeln.mp4
+  niche: glaube
+  style: pictogram
+  title: "Keine Angst im Dunkeln"
+  description: "Angst gehört zum Menschsein dazu, aber du musst sie nicht alleine tragen. Welcher Vers hilft dir, wenn du unruhig wirst?"
+  hashtags: ["#glaube", "#angst", "#bibel", "#ermutigung", "#hoffnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 15:30"
+  approved: true
+
+- id: brot-richtig-einfrieren
+  video: videos/brot-richtig-einfrieren.mp4
+  niche: lifehack
+  style: cartoon
+  title: "Brot richtig einfrieren"
+  description: "Schluss mit trockenem Aufbackbrot! Mit diesem einfachen Trick hast du jeden Tag frische Scheiben. Wie frierst du dein Brot am liebsten ein?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#küchenhack", "#essenretten", "#alltagstipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 20:00"
+  approved: true

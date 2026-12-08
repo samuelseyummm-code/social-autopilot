@@ -99,7 +99,28 @@ def make_one(posts: list, when: str) -> bool:
     return True
 
 
+def save_progress(when: str) -> None:
+    """In der Cloud nach jedem Video sofort speichern, damit nichts verloren geht."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    import subprocess
+    sh = lambda *a: subprocess.run(list(a), check=False)
+    sh("git", "config", "user.name", "social-autopilot")
+    sh("git", "config", "user.email", "actions@users.noreply.github.com")
+    sh("git", "add", "videos", "posts.yaml", "generator/history.json")
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    sh("git", "commit", "-m", f"Video-Bot: Video für {when} eingeplant")
+    for _ in range(3):
+        if subprocess.run(["git", "pull", "--rebase", "-q"]).returncode == 0 and \
+           subprocess.run(["git", "push", "-q"]).returncode == 0:
+            return
+
+
 def main() -> None:
+    import time
+    start = time.time()
+    budget = float(os.environ.get("TIME_BUDGET_MIN") or 80) * 60
     posts = load_yaml(POSTS_FILE, []) or []
     if os.environ.get("TARGET_DATE"):
         slots = [os.environ["TARGET_DATE"]]
@@ -110,8 +131,12 @@ def main() -> None:
         return
     made, failed = [], 0
     for when in slots:
+        if time.time() - start > budget:
+            print("[bot] Zeit für diesen Lauf aufgebraucht – Rest beim nächsten Lauf.")
+            break
         if make_one(posts, when):
             made.append(when)
+            save_progress(when)
         else:
             failed += 1
             if failed >= 3:  # z. B. Tageslimit der Stimme erreicht -> später weiter

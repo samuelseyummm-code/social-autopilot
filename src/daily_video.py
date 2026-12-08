@@ -83,6 +83,7 @@ def main() -> None:
     video = res.stdout.strip().splitlines()[-1]
     job = os.path.dirname(video)
     script = json.load(open(os.path.join(job, "script.json"), encoding="utf8"))
+    style = json.load(open(os.path.join(job, "timeline.json"), encoding="utf8")).get("style", "")
 
     pid = os.path.basename(job).split("_", 3)[-1]  # <slug> ohne Datum/Nische
     if any(p["id"] == pid for p in posts):
@@ -94,7 +95,7 @@ def main() -> None:
     tags = [t if t.startswith("#") else "#" + t for t in script.get("hashtags", [])][:6] + ["auto"]
     cfg = config()
     plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")]
-    entry = (f"\n- id: {pid}\n  video: videos/{pid}.mp4\n  niche: {niche}\n"
+    entry = (f"\n- id: {pid}\n  video: videos/{pid}.mp4\n  niche: {niche}\n  style: {style or 'emoji'}\n"
              f"  title: {yaml_q(script['title'])}\n  description: {yaml_q(script['caption'].strip())}\n"
              f"  hashtags: {json.dumps(tags, ensure_ascii=False)}\n  platforms: [{', '.join(plats)}]\n"
              f"  publish_at: \"{date}\"\n  approved: {'false' if cfg.get('require_approval') else 'true'}\n")

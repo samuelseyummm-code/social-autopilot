@@ -48,7 +48,7 @@ def rated_videos(log: list, stats: dict, posts: list) -> list[dict]:
             "id": e["id"], "platform": e["platform"], "title": e["title"],
             "hour": at.hour, "weekday": at.weekday(),
             "hashtags": [h.lower() for h in item.get("hashtags", []) if h != "auto"],
-            "title_len": len(e["title"]), "views": views, "niche": item.get("niche"),
+            "title_len": len(e["title"]), "views": views, "niche": item.get("niche"), "style": item.get("style"),
         })
     return out
 
@@ -69,10 +69,12 @@ def analyse(videos: list[dict]) -> dict:
         median = statistics.median(v["views"] for v in vs) or 1
         for v in vs:
             v["score"] = round(v["views"] / median, 2)
-        hours, days, tags, length, niches = (defaultdict(list) for _ in range(5))
+        hours, days, tags, length, niches, styles = (defaultdict(list) for _ in range(6))
         for v in vs:
             if v.get("niche"):
                 niches[v["niche"]].append(v["score"])
+            if v.get("style"):
+                styles[v["style"]].append(v["score"])
             hours[v["hour"]].append(v["score"])
             days[WEEKDAYS[v["weekday"]]].append(v["score"])
             for t in v["hashtags"]:
@@ -86,6 +88,7 @@ def analyse(videos: list[dict]) -> dict:
             "worst_hashtags": _rank(tags)[-3:][::-1] if len(_rank(tags)) > 5 else [],
             "title_length": _rank(length, 1),
             "best_niches": _rank(niches, 1),
+            "best_styles": _rank(styles, 1),
             "hits": [v for v in vs if v["score"] >= HIT],
             "flops": [v for v in vs if v["score"] <= FLOP],
         }

@@ -21,7 +21,7 @@ from common import POSTS_FILE, ROOT, config, load_yaml, now
 GEN = ROOT / "generator"
 NICHES = ["glaube", "lifehack", "gym"]
 DAYS_AHEAD = 1    # plant heute + morgen
-MAX_PER_RUN = 5   # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
+MAX_PER_RUN = 10  # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
 
 
 def free_slots(posts: list) -> list[str]:
@@ -114,7 +114,7 @@ def main() -> None:
             made.append(when)
         else:
             failed += 1
-            if failed >= 2:  # z. B. Tageslimit der Stimme erreicht -> später weiter
+            if failed >= 3:  # z. B. Tageslimit der Stimme erreicht -> später weiter
                 break
     url = notify.dashboard_url()
     if made:

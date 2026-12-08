@@ -89,7 +89,7 @@ def _gemini_json(prompt, temperature, model):
         req = urllib.request.Request(url, json.dumps(body).encode(),
                                      {'Content-Type': 'application/json', 'x-goog-api-key': api_key()})
         try:
-            r = json.load(urllib.request.urlopen(req, timeout=240))
+            r = json.load(urllib.request.urlopen(req, timeout=100))
             txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
             return json.loads(txt)
         except urllib.error.HTTPError as e:

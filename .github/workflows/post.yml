@@ -1,9 +1,10 @@
 name: Videos posten
 on:
   schedule:
-    # Kurz nach den Post-Zeiten 9/12/15/18/21 Uhr (deutsche Winterzeit = UTC+1).
+    # Kurz nach den 10 Post-Zeiten 8:00, 9:30, 11:00 … 21:30 (deutsche Winterzeit = UTC+1).
     # Krumme Minuten, weil GitHub Läufe zur vollen Stunde oft stark verschiebt.
-    - cron: "4,24 8,11,14,17,20 * * *"
+    - cron: "4 7,10,13,16,19 * * *"
+    - cron: "34 8,11,14,17,20 * * *"
   workflow_dispatch:
 permissions:
   contents: write

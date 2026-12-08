@@ -1,8 +1,8 @@
 name: Video-Bot (täglich neues Video)
 on:
   schedule:
-    - cron: "0 5 * * *"   # 06:00 Uhr deutscher Winterzeit
-    - cron: "0 12 * * *"  # 13:00 Uhr: zweiter Versuch, falls morgens etwas schiefging (macht sonst nichts)
+    - cron: "13 4 * * *"   # 05:13 Uhr: füllt freie Zeiten von heute + morgen
+    - cron: "43 13 * * *"  # 14:43 Uhr: zweiter Lauf (füllt morgen auf / holt Fehlschläge nach)
   workflow_dispatch:
     inputs:
       niche:
@@ -12,7 +12,7 @@ on:
         description: "Optionale Themen-Idee"
         required: false
       date:
-        description: "Tag (JJJJ-MM-TT, leer = nächster freier Tag)"
+        description: "Zeit (JJJJ-MM-TT HH:MM, leer = alle freien Zeiten)"
         required: false
 permissions:
   contents: write
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 100
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

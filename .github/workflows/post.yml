@@ -1,7 +1,9 @@
 name: Videos posten
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"  # krumme Minuten: GitHub verschiebt Läufe zur vollen Stunde oft stark
+    # Kurz nach den Post-Zeiten 9/12/15/18/21 Uhr (deutsche Winterzeit = UTC+1).
+    # Krumme Minuten, weil GitHub Läufe zur vollen Stunde oft stark verschiebt.
+    - cron: "4,24 8,11,14,17,20 * * *"
   workflow_dispatch:
 permissions:
   contents: write

@@ -176,6 +176,32 @@ def slugify(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:40] or 'video'
 
 
+POSES = {'idle': 'steht', 'wave': 'winkt', 'point': 'zeigt auf etwas', 'think': 'grübelt',
+         'shock': 'erschrocken, Arme hoch', 'sad': 'traurig, hängende Schultern', 'happy': 'jubelt',
+         'flex': 'zeigt Bizeps', 'lift': 'stemmt Langhantel', 'curl': 'macht Bizeps-Curls',
+         'pray': 'betet', 'read': 'liest in einem Buch/der Bibel', 'phone': 'schaut aufs Handy',
+         'tired': 'müde/erschöpft', 'run': 'rennt', 'cheer': 'reckt eine Faust'}
+
+
+def assign_poses(script):
+    """Let Gemini pick a pose for the stick figure in every scene."""
+    scenes = [{'i': i, 'say': s['say'], 'type': s['visual'].get('type')} for i, s in enumerate(script['scenes'])]
+    prompt = f"""In jeder Szene eines Erklärvideos ist ein Strichmännchen zu sehen. Wähle pro Szene die Pose,
+die am besten zum Gesagten passt (abwechslungsreich, nicht zweimal hintereinander gleich, wenn es nicht passt).
+Posen: {json.dumps(POSES, ensure_ascii=False)}
+Szenen: {json.dumps(scenes, ensure_ascii=False)}
+Antworte NUR mit JSON: {{"poses": ["<pose für Szene 0>", "..."]}}"""
+    try:
+        poses = gemini_json(prompt, temperature=0.4).get('poses', [])
+    except Exception:
+        poses = []
+    for i, s in enumerate(script['scenes']):
+        p = poses[i] if i < len(poses) and poses[i] in POSES else None
+        if p:
+            s['visual']['char'] = {'pose': p}
+    return script
+
+
 def make_tts(text, style, wav):
     for attempt in range(3):
         pcm = gemini_tts.tts_any(text, 'Leda', style)
@@ -252,6 +278,8 @@ def build_timeline(script, words):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('niche', choices=list(NICHES)); ap.add_argument('--topic'); ap.add_argument('--hints')
+    ap.add_argument('--style', choices=['pictogram', 'cartoon', 'auto'], default='auto',
+                    help='auto = alternate between both styles')
     ap.add_argument('--music', action='store_true', help='synthetic music bed (default: none, add a sound in the app)')
     a = ap.parse_args()
     n = NICHES[a.niche]
@@ -268,6 +296,7 @@ def main():
     else:
         raise SystemExit('Skript hat die Prüfung 3x nicht bestanden')
 
+    script = assign_poses(script)
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
     job = os.path.join(OUT, f"{stamp}_{a.niche}_{slugify(script['title'])}")
     os.makedirs(job, exist_ok=True)
@@ -277,7 +306,9 @@ def main():
     text = ' '.join(s['say'] for s in script['scenes'])
     words = make_tts(text, n['style'], os.path.join(job, 'voice.wav'))
     scenes, caps, dur = build_timeline(script, words)
-    json.dump({'theme': n['theme'], 'scenes': scenes, 'captions': caps, 'duration': dur},
+    style = a.style if a.style != 'auto' else ('cartoon' if len(history()) % 2 else 'pictogram')
+    print(f'Stil: {style}', file=sys.stderr)
+    json.dump({'theme': n['theme'], 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--music'] if a.music else [])
@@ -285,7 +316,7 @@ def main():
 
     caption = script['caption'].strip() + '\n\n' + ' '.join(script.get('hashtags', [])[:8])
     open(os.path.join(job, 'caption.txt'), 'w', encoding='utf8').write(caption)
-    h = history(); h.append({'niche': a.niche, 'title': script['title'], 'job': os.path.basename(job), 'created': stamp})
+    h = history(); h.append({'niche': a.niche, 'title': script['title'], 'job': os.path.basename(job), 'created': stamp, 'style': style})
     json.dump(h, open(HISTORY, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(os.path.join(job, 'video.mp4'))
 

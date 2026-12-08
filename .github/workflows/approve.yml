@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: autopilot
+  group: approve-${{ inputs.id }}   # eigene Gruppe: mehrere Freigaben gehen nicht verloren
   cancel-in-progress: false
 jobs:
   run:
@@ -45,7 +45,7 @@ jobs:
           git config user.name "social-autopilot"
           git config user.email "actions@users.noreply.github.com"
           git add posts.yaml
-          git diff --cached --quiet || (git commit -m "Freigabe ${{ inputs.id }}" && git push)
+          git diff --cached --quiet || (git commit -m "Freigabe ${{ inputs.id }}" && git pull --rebase && git push)
           python src/post_due.py
       - name: Ergebnisse speichern
         if: always()

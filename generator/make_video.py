@@ -62,11 +62,30 @@ def api_key():
     return gemini_tts.api_key()
 
 
+TEXT_FALLBACKS = ['gemini-2.5-flash', 'gemini-flash-lite-latest']
+
+
 def gemini_json(prompt, temperature=0.9):
+    """Fragt Gemini; ist ein Modell überlastet (503/429/500), wird das nächste versucht."""
+    last = None
+    for model in [TEXT_MODEL] + TEXT_FALLBACKS:
+        try:
+            return _gemini_json(prompt, temperature, model)
+        except _Busy as e:
+            last = e
+            print(f'  {model} überlastet, nehme nächstes Modell', file=sys.stderr)
+    raise SystemExit(f'Gemini-Fehler: alle Modelle überlastet ({last})')
+
+
+class _Busy(Exception):
+    pass
+
+
+def _gemini_json(prompt, temperature, model):
     body = {'contents': [{'parts': [{'text': prompt}]}],
             'generationConfig': {'temperature': temperature, 'responseMimeType': 'application/json'}}
-    url = f'https://generativelanguage.googleapis.com/v1beta/models/{TEXT_MODEL}:generateContent'
-    for attempt in range(5):
+    url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
+    for attempt in range(4):
         req = urllib.request.Request(url, json.dumps(body).encode(),
                                      {'Content-Type': 'application/json', 'x-goog-api-key': api_key()})
         try:
@@ -74,14 +93,19 @@ def gemini_json(prompt, temperature=0.9):
             txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
             return json.loads(txt)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 503) and attempt < 4:
-                time.sleep(20 * (attempt + 1)); continue
-            raise SystemExit(f'Gemini-Fehler {e.code}: {e.read().decode()[:300]}')
+            msg = e.read().decode()[:300]
+            if e.code in (429, 500, 503):
+                if attempt < 3:
+                    time.sleep(15 * (attempt + 1)); continue
+                raise _Busy(f'{e.code}')
+            if e.code == 404:
+                raise _Busy('404 Modell unbekannt')
+            raise SystemExit(f'Gemini-Fehler {e.code}: {msg}')
         except (json.JSONDecodeError, KeyError, TimeoutError, urllib.error.URLError, ConnectionError) as e:
             print(f'  Gemini: {type(e).__name__}, neuer Versuch', file=sys.stderr)
-            if attempt < 4:
+            if attempt < 3:
                 time.sleep(10); continue
-            raise
+            raise _Busy(type(e).__name__)
 
 
 def history():

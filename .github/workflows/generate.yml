@@ -2,6 +2,7 @@ name: Video-Bot (täglich neues Video)
 on:
   schedule:
     - cron: "0 5 * * *"   # 06:00 Uhr deutscher Winterzeit
+    - cron: "0 12 * * *"  # 13:00 Uhr: zweiter Versuch, falls morgens etwas schiefging (macht sonst nichts)
   workflow_dispatch:
     inputs:
       niche:

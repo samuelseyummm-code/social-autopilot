@@ -1,231 +1,231 @@
 [
- {
-  "id": "test-001",
-  "platform": "youtube",
-  "title": "Social Autopilot – Testvideo",
-  "at": "2026-12-06T22:10:26.632376+01:00",
-  "status": "ok",
-  "remote_id": "rf-UxMomjO4",
-  "url": "https://youtu.be/rf-UxMomjO4"
- },
- {
-  "id": "test-001",
-  "platform": "tiktok",
-  "title": "Social Autopilot – Testvideo",
-  "at": "2026-12-06T22:10:26.632376+01:00",
-  "status": "error",
-  "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
- },
- {
-  "id": "test-001",
-  "platform": "tiktok",
-  "title": "Social Autopilot – Testvideo",
-  "at": "2026-12-06T22:11:33.478271+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7716301570534672406",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "wohin-mit-deinen-sorgen",
-  "platform": "youtube",
-  "title": "Wohin mit deinen Sorgen?",
-  "at": "2026-12-08T18:43:33.594410+01:00",
-  "status": "ok",
-  "remote_id": "H8mvBIwps_k",
-  "url": "https://youtu.be/H8mvBIwps_k"
- },
- {
-  "id": "wohin-mit-deinen-sorgen",
-  "platform": "tiktok",
-  "title": "Wohin mit deinen Sorgen?",
-  "at": "2026-12-08T18:43:33.594410+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7716990023094061078",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "der-geheime-tastatur-trick",
-  "platform": "youtube",
-  "title": "Der geheime Tastatur-Trick",
-  "at": "2026-12-08T18:43:33.594410+01:00",
-  "status": "ok",
-  "remote_id": "iWHgg592nfU",
-  "url": "https://youtu.be/iWHgg592nfU"
- },
- {
-  "id": "der-geheime-tastatur-trick",
-  "platform": "tiktok",
-  "title": "Der geheime Tastatur-Trick",
-  "at": "2026-12-08T18:43:33.594410+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7716990121951250454",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "das-geheimnis-fur-dickere-arme",
-  "platform": "youtube",
-  "title": "Das Geheimnis für dickere Arme",
-  "at": "2026-12-08T20:42:45.368110+01:00",
-  "status": "ok",
-  "remote_id": "5rFHI9C4pls",
-  "url": "https://youtu.be/5rFHI9C4pls"
- },
- {
-  "id": "das-geheimnis-fur-dickere-arme",
-  "platform": "tiktok",
-  "title": "Das Geheimnis für dickere Arme",
-  "at": "2026-12-08T20:42:45.368110+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7717020559083079702",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "falsch-verstanden",
-  "platform": "youtube",
-  "title": "Falsch verstanden",
-  "at": "2026-12-09T05:05:03.991766+01:00",
-  "status": "ok",
-  "remote_id": "JubfqSobnnA",
-  "url": "https://youtu.be/JubfqSobnnA"
- },
- {
-  "id": "falsch-verstanden",
-  "platform": "tiktok",
-  "title": "Falsch verstanden",
-  "at": "2026-12-09T05:05:03.991766+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7717146777257805826",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "bananen-langer-frisch-halten",
-  "platform": "youtube",
-  "title": "Bananen länger frisch halten",
-  "at": "2026-12-09T20:28:56.068885+01:00",
-  "status": "ok",
-  "remote_id": "DdTpWqsqd8Y",
-  "url": "https://youtu.be/DdTpWqsqd8Y"
- },
- {
-  "id": "bananen-langer-frisch-halten",
-  "platform": "tiktok",
-  "title": "Bananen länger frisch halten",
-  "at": "2026-12-09T20:28:56.068885+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7717388085612840983",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "protein-marchen-im-gym",
-  "platform": "youtube",
-  "title": "Protein-Märchen im Gym",
-  "at": "2026-12-09T20:28:56.068885+01:00",
-  "status": "ok",
-  "remote_id": "OWsopG6CM_Y",
-  "url": "https://youtu.be/OWsopG6CM_Y"
- },
- {
-  "id": "protein-marchen-im-gym",
-  "platform": "tiktok",
-  "title": "Protein-Märchen im Gym",
-  "at": "2026-12-09T20:28:56.068885+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7717388235470653462",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "zweifel-im-alltag",
-  "platform": "youtube",
-  "title": "Zweifel im Alltag",
-  "at": "2026-12-09T20:41:21.345815+01:00",
-  "status": "ok",
-  "remote_id": "vMTB7krXYo0",
-  "url": "https://youtu.be/vMTB7krXYo0"
- },
- {
-  "id": "zweifel-im-alltag",
-  "platform": "tiktok",
-  "title": "Zweifel im Alltag",
-  "at": "2026-12-09T20:41:21.345815+01:00",
-  "status": "ok",
-  "remote_id": null,
-  "publish_id": "v_inbox_file~v2.7717391488657393686",
-  "draft": true,
-  "url": null,
-  "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
- },
- {
-  "id": "kaffee-trick-fur-frische-bohnen",
-  "platform": "youtube",
-  "title": "Kaffee-Trick für frische Bohnen",
-  "at": "2026-12-09T20:41:21.345815+01:00",
-  "status": "ok",
-  "remote_id": "XF8DW1yeg_U",
-  "url": "https://youtu.be/XF8DW1yeg_U"
- },
- {
-  "id": "kaffee-trick-fur-frische-bohnen",
-  "platform": "tiktok",
-  "title": "Kaffee-Trick für frische Bohnen",
-  "at": "2026-12-09T20:41:21.345815+01:00",
-  "status": "error",
-  "error": "TikTok /post/publish/inbox/video/init/: 400 {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261209194152302148A61E180ED16FD0'}"
- },
- {
-  "id": "der-bankdrucken-fehler",
-  "platform": "youtube",
-  "title": "Der Bankdrücken Fehler",
-  "at": "2026-12-09T20:50:28.878102+01:00",
-  "status": "ok",
-  "remote_id": "PYUB9I4Y_Cc",
-  "url": "https://youtu.be/PYUB9I4Y_Cc"
- },
- {
-  "id": "keine-angst-im-dunkeln",
-  "platform": "youtube",
-  "title": "Keine Angst im Dunkeln",
-  "at": "2026-12-09T20:50:28.878102+01:00",
-  "status": "ok",
-  "remote_id": "-HKYm2w_uQI",
-  "url": "https://youtu.be/-HKYm2w_uQI"
- },
- {
-  "id": "optimale-satzpausen-fur-muskelaufbau",
-  "platform": "youtube",
-  "title": "optimale-satzpausen-fur-muskelaufbau",
-  "at": "2026-12-09T21:12:00+01:00",
-  "status": "ok",
-  "remote_id": "ZRMyEIunbGQ",
-  "url": "https://youtu.be/ZRMyEIunbGQ"
- },
- {
-  "id": "brot-richtig-einfrieren",
-  "platform": "youtube",
-  "title": "brot-richtig-einfrieren",
-  "at": "2026-12-09T21:12:00+01:00",
-  "status": "ok",
-  "remote_id": "ABIc8hBjv4M",
-  "url": "https://youtu.be/ABIc8hBjv4M"
- }
+  {
+    "id": "test-001",
+    "platform": "youtube",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:10:26.632376+01:00",
+    "status": "ok",
+    "remote_id": "rf-UxMomjO4",
+    "url": "https://youtu.be/rf-UxMomjO4"
+  },
+  {
+    "id": "test-001",
+    "platform": "tiktok",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:10:26.632376+01:00",
+    "status": "error",
+    "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
+  },
+  {
+    "id": "test-001",
+    "platform": "tiktok",
+    "title": "Social Autopilot – Testvideo",
+    "at": "2026-12-06T22:11:33.478271+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7716301570534672406",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "wohin-mit-deinen-sorgen",
+    "platform": "youtube",
+    "title": "Wohin mit deinen Sorgen?",
+    "at": "2026-12-08T18:43:33.594410+01:00",
+    "status": "ok",
+    "remote_id": "H8mvBIwps_k",
+    "url": "https://youtu.be/H8mvBIwps_k"
+  },
+  {
+    "id": "wohin-mit-deinen-sorgen",
+    "platform": "tiktok",
+    "title": "Wohin mit deinen Sorgen?",
+    "at": "2026-12-08T18:43:33.594410+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7716990023094061078",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "der-geheime-tastatur-trick",
+    "platform": "youtube",
+    "title": "Der geheime Tastatur-Trick",
+    "at": "2026-12-08T18:43:33.594410+01:00",
+    "status": "ok",
+    "remote_id": "iWHgg592nfU",
+    "url": "https://youtu.be/iWHgg592nfU"
+  },
+  {
+    "id": "der-geheime-tastatur-trick",
+    "platform": "tiktok",
+    "title": "Der geheime Tastatur-Trick",
+    "at": "2026-12-08T18:43:33.594410+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7716990121951250454",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "das-geheimnis-fur-dickere-arme",
+    "platform": "youtube",
+    "title": "Das Geheimnis für dickere Arme",
+    "at": "2026-12-08T20:42:45.368110+01:00",
+    "status": "ok",
+    "remote_id": "5rFHI9C4pls",
+    "url": "https://youtu.be/5rFHI9C4pls"
+  },
+  {
+    "id": "das-geheimnis-fur-dickere-arme",
+    "platform": "tiktok",
+    "title": "Das Geheimnis für dickere Arme",
+    "at": "2026-12-08T20:42:45.368110+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717020559083079702",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "falsch-verstanden",
+    "platform": "youtube",
+    "title": "Falsch verstanden",
+    "at": "2026-12-09T05:05:03.991766+01:00",
+    "status": "ok",
+    "remote_id": "JubfqSobnnA",
+    "url": "https://youtu.be/JubfqSobnnA"
+  },
+  {
+    "id": "falsch-verstanden",
+    "platform": "tiktok",
+    "title": "Falsch verstanden",
+    "at": "2026-12-09T05:05:03.991766+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717146777257805826",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "bananen-langer-frisch-halten",
+    "platform": "youtube",
+    "title": "Bananen länger frisch halten",
+    "at": "2026-12-09T20:28:56.068885+01:00",
+    "status": "ok",
+    "remote_id": "DdTpWqsqd8Y",
+    "url": "https://youtu.be/DdTpWqsqd8Y"
+  },
+  {
+    "id": "bananen-langer-frisch-halten",
+    "platform": "tiktok",
+    "title": "Bananen länger frisch halten",
+    "at": "2026-12-09T20:28:56.068885+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717388085612840983",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "protein-marchen-im-gym",
+    "platform": "youtube",
+    "title": "Protein-Märchen im Gym",
+    "at": "2026-12-09T20:28:56.068885+01:00",
+    "status": "ok",
+    "remote_id": "OWsopG6CM_Y",
+    "url": "https://youtu.be/OWsopG6CM_Y"
+  },
+  {
+    "id": "protein-marchen-im-gym",
+    "platform": "tiktok",
+    "title": "Protein-Märchen im Gym",
+    "at": "2026-12-09T20:28:56.068885+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717388235470653462",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "zweifel-im-alltag",
+    "platform": "youtube",
+    "title": "Zweifel im Alltag",
+    "at": "2026-12-09T20:41:21.345815+01:00",
+    "status": "ok",
+    "remote_id": "vMTB7krXYo0",
+    "url": "https://youtu.be/vMTB7krXYo0"
+  },
+  {
+    "id": "zweifel-im-alltag",
+    "platform": "tiktok",
+    "title": "Zweifel im Alltag",
+    "at": "2026-12-09T20:41:21.345815+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717391488657393686",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten"
+  },
+  {
+    "id": "kaffee-trick-fur-frische-bohnen",
+    "platform": "youtube",
+    "title": "Kaffee-Trick für frische Bohnen",
+    "at": "2026-12-09T20:41:21.345815+01:00",
+    "status": "ok",
+    "remote_id": "XF8DW1yeg_U",
+    "url": "https://youtu.be/XF8DW1yeg_U"
+  },
+  {
+    "id": "kaffee-trick-fur-frische-bohnen",
+    "platform": "tiktok",
+    "title": "Kaffee-Trick für frische Bohnen",
+    "at": "2026-12-09T20:41:21.345815+01:00",
+    "status": "error",
+    "error": "TikTok /post/publish/inbox/video/init/: 400 {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261209194152302148A61E180ED16FD0'}"
+  },
+  {
+    "id": "der-bankdrucken-fehler",
+    "platform": "youtube",
+    "title": "Der Bankdrücken Fehler",
+    "at": "2026-12-09T20:50:28.878102+01:00",
+    "status": "ok",
+    "remote_id": "PYUB9I4Y_Cc",
+    "url": "https://youtu.be/PYUB9I4Y_Cc"
+  },
+  {
+    "id": "keine-angst-im-dunkeln",
+    "platform": "youtube",
+    "title": "Keine Angst im Dunkeln",
+    "at": "2026-12-09T20:50:28.878102+01:00",
+    "status": "ok",
+    "remote_id": "-HKYm2w_uQI",
+    "url": "https://youtu.be/-HKYm2w_uQI"
+  },
+  {
+    "id": "optimale-satzpausen-fur-muskelaufbau",
+    "platform": "youtube",
+    "title": "optimale-satzpausen-fur-muskelaufbau",
+    "at": "2026-12-09T21:12:00+01:00",
+    "status": "ok",
+    "remote_id": "ZRMyEIunbGQ",
+    "url": "https://youtu.be/ZRMyEIunbGQ"
+  },
+  {
+    "id": "brot-richtig-einfrieren",
+    "platform": "youtube",
+    "title": "brot-richtig-einfrieren",
+    "at": "2026-12-09T21:12:00+01:00",
+    "status": "ok",
+    "remote_id": "ABIc8hBjv4M",
+    "url": "https://youtu.be/ABIc8hBjv4M"
+  }
 ]

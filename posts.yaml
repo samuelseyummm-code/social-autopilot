@@ -199,3 +199,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 08:00"
   approved: true
+
+- id: sicherer-dosenoffner-trick
+  video: videos/sicherer-dosenoffner-trick.mp4
+  niche: lifehack
+  style: pictogram
+  title: "Sicherer Dosenöffner-Trick"
+  description: "Schluss mit scharfen Dosenkanten! Wusstest du, wie ein Sicherheitsdosenöffner richtig funktioniert? Schreib es in die Kommentare."
+  hashtags: ["#lifehack", "#haushaltstipps", "#küchenhacks", "#alltagstipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 11:00"
+  approved: true

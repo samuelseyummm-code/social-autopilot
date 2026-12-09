@@ -232,3 +232,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 14:00"
   approved: true
+
+- id: kassenbon-trick
+  video: videos/kassenbon-trick.mp4
+  niche: lifehack
+  style: cartoon
+  title: "Kassenbon Trick"
+  description: "Ein kleiner Handgriff, der dir bei Reklamationen echten Ärger und Geld sparen kann. Wie machst du das mit deinen Belegen?"
+  hashtags: ["#lifehacks", "#alltagstipps", "#geldsparen", "#haushaltstipps", "#clever", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 15:30"
+  approved: true

@@ -113,6 +113,7 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
     scheduled.sort(key=lambda r: r["at"])
 
     by_id = {it["id"]: it for it in posts}
+    drive_idx = load_json(DATA / "drive_index.json", {})
     drafts = []
     for e in reversed(log):
         if e["platform"] != "tiktok" or e["status"] != "ok" or not e.get("draft") or e["id"].startswith("test"):
@@ -121,7 +122,7 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
         cap = e.get("caption") or "\n\n".join(x for x in [
             it.get("description", ""), " ".join(t for t in it.get("hashtags", []) if t != "auto")] if x)
         drafts.append({"id": e["id"], "title": it.get("title", e.get("title", e["id"])),
-                       "at": e["at"], "caption": cap})
+                       "at": e["at"], "caption": cap, "video_url": drive_idx.get(e["id"], {}).get("url")})
         if len(drafts) >= 15:
             break
 

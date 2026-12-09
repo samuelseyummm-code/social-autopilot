@@ -177,3 +177,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-09 20:00"
   approved: true
+
+- id: der-seitheben-fehler
+  video: videos/der-seitheben-fehler.mp4
+  niche: gym
+  style: pictogram
+  title: "Der Seitheben-Fehler"
+  description: "Mit der richtigen Technik beim Seitheben schonst du deine Gelenke und triffst den seitlichen Deltamuskel optimal. Trainierst du Seitheben frei mit Kurzhanteln oder am Kabelzug?"
+  hashtags: ["#seitheben", "#schultertraining", "#muskelaufbau", "#gymtipps", "#krafttraining", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-09 21:30"
+  approved: true

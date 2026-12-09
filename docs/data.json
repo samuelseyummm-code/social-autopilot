@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T17:16+01:00",
+  "generated_at": "2026-12-09T19:43+01:00",
   "platforms": {
     "youtube": {
       "followers": 0,
       "followers_7d": 0,
       "views_7d": 0,
       "views_prev_7d": 0,
-      "posts": 1
+      "posts": 5
     },
     "tiktok": {
       "followers": 0,
       "followers_7d": 0,
       "views_7d": 0,
       "views_prev_7d": 0,
-      "posts": 1
+      "posts": 5
     },
     "instagram": {
       "followers": null,
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-09",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-10",
       "youtube": 0,
@@ -203,6 +197,12 @@
       "youtube": 0,
       "tiktok": 0,
       "instagram": 0
+    },
+    {
+      "date": "2026-12-09",
+      "youtube": 0,
+      "tiktok": 0,
+      "instagram": 0
     }
   ],
   "videos": [
@@ -229,9 +229,120 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wohin-mit-deinen-sorgen",
+      "title": "Wohin mit deinen Sorgen?",
+      "platform": "youtube",
+      "url": "https://youtu.be/H8mvBIwps_k",
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wohin-mit-deinen-sorgen",
+      "title": "Wohin mit deinen Sorgen?",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-tastatur-trick",
+      "title": "Der geheime Tastatur-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/iWHgg592nfU",
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-tastatur-trick",
+      "title": "Der geheime Tastatur-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "das-geheimnis-fur-dickere-arme",
+      "title": "Das Geheimnis für dickere Arme",
+      "platform": "youtube",
+      "url": "https://youtu.be/5rFHI9C4pls",
+      "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "das-geheimnis-fur-dickere-arme",
+      "title": "Das Geheimnis für dickere Arme",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "falsch-verstanden",
+      "title": "Falsch verstanden",
+      "platform": "youtube",
+      "url": "https://youtu.be/JubfqSobnnA",
+      "posted_at": "2026-12-09T05:05:03.991766+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "falsch-verstanden",
+      "title": "Falsch verstanden",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-09T05:05:03.991766+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
+    {
+      "hour": 5,
+      "avg_views": 0,
+      "posts": 2
+    },
+    {
+      "hour": 18,
+      "avg_views": 0,
+      "posts": 4
+    },
+    {
+      "hour": 20,
+      "avg_views": 0,
+      "posts": 2
+    },
     {
       "hour": 22,
       "avg_views": 0,
@@ -243,10 +354,10 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-08T17:16+01:00",
+    "updated": "2026-12-09T19:43+01:00",
     "platforms": {
       "youtube": {
-        "rated": 0,
+        "rated": 1,
         "ready": false
       },
       "tiktok": {
@@ -269,17 +380,17 @@
       "engDelta": "noch keine Daten",
       "followers": 0,
       "followersDelta": "+0 diese Woche",
-      "planned": 4
+      "planned": 13
     },
     "trend": {
       "labels": [
-        "Mi",
         "Do",
         "Fr",
         "Sa",
         "So",
         "Mo",
-        "Di"
+        "Di",
+        "Mi"
       ],
       "series": [
         {
@@ -320,13 +431,13 @@
         "name": "YouTube",
         "handle": "bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 08.12."
+        "sub": "verbunden · Zahlen vom 09.12."
       },
       {
         "name": "TikTok",
         "handle": "@bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 08.12."
+        "sub": "verbunden · Zahlen vom 09.12."
       },
       {
         "name": "Instagram",
@@ -335,92 +446,141 @@
         "sub": "pausiert"
       }
     ],
-    "approvals": [
-      {
-        "id": "wohin-mit-deinen-sorgen",
-        "title": "Wohin mit deinen Sorgen?",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Fällig seit Mo 07.12. 21:30",
-        "body": "Du musst deine Sorgen nicht allein durch die Nacht tragen. Welcher Gedanke raubt dir aktuell am meisten den Schlaf?\n#christlichertiktok #glaube #jesusliebtnachfolger #bibelvers #segen #hoffnung",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-07T21:30:00+01:00",
-        "video": "videos/wohin-mit-deinen-sorgen.mp4"
-      },
-      {
-        "id": "der-geheime-tastatur-trick",
-        "title": "Der geheime Tastatur-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 08.12. 18:00 (beste Zeit)",
-        "body": "Deine Handytastatur hat ein verstecktes Trackpad für punktgenaues Korrigieren. Kanntest du diesen Trick schon oder hast du bisher immer mühsam mit dem Finger gezielt?\n#lifehacks #handytricks #tippsundtricks #alltagstipps #smartphone",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-08T18:00:00+01:00",
-        "video": "videos/der-geheime-tastatur-trick.mp4"
-      },
-      {
-        "id": "optimale-satzpausen-fur-muskelaufbau",
-        "title": "Optimale Satzpausen für Muskelaufbau",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 09.12. 18:00 (beste Zeit)",
-        "body": "Längere Pausen bedeuten mehr Kraft, bessere Technik und letztlich mehr Muskelaufbau. Wie viele Minuten pausierst du aktuell zwischen schweren Sätzen?\n#muskelaufbau #fitnesstipps #gymtipps #krafttraining #trainingsplan #jedentageinbisschenstärker",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-09T18:00:00+01:00",
-        "video": "videos/optimale-satzpausen-fur-muskelaufbau.mp4"
-      },
-      {
-        "id": "wenn-dir-alles-zu-viel-wird",
-        "title": "Wenn dir alles zu viel wird",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 10.12. 18:00 (beste Zeit)",
-        "body": "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?\n#glaube #mutmacher #jesuschristus #christlichertiktok #hoffnung",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-10T18:00:00+01:00",
-        "video": "videos/wenn-dir-alles-zu-viel-wird.mp4"
-      }
-    ],
+    "approvals": [],
     "scheduled": [
       {
-        "id": "wohin-mit-deinen-sorgen",
-        "title": "Wohin mit deinen Sorgen?",
+        "id": "bananen-langer-frisch-halten",
+        "title": "Bananen länger frisch halten",
         "type": "Post · YouTube + TikTok",
-        "meta": "Fällig seit Mo 07.12. 21:30",
-        "body": "Du musst deine Sorgen nicht allein durch die Nacht tragen. Welcher Gedanke raubt dir aktuell am meisten den Schlaf?\n#christlichertiktok #glaube #jesusliebtnachfolger #bibelvers #segen #hoffnung",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-07T21:30:00+01:00",
-        "video": "videos/wohin-mit-deinen-sorgen.mp4"
+        "meta": "Fällig seit Mi 09.12. 08:00",
+        "body": "Mit diesem einfachen Trick bleiben deine Bananen deutlich länger frisch und es landet weniger im Müll. Wie bewahrst du deine Bananen auf?\n#lifehack #haushalttipps #küchentricks #haltbarkeit #alltagstipps",
+        "status": "freigegeben",
+        "at": "2026-12-09T08:00:00+01:00",
+        "video": "videos/bananen-langer-frisch-halten.mp4"
       },
       {
-        "id": "der-geheime-tastatur-trick",
-        "title": "Der geheime Tastatur-Trick",
+        "id": "protein-marchen-im-gym",
+        "title": "Protein-Märchen im Gym",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 08.12. 18:00 (beste Zeit)",
-        "body": "Deine Handytastatur hat ein verstecktes Trackpad für punktgenaues Korrigieren. Kanntest du diesen Trick schon oder hast du bisher immer mühsam mit dem Finger gezielt?\n#lifehacks #handytricks #tippsundtricks #alltagstipps #smartphone",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-08T18:00:00+01:00",
-        "video": "videos/der-geheime-tastatur-trick.mp4"
+        "meta": "Fällig seit Mi 09.12. 09:30",
+        "body": "Vergiss den Stress nach dem Training! Wie viele proteinreiche Mahlzeiten isst du am Tag?\n#fitnessfakten #muskelaufbau #krafttraining #fitnesstipps #ernährung",
+        "status": "freigegeben",
+        "at": "2026-12-09T09:30:00+01:00",
+        "video": "videos/protein-marchen-im-gym.mp4"
+      },
+      {
+        "id": "zweifel-im-alltag",
+        "title": "Zweifel im Alltag",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Fällig seit Mi 09.12. 11:00",
+        "body": "Zweifel sind kein Zeichen von fehlendem Glauben, sondern oft der Beginn von einem echten Hinsehen. Kennst du diesen Moment?\n#Glaube #Zweifel #Hoffnung #B Bibelvers #JedenTagEinBisschenStärker",
+        "status": "freigegeben",
+        "at": "2026-12-09T11:00:00+01:00",
+        "video": "videos/zweifel-im-alltag.mp4"
+      },
+      {
+        "id": "kaffee-trick-fur-frische-bohnen",
+        "title": "Kaffee-Trick für frische Bohnen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Fällig seit Mi 09.12. 12:30",
+        "body": "Schluss mit abgestandenem Kaffee in der Küche! Wie bewahrst du deine Kaffeebohnen auf?\n#lifehacks #kaffee #haushaltstipps #alltagstipps #küchentipps",
+        "status": "freigegeben",
+        "at": "2026-12-09T12:30:00+01:00",
+        "video": "videos/kaffee-trick-fur-frische-bohnen.mp4"
+      },
+      {
+        "id": "der-bankdrucken-fehler",
+        "title": "Der Bankdrücken Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Fällig seit Mi 09.12. 14:00",
+        "body": "Machst du diesen Fehler beim Bankdrücken auch? Schreib es in die Kommentare!\n#bankdrücken #brusttraining #fitnesstipps #kraftsport #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-09T14:00:00+01:00",
+        "video": "videos/der-bankdrucken-fehler.mp4"
+      },
+      {
+        "id": "keine-angst-im-dunkeln",
+        "title": "Keine Angst im Dunkeln",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Fällig seit Mi 09.12. 15:30",
+        "body": "Angst gehört zum Menschsein dazu, aber du musst sie nicht alleine tragen. Welcher Vers hilft dir, wenn du unruhig wirst?\n#glaube #angst #bibel #ermutigung #hoffnung",
+        "status": "freigegeben",
+        "at": "2026-12-09T15:30:00+01:00",
+        "video": "videos/keine-angst-im-dunkeln.mp4"
       },
       {
         "id": "optimale-satzpausen-fur-muskelaufbau",
         "title": "Optimale Satzpausen für Muskelaufbau",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 09.12. 18:00 (beste Zeit)",
+        "meta": "Fällig seit Mi 09.12. 18:30",
         "body": "Längere Pausen bedeuten mehr Kraft, bessere Technik und letztlich mehr Muskelaufbau. Wie viele Minuten pausierst du aktuell zwischen schweren Sätzen?\n#muskelaufbau #fitnesstipps #gymtipps #krafttraining #trainingsplan #jedentageinbisschenstärker",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-09T18:00:00+01:00",
+        "status": "freigegeben",
+        "at": "2026-12-09T18:30:00+01:00",
         "video": "videos/optimale-satzpausen-fur-muskelaufbau.mp4"
+      },
+      {
+        "id": "brot-richtig-einfrieren",
+        "title": "Brot richtig einfrieren",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 09.12. 20:00",
+        "body": "Schluss mit trockenem Aufbackbrot! Mit diesem einfachen Trick hast du jeden Tag frische Scheiben. Wie frierst du dein Brot am liebsten ein?\n#lifehacks #haushaltstipps #küchenhack #essenretten #alltagstipps",
+        "status": "freigegeben",
+        "at": "2026-12-09T20:00:00+01:00",
+        "video": "videos/brot-richtig-einfrieren.mp4"
+      },
+      {
+        "id": "der-seitheben-fehler",
+        "title": "Der Seitheben-Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 09.12. 21:30",
+        "body": "Mit der richtigen Technik beim Seitheben schonst du deine Gelenke und triffst den seitlichen Deltamuskel optimal. Trainierst du Seitheben frei mit Kurzhanteln oder am Kabelzug?\n#seitheben #schultertraining #muskelaufbau #gymtipps #krafttraining",
+        "status": "freigegeben",
+        "at": "2026-12-09T21:30:00+01:00",
+        "video": "videos/der-seitheben-fehler.mp4"
+      },
+      {
+        "id": "einsam-unter-menschen",
+        "title": "Einsam unter Menschen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 10.12. 08:00",
+        "body": "Kennst du das Gefühl, unter vielen Menschen zu sein und sich trotzdem einsam zu fühlen? Wann fühlst du dich am meisten verstanden?\n#einsamkeit #glaubeimalltag #psalm139 #hoffnung #jedentageinbisschenstärker",
+        "status": "freigegeben",
+        "at": "2026-12-10T08:00:00+01:00",
+        "video": "videos/einsam-unter-menschen.mp4"
+      },
+      {
+        "id": "sicherer-dosenoffner-trick",
+        "title": "Sicherer Dosenöffner-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 10.12. 11:00",
+        "body": "Schluss mit scharfen Dosenkanten! Wusstest du, wie ein Sicherheitsdosenöffner richtig funktioniert? Schreib es in die Kommentare.\n#lifehack #haushaltstipps #küchenhacks #alltagstipps",
+        "status": "freigegeben",
+        "at": "2026-12-10T11:00:00+01:00",
+        "video": "videos/sicherer-dosenoffner-trick.mp4"
       },
       {
         "id": "wenn-dir-alles-zu-viel-wird",
         "title": "Wenn dir alles zu viel wird",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 10.12. 18:00 (beste Zeit)",
+        "meta": "Geplant für Do 10.12. 18:30",
         "body": "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?\n#glaube #mutmacher #jesuschristus #christlichertiktok #hoffnung",
-        "status": "wartet auf Freigabe",
-        "at": "2026-12-10T18:00:00+01:00",
+        "status": "freigegeben",
+        "at": "2026-12-10T18:30:00+01:00",
         "video": "videos/wenn-dir-alles-zu-viel-wird.mp4"
+      },
+      {
+        "id": "fettige-dosen-sekundenschnell-sauber",
+        "title": "Fettige Dosen sekundenschnell sauber",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 11.12. 18:30",
+        "body": "Nie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?\n#lifehacks #küchenhacks #haushaltstipps #putzhacks #ordnung",
+        "status": "freigegeben",
+        "at": "2026-12-11T18:30:00+01:00",
+        "video": "videos/fettige-dosen-sekundenschnell-sauber.mp4"
       }
     ],
     "learned": [],
-    "updated": "2026-12-08T17:16+01:00"
+    "updated": "2026-12-09T19:43+01:00"
   },
   "errors": [
     {

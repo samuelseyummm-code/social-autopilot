@@ -24,13 +24,13 @@ _svc = None
 
 
 def enabled() -> bool:
-    return bool(os.environ.get("YT_REFRESH_TOKEN")) and _check()
+    return bool(os.environ.get("GDRIVE_REFRESH_TOKEN")) and _check()
 
 
 def _client():
     global _svc
     if _svc is None:
-        creds = Credentials(None, refresh_token=env("YT_REFRESH_TOKEN"),
+        creds = Credentials(None, refresh_token=env("GDRIVE_REFRESH_TOKEN"),
                             token_uri="https://oauth2.googleapis.com/token",
                             client_id=env("YT_CLIENT_ID"), client_secret=env("YT_CLIENT_SECRET"),
                             scopes=["https://www.googleapis.com/auth/drive.file"])

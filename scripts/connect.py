@@ -57,11 +57,21 @@ def youtube() -> None:
     flow = InstalledAppFlow.from_client_secrets_file(str(secret_file), [
         "https://www.googleapis.com/auth/youtube.upload",
         "https://www.googleapis.com/auth/youtube.readonly",
-        "https://www.googleapis.com/auth/drive.file",  # Video-Ablage in Google Drive
     ])
     creds = flow.run_local_server(host="127.0.0.1", port=0, open_browser=True, access_type="offline", prompt="consent")
     save_env({"YT_CLIENT_ID": creds.client_id, "YT_CLIENT_SECRET": creds.client_secret,
               "YT_REFRESH_TOKEN": creds.refresh_token})
+
+
+def drive() -> None:
+    """Eigener Google-Zugang nur für die Video-Ablage (Google erlaubt YouTube+Drive nicht zusammen)."""
+    from google_auth_oauthlib.flow import InstalledAppFlow
+
+    flow = InstalledAppFlow.from_client_secrets_file(str(ROOT / "client_secret.json"),
+                                                     ["https://www.googleapis.com/auth/drive.file"])
+    creds = flow.run_local_server(host="127.0.0.1", port=8799, open_browser=True, access_type="offline",
+                                  prompt="consent", login_hint="samuelseyummm@gmail.com")
+    save_env({"GDRIVE_REFRESH_TOKEN": creds.refresh_token})
 
 
 def tiktok() -> None:
@@ -117,5 +127,5 @@ def instagram() -> None:
 
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else ""
-    {"youtube": youtube, "tiktok": tiktok, "instagram": instagram}.get(
+    {"youtube": youtube, "drive": drive, "tiktok": tiktok, "instagram": instagram}.get(
         which, lambda: sys.exit(__doc__))()

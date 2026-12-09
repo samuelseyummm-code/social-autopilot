@@ -191,5 +191,23 @@
     "at": "2026-12-09T20:41:21.345815+01:00",
     "status": "error",
     "error": "TikTok /post/publish/inbox/video/init/: 400 {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261209194152302148A61E180ED16FD0'}"
+  },
+  {
+    "id": "der-bankdrucken-fehler",
+    "platform": "youtube",
+    "title": "Der Bankdrücken Fehler",
+    "at": "2026-12-09T20:50:28.878102+01:00",
+    "status": "ok",
+    "remote_id": "PYUB9I4Y_Cc",
+    "url": "https://youtu.be/PYUB9I4Y_Cc"
+  },
+  {
+    "id": "keine-angst-im-dunkeln",
+    "platform": "youtube",
+    "title": "Keine Angst im Dunkeln",
+    "at": "2026-12-09T20:50:28.878102+01:00",
+    "status": "ok",
+    "remote_id": "-HKYm2w_uQI",
+    "url": "https://youtu.be/-HKYm2w_uQI"
   }
 ]

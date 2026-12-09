@@ -59,10 +59,15 @@ def main() -> None:
     def entries(pid, platform):
         return [e for e in log if e["id"] == pid and e["platform"] == platform]
 
-    for item in posts:
+    posted_items = 0
+    max_items = int(os.environ.get("MAX_ITEMS_PER_RUN") or 2)  # nachholen ohne Spam-Welle
+    for item in sorted(posts, key=due_time):
         pid = item["id"]
         if item.get("skip") or due_time(item) > current:
             continue
+        if posted_items >= max_items:
+            print(f"[post] Limit {max_items} pro Lauf erreicht – Rest beim nächsten Lauf.")
+            break
 
         todo = []
         for p in item.get("platforms", []):
@@ -93,6 +98,7 @@ def main() -> None:
                 asked.add(pid)
             continue
 
+        posted_items += 1
         for p in todo:
             module = importlib.import_module(p)
             entry = {"id": pid, "platform": p, "title": item["title"], "at": current.isoformat()}

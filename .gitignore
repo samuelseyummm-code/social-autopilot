@@ -7,3 +7,4 @@ tmp/
 generator/node_modules/
 generator/out/
 generator/fonts/
+.wecker_testkey

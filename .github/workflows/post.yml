@@ -45,5 +45,5 @@ jobs:
         run: |
           git config user.name "social-autopilot"
           git config user.email "actions@users.noreply.github.com"
-          git add data docs posts.yaml
+          git add -A data docs posts.yaml videos
           git diff --cached --quiet || (git commit -m "$COMMIT_MSG" && git pull --rebase && git push)

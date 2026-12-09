@@ -48,6 +48,21 @@ def with_learned_hashtags(item: dict) -> dict:
     return {**item, "hashtags": tags}
 
 
+def archive_posted(posts: list, log: list, cfg: dict, current) -> None:
+    """Fertig gepostete Videos nach Google Drive (Gepostet/<Monat>/<Nische>) und aus dem Repo nehmen."""
+    try:
+        import drive
+        if not drive.enabled():
+            return
+        for item in posts:
+            plats = [p for p in item.get("platforms", []) if cfg["platforms"].get(p, {}).get("enabled")]
+            oks = {e["platform"]: e["at"] for e in log if e["id"] == item["id"] and e["status"] == "ok"}
+            if plats and all(p in oks for p in plats):
+                drive.archive(item, max(oks.values())[:7])
+    except Exception as e:  # noqa: BLE001 – Ablage darf das Posten nie stören
+        print(f"[drive] Archivieren fehlgeschlagen: {str(e)[:200]}")
+
+
 def main() -> None:
     cfg = config()
     posts = load_yaml(POSTS_FILE, []) or []
@@ -124,6 +139,7 @@ def main() -> None:
             log.append(entry)
             save_json(LOG_FILE, log)  # sofort sichern, damit nichts doppelt gepostet wird
 
+    archive_posted(posts, log, cfg, current)
     state["approval_requested"] = sorted(asked)
     save_json(STATE_FILE, state)
     save_json(LOG_FILE, log)

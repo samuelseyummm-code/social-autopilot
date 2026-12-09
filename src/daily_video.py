@@ -90,7 +90,21 @@ def make_one(posts: list, when: str) -> bool:
     cfg = config()
     plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")
              and (not cfg["platforms"][p].get("slots") or when[-5:] in cfg["platforms"][p]["slots"])]
-    entry = (f"\n- id: {pid}\n  video: videos/{pid}.mp4\n  niche: {niche}\n  style: {style or 'emoji'}\n"
+    video_line = f"  video: videos/{pid}.mp4\n"
+    try:
+        import drive
+        if drive.enabled():
+            res = drive.upload(dest, f"Geplant/{niche}", f"{pid}.mp4")
+            idx = drive.index()
+            idx[pid] = {"id": res["id"], "url": res.get("webViewLink"), "status": "geplant",
+                        "folder": f"Geplant/{niche}"}
+            drive.save_index(idx)
+            video_line = f"  drive_id: {res['id']}\n"
+            dest.unlink()
+            print(f"[drive] {pid} in Drive abgelegt (Geplant/{niche})", flush=True)
+    except Exception as e:  # noqa: BLE001 – dann bleibt das Video eben im Repo
+        print(f"[drive] Upload fehlgeschlagen, Video bleibt im Repo: {str(e)[:150]}", flush=True)
+    entry = (f"\n- id: {pid}\n{video_line}  niche: {niche}\n  style: {style or 'emoji'}\n"
              f"  title: {yaml_q(script['title'])}\n  description: {yaml_q(script['caption'].strip())}\n"
              f"  hashtags: {json.dumps(tags, ensure_ascii=False)}\n  platforms: [{', '.join(plats)}]\n"
              f"  publish_at: \"{when}\"\n  approved: {'false' if cfg.get('require_approval') else 'true'}\n")
@@ -108,7 +122,7 @@ def save_progress(when: str) -> None:
     sh = lambda *a: subprocess.run(list(a), check=False)
     sh("git", "config", "user.name", "social-autopilot")
     sh("git", "config", "user.email", "actions@users.noreply.github.com")
-    sh("git", "add", "videos", "posts.yaml", "generator/history.json")
+    sh("git", "add", "-A", "videos", "posts.yaml", "generator/history.json", "data")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     sh("git", "commit", "-m", f"Video-Bot: Video für {when} eingeplant")

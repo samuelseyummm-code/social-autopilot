@@ -100,6 +100,13 @@ def fetch_video(item: dict) -> Path:
     Entweder `video: videos/datei.mp4` (Datei liegt im Repo) oder `video_url:` (Direktlink).
     """
     local = item.get("video")
+    if local and not (ROOT / local).is_file():
+        import drive  # Video liegt schon in Google Drive
+        fid = item.get("drive_id") or drive.index().get(item["id"], {}).get("id")
+        if fid:
+            fd, name = tempfile.mkstemp(suffix=".mp4")
+            os.close(fd)
+            return drive.download(fid, Path(name))
     if local:
         src = (ROOT / local).resolve()
         if ROOT.resolve() not in src.parents or not src.is_file():
@@ -108,6 +115,11 @@ def fetch_video(item: dict) -> Path:
         os.close(fd)
         shutil.copyfile(src, name)
         return Path(name)
+    if item.get("drive_id"):
+        import drive
+        fd, name = tempfile.mkstemp(suffix=".mp4")
+        os.close(fd)
+        return drive.download(item["drive_id"], Path(name))
     if item.get("video_url"):
         return download_video(item["video_url"])
     raise ValueError("Eintrag hat weder 'video' noch 'video_url'")

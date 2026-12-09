@@ -57,6 +57,7 @@ def youtube() -> None:
     flow = InstalledAppFlow.from_client_secrets_file(str(secret_file), [
         "https://www.googleapis.com/auth/youtube.upload",
         "https://www.googleapis.com/auth/youtube.readonly",
+        "https://www.googleapis.com/auth/drive.file",  # Video-Ablage in Google Drive
     ])
     creds = flow.run_local_server(host="127.0.0.1", port=0, open_browser=True, access_type="offline", prompt="consent")
     save_env({"YT_CLIENT_ID": creds.client_id, "YT_CLIENT_SECRET": creds.client_secret,

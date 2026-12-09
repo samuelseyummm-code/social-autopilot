@@ -188,3 +188,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-09 21:30"
   approved: true
+
+- id: einsam-unter-menschen
+  video: videos/einsam-unter-menschen.mp4
+  niche: glaube
+  style: cartoon
+  title: "Einsam unter Menschen"
+  description: "Kennst du das Gefühl, unter vielen Menschen zu sein und sich trotzdem einsam zu fühlen? Wann fühlst du dich am meisten verstanden?"
+  hashtags: ["#einsamkeit", "#glaubeimalltag", "#psalm139", "#hoffnung", "#jedentageinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 08:00"
+  approved: true

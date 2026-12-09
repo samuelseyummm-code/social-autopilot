@@ -221,3 +221,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 12:30"
   approved: true
+
+- id: vergleiche-dich-nicht
+  video: videos/vergleiche-dich-nicht.mp4
+  niche: glaube
+  style: pictogram
+  title: "Vergleiche dich nicht"
+  description: "Vergleiche dich nicht mit anderen, sondern gehe den Weg, den Gott für dich hat. Bei wem ertappst du dich am häufigsten beim Vergleichen?"
+  hashtags: ["#glaube", "#identität", "#selbstwert", "#bibelvers", "#jedenTageinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 14:00"
+  approved: true

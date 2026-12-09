@@ -210,3 +210,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 11:00"
   approved: true
+
+- id: knie-uber-zehen-beim-beugen
+  video: videos/knie-uber-zehen-beim-beugen.mp4
+  niche: gym
+  style: cartoon
+  title: "Knie über Zehen beim Beugen"
+  description: "Lass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?"
+  hashtags: ["#kniebeugen", "#legday", "#beintraining", "#gymtipps", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 12:30"
+  approved: true

@@ -88,7 +88,8 @@ def make_one(posts: list, when: str) -> bool:
 
     tags = [t if t.startswith("#") else "#" + t for t in script.get("hashtags", [])][:6] + ["auto"]
     cfg = config()
-    plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")]
+    plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")
+             and (not cfg["platforms"][p].get("slots") or when[-5:] in cfg["platforms"][p]["slots"])]
     entry = (f"\n- id: {pid}\n  video: videos/{pid}.mp4\n  niche: {niche}\n  style: {style or 'emoji'}\n"
              f"  title: {yaml_q(script['title'])}\n  description: {yaml_q(script['caption'].strip())}\n"
              f"  hashtags: {json.dumps(tags, ensure_ascii=False)}\n  platforms: [{', '.join(plats)}]\n"

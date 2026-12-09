@@ -26,6 +26,8 @@ platforms:
     # draft  = Video landet als Entwurf in deiner TikTok-App (Benachrichtigung), du tippst auf "Posten"
     # direct = wird direkt gepostet (erst nach dem TikTok-Audit sinnvoll)
     mode: draft
+    # Vom Nutzer am 09.12. so gewünscht: nur 1 TikTok pro Tag (Entwürfe stauen sich sonst)
+    slots: ["18:30"]
     # Bis das TikTok-Audit durch ist, ist nur SELF_ONLY (privat) erlaubt.
     privacy: SELF_ONLY       # PUBLIC_TO_EVERYONE | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR | SELF_ONLY
   instagram:

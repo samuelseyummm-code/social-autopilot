@@ -118,8 +118,11 @@ def main() -> None:
             module = importlib.import_module(p)
             entry = {"id": pid, "platform": p, "title": item["title"], "at": current.isoformat()}
             try:
-                result = module.post(with_learned_hashtags(item))
+                final = with_learned_hashtags(item)
+                result = module.post(final)
                 entry.update(status="ok", **result)
+                if result.get("draft"):
+                    entry["caption"] = post_caption(final)
                 if result.get("draft"):
                     notify.send(f"📥 {LABEL[p]}: Entwurf bereit",
                                 f"„{item['title']}“ liegt in deiner {LABEL[p]}-App. Öffnen, Caption "

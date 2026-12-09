@@ -112,6 +112,19 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
             approvals.append(row)
     scheduled.sort(key=lambda r: r["at"])
 
+    by_id = {it["id"]: it for it in posts}
+    drafts = []
+    for e in reversed(log):
+        if e["platform"] != "tiktok" or e["status"] != "ok" or not e.get("draft") or e["id"].startswith("test"):
+            continue
+        it = by_id.get(e["id"], {})
+        cap = e.get("caption") or "\n\n".join(x for x in [
+            it.get("description", ""), " ".join(t for t in it.get("hashtags", []) if t != "auto")] if x)
+        drafts.append({"id": e["id"], "title": it.get("title", e.get("title", e["id"])),
+                       "at": e["at"], "caption": cap})
+        if len(drafts) >= 15:
+            break
+
     good = _report_bullets(report, "## Was gut läuft")
     bad = _report_bullets(report, "## Was schlecht läuft")
     ins = (insights or {}).get("platforms", {})
@@ -155,6 +168,7 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
         "top": [{"title": f"{v['title']} ({LABEL[v['platform']]})", "value": v["views"]}
                 for v in videos if v["views"] > 0][:5],
         "accounts": accounts, "approvals": approvals, "scheduled": scheduled[:20],
+        "tiktok_drafts": drafts,
         "learned": (insights or {}).get("learnings", [])[:5],
         "updated": current.isoformat(timespec="minutes"),
     }

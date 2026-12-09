@@ -86,7 +86,7 @@ def make_one(posts: list, when: str) -> bool:
     dest.parent.mkdir(exist_ok=True)
     shutil.copy(video, dest)
 
-    tags = [t if t.startswith("#") else "#" + t for t in script.get("hashtags", [])][:6] + ["auto"]
+    tags = ["#" + t.replace(" ", "").lstrip("#") for t in script.get("hashtags", []) if t.strip()][:6] + ["auto"]
     cfg = config()
     plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")
              and (not cfg["platforms"][p].get("slots") or when[-5:] in cfg["platforms"][p]["slots"])]

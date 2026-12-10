@@ -342,3 +342,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 14:00"
   approved: true
+
+- id: der-kreatin-fehler
+  drive_id: 18YrMvIz6_wK9ehR7nNdY-Iqd3M5Ev3LI
+  niche: gym
+  style: cartoon
+  title: "Der Kreatin-Fehler"
+  description: "Machst du diesen Fehler bei der Kreatin-Einnahme auch? Schreib es in die Kommentare!"
+  hashtags: ["#kreatin", "#krafttraining", "#muskelaufbau", "#gymbasics", "#fitnessfehler", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 15:30"
+  approved: true

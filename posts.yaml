@@ -320,3 +320,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 11:00"
   approved: true
+
+- id: stark-bei-kritik
+  drive_id: 1kpp_K-anaLEuSMGuQNylD0uasuDMG3lw
+  niche: glaube
+  style: cartoon
+  title: "Stark bei Kritik"
+  description: "Mmeinungsdruck ist anstrengend. Aber dein Wert hängt nicht von fremden Likes ab. Wem möchtest du heute unbedingt gefallen?"
+  hashtags: ["#glaube", "#identität", "#zuspruch", "#stärke", "#alltag", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-11 12:30"
+  approved: true

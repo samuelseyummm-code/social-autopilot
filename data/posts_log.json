@@ -314,5 +314,21 @@
     "url": null,
     "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten",
     "caption": "Knie über Zehen beim Beugen\n\nLass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?\n\n#kniebeugen #legday #beintraining #gymtipps #muskelaufbau"
+  },
+  {
+    "id": "knie-uber-zehen-beim-beugen",
+    "platform": "youtube",
+    "title": "Knie über Zehen beim Beugen",
+    "at": "2026-12-10T15:31:34.679728+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "vergleiche-dich-nicht",
+    "platform": "youtube",
+    "title": "Vergleiche dich nicht",
+    "at": "2026-12-10T15:31:34.679728+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
 ]

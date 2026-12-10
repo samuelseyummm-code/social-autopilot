@@ -243,3 +243,14 @@
   platforms: [youtube]
   publish_at: "2026-12-10 15:30"
   approved: true
+
+- id: der-muskelkater-mythos
+  drive_id: 1FvC4ttuGklygvqLsoq0DLIy-WySd0ixu
+  niche: gym
+  style: pictogram
+  title: "Der Muskelkater-Mythos"
+  description: "Muskelkater ist kein verlässlicher Indikator für effektiven Muskelaufbau. Konzentriere dich lieber darauf, im Training messbar stärker zu werden. Hast du nach jedem Workout noch Muskelkater?"
+  hashtags: ["#muskelaufbau", "#fitnesstipps", "#krafttraining", "#muskelkater", "#gymtipps", "#trainingswissen", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-10 09:30"
+  approved: true

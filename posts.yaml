@@ -65,7 +65,7 @@
   description: "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?"
   hashtags: ["#glaube", "#mutmacher", "#jesuschristus", "#christlichertiktok", "#hoffnung", "auto"]
   platforms: [youtube, tiktok]
-  publish_at: "2026-12-10 18:30"
+  publish_at: "2026-12-11 12:30"
   approved: false
 
 - id: fettige-dosen-sekundenschnell-sauber
@@ -76,7 +76,7 @@
   description: "Nie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?"
   hashtags: ["#lifehacks", "#küchenhacks", "#haushaltstipps", "#putzhacks", "#ordnung", "auto"]
   platforms: [youtube, tiktok]
-  publish_at: "2026-12-11 18:30"
+  publish_at: "2026-12-12 12:30"
   approved: false
 
 - id: das-geheimnis-fur-dickere-arme
@@ -241,7 +241,7 @@
   description: "Ein kleiner Handgriff, der dir bei Reklamationen echten Ärger und Geld sparen kann. Wie machst du das mit deinen Belegen?"
   hashtags: ["#lifehacks", "#alltagstipps", "#geldsparen", "#haushaltstipps", "#clever", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-10 15:30"
+  publish_at: "2026-12-11 09:30"
   approved: true
 
 - id: der-muskelkater-mythos
@@ -263,7 +263,7 @@
   description: "Gott wirft unsere Schuld so weit weg, wie der Osten vom Westen ist – völlig unabhängig von unserer Leistung. Welcher Gedanke belastet dich heute besonders?"
   hashtags: ["#vergebung", "#gnade", "#glaube", "#bibelvers", "#hoffnung", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-10 17:00"
+  publish_at: "2026-12-11 15:30"
   approved: true
 
 - id: der-geheime-folien-trick
@@ -274,7 +274,7 @@
   description: "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!"
   hashtags: ["#lifehacks", "#haushaltstipps", "#küchentricks", "#alltagstricks", "#wusstestdu", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-10 20:00"
+  publish_at: "2026-12-12 09:30"
   approved: true
 
 - id: der-latzug-fehler
@@ -285,7 +285,7 @@
   description: "Schluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?"
   hashtags: ["#gymtips", "#latzug", "#krafttraining", "#fitnesswissen", "auto"]
   platforms: [youtube, tiktok]
-  publish_at: "2026-12-10 21:30"
+  publish_at: "2026-12-11 18:30"
   approved: true
 
 - id: mut-bei-neuen-schritten
@@ -296,7 +296,7 @@
   description: "Angst vor der nächsten Entscheidung? Du musst den Weg nicht komplett überblicken, sondern nur den ersten Schritt wagen. Welcher Schritt steht heute bei dir an?"
   hashtags: ["#GlaubeImAlltag", "#Mut", "#Vertrauen", "#Impuls", "#JedenTagEinBisschenStärker", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 08:00"
+  publish_at: "2026-12-12 15:30"
   approved: true
 
 - id: klamotten-ohne-bugeleisen-glatten
@@ -307,7 +307,7 @@
   description: "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?"
   hashtags: ["#lifehack", "#haushalt", "#alltagstipps", "#haushaltshelfer", "#clever", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 09:30"
+  publish_at: "2026-12-12 21:30"
   approved: true
 
 - id: der-kniebeugen-fehler
@@ -318,7 +318,7 @@
   description: "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?"
   hashtags: ["#gymtips", "#krafttraining", "#kniebeugen", "#fitnessdeutschland", "#muskelaufbau", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 11:00"
+  publish_at: "2026-12-13 09:30"
   approved: true
 
 - id: stark-bei-kritik
@@ -329,7 +329,7 @@
   description: "Mmeinungsdruck ist anstrengend. Aber dein Wert hängt nicht von fremden Likes ab. Wem möchtest du heute unbedingt gefallen?"
   hashtags: ["#glaube", "#identität", "#zuspruch", "#stärke", "#alltag", "auto"]
   platforms: [youtube, tiktok]
-  publish_at: "2026-12-11 12:30"
+  publish_at: "2026-12-11 21:30"
   approved: true
 
 - id: mehr-saft-aus-zitrusfruchten
@@ -340,7 +340,7 @@
   description: "Mit diesem einfachen Trick holst du mühelos das Maximum aus jeder Zitrone heraus. Kannst du erraten, wie viel Saft du damit sparst?"
   hashtags: ["#lifehacks", "#küchentricks", "#haushaltstipps", "#alltagstipps", "#küchenhacks", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 14:00"
+  publish_at: "2026-12-13 12:30"
   approved: true
 
 - id: der-kreatin-fehler
@@ -351,7 +351,7 @@
   description: "Machst du diesen Fehler bei der Kreatin-Einnahme auch? Schreib es in die Kommentare!"
   hashtags: ["#kreatin", "#krafttraining", "#muskelaufbau", "#gymbasics", "#fitnessfehler", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 15:30"
+  publish_at: "2026-12-13 15:30"
   approved: true
 
 - id: gedankenkarussell-stoppen
@@ -362,7 +362,7 @@
   description: "Nachts kreisen oft die Gedanken um Dinge, die wir nicht kontrollieren können. Welcher Gedanke raubt dir aktuell den Schlaf?"
   hashtags: ["#glaube", "#frieden", "#hoffnung", "#bibelvers", "#jederntag", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 17:00"
+  publish_at: "2026-12-13 18:30"
   approved: true
 
 - id: matratze-milbenfrei-machen
@@ -373,7 +373,7 @@
   description: "Wer hätte gedacht, dass das Bettmachen am Morgen eigentlich ungünstig ist? Macht ihr euer Bett direkt nach dem Aufstehen?"
   hashtags: ["#lifehacks", "#haushaltstipps", "#gesundheit", "#alltagstipps", "#schlafzimmer", "auto"]
   platforms: [youtube]
-  publish_at: "2026-12-11 20:00"
+  publish_at: "2026-12-13 21:30"
   approved: true
 
 - id: der-kadenz-fehler
@@ -384,5 +384,5 @@
   description: "Achte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?"
   hashtags: ["#krafttraining", "#muskelaufbau", "#gymbasics", "#fitnessfehler", "#trainingsqualität", "auto"]
   platforms: [youtube, tiktok]
-  publish_at: "2026-12-13 21:30"
+  publish_at: "2026-12-12 18:30"
   approved: true

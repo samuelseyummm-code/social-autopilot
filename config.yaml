@@ -10,7 +10,7 @@ handle: bess.erjedentag
 require_approval: false  # vom Nutzer am 08.12. so gewünscht: Bot postet ohne Freigabe
 
 # Feste Post-Zeiten pro Tag (der Video-Bot füllt jede davon mit einem neuen Video)
-slots: ["08:00", "09:30", "11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00", "21:30"]
+slots: ["09:30", "12:30", "15:30", "18:30", "21:30"]
 
 # Uhrzeit, wenn bei publish_at nur ein Datum steht und noch nichts gelernt wurde
 default_hour: 18

@@ -309,3 +309,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 09:30"
   approved: true
+
+- id: der-kniebeugen-fehler
+  drive_id: 1y5B9VOh-AAniLydtLGXsbEehK1CG2Z3D
+  niche: gym
+  style: pictogram
+  title: "Der Kniebeugen Fehler"
+  description: "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?"
+  hashtags: ["#gymtips", "#krafttraining", "#kniebeugen", "#fitnessdeutschland", "#muskelaufbau", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 11:00"
+  approved: true

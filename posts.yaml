@@ -331,3 +331,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-11 12:30"
   approved: true
+
+- id: mehr-saft-aus-zitrusfruchten
+  drive_id: 1UjvZcF4QXrZPMv0IeRUqSCOCIZlrMPS7
+  niche: lifehack
+  style: pictogram
+  title: "Mehr Saft aus Zitrusfrüchten"
+  description: "Mit diesem einfachen Trick holst du mühelos das Maximum aus jeder Zitrone heraus. Kannst du erraten, wie viel Saft du damit sparst?"
+  hashtags: ["#lifehacks", "#küchentricks", "#haushaltstipps", "#alltagstipps", "#küchenhacks", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 14:00"
+  approved: true

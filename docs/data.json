@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-10T06:01+01:00",
+  "generated_at": "2026-12-10T21:37+01:00",
   "platforms": {
     "youtube": {
-      "followers": 1,
-      "followers_7d": 1,
-      "views_7d": 1017,
+      "followers": 2,
+      "followers_7d": 2,
+      "views_7d": 1170,
       "views_prev_7d": 0,
-      "posts": 14
+      "posts": 16
     },
     "tiktok": {
       "followers": 0,
       "followers_7d": 0,
       "views_7d": 0,
       "views_prev_7d": 0,
-      "posts": 8
+      "posts": 10
     },
     "instagram": {
       "followers": null,
@@ -200,7 +200,7 @@
     },
     {
       "date": "2026-12-10",
-      "youtube": 1017,
+      "youtube": 1170,
       "tiktok": 0,
       "instagram": 0
     }
@@ -212,11 +212,11 @@
       "platform": "youtube",
       "url": "https://youtu.be/H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 791,
-      "likes": 9,
+      "views": 849,
+      "likes": 10,
       "comments": 0,
       "shares": 0,
-      "engagement": 1.1
+      "engagement": 1.2
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -224,31 +224,19 @@
       "platform": "youtube",
       "url": "https://youtu.be/iWHgg592nfU",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 198,
-      "likes": 1,
+      "views": 230,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.5
+      "engagement": 0.9
     },
     {
-      "id": "test-001",
-      "title": "Social Autopilot – Testvideo",
+      "id": "einsam-unter-menschen",
+      "title": "Einsam unter Menschen",
       "platform": "youtube",
-      "url": "https://youtu.be/rf-UxMomjO4",
-      "posted_at": "2026-12-06T22:10:26.632376+01:00",
-      "views": 10,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "kaffee-trick-fur-frische-bohnen",
-      "title": "Kaffee-Trick für frische Bohnen",
-      "platform": "youtube",
-      "url": "https://youtu.be/XF8DW1yeg_U",
-      "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 8,
+      "url": "https://youtu.be/FBY29xUA5BA",
+      "posted_at": "2026-12-10T08:01:33.307240+01:00",
+      "views": 52,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -260,6 +248,30 @@
       "platform": "youtube",
       "url": "https://youtu.be/5rFHI9C4pls",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "kaffee-trick-fur-frische-bohnen",
+      "title": "Kaffee-Trick für frische Bohnen",
+      "platform": "youtube",
+      "url": "https://youtu.be/XF8DW1yeg_U",
+      "posted_at": "2026-12-09T20:41:21.345815+01:00",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "youtube",
+      "url": "https://youtu.be/rf-UxMomjO4",
+      "posted_at": "2026-12-06T22:10:26.632376+01:00",
       "views": 7,
       "likes": 0,
       "comments": 0,
@@ -272,7 +284,31 @@
       "platform": "youtube",
       "url": "https://youtu.be/ZRMyEIunbGQ",
       "posted_at": "2026-12-09T21:12:00+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "brot-richtig-einfrieren",
+      "title": "brot-richtig-einfrieren",
+      "platform": "youtube",
+      "url": "https://youtu.be/ABIc8hBjv4M",
+      "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "zweifel-im-alltag",
+      "title": "Zweifel im Alltag",
+      "platform": "youtube",
+      "url": "https://youtu.be/vMTB7krXYo0",
+      "posted_at": "2026-12-09T20:41:21.345815+01:00",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -401,18 +437,6 @@
     {
       "id": "zweifel-im-alltag",
       "title": "Zweifel im Alltag",
-      "platform": "youtube",
-      "url": "https://youtu.be/vMTB7krXYo0",
-      "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "zweifel-im-alltag",
-      "title": "Zweifel im Alltag",
       "platform": "tiktok",
       "url": null,
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
@@ -447,11 +471,11 @@
       "engagement": 0.0
     },
     {
-      "id": "brot-richtig-einfrieren",
-      "title": "brot-richtig-einfrieren",
+      "id": "der-seitheben-fehler",
+      "title": "Der Seitheben-Fehler",
       "platform": "youtube",
-      "url": "https://youtu.be/ABIc8hBjv4M",
-      "posted_at": "2026-12-09T21:12:00+01:00",
+      "url": "https://youtu.be/nSBsHK06Qao",
+      "posted_at": "2026-12-09T21:31:34.575946+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -459,11 +483,35 @@
       "engagement": 0.0
     },
     {
-      "id": "der-seitheben-fehler",
-      "title": "Der Seitheben-Fehler",
+      "id": "knie-uber-zehen-beim-beugen",
+      "title": "Knie über Zehen beim Beugen",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-10T14:01:32.706524+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "geduld-bei-ruckschlagen",
+      "title": "Geduld bei Rückschlägen",
       "platform": "youtube",
-      "url": "https://youtu.be/nSBsHK06Qao",
-      "posted_at": "2026-12-09T21:31:34.575946+01:00",
+      "url": "https://youtu.be/JKZtYPB55RY",
+      "posted_at": "2026-12-10T21:31:30.297190+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "geduld-bei-ruckschlagen",
+      "title": "Geduld bei Rückschlägen",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-10T21:31:30.297190+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -478,23 +526,33 @@
       "posts": 2
     },
     {
+      "hour": 8,
+      "avg_views": 52,
+      "posts": 1
+    },
+    {
+      "hour": 14,
+      "avg_views": 0,
+      "posts": 1
+    },
+    {
       "hour": 18,
-      "avg_views": 247,
+      "avg_views": 270,
       "posts": 4
     },
     {
       "hour": 20,
-      "avg_views": 1,
+      "avg_views": 2,
       "posts": 11
     },
     {
       "hour": 21,
       "avg_views": 1,
-      "posts": 3
+      "posts": 5
     },
     {
       "hour": 22,
-      "avg_views": 5,
+      "avg_views": 4,
       "posts": 2
     }
   ],
@@ -503,7 +561,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-10T06:01+01:00",
+    "updated": "2026-12-10T21:37+01:00",
     "platforms": {
       "youtube": {
         "rated": 1,
@@ -523,13 +581,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 1017,
+      "reach": 1170,
       "reachDelta": "erste Woche",
-      "eng": 10,
+      "eng": 12,
       "engDelta": "erste Woche",
-      "followers": 1,
-      "followersDelta": "+1 diese Woche",
-      "planned": 14
+      "followers": 2,
+      "followersDelta": "+2 diese Woche",
+      "planned": 19
     },
     "trend": {
       "labels": [
@@ -551,7 +609,7 @@
             0,
             0,
             0,
-            1017
+            1170
           ]
         },
         {
@@ -577,23 +635,23 @@
     "top": [
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
-        "value": 791
+        "value": 849
       },
       {
         "title": "Der geheime Tastatur-Trick (YouTube)",
-        "value": 198
+        "value": 230
       },
       {
-        "title": "Social Autopilot – Testvideo (YouTube)",
-        "value": 10
-      },
-      {
-        "title": "Kaffee-Trick für frische Bohnen (YouTube)",
-        "value": 8
+        "title": "Einsam unter Menschen (YouTube)",
+        "value": 52
       },
       {
         "title": "Das Geheimnis für dickere Arme (YouTube)",
-        "value": 7
+        "value": 12
+      },
+      {
+        "title": "Kaffee-Trick für frische Bohnen (YouTube)",
+        "value": 12
       }
     ],
     "accounts": [
@@ -619,20 +677,10 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "einsam-unter-menschen",
-        "title": "Einsam unter Menschen",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 08:00",
-        "body": "Kennst du das Gefühl, unter vielen Menschen zu sein und sich trotzdem einsam zu fühlen? Wann fühlst du dich am meisten verstanden?\n#einsamkeit #glaubeimalltag #psalm139 #hoffnung #jedentageinbisschenstärker",
-        "status": "freigegeben",
-        "at": "2026-12-10T08:00:00+01:00",
-        "video": "videos/einsam-unter-menschen.mp4"
-      },
-      {
         "id": "der-muskelkater-mythos",
         "title": "Der Muskelkater-Mythos",
         "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 09:30",
+        "meta": "Fällig seit Do 10.12. 09:30",
         "body": "Muskelkater ist kein verlässlicher Indikator für effektiven Muskelaufbau. Konzentriere dich lieber darauf, im Training messbar stärker zu werden. Hast du nach jedem Workout noch Muskelkater?\n#muskelaufbau #fitnesstipps #krafttraining #muskelkater #gymtipps #trainingswissen",
         "status": "freigegeben",
         "at": "2026-12-10T09:30:00+01:00",
@@ -642,7 +690,7 @@
         "id": "sicherer-dosenoffner-trick",
         "title": "Sicherer Dosenöffner-Trick",
         "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 11:00",
+        "meta": "Fällig seit Do 10.12. 11:00",
         "body": "Schluss mit scharfen Dosenkanten! Wusstest du, wie ein Sicherheitsdosenöffner richtig funktioniert? Schreib es in die Kommentare.\n#lifehack #haushaltstipps #küchenhacks #alltagstipps",
         "status": "freigegeben",
         "at": "2026-12-10T11:00:00+01:00",
@@ -652,7 +700,7 @@
         "id": "knie-uber-zehen-beim-beugen",
         "title": "Knie über Zehen beim Beugen",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 10.12. 12:30",
+        "meta": "Fällig seit Do 10.12. 12:30",
         "body": "Lass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?\n#kniebeugen #legday #beintraining #gymtipps #muskelaufbau",
         "status": "freigegeben",
         "at": "2026-12-10T12:30:00+01:00",
@@ -662,7 +710,7 @@
         "id": "vergleiche-dich-nicht",
         "title": "Vergleiche dich nicht",
         "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 14:00",
+        "meta": "Fällig seit Do 10.12. 14:00",
         "body": "Vergleiche dich nicht mit anderen, sondern gehe den Weg, den Gott für dich hat. Bei wem ertappst du dich am häufigsten beim Vergleichen?\n#glaube #identität #selbstwert #bibelvers #jedenTageinbisschenstärker",
         "status": "freigegeben",
         "at": "2026-12-10T14:00:00+01:00",
@@ -672,94 +720,168 @@
         "id": "kassenbon-trick",
         "title": "Kassenbon Trick",
         "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 15:30",
+        "meta": "Geplant für Fr 11.12. 09:30",
         "body": "Ein kleiner Handgriff, der dir bei Reklamationen echten Ärger und Geld sparen kann. Wie machst du das mit deinen Belegen?\n#lifehacks #alltagstipps #geldsparen #haushaltstipps #clever",
         "status": "freigegeben",
-        "at": "2026-12-10T15:30:00+01:00",
+        "at": "2026-12-11T09:30:00+01:00",
         "video": "videos/kassenbon-trick.mp4"
-      },
-      {
-        "id": "schuld-und-vergebung",
-        "title": "Schuld und Vergebung",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 17:00",
-        "body": "Gott wirft unsere Schuld so weit weg, wie der Osten vom Westen ist – völlig unabhängig von unserer Leistung. Welcher Gedanke belastet dich heute besonders?\n#vergebung #gnade #glaube #bibelvers #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-10T17:00:00+01:00",
-        "video": null
       },
       {
         "id": "wenn-dir-alles-zu-viel-wird",
         "title": "Wenn dir alles zu viel wird",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 10.12. 18:30",
+        "meta": "Geplant für Fr 11.12. 12:30",
         "body": "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?\n#glaube #mutmacher #jesuschristus #christlichertiktok #hoffnung",
         "status": "freigegeben",
-        "at": "2026-12-10T18:30:00+01:00",
+        "at": "2026-12-11T12:30:00+01:00",
         "video": "videos/wenn-dir-alles-zu-viel-wird.mp4"
       },
       {
-        "id": "der-geheime-folien-trick",
-        "title": "Der geheime Folien-Trick",
+        "id": "schuld-und-vergebung",
+        "title": "Schuld und Vergebung",
         "type": "Post · YouTube",
-        "meta": "Geplant für Do 10.12. 20:00",
-        "body": "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!\n#lifehacks #haushaltstipps #küchentricks #alltagstricks #wusstestdu",
+        "meta": "Geplant für Fr 11.12. 15:30",
+        "body": "Gott wirft unsere Schuld so weit weg, wie der Osten vom Westen ist – völlig unabhängig von unserer Leistung. Welcher Gedanke belastet dich heute besonders?\n#vergebung #gnade #glaube #bibelvers #hoffnung",
         "status": "freigegeben",
-        "at": "2026-12-10T20:00:00+01:00",
+        "at": "2026-12-11T15:30:00+01:00",
         "video": null
       },
       {
         "id": "der-latzug-fehler",
         "title": "Der Latzug Fehler",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 10.12. 21:30",
+        "meta": "Geplant für Fr 11.12. 18:30",
         "body": "Schluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n#gymtips #latzug #krafttraining #fitnesswissen",
         "status": "freigegeben",
-        "at": "2026-12-10T21:30:00+01:00",
+        "at": "2026-12-11T18:30:00+01:00",
         "video": null
       },
       {
-        "id": "mut-bei-neuen-schritten",
-        "title": "Mut bei neuen Schritten",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Fr 11.12. 08:00",
-        "body": "Angst vor der nächsten Entscheidung? Du musst den Weg nicht komplett überblicken, sondern nur den ersten Schritt wagen. Welcher Schritt steht heute bei dir an?\n#GlaubeImAlltag #Mut #Vertrauen #Impuls #JedenTagEinBisschenStärker",
+        "id": "stark-bei-kritik",
+        "title": "Stark bei Kritik",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 11.12. 21:30",
+        "body": "Mmeinungsdruck ist anstrengend. Aber dein Wert hängt nicht von fremden Likes ab. Wem möchtest du heute unbedingt gefallen?\n#glaube #identität #zuspruch #stärke #alltag",
         "status": "freigegeben",
-        "at": "2026-12-11T08:00:00+01:00",
+        "at": "2026-12-11T21:30:00+01:00",
         "video": null
       },
       {
-        "id": "klamotten-ohne-bugeleisen-glatten",
-        "title": "Klamotten ohne Bügeleisen glätten",
+        "id": "der-geheime-folien-trick",
+        "title": "Der geheime Folien-Trick",
         "type": "Post · YouTube",
-        "meta": "Geplant für Fr 11.12. 09:30",
-        "body": "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?\n#lifehack #haushalt #alltagstipps #haushaltshelfer #clever",
+        "meta": "Geplant für Sa 12.12. 09:30",
+        "body": "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!\n#lifehacks #haushaltstipps #küchentricks #alltagstricks #wusstestdu",
         "status": "freigegeben",
-        "at": "2026-12-11T09:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "der-kniebeugen-fehler",
-        "title": "Der Kniebeugen Fehler",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Fr 11.12. 11:00",
-        "body": "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?\n#gymtips #krafttraining #kniebeugen #fitnessdeutschland #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-11T11:00:00+01:00",
+        "at": "2026-12-12T09:30:00+01:00",
         "video": null
       },
       {
         "id": "fettige-dosen-sekundenschnell-sauber",
         "title": "Fettige Dosen sekundenschnell sauber",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 11.12. 18:30",
+        "meta": "Geplant für Sa 12.12. 12:30",
         "body": "Nie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?\n#lifehacks #küchenhacks #haushaltstipps #putzhacks #ordnung",
         "status": "freigegeben",
-        "at": "2026-12-11T18:30:00+01:00",
+        "at": "2026-12-12T12:30:00+01:00",
         "video": "videos/fettige-dosen-sekundenschnell-sauber.mp4"
+      },
+      {
+        "id": "mut-bei-neuen-schritten",
+        "title": "Mut bei neuen Schritten",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Sa 12.12. 15:30",
+        "body": "Angst vor der nächsten Entscheidung? Du musst den Weg nicht komplett überblicken, sondern nur den ersten Schritt wagen. Welcher Schritt steht heute bei dir an?\n#GlaubeImAlltag #Mut #Vertrauen #Impuls #JedenTagEinBisschenStärker",
+        "status": "freigegeben",
+        "at": "2026-12-12T15:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-kadenz-fehler",
+        "title": "Der Kadenz-Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Sa 12.12. 18:30",
+        "body": "Achte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?\n#krafttraining #muskelaufbau #gymbasics #fitnessfehler #trainingsqualität",
+        "status": "freigegeben",
+        "at": "2026-12-12T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "klamotten-ohne-bugeleisen-glatten",
+        "title": "Klamotten ohne Bügeleisen glätten",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Sa 12.12. 21:30",
+        "body": "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?\n#lifehack #haushalt #alltagstipps #haushaltshelfer #clever",
+        "status": "freigegeben",
+        "at": "2026-12-12T21:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-kniebeugen-fehler",
+        "title": "Der Kniebeugen Fehler",
+        "type": "Post · YouTube",
+        "meta": "Geplant für So 13.12. 09:30",
+        "body": "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?\n#gymtips #krafttraining #kniebeugen #fitnessdeutschland #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-13T09:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "mehr-saft-aus-zitrusfruchten",
+        "title": "Mehr Saft aus Zitrusfrüchten",
+        "type": "Post · YouTube",
+        "meta": "Geplant für So 13.12. 12:30",
+        "body": "Mit diesem einfachen Trick holst du mühelos das Maximum aus jeder Zitrone heraus. Kannst du erraten, wie viel Saft du damit sparst?\n#lifehacks #küchentricks #haushaltstipps #alltagstipps #küchenhacks",
+        "status": "freigegeben",
+        "at": "2026-12-13T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-kreatin-fehler",
+        "title": "Der Kreatin-Fehler",
+        "type": "Post · YouTube",
+        "meta": "Geplant für So 13.12. 15:30",
+        "body": "Machst du diesen Fehler bei der Kreatin-Einnahme auch? Schreib es in die Kommentare!\n#kreatin #krafttraining #muskelaufbau #gymbasics #fitnessfehler",
+        "status": "freigegeben",
+        "at": "2026-12-13T15:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "gedankenkarussell-stoppen",
+        "title": "Gedankenkarussell stoppen",
+        "type": "Post · YouTube",
+        "meta": "Geplant für So 13.12. 18:30",
+        "body": "Nachts kreisen oft die Gedanken um Dinge, die wir nicht kontrollieren können. Welcher Gedanke raubt dir aktuell den Schlaf?\n#glaube #frieden #hoffnung #bibelvers #jederntag",
+        "status": "freigegeben",
+        "at": "2026-12-13T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "matratze-milbenfrei-machen",
+        "title": "Matratze milbenfrei machen",
+        "type": "Post · YouTube",
+        "meta": "Geplant für So 13.12. 21:30",
+        "body": "Wer hätte gedacht, dass das Bettmachen am Morgen eigentlich ungünstig ist? Macht ihr euer Bett direkt nach dem Aufstehen?\n#lifehacks #haushaltstipps #gesundheit #alltagstipps #schlafzimmer",
+        "status": "freigegeben",
+        "at": "2026-12-13T21:30:00+01:00",
+        "video": null
       }
     ],
     "tiktok_drafts": [
+      {
+        "id": "geduld-bei-ruckschlagen",
+        "title": "Geduld bei Rückschlägen",
+        "at": "2026-12-10T21:31:30.297190+01:00",
+        "caption": "Geduld bei Rückschlägen\n\nRückschläge gehören dazu, aber sie definieren dich nicht. Kennst du diesen Moment, wo du am liebsten alles hinwerfen würdest?\n\n#glaube #hoffnung #neuanfang #ermutigung #bibelvers",
+        "video_url": "https://drive.google.com/file/d/16JTjp5eSEcjO1g8PQVgzT-ZJgo9A-At5/view?usp=drivesdk"
+      },
+      {
+        "id": "knie-uber-zehen-beim-beugen",
+        "title": "Knie über Zehen beim Beugen",
+        "at": "2026-12-10T14:01:32.706524+01:00",
+        "caption": "Knie über Zehen beim Beugen\n\nLass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?\n\n#kniebeugen #legday #beintraining #gymtipps #muskelaufbau",
+        "video_url": "https://drive.google.com/file/d/1yeYV0DS19ZjSuHB9tJhgi9leE-ENgXiq/view?usp=drivesdk"
+      },
       {
         "id": "zweifel-im-alltag",
         "title": "Zweifel im Alltag",
@@ -811,24 +933,88 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-10T06:01+01:00"
+    "updated": "2026-12-10T21:37+01:00"
   },
   "errors": [
     {
-      "id": "test-001",
-      "platform": "tiktok",
-      "title": "Social Autopilot – Testvideo",
-      "at": "2026-12-06T22:10:26.632376+01:00",
+      "id": "der-muskelkater-mythos",
+      "platform": "youtube",
+      "title": "Der Muskelkater-Mythos",
+      "at": "2026-12-10T12:31:35.930377+01:00",
       "status": "error",
-      "error": "TikTok /post/publish/video/init/: 403 {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612062110305CF03FDDF7F937F40066'}"
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     },
     {
-      "id": "kaffee-trick-fur-frische-bohnen",
-      "platform": "tiktok",
-      "title": "Kaffee-Trick für frische Bohnen",
-      "at": "2026-12-09T20:41:21.345815+01:00",
+      "id": "sicherer-dosenoffner-trick",
+      "platform": "youtube",
+      "title": "Sicherer Dosenöffner-Trick",
+      "at": "2026-12-10T12:31:35.930377+01:00",
       "status": "error",
-      "error": "TikTok /post/publish/inbox/video/init/: 400 {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261209194152302148A61E180ED16FD0'}"
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "sicherer-dosenoffner-trick",
+      "platform": "youtube",
+      "title": "Sicherer Dosenöffner-Trick",
+      "at": "2026-12-10T14:01:32.706524+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "knie-uber-zehen-beim-beugen",
+      "platform": "youtube",
+      "title": "Knie über Zehen beim Beugen",
+      "at": "2026-12-10T14:01:32.706524+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "knie-uber-zehen-beim-beugen",
+      "platform": "youtube",
+      "title": "Knie über Zehen beim Beugen",
+      "at": "2026-12-10T15:31:34.679728+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "vergleiche-dich-nicht",
+      "platform": "youtube",
+      "title": "Vergleiche dich nicht",
+      "at": "2026-12-10T15:31:34.679728+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "knie-uber-zehen-beim-beugen",
+      "platform": "youtube",
+      "title": "Knie über Zehen beim Beugen",
+      "at": "2026-12-10T17:01:32.539993+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "vergleiche-dich-nicht",
+      "platform": "youtube",
+      "title": "Vergleiche dich nicht",
+      "at": "2026-12-10T17:01:32.539993+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "vergleiche-dich-nicht",
+      "platform": "youtube",
+      "title": "Vergleiche dich nicht",
+      "at": "2026-12-10T18:31:39.048535+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    },
+    {
+      "id": "kassenbon-trick",
+      "platform": "youtube",
+      "title": "Kassenbon Trick",
+      "at": "2026-12-10T18:31:39.048535+01:00",
+      "status": "error",
+      "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   ]
 }

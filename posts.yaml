@@ -287,3 +287,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 21:30"
   approved: true
+
+- id: mut-bei-neuen-schritten
+  drive_id: 1WGBjdpHO1DDQdtGdh2XI6cRkzZh6VXFE
+  niche: glaube
+  style: pictogram
+  title: "Mut bei neuen Schritten"
+  description: "Angst vor der nächsten Entscheidung? Du musst den Weg nicht komplett überblicken, sondern nur den ersten Schritt wagen. Welcher Schritt steht heute bei dir an?"
+  hashtags: ["#GlaubeImAlltag", "#Mut", "#Vertrauen", "#Impuls", "#JedenTagEinBisschenStärker", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 08:00"
+  approved: true

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T21:14+01:00",
+  "generated_at": "2026-12-10T06:01+01:00",
   "platforms": {
     "youtube": {
-      "followers": 0,
-      "followers_7d": 0,
-      "views_7d": 0,
+      "followers": 1,
+      "followers_7d": 1,
+      "views_7d": 1017,
       "views_prev_7d": 0,
-      "posts": 13
+      "posts": 14
     },
     "tiktok": {
       "followers": 0,
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-10",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-11",
       "youtube": 0,
@@ -203,56 +197,26 @@
       "youtube": 0,
       "tiktok": 0,
       "instagram": 0
+    },
+    {
+      "date": "2026-12-10",
+      "youtube": 1017,
+      "tiktok": 0,
+      "instagram": 0
     }
   ],
   "videos": [
-    {
-      "id": "test-001",
-      "title": "Social Autopilot – Testvideo",
-      "platform": "youtube",
-      "url": "https://youtu.be/rf-UxMomjO4",
-      "posted_at": "2026-12-06T22:10:26.632376+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "test-001",
-      "title": "Social Autopilot – Testvideo",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-06T22:11:33.478271+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
     {
       "id": "wohin-mit-deinen-sorgen",
       "title": "Wohin mit deinen Sorgen?",
       "platform": "youtube",
       "url": "https://youtu.be/H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
-      "likes": 0,
+      "views": 791,
+      "likes": 9,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "wohin-mit-deinen-sorgen",
-      "title": "Wohin mit deinen Sorgen?",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
+      "engagement": 1.1
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -260,19 +224,31 @@
       "platform": "youtube",
       "url": "https://youtu.be/iWHgg592nfU",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
+      "views": 198,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.5
+    },
+    {
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "youtube",
+      "url": "https://youtu.be/rf-UxMomjO4",
+      "posted_at": "2026-12-06T22:10:26.632376+01:00",
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-tastatur-trick",
-      "title": "Der geheime Tastatur-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
+      "id": "kaffee-trick-fur-frische-bohnen",
+      "title": "Kaffee-Trick für frische Bohnen",
+      "platform": "youtube",
+      "url": "https://youtu.be/XF8DW1yeg_U",
+      "posted_at": "2026-12-09T20:41:21.345815+01:00",
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -284,6 +260,54 @@
       "platform": "youtube",
       "url": "https://youtu.be/5rFHI9C4pls",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "optimale-satzpausen-fur-muskelaufbau",
+      "title": "optimale-satzpausen-fur-muskelaufbau",
+      "platform": "youtube",
+      "url": "https://youtu.be/ZRMyEIunbGQ",
+      "posted_at": "2026-12-09T21:12:00+01:00",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717400965489462550",
+      "posted_at": "2026-12-06T22:11:33.478271+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wohin-mit-deinen-sorgen",
+      "title": "Wohin mit deinen Sorgen?",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-tastatur-trick",
+      "title": "Der geheime Tastatur-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -399,18 +423,6 @@
       "engagement": 0.0
     },
     {
-      "id": "kaffee-trick-fur-frische-bohnen",
-      "title": "Kaffee-Trick für frische Bohnen",
-      "platform": "youtube",
-      "url": "https://youtu.be/XF8DW1yeg_U",
-      "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-bankdrucken-fehler",
       "title": "Der Bankdrücken Fehler",
       "platform": "youtube",
@@ -435,10 +447,10 @@
       "engagement": 0.0
     },
     {
-      "id": "optimale-satzpausen-fur-muskelaufbau",
-      "title": "optimale-satzpausen-fur-muskelaufbau",
+      "id": "brot-richtig-einfrieren",
+      "title": "brot-richtig-einfrieren",
       "platform": "youtube",
-      "url": "https://youtu.be/ZRMyEIunbGQ",
+      "url": "https://youtu.be/ABIc8hBjv4M",
       "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 0,
       "likes": 0,
@@ -447,11 +459,11 @@
       "engagement": 0.0
     },
     {
-      "id": "brot-richtig-einfrieren",
-      "title": "brot-richtig-einfrieren",
+      "id": "der-seitheben-fehler",
+      "title": "Der Seitheben-Fehler",
       "platform": "youtube",
-      "url": "https://youtu.be/ABIc8hBjv4M",
-      "posted_at": "2026-12-09T21:12:00+01:00",
+      "url": "https://youtu.be/nSBsHK06Qao",
+      "posted_at": "2026-12-09T21:31:34.575946+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -467,22 +479,22 @@
     },
     {
       "hour": 18,
-      "avg_views": 0,
+      "avg_views": 247,
       "posts": 4
     },
     {
       "hour": 20,
-      "avg_views": 0,
+      "avg_views": 1,
       "posts": 11
     },
     {
       "hour": 21,
-      "avg_views": 0,
-      "posts": 2
+      "avg_views": 1,
+      "posts": 3
     },
     {
       "hour": 22,
-      "avg_views": 0,
+      "avg_views": 5,
       "posts": 2
     }
   ],
@@ -491,14 +503,14 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-09T19:43+01:00",
+    "updated": "2026-12-10T06:01+01:00",
     "platforms": {
       "youtube": {
         "rated": 1,
         "ready": false
       },
       "tiktok": {
-        "rated": 0,
+        "rated": 1,
         "ready": false
       },
       "instagram": {
@@ -511,23 +523,23 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 0,
-      "reachDelta": "noch keine Daten",
-      "eng": 0,
-      "engDelta": "noch keine Daten",
-      "followers": 0,
-      "followersDelta": "+0 diese Woche",
-      "planned": 8
+      "reach": 1017,
+      "reachDelta": "erste Woche",
+      "eng": 10,
+      "engDelta": "erste Woche",
+      "followers": 1,
+      "followersDelta": "+1 diese Woche",
+      "planned": 14
     },
     "trend": {
       "labels": [
-        "Do",
         "Fr",
         "Sa",
         "So",
         "Mo",
         "Di",
-        "Mi"
+        "Mi",
+        "Do"
       ],
       "series": [
         {
@@ -539,7 +551,7 @@
             0,
             0,
             0,
-            0
+            1017
           ]
         },
         {
@@ -562,19 +574,40 @@
     "bad": [
       "Noch zu wenig Daten – ab 4 Videos pro Plattform lerne ich mit."
     ],
-    "top": [],
+    "top": [
+      {
+        "title": "Wohin mit deinen Sorgen? (YouTube)",
+        "value": 791
+      },
+      {
+        "title": "Der geheime Tastatur-Trick (YouTube)",
+        "value": 198
+      },
+      {
+        "title": "Social Autopilot – Testvideo (YouTube)",
+        "value": 10
+      },
+      {
+        "title": "Kaffee-Trick für frische Bohnen (YouTube)",
+        "value": 8
+      },
+      {
+        "title": "Das Geheimnis für dickere Arme (YouTube)",
+        "value": 7
+      }
+    ],
     "accounts": [
       {
         "name": "YouTube",
         "handle": "bess.erjedentag",
-        "on": false,
-        "sub": "nicht verbunden"
+        "on": true,
+        "sub": "verbunden · Zahlen vom 10.12."
       },
       {
         "name": "TikTok",
         "handle": "@bess.erjedentag",
-        "on": false,
-        "sub": "nicht verbunden"
+        "on": true,
+        "sub": "verbunden · Zahlen vom 10.12."
       },
       {
         "name": "Instagram",
@@ -586,16 +619,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-seitheben-fehler",
-        "title": "Der Seitheben-Fehler",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Mi 09.12. 21:30",
-        "body": "Mit der richtigen Technik beim Seitheben schonst du deine Gelenke und triffst den seitlichen Deltamuskel optimal. Trainierst du Seitheben frei mit Kurzhanteln oder am Kabelzug?\n#seitheben #schultertraining #muskelaufbau #gymtipps #krafttraining",
-        "status": "freigegeben",
-        "at": "2026-12-09T21:30:00+01:00",
-        "video": "videos/der-seitheben-fehler.mp4"
-      },
-      {
         "id": "einsam-unter-menschen",
         "title": "Einsam unter Menschen",
         "type": "Post · YouTube",
@@ -604,6 +627,16 @@
         "status": "freigegeben",
         "at": "2026-12-10T08:00:00+01:00",
         "video": "videos/einsam-unter-menschen.mp4"
+      },
+      {
+        "id": "der-muskelkater-mythos",
+        "title": "Der Muskelkater-Mythos",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Do 10.12. 09:30",
+        "body": "Muskelkater ist kein verlässlicher Indikator für effektiven Muskelaufbau. Konzentriere dich lieber darauf, im Training messbar stärker zu werden. Hast du nach jedem Workout noch Muskelkater?\n#muskelaufbau #fitnesstipps #krafttraining #muskelkater #gymtipps #trainingswissen",
+        "status": "freigegeben",
+        "at": "2026-12-10T09:30:00+01:00",
+        "video": null
       },
       {
         "id": "sicherer-dosenoffner-trick",
@@ -646,6 +679,16 @@
         "video": "videos/kassenbon-trick.mp4"
       },
       {
+        "id": "schuld-und-vergebung",
+        "title": "Schuld und Vergebung",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Do 10.12. 17:00",
+        "body": "Gott wirft unsere Schuld so weit weg, wie der Osten vom Westen ist – völlig unabhängig von unserer Leistung. Welcher Gedanke belastet dich heute besonders?\n#vergebung #gnade #glaube #bibelvers #hoffnung",
+        "status": "freigegeben",
+        "at": "2026-12-10T17:00:00+01:00",
+        "video": null
+      },
+      {
         "id": "wenn-dir-alles-zu-viel-wird",
         "title": "Wenn dir alles zu viel wird",
         "type": "Post · YouTube + TikTok",
@@ -654,6 +697,56 @@
         "status": "freigegeben",
         "at": "2026-12-10T18:30:00+01:00",
         "video": "videos/wenn-dir-alles-zu-viel-wird.mp4"
+      },
+      {
+        "id": "der-geheime-folien-trick",
+        "title": "Der geheime Folien-Trick",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Do 10.12. 20:00",
+        "body": "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!\n#lifehacks #haushaltstipps #küchentricks #alltagstricks #wusstestdu",
+        "status": "freigegeben",
+        "at": "2026-12-10T20:00:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-latzug-fehler",
+        "title": "Der Latzug Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 10.12. 21:30",
+        "body": "Schluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n#gymtips #latzug #krafttraining #fitnesswissen",
+        "status": "freigegeben",
+        "at": "2026-12-10T21:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "mut-bei-neuen-schritten",
+        "title": "Mut bei neuen Schritten",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Fr 11.12. 08:00",
+        "body": "Angst vor der nächsten Entscheidung? Du musst den Weg nicht komplett überblicken, sondern nur den ersten Schritt wagen. Welcher Schritt steht heute bei dir an?\n#GlaubeImAlltag #Mut #Vertrauen #Impuls #JedenTagEinBisschenStärker",
+        "status": "freigegeben",
+        "at": "2026-12-11T08:00:00+01:00",
+        "video": null
+      },
+      {
+        "id": "klamotten-ohne-bugeleisen-glatten",
+        "title": "Klamotten ohne Bügeleisen glätten",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Fr 11.12. 09:30",
+        "body": "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?\n#lifehack #haushalt #alltagstipps #haushaltshelfer #clever",
+        "status": "freigegeben",
+        "at": "2026-12-11T09:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-kniebeugen-fehler",
+        "title": "Der Kniebeugen Fehler",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Fr 11.12. 11:00",
+        "body": "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?\n#gymtips #krafttraining #kniebeugen #fitnessdeutschland #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-11T11:00:00+01:00",
+        "video": null
       },
       {
         "id": "fettige-dosen-sekundenschnell-sauber",
@@ -718,7 +811,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-09T21:14+01:00"
+    "updated": "2026-12-10T06:01+01:00"
   },
   "errors": [
     {

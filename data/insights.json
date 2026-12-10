@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T19:43+01:00",
+  "updated": "2026-12-10T06:01+01:00",
   "platforms": {
     "youtube": {
       "rated": 1,
       "ready": false
     },
     "tiktok": {
-      "rated": 0,
+      "rated": 1,
       "ready": false
     },
     "instagram": {

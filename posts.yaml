@@ -386,3 +386,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-12 18:30"
   approved: true
+
+- id: geduld-bei-ruckschlagen
+  drive_id: 16JTjp5eSEcjO1g8PQVgzT-ZJgo9A-At5
+  niche: glaube
+  style: cartoon
+  title: "Geduld bei Rückschlägen"
+  description: "Rückschläge gehören dazu, aber sie definieren dich nicht. Kennst du diesen Moment, wo du am liebsten alles hinwerfen würdest?"
+  hashtags: ["#glaube", "#hoffnung", "#neuanfang", "#ermutigung", "#bibelvers", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 21:30"
+  approved: true

@@ -346,5 +346,21 @@
     "at": "2026-12-10T17:01:32.539993+01:00",
     "status": "error",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "vergleiche-dich-nicht",
+    "platform": "youtube",
+    "title": "Vergleiche dich nicht",
+    "at": "2026-12-10T18:31:39.048535+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "kassenbon-trick",
+    "platform": "youtube",
+    "title": "Kassenbon Trick",
+    "at": "2026-12-10T18:31:39.048535+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
 ]

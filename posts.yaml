@@ -298,3 +298,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 08:00"
   approved: true
+
+- id: klamotten-ohne-bugeleisen-glatten
+  drive_id: 11N2z_JkKxTkL4j-zO86Rf9xzqXcwImpw
+  niche: lifehack
+  style: cartoon
+  title: "Klamotten ohne Bügeleisen glätten"
+  description: "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?"
+  hashtags: ["#lifehack", "#haushalt", "#alltagstipps", "#haushaltshelfer", "#clever", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 09:30"
+  approved: true

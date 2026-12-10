@@ -362,5 +362,27 @@
     "at": "2026-12-10T18:31:39.048535+01:00",
     "status": "error",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "geduld-bei-ruckschlagen",
+    "platform": "youtube",
+    "title": "Geduld bei Rückschlägen",
+    "at": "2026-12-10T21:31:30.297190+01:00",
+    "status": "ok",
+    "remote_id": "JKZtYPB55RY",
+    "url": "https://youtu.be/JKZtYPB55RY"
+  },
+  {
+    "id": "geduld-bei-ruckschlagen",
+    "platform": "tiktok",
+    "title": "Geduld bei Rückschlägen",
+    "at": "2026-12-10T21:31:30.297190+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717775633337813014",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten",
+    "caption": "Geduld bei Rückschlägen\n\nRückschläge gehören dazu, aber sie definieren dich nicht. Kennst du diesen Moment, wo du am liebsten alles hinwerfen würdest?\n\n#glaube #hoffnung #neuanfang #ermutigung #bibelvers"
   }
 ]

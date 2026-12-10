@@ -364,3 +364,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 17:00"
   approved: true
+
+- id: matratze-milbenfrei-machen
+  drive_id: 19oJeEXOsCYQHrxCpnhrNle586hewyKCd
+  niche: lifehack
+  style: cartoon
+  title: "Matratze milbenfrei machen"
+  description: "Wer hätte gedacht, dass das Bettmachen am Morgen eigentlich ungünstig ist? Macht ihr euer Bett direkt nach dem Aufstehen?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#gesundheit", "#alltagstipps", "#schlafzimmer", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 20:00"
+  approved: true

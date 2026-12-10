@@ -353,3 +353,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 15:30"
   approved: true
+
+- id: gedankenkarussell-stoppen
+  drive_id: 1SUYgh47qkdjD7pU2HTyz-8lVQGktMuHR
+  niche: glaube
+  style: pictogram
+  title: "Gedankenkarussell stoppen"
+  description: "Nachts kreisen oft die Gedanken um Dinge, die wir nicht kontrollieren können. Welcher Gedanke raubt dir aktuell den Schlaf?"
+  hashtags: ["#glaube", "#frieden", "#hoffnung", "#bibelvers", "#jederntag", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-11 17:00"
+  approved: true

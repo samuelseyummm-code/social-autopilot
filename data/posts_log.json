@@ -285,5 +285,34 @@
     "at": "2026-12-10T12:31:35.930377+01:00",
     "status": "error",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "sicherer-dosenoffner-trick",
+    "platform": "youtube",
+    "title": "Sicherer Dosenöffner-Trick",
+    "at": "2026-12-10T14:01:32.706524+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "knie-uber-zehen-beim-beugen",
+    "platform": "youtube",
+    "title": "Knie über Zehen beim Beugen",
+    "at": "2026-12-10T14:01:32.706524+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "knie-uber-zehen-beim-beugen",
+    "platform": "tiktok",
+    "title": "Knie über Zehen beim Beugen",
+    "at": "2026-12-10T14:01:32.706524+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7717659684135667734",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten",
+    "caption": "Knie über Zehen beim Beugen\n\nLass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?\n\n#kniebeugen #legday #beintraining #gymtipps #muskelaufbau"
   }
 ]

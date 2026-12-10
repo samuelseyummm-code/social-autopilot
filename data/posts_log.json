@@ -253,5 +253,21 @@
     "at": "2026-12-10T09:31:33.447886+01:00",
     "status": "error",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "der-muskelkater-mythos",
+    "platform": "youtube",
+    "title": "Der Muskelkater-Mythos",
+    "at": "2026-12-10T11:01:31.739945+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "sicherer-dosenoffner-trick",
+    "platform": "youtube",
+    "title": "Sicherer Dosenöffner-Trick",
+    "at": "2026-12-10T11:01:31.739945+01:00",
+    "status": "error",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
 ]

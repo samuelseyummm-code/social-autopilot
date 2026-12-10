@@ -276,3 +276,14 @@
   platforms: [youtube]
   publish_at: "2026-12-10 20:00"
   approved: true
+
+- id: der-latzug-fehler
+  drive_id: 1JIFKaKJvmH6MG_Vmup_Clnh2Ww8p5_X3
+  niche: gym
+  style: cartoon
+  title: "Der Latzug Fehler"
+  description: "Schluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?"
+  hashtags: ["#gymtips", "#latzug", "#krafttraining", "#fitnesswissen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-10 21:30"
+  approved: true

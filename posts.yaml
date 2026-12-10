@@ -375,3 +375,14 @@
   platforms: [youtube]
   publish_at: "2026-12-11 20:00"
   approved: true
+
+- id: der-kadenz-fehler
+  drive_id: 1Tt0f2CQMsvvfSKz-WcF4jY6J8pXZz9DM
+  niche: gym
+  style: pictogram
+  title: "Der Kadenz-Fehler"
+  description: "Achte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?"
+  hashtags: ["#krafttraining", "#muskelaufbau", "#gymbasics", "#fitnessfehler", "#trainingsqualität", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-11 21:30"
+  approved: true

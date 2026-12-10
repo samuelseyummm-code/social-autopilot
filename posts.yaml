@@ -265,3 +265,14 @@
   platforms: [youtube]
   publish_at: "2026-12-10 17:00"
   approved: true
+
+- id: der-geheime-folien-trick
+  drive_id: 1aVbZ4EKlhOGNIV4JsRYdAxZoj1mvLno2
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Folien-Trick"
+  description: "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#küchentricks", "#alltagstricks", "#wusstestdu", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-10 20:00"
+  approved: true

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:32+01:00",
+  "generated_at": "2026-12-11T19:22+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
@@ -583,7 +583,7 @@
       "title": "Der Latzug Fehler",
       "platform": "tiktok",
       "url": null,
-      "posted_at": "2026-12-11T18:31:31.065994+01:00",
+      "posted_at": "2026-12-11T19:19:55.479395+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -624,8 +624,13 @@
     },
     {
       "hour": 18,
-      "avg_views": 214,
-      "posts": 6
+      "avg_views": 257,
+      "posts": 5
+    },
+    {
+      "hour": 19,
+      "avg_views": 0,
+      "posts": 1
     },
     {
       "hour": 20,
@@ -1092,7 +1097,7 @@
       {
         "id": "der-latzug-fehler",
         "title": "Der Latzug Fehler",
-        "at": "2026-12-11T18:31:31.065994+01:00",
+        "at": "2026-12-11T19:19:55.479395+01:00",
         "caption": "Der Latzug Fehler\n\nSchluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n\n#gymtips #latzug #krafttraining #fitnesswissen",
         "video_url": "https://drive.google.com/file/d/1JIFKaKJvmH6MG_Vmup_Clnh2Ww8p5_X3/view?usp=drivesdk"
       },
@@ -1168,7 +1173,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T18:32+01:00"
+    "updated": "2026-12-11T19:22+01:00"
   },
   "errors": [
     {

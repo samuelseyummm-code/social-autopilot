@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11T06:01+01:00",
+  "updated": "2026-12-11T22:44+01:00",
   "platforms": {
     "youtube": {
       "rated": 4,
       "ready": true,
-      "median_views": 138.0,
+      "median_views": 151.0,
       "best_hours": [
         {
           "key": 18,
-          "score": 4.17,
+          "score": 3.96,
           "n": 2
         }
       ],
       "best_weekdays": [
         {
           "key": "Di",
-          "score": 2.83,
+          "score": 2.69,
           "n": 3
         }
       ],
@@ -24,31 +24,31 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 2.12,
+          "score": 2.02,
           "n": 4
         }
       ],
       "best_niches": [
         {
           "key": "glaube",
-          "score": 6.49,
+          "score": 6.06,
           "n": 1
         },
         {
           "key": "lifehack",
-          "score": 1.84,
+          "score": 1.85,
           "n": 1
         },
         {
           "key": "gym",
-          "score": 0.16,
+          "score": 0.15,
           "n": 1
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 0.16,
+          "score": 0.15,
           "n": 1
         }
       ],
@@ -68,10 +68,10 @@
             "#hoffnung"
           ],
           "title_len": 24,
-          "views": 895,
+          "views": 915,
           "niche": "glaube",
           "style": null,
-          "score": 6.49
+          "score": 6.06
         }
       ],
       "flops": [
@@ -106,18 +106,18 @@
           "views": 22,
           "niche": "gym",
           "style": "cartoon",
-          "score": 0.16
+          "score": 0.15
         }
       ]
     },
     "tiktok": {
       "rated": 4,
       "ready": true,
-      "median_views": 66.5,
+      "median_views": 68.0,
       "best_hours": [
         {
           "key": 18,
-          "score": 1.02,
+          "score": 1.03,
           "n": 2
         }
       ],
@@ -133,31 +133,31 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 0.76,
+          "score": 0.77,
           "n": 4
         }
       ],
       "best_niches": [
         {
           "key": "glaube",
-          "score": 1.05,
-          "n": 1
-        },
-        {
-          "key": "gym",
-          "score": 1.01,
+          "score": 1.06,
           "n": 1
         },
         {
           "key": "lifehack",
-          "score": 0.99,
+          "score": 1.0,
+          "n": 1
+        },
+        {
+          "key": "gym",
+          "score": 1.0,
           "n": 1
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 1.01,
+          "score": 1.0,
           "n": 1
         }
       ],

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T21:32+01:00",
+  "generated_at": "2026-12-11T22:44+01:00",
   "platforms": {
     "youtube": {
-      "followers": 2,
-      "followers_7d": 2,
-      "views_7d": 1513,
+      "followers": 3,
+      "followers_7d": 3,
+      "views_7d": 2755,
       "views_prev_7d": 0,
       "posts": 21
     },
     "tiktok": {
       "followers": 2,
       "followers_7d": 2,
-      "views_7d": 400,
+      "views_7d": 414,
       "views_prev_7d": 0,
       "posts": 13
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-11",
-      "youtube": 343,
-      "tiktok": 400,
+      "youtube": 1585,
+      "tiktok": 414,
       "instagram": 0
     }
   ],
@@ -212,23 +212,35 @@
       "platform": "youtube",
       "url": "https://youtu.be/H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 895,
+      "views": 915,
       "likes": 10,
       "comments": 0,
       "shares": 0,
       "engagement": 1.1
     },
     {
-      "id": "geduld-bei-ruckschlagen",
-      "title": "Geduld bei Rückschlägen",
+      "id": "der-latzug-fehler",
+      "title": "Der Latzug Fehler",
       "platform": "youtube",
-      "url": "https://youtu.be/JKZtYPB55RY",
-      "posted_at": "2026-12-10T21:31:30.297190+01:00",
-      "views": 256,
-      "likes": 2,
+      "url": "https://youtu.be/FUU5mVvQpd0",
+      "posted_at": "2026-12-11T18:31:31.065994+01:00",
+      "views": 528,
+      "likes": 4,
       "comments": 0,
       "shares": 0,
       "engagement": 0.8
+    },
+    {
+      "id": "schuld-und-vergebung",
+      "title": "Schuld und Vergebung",
+      "platform": "youtube",
+      "url": "https://youtu.be/T2vemLLXtyg",
+      "posted_at": "2026-12-11T15:31:34.969893+01:00",
+      "views": 294,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.7
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -236,11 +248,47 @@
       "platform": "youtube",
       "url": "https://youtu.be/iWHgg592nfU",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 254,
+      "views": 280,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.7
+    },
+    {
+      "id": "geduld-bei-ruckschlagen",
+      "title": "Geduld bei Rückschlägen",
+      "platform": "youtube",
+      "url": "https://youtu.be/JKZtYPB55RY",
+      "posted_at": "2026-12-10T21:31:30.297190+01:00",
+      "views": 255,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "engagement": 0.8
+    },
+    {
+      "id": "kassenbon-trick",
+      "title": "Kassenbon Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/ihG5Oasic6A",
+      "posted_at": "2026-12-11T09:31:35.117400+01:00",
+      "views": 188,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "engagement": 1.6
+    },
+    {
+      "id": "wenn-dir-alles-zu-viel-wird",
+      "title": "Wenn dir alles zu viel wird",
+      "platform": "youtube",
+      "url": "https://youtu.be/wASW2Aa2qcM",
+      "posted_at": "2026-12-11T12:31:32.277537+01:00",
+      "views": 151,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.7
     },
     {
       "id": "protein-marchen-im-gym",
@@ -248,7 +296,7 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795527231900967",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 78,
+      "views": 79,
       "likes": 3,
       "comments": 0,
       "shares": 1,
@@ -260,23 +308,11 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717794625909476647",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 70,
+      "views": 72,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 5.7
-    },
-    {
-      "id": "das-geheimnis-fur-dickere-arme",
-      "title": "Das Geheimnis für dickere Arme",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717794899113856295",
-      "posted_at": "2026-12-08T20:42:45.368110+01:00",
-      "views": 67,
-      "likes": 7,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 10.4
+      "engagement": 5.6
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -284,23 +320,23 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717794735770914081",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 66,
+      "views": 68,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "engagement": 7.6
+      "engagement": 7.4
     },
     {
-      "id": "bananen-langer-frisch-halten",
-      "title": "Bananen länger frisch halten",
+      "id": "das-geheimnis-fur-dickere-arme",
+      "title": "Das Geheimnis für dickere Arme",
       "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717795265888931105",
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 61,
-      "likes": 1,
+      "url": "https://www.tiktok.com/video/7717794899113856295",
+      "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 68,
+      "likes": 7,
       "comments": 0,
       "shares": 0,
-      "engagement": 1.6
+      "engagement": 10.3
     },
     {
       "id": "falsch-verstanden",
@@ -308,11 +344,23 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795011227569441",
       "posted_at": "2026-12-09T05:05:03.991766+01:00",
-      "views": 58,
+      "views": 63,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "engagement": 5.2
+      "engagement": 4.8
+    },
+    {
+      "id": "bananen-langer-frisch-halten",
+      "title": "Bananen länger frisch halten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795265888931105",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "views": 62,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.6
     },
     {
       "id": "einsam-unter-menschen",
@@ -320,11 +368,23 @@
       "platform": "youtube",
       "url": "https://youtu.be/FBY29xUA5BA",
       "posted_at": "2026-12-10T08:01:33.307240+01:00",
-      "views": 52,
+      "views": 56,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "stark-bei-kritik",
+      "title": "Stark bei Kritik",
+      "platform": "youtube",
+      "url": "https://youtu.be/Ll4Z8VKgS_A",
+      "posted_at": "2026-12-11T21:31:31.209034+01:00",
+      "views": 27,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 3.7
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -344,7 +404,7 @@
       "platform": "youtube",
       "url": "https://youtu.be/XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 15,
+      "views": 19,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -356,7 +416,7 @@
       "platform": "youtube",
       "url": "https://youtu.be/rf-UxMomjO4",
       "posted_at": "2026-12-06T22:10:26.632376+01:00",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -399,11 +459,35 @@
       "engagement": 0.0
     },
     {
+      "id": "zweifel-im-alltag",
+      "title": "Zweifel im Alltag",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795664947629351",
+      "posted_at": "2026-12-09T20:41:21.345815+01:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "keine-angst-im-dunkeln",
       "title": "Keine Angst im Dunkeln",
       "platform": "youtube",
       "url": "https://youtu.be/-HKYm2w_uQI",
       "posted_at": "2026-12-09T20:50:28.878102+01:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "geduld-bei-ruckschlagen",
+      "title": "Geduld bei Rückschlägen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7718062678391999777",
+      "posted_at": "2026-12-10T21:31:30.297190+01:00",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -459,18 +543,6 @@
       "engagement": 0.0
     },
     {
-      "id": "zweifel-im-alltag",
-      "title": "Zweifel im Alltag",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717795664947629351",
-      "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-bankdrucken-fehler",
       "title": "Der Bankdrücken Fehler",
       "platform": "youtube",
@@ -498,7 +570,7 @@
       "id": "knie-uber-zehen-beim-beugen",
       "title": "Knie über Zehen beim Beugen",
       "platform": "tiktok",
-      "url": null,
+      "url": "https://www.tiktok.com/video/7718014337062833447",
       "posted_at": "2026-12-10T14:01:32.706524+01:00",
       "views": 0,
       "likes": 0,
@@ -507,71 +579,11 @@
       "engagement": 0.0
     },
     {
-      "id": "geduld-bei-ruckschlagen",
-      "title": "Geduld bei Rückschlägen",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-10T21:31:30.297190+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "kassenbon-trick",
-      "title": "Kassenbon Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/ihG5Oasic6A",
-      "posted_at": "2026-12-11T09:31:35.117400+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "wenn-dir-alles-zu-viel-wird",
-      "title": "Wenn dir alles zu viel wird",
-      "platform": "youtube",
-      "url": "https://youtu.be/wASW2Aa2qcM",
-      "posted_at": "2026-12-11T12:31:32.277537+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "wenn-dir-alles-zu-viel-wird",
       "title": "Wenn dir alles zu viel wird",
       "platform": "tiktok",
       "url": null,
       "posted_at": "2026-12-11T12:31:32.277537+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "schuld-und-vergebung",
-      "title": "Schuld und Vergebung",
-      "platform": "youtube",
-      "url": "https://youtu.be/T2vemLLXtyg",
-      "posted_at": "2026-12-11T15:31:34.969893+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-latzug-fehler",
-      "title": "Der Latzug Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/FUU5mVvQpd0",
-      "posted_at": "2026-12-11T18:31:31.065994+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -584,18 +596,6 @@
       "platform": "tiktok",
       "url": null,
       "posted_at": "2026-12-11T19:19:55.479395+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "stark-bei-kritik",
-      "title": "Stark bei Kritik",
-      "platform": "youtube",
-      "url": "https://youtu.be/Ll4Z8VKgS_A",
-      "posted_at": "2026-12-11T21:31:31.209034+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -618,22 +618,22 @@
   "hours": [
     {
       "hour": 5,
-      "avg_views": 29,
+      "avg_views": 32,
       "posts": 2
     },
     {
       "hour": 8,
-      "avg_views": 52,
+      "avg_views": 56,
       "posts": 1
     },
     {
       "hour": 9,
-      "avg_views": 0,
+      "avg_views": 188,
       "posts": 1
     },
     {
       "hour": 12,
-      "avg_views": 0,
+      "avg_views": 76,
       "posts": 2
     },
     {
@@ -643,12 +643,12 @@
     },
     {
       "hour": 15,
-      "avg_views": 0,
+      "avg_views": 294,
       "posts": 1
     },
     {
       "hour": 18,
-      "avg_views": 257,
+      "avg_views": 373,
       "posts": 5
     },
     {
@@ -658,12 +658,12 @@
     },
     {
       "hour": 20,
-      "avg_views": 22,
+      "avg_views": 23,
       "posts": 11
     },
     {
       "hour": 21,
-      "avg_views": 38,
+      "avg_views": 42,
       "posts": 7
     },
     {
@@ -677,23 +677,23 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-11T06:01+01:00",
+    "updated": "2026-12-11T22:44+01:00",
     "platforms": {
       "youtube": {
         "rated": 4,
         "ready": true,
-        "median_views": 138.0,
+        "median_views": 151.0,
         "best_hours": [
           {
             "key": 18,
-            "score": 4.17,
+            "score": 3.96,
             "n": 2
           }
         ],
         "best_weekdays": [
           {
             "key": "Di",
-            "score": 2.83,
+            "score": 2.69,
             "n": 3
           }
         ],
@@ -702,31 +702,31 @@
         "title_length": [
           {
             "key": "kurz (≤40 Zeichen)",
-            "score": 2.12,
+            "score": 2.02,
             "n": 4
           }
         ],
         "best_niches": [
           {
             "key": "glaube",
-            "score": 6.49,
+            "score": 6.06,
             "n": 1
           },
           {
             "key": "lifehack",
-            "score": 1.84,
+            "score": 1.85,
             "n": 1
           },
           {
             "key": "gym",
-            "score": 0.16,
+            "score": 0.15,
             "n": 1
           }
         ],
         "best_styles": [
           {
             "key": "cartoon",
-            "score": 0.16,
+            "score": 0.15,
             "n": 1
           }
         ],
@@ -746,10 +746,10 @@
               "#hoffnung"
             ],
             "title_len": 24,
-            "views": 895,
+            "views": 915,
             "niche": "glaube",
             "style": null,
-            "score": 6.49
+            "score": 6.06
           }
         ],
         "flops": [
@@ -784,18 +784,18 @@
             "views": 22,
             "niche": "gym",
             "style": "cartoon",
-            "score": 0.16
+            "score": 0.15
           }
         ]
       },
       "tiktok": {
         "rated": 4,
         "ready": true,
-        "median_views": 66.5,
+        "median_views": 68.0,
         "best_hours": [
           {
             "key": 18,
-            "score": 1.02,
+            "score": 1.03,
             "n": 2
           }
         ],
@@ -811,31 +811,31 @@
         "title_length": [
           {
             "key": "kurz (≤40 Zeichen)",
-            "score": 0.76,
+            "score": 0.77,
             "n": 4
           }
         ],
         "best_niches": [
           {
             "key": "glaube",
-            "score": 1.05,
-            "n": 1
-          },
-          {
-            "key": "gym",
-            "score": 1.01,
+            "score": 1.06,
             "n": 1
           },
           {
             "key": "lifehack",
-            "score": 0.99,
+            "score": 1.0,
+            "n": 1
+          },
+          {
+            "key": "gym",
+            "score": 1.0,
             "n": 1
           }
         ],
         "best_styles": [
           {
             "key": "cartoon",
-            "score": 1.01,
+            "score": 1.0,
             "n": 1
           }
         ],
@@ -868,12 +868,12 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 1913,
+      "reach": 3169,
       "reachDelta": "erste Woche",
-      "eng": 38,
+      "eng": 52,
       "engDelta": "erste Woche",
-      "followers": 4,
-      "followersDelta": "+4 diese Woche",
+      "followers": 5,
+      "followersDelta": "+5 diese Woche",
       "planned": 14
     },
     "trend": {
@@ -896,7 +896,7 @@
             0,
             0,
             1170,
-            343
+            1585
           ]
         },
         {
@@ -908,13 +908,13 @@
             0,
             0,
             0,
-            400
+            414
           ]
         }
       ]
     },
     "good": [
-      "YouTube: Posts um 18 Uhr laufen 4.2× so gut",
+      "YouTube: Posts um 18 Uhr laufen 4.0× so gut",
       "YouTube: „Wohin mit deinen Sorgen?“ ist ein Hit"
     ],
     "bad": [
@@ -925,23 +925,23 @@
     "top": [
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
-        "value": 895
+        "value": 915
       },
       {
-        "title": "Geduld bei Rückschlägen (YouTube)",
-        "value": 256
+        "title": "Der Latzug Fehler (YouTube)",
+        "value": 528
+      },
+      {
+        "title": "Schuld und Vergebung (YouTube)",
+        "value": 294
       },
       {
         "title": "Der geheime Tastatur-Trick (YouTube)",
-        "value": 254
+        "value": 280
       },
       {
-        "title": "Protein-Märchen im Gym (TikTok)",
-        "value": 78
-      },
-      {
-        "title": "Wohin mit deinen Sorgen? (TikTok)",
-        "value": 70
+        "title": "Geduld bei Rückschlägen (YouTube)",
+        "value": 255
       }
     ],
     "accounts": [
@@ -1194,7 +1194,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T21:32+01:00"
+    "updated": "2026-12-11T22:44+01:00"
   },
   "errors": [
     {

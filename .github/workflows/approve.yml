@@ -48,6 +48,9 @@ jobs:
           git add posts.yaml
           git diff --cached --quiet || (git commit -m "Freigabe ${{ inputs.id }}" && git pull --rebase && git push)
           python src/post_due.py
+      - name: Autopilot-App neu bauen
+        if: always()
+        run: python src/build_dashboard.py
       - name: Ergebnisse speichern
         if: always()
         run: |
@@ -55,3 +58,6 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A data docs posts.yaml videos
           git diff --cached --quiet || (git commit -m "$COMMIT_MSG" && git pull --rebase && git push)
+      - name: Autopilot-App veröffentlichen (Cloudflare Pages)
+        if: ${{ always() && env.CLOUDFLARE_API_TOKEN != '' }}
+        run: npx --yes wrangler@3 pages deploy docs --project-name=social-autopilot --branch=main

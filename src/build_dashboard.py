@@ -38,7 +38,9 @@ SECRETS = {"youtube": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
            "instagram": ("IG_USER_ID", "IG_ACCESS_TOKEN")}
 
 
-def daily_interactions(snapshots: list[dict], days: int = 14) -> list[int]:
+def daily_interactions(snapshots: list[dict], days: int = 14, platform: str | None = None) -> list[int]:
+    if platform:
+        snapshots = [s for s in snapshots if s["platform"] == platform]
     per_video: dict[tuple, list] = defaultdict(list)
     for s in snapshots:
         per_video[(s["platform"], s["remote_id"])].append(s)
@@ -68,6 +70,32 @@ def _report_bullets(report: dict | None, heading: str) -> list[str]:
     part = text.split(heading, 1)[1].split("\n## ", 1)[0]
     return [l.strip()[2:].replace("**", "").strip() for l in part.splitlines()
             if l.strip().startswith(("- ", "* "))][:4]
+
+
+def platform_pages(enabled: list, platforms: dict, daily: list, videos: list, stats: dict) -> dict:
+    """Je Plattform eine eigene Statistik-Seite: oben das zuletzt gepostete Video, darunter die 7 Tage."""
+    out = {}
+    labels = [WD[date.fromisoformat(d["date"]).weekday()] for d in daily[-7:]]
+    for p in enabled:
+        mine = [v for v in videos if v["platform"] == p and v.get("remote_id") and not v["id"].startswith("test")]
+        last = max(mine, key=lambda v: v["posted_at"], default=None)
+        inter = daily_interactions(stats["videos"], 14, p)
+        views7, views_prev = platforms[p]["views_7d"], platforms[p]["views_prev_7d"]
+        fol_d = platforms[p]["followers_7d"]
+        out[p] = {
+            "label": LABEL[p],
+            "last": ({"title": last["title"], "views": last["views"], "likes": last["likes"],
+                      "comments": last["comments"], "shares": last["shares"], "url": last["url"],
+                      "posted_at": last["posted_at"]} if last else None),
+            "followers": platforms[p]["followers"],
+            "followersDelta": (f"{'+' if fol_d >= 0 else '−'}{abs(fol_d)} diese Woche" if fol_d is not None else ""),
+            "views7": views7, "views7Delta": _pct(views7, views_prev),
+            "eng7": sum(inter[-7:]), "eng7Delta": _pct(sum(inter[-7:]), sum(inter[-14:-7])),
+            "trend": {"labels": labels, "series": [{"name": LABEL[p], "values": [d[p] for d in daily[-7:]]}]},
+            "top": [{"title": v["title"], "value": v["views"]}
+                    for v in sorted(mine, key=lambda v: v["views"], reverse=True) if v["views"] > 0][:5],
+        }
+    return out
 
 
 def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list,
@@ -170,6 +198,7 @@ def app_block(platforms: dict, daily: list, videos: list, stats: dict, log: list
                 for v in videos if v["views"] > 0][:5],
         "accounts": accounts, "approvals": approvals, "scheduled": scheduled[:20],
         "tiktok_drafts": drafts,
+        "pages": platform_pages(enabled, platforms, daily, videos, stats),
         "learned": (insights or {}).get("learnings", [])[:5],
         "updated": current.isoformat(timespec="minutes"),
     }
@@ -193,6 +222,7 @@ def main() -> dict:
         inter = s.get("likes", 0) + s.get("comments", 0) + s.get("shares", 0)
         videos.append({
             "id": e["id"], "title": e["title"], "platform": e["platform"], "url": e.get("url"),
+            "remote_id": e.get("remote_id"),
             "posted_at": e["at"], "views": views, "likes": s.get("likes", 0),
             "comments": s.get("comments", 0), "shares": s.get("shares", 0),
             "engagement": round(100 * inter / views, 1) if views else 0.0,

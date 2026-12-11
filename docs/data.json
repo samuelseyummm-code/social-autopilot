@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T14:01+01:00",
+  "generated_at": "2026-12-11T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 1513,
       "views_prev_7d": 0,
-      "posts": 18
+      "posts": 19
     },
     "tiktok": {
       "followers": 2,
@@ -553,6 +553,18 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "schuld-und-vergebung",
+      "title": "Schuld und Vergebung",
+      "platform": "youtube",
+      "url": "https://youtu.be/T2vemLLXtyg",
+      "posted_at": "2026-12-11T15:31:34.969893+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -578,6 +590,11 @@
     },
     {
       "hour": 14,
+      "avg_views": 0,
+      "posts": 1
+    },
+    {
+      "hour": 15,
       "avg_views": 0,
       "posts": 1
     },
@@ -804,7 +821,7 @@
       "engDelta": "erste Woche",
       "followers": 4,
       "followersDelta": "+4 diese Woche",
-      "planned": 17
+      "planned": 16
     },
     "trend": {
       "labels": [
@@ -935,16 +952,6 @@
         "status": "freigegeben",
         "at": "2026-12-10T14:00:00+01:00",
         "video": "videos/vergleiche-dich-nicht.mp4"
-      },
-      {
-        "id": "schuld-und-vergebung",
-        "title": "Schuld und Vergebung",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Fr 11.12. 15:30",
-        "body": "Gott wirft unsere Schuld so weit weg, wie der Osten vom Westen ist – völlig unabhängig von unserer Leistung. Welcher Gedanke belastet dich heute besonders?\n#vergebung #gnade #glaube #bibelvers #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-11T15:30:00+01:00",
-        "video": null
       },
       {
         "id": "der-latzug-fehler",
@@ -1140,7 +1147,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T14:01+01:00"
+    "updated": "2026-12-11T15:31+01:00"
   },
   "errors": [
     {

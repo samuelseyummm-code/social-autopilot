@@ -1,13 +1,184 @@
 {
-  "updated": "2026-12-10T21:37+01:00",
+  "updated": "2026-12-11T06:01+01:00",
   "platforms": {
     "youtube": {
-      "rated": 1,
-      "ready": false
+      "rated": 4,
+      "ready": true,
+      "median_views": 138.0,
+      "best_hours": [
+        {
+          "key": 18,
+          "score": 4.17,
+          "n": 2
+        }
+      ],
+      "best_weekdays": [
+        {
+          "key": "Di",
+          "score": 2.83,
+          "n": 3
+        }
+      ],
+      "best_hashtags": [],
+      "worst_hashtags": [],
+      "title_length": [
+        {
+          "key": "kurz (≤40 Zeichen)",
+          "score": 2.12,
+          "n": 4
+        }
+      ],
+      "best_niches": [
+        {
+          "key": "glaube",
+          "score": 6.49,
+          "n": 1
+        },
+        {
+          "key": "lifehack",
+          "score": 1.84,
+          "n": 1
+        },
+        {
+          "key": "gym",
+          "score": 0.16,
+          "n": 1
+        }
+      ],
+      "best_styles": [
+        {
+          "key": "cartoon",
+          "score": 0.16,
+          "n": 1
+        }
+      ],
+      "hits": [
+        {
+          "id": "wohin-mit-deinen-sorgen",
+          "platform": "youtube",
+          "title": "Wohin mit deinen Sorgen?",
+          "hour": 18,
+          "weekday": 1,
+          "hashtags": [
+            "#christlichertiktok",
+            "#glaube",
+            "#jesusliebtnachfolger",
+            "#bibelvers",
+            "#segen",
+            "#hoffnung"
+          ],
+          "title_len": 24,
+          "views": 895,
+          "niche": "glaube",
+          "style": null,
+          "score": 6.49
+        }
+      ],
+      "flops": [
+        {
+          "id": "test-001",
+          "platform": "youtube",
+          "title": "Social Autopilot – Testvideo",
+          "hour": 22,
+          "weekday": 6,
+          "hashtags": [
+            "#test"
+          ],
+          "title_len": 28,
+          "views": 0,
+          "niche": null,
+          "style": null,
+          "score": 0.0
+        },
+        {
+          "id": "das-geheimnis-fur-dickere-arme",
+          "platform": "youtube",
+          "title": "Das Geheimnis für dickere Arme",
+          "hour": 20,
+          "weekday": 1,
+          "hashtags": [
+            "#gymtok",
+            "#trizeps",
+            "#krafttraining",
+            "#fitnessdeutschland"
+          ],
+          "title_len": 30,
+          "views": 22,
+          "niche": "gym",
+          "style": "cartoon",
+          "score": 0.16
+        }
+      ]
     },
     "tiktok": {
-      "rated": 1,
-      "ready": false
+      "rated": 4,
+      "ready": true,
+      "median_views": 66.5,
+      "best_hours": [
+        {
+          "key": 18,
+          "score": 1.02,
+          "n": 2
+        }
+      ],
+      "best_weekdays": [
+        {
+          "key": "Di",
+          "score": 1.02,
+          "n": 3
+        }
+      ],
+      "best_hashtags": [],
+      "worst_hashtags": [],
+      "title_length": [
+        {
+          "key": "kurz (≤40 Zeichen)",
+          "score": 0.76,
+          "n": 4
+        }
+      ],
+      "best_niches": [
+        {
+          "key": "glaube",
+          "score": 1.05,
+          "n": 1
+        },
+        {
+          "key": "gym",
+          "score": 1.01,
+          "n": 1
+        },
+        {
+          "key": "lifehack",
+          "score": 0.99,
+          "n": 1
+        }
+      ],
+      "best_styles": [
+        {
+          "key": "cartoon",
+          "score": 1.01,
+          "n": 1
+        }
+      ],
+      "hits": [],
+      "flops": [
+        {
+          "id": "test-001",
+          "platform": "tiktok",
+          "title": "Social Autopilot – Testvideo",
+          "hour": 22,
+          "weekday": 6,
+          "hashtags": [
+            "#test"
+          ],
+          "title_len": 28,
+          "views": 0,
+          "niche": null,
+          "style": null,
+          "score": 0.0
+        }
+      ]
     },
     "instagram": {
       "rated": 0,

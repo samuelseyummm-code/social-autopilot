@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T21:37+01:00",
+  "generated_at": "2026-12-11T06:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
       "followers_7d": 2,
-      "views_7d": 1170,
+      "views_7d": 1513,
       "views_prev_7d": 0,
       "posts": 16
     },
     "tiktok": {
-      "followers": 0,
-      "followers_7d": 0,
-      "views_7d": 0,
+      "followers": 2,
+      "followers_7d": 2,
+      "views_7d": 400,
       "views_prev_7d": 0,
       "posts": 10
     },
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-11",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-12",
       "youtube": 0,
@@ -203,6 +197,12 @@
       "youtube": 1170,
       "tiktok": 0,
       "instagram": 0
+    },
+    {
+      "date": "2026-12-11",
+      "youtube": 343,
+      "tiktok": 400,
+      "instagram": 0
     }
   ],
   "videos": [
@@ -212,11 +212,23 @@
       "platform": "youtube",
       "url": "https://youtu.be/H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 849,
+      "views": 895,
       "likes": 10,
       "comments": 0,
       "shares": 0,
-      "engagement": 1.2
+      "engagement": 1.1
+    },
+    {
+      "id": "geduld-bei-ruckschlagen",
+      "title": "Geduld bei Rückschlägen",
+      "platform": "youtube",
+      "url": "https://youtu.be/JKZtYPB55RY",
+      "posted_at": "2026-12-10T21:31:30.297190+01:00",
+      "views": 256,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.8
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -224,11 +236,83 @@
       "platform": "youtube",
       "url": "https://youtu.be/iWHgg592nfU",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 230,
+      "views": 254,
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.9
+      "engagement": 0.8
+    },
+    {
+      "id": "protein-marchen-im-gym",
+      "title": "Protein-Märchen im Gym",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795527231900967",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "views": 78,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 5.1
+    },
+    {
+      "id": "wohin-mit-deinen-sorgen",
+      "title": "Wohin mit deinen Sorgen?",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717794625909476647",
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 70,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 5.7
+    },
+    {
+      "id": "das-geheimnis-fur-dickere-arme",
+      "title": "Das Geheimnis für dickere Arme",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717794899113856295",
+      "posted_at": "2026-12-08T20:42:45.368110+01:00",
+      "views": 67,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 10.4
+    },
+    {
+      "id": "der-geheime-tastatur-trick",
+      "title": "Der geheime Tastatur-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717794735770914081",
+      "posted_at": "2026-12-08T18:43:33.594410+01:00",
+      "views": 66,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 7.6
+    },
+    {
+      "id": "bananen-langer-frisch-halten",
+      "title": "Bananen länger frisch halten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795265888931105",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "views": 61,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.6
+    },
+    {
+      "id": "falsch-verstanden",
+      "title": "Falsch verstanden",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795011227569441",
+      "posted_at": "2026-12-09T05:05:03.991766+01:00",
+      "views": 58,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 5.2
     },
     {
       "id": "einsam-unter-menschen",
@@ -248,7 +332,7 @@
       "platform": "youtube",
       "url": "https://youtu.be/5rFHI9C4pls",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
-      "views": 12,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -260,7 +344,7 @@
       "platform": "youtube",
       "url": "https://youtu.be/XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -284,7 +368,7 @@
       "platform": "youtube",
       "url": "https://youtu.be/ZRMyEIunbGQ",
       "posted_at": "2026-12-09T21:12:00+01:00",
-      "views": 4,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -315,6 +399,18 @@
       "engagement": 0.0
     },
     {
+      "id": "keine-angst-im-dunkeln",
+      "title": "Keine Angst im Dunkeln",
+      "platform": "youtube",
+      "url": "https://youtu.be/-HKYm2w_uQI",
+      "posted_at": "2026-12-09T20:50:28.878102+01:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "test-001",
       "title": "Social Autopilot – Testvideo",
       "platform": "tiktok",
@@ -327,58 +423,10 @@
       "engagement": 0.0
     },
     {
-      "id": "wohin-mit-deinen-sorgen",
-      "title": "Wohin mit deinen Sorgen?",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-tastatur-trick",
-      "title": "Der geheime Tastatur-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "das-geheimnis-fur-dickere-arme",
-      "title": "Das Geheimnis für dickere Arme",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-08T20:42:45.368110+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "falsch-verstanden",
       "title": "Falsch verstanden",
       "platform": "youtube",
       "url": "https://youtu.be/JubfqSobnnA",
-      "posted_at": "2026-12-09T05:05:03.991766+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "falsch-verstanden",
-      "title": "Falsch verstanden",
-      "platform": "tiktok",
-      "url": null,
       "posted_at": "2026-12-09T05:05:03.991766+01:00",
       "views": 0,
       "likes": 0,
@@ -399,18 +447,6 @@
       "engagement": 0.0
     },
     {
-      "id": "bananen-langer-frisch-halten",
-      "title": "Bananen länger frisch halten",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "protein-marchen-im-gym",
       "title": "Protein-Märchen im Gym",
       "platform": "youtube",
@@ -423,22 +459,10 @@
       "engagement": 0.0
     },
     {
-      "id": "protein-marchen-im-gym",
-      "title": "Protein-Märchen im Gym",
-      "platform": "tiktok",
-      "url": null,
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "zweifel-im-alltag",
       "title": "Zweifel im Alltag",
       "platform": "tiktok",
-      "url": null,
+      "url": "https://www.tiktok.com/video/7717795664947629351",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
       "views": 0,
       "likes": 0,
@@ -451,18 +475,6 @@
       "title": "Der Bankdrücken Fehler",
       "platform": "youtube",
       "url": "https://youtu.be/PYUB9I4Y_Cc",
-      "posted_at": "2026-12-09T20:50:28.878102+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "keine-angst-im-dunkeln",
-      "title": "Keine Angst im Dunkeln",
-      "platform": "youtube",
-      "url": "https://youtu.be/-HKYm2w_uQI",
       "posted_at": "2026-12-09T20:50:28.878102+01:00",
       "views": 0,
       "likes": 0,
@@ -497,18 +509,6 @@
     {
       "id": "geduld-bei-ruckschlagen",
       "title": "Geduld bei Rückschlägen",
-      "platform": "youtube",
-      "url": "https://youtu.be/JKZtYPB55RY",
-      "posted_at": "2026-12-10T21:31:30.297190+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "geduld-bei-ruckschlagen",
-      "title": "Geduld bei Rückschlägen",
       "platform": "tiktok",
       "url": null,
       "posted_at": "2026-12-10T21:31:30.297190+01:00",
@@ -522,7 +522,7 @@
   "hours": [
     {
       "hour": 5,
-      "avg_views": 0,
+      "avg_views": 29,
       "posts": 2
     },
     {
@@ -537,17 +537,17 @@
     },
     {
       "hour": 18,
-      "avg_views": 270,
+      "avg_views": 321,
       "posts": 4
     },
     {
       "hour": 20,
-      "avg_views": 2,
+      "avg_views": 22,
       "posts": 11
     },
     {
       "hour": 21,
-      "avg_views": 1,
+      "avg_views": 53,
       "posts": 5
     },
     {
@@ -561,15 +561,186 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-10T21:37+01:00",
+    "updated": "2026-12-11T06:01+01:00",
     "platforms": {
       "youtube": {
-        "rated": 1,
-        "ready": false
+        "rated": 4,
+        "ready": true,
+        "median_views": 138.0,
+        "best_hours": [
+          {
+            "key": 18,
+            "score": 4.17,
+            "n": 2
+          }
+        ],
+        "best_weekdays": [
+          {
+            "key": "Di",
+            "score": 2.83,
+            "n": 3
+          }
+        ],
+        "best_hashtags": [],
+        "worst_hashtags": [],
+        "title_length": [
+          {
+            "key": "kurz (≤40 Zeichen)",
+            "score": 2.12,
+            "n": 4
+          }
+        ],
+        "best_niches": [
+          {
+            "key": "glaube",
+            "score": 6.49,
+            "n": 1
+          },
+          {
+            "key": "lifehack",
+            "score": 1.84,
+            "n": 1
+          },
+          {
+            "key": "gym",
+            "score": 0.16,
+            "n": 1
+          }
+        ],
+        "best_styles": [
+          {
+            "key": "cartoon",
+            "score": 0.16,
+            "n": 1
+          }
+        ],
+        "hits": [
+          {
+            "id": "wohin-mit-deinen-sorgen",
+            "platform": "youtube",
+            "title": "Wohin mit deinen Sorgen?",
+            "hour": 18,
+            "weekday": 1,
+            "hashtags": [
+              "#christlichertiktok",
+              "#glaube",
+              "#jesusliebtnachfolger",
+              "#bibelvers",
+              "#segen",
+              "#hoffnung"
+            ],
+            "title_len": 24,
+            "views": 895,
+            "niche": "glaube",
+            "style": null,
+            "score": 6.49
+          }
+        ],
+        "flops": [
+          {
+            "id": "test-001",
+            "platform": "youtube",
+            "title": "Social Autopilot – Testvideo",
+            "hour": 22,
+            "weekday": 6,
+            "hashtags": [
+              "#test"
+            ],
+            "title_len": 28,
+            "views": 0,
+            "niche": null,
+            "style": null,
+            "score": 0.0
+          },
+          {
+            "id": "das-geheimnis-fur-dickere-arme",
+            "platform": "youtube",
+            "title": "Das Geheimnis für dickere Arme",
+            "hour": 20,
+            "weekday": 1,
+            "hashtags": [
+              "#gymtok",
+              "#trizeps",
+              "#krafttraining",
+              "#fitnessdeutschland"
+            ],
+            "title_len": 30,
+            "views": 22,
+            "niche": "gym",
+            "style": "cartoon",
+            "score": 0.16
+          }
+        ]
       },
       "tiktok": {
-        "rated": 1,
-        "ready": false
+        "rated": 4,
+        "ready": true,
+        "median_views": 66.5,
+        "best_hours": [
+          {
+            "key": 18,
+            "score": 1.02,
+            "n": 2
+          }
+        ],
+        "best_weekdays": [
+          {
+            "key": "Di",
+            "score": 1.02,
+            "n": 3
+          }
+        ],
+        "best_hashtags": [],
+        "worst_hashtags": [],
+        "title_length": [
+          {
+            "key": "kurz (≤40 Zeichen)",
+            "score": 0.76,
+            "n": 4
+          }
+        ],
+        "best_niches": [
+          {
+            "key": "glaube",
+            "score": 1.05,
+            "n": 1
+          },
+          {
+            "key": "gym",
+            "score": 1.01,
+            "n": 1
+          },
+          {
+            "key": "lifehack",
+            "score": 0.99,
+            "n": 1
+          }
+        ],
+        "best_styles": [
+          {
+            "key": "cartoon",
+            "score": 1.01,
+            "n": 1
+          }
+        ],
+        "hits": [],
+        "flops": [
+          {
+            "id": "test-001",
+            "platform": "tiktok",
+            "title": "Social Autopilot – Testvideo",
+            "hour": 22,
+            "weekday": 6,
+            "hashtags": [
+              "#test"
+            ],
+            "title_len": 28,
+            "views": 0,
+            "niche": null,
+            "style": null,
+            "score": 0.0
+          }
+        ]
       },
       "instagram": {
         "rated": 0,
@@ -581,23 +752,23 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 1170,
+      "reach": 1913,
       "reachDelta": "erste Woche",
-      "eng": 12,
+      "eng": 38,
       "engDelta": "erste Woche",
-      "followers": 2,
-      "followersDelta": "+2 diese Woche",
+      "followers": 4,
+      "followersDelta": "+4 diese Woche",
       "planned": 19
     },
     "trend": {
       "labels": [
-        "Fr",
         "Sa",
         "So",
         "Mo",
         "Di",
         "Mi",
-        "Do"
+        "Do",
+        "Fr"
       ],
       "series": [
         {
@@ -608,8 +779,8 @@
             0,
             0,
             0,
-            0,
-            1170
+            1170,
+            343
           ]
         },
         {
@@ -621,37 +792,40 @@
             0,
             0,
             0,
-            0
+            400
           ]
         }
       ]
     },
     "good": [
-      "Noch zu wenig Daten – ab 4 Videos pro Plattform lerne ich mit."
+      "YouTube: Posts um 18 Uhr laufen 4.2× so gut",
+      "YouTube: „Wohin mit deinen Sorgen?“ ist ein Hit"
     ],
     "bad": [
-      "Noch zu wenig Daten – ab 4 Videos pro Plattform lerne ich mit."
+      "YouTube: „Social Autopilot – Testvideo“ unter Schnitt",
+      "YouTube: „Das Geheimnis für dickere Arme“ unter Schnitt",
+      "TikTok: „Social Autopilot – Testvideo“ unter Schnitt"
     ],
     "top": [
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
-        "value": 849
+        "value": 895
+      },
+      {
+        "title": "Geduld bei Rückschlägen (YouTube)",
+        "value": 256
       },
       {
         "title": "Der geheime Tastatur-Trick (YouTube)",
-        "value": 230
+        "value": 254
       },
       {
-        "title": "Einsam unter Menschen (YouTube)",
-        "value": 52
+        "title": "Protein-Märchen im Gym (TikTok)",
+        "value": 78
       },
       {
-        "title": "Das Geheimnis für dickere Arme (YouTube)",
-        "value": 12
-      },
-      {
-        "title": "Kaffee-Trick für frische Bohnen (YouTube)",
-        "value": 12
+        "title": "Wohin mit deinen Sorgen? (TikTok)",
+        "value": 70
       }
     ],
     "accounts": [
@@ -659,13 +833,13 @@
         "name": "YouTube",
         "handle": "bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 10.12."
+        "sub": "verbunden · Zahlen vom 11.12."
       },
       {
         "name": "TikTok",
         "handle": "@bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 10.12."
+        "sub": "verbunden · Zahlen vom 11.12."
       },
       {
         "name": "Instagram",
@@ -933,7 +1107,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-10T21:37+01:00"
+    "updated": "2026-12-11T06:01+01:00"
   },
   "errors": [
     {

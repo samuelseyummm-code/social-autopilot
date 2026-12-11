@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:44+01:00",
+  "generated_at": "2026-12-11T22:52+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
@@ -211,6 +211,7 @@
       "title": "Wohin mit deinen Sorgen?",
       "platform": "youtube",
       "url": "https://youtu.be/H8mvBIwps_k",
+      "remote_id": "H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
       "views": 915,
       "likes": 10,
@@ -223,6 +224,7 @@
       "title": "Der Latzug Fehler",
       "platform": "youtube",
       "url": "https://youtu.be/FUU5mVvQpd0",
+      "remote_id": "FUU5mVvQpd0",
       "posted_at": "2026-12-11T18:31:31.065994+01:00",
       "views": 528,
       "likes": 4,
@@ -235,6 +237,7 @@
       "title": "Schuld und Vergebung",
       "platform": "youtube",
       "url": "https://youtu.be/T2vemLLXtyg",
+      "remote_id": "T2vemLLXtyg",
       "posted_at": "2026-12-11T15:31:34.969893+01:00",
       "views": 294,
       "likes": 5,
@@ -247,6 +250,7 @@
       "title": "Der geheime Tastatur-Trick",
       "platform": "youtube",
       "url": "https://youtu.be/iWHgg592nfU",
+      "remote_id": "iWHgg592nfU",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
       "views": 280,
       "likes": 2,
@@ -259,6 +263,7 @@
       "title": "Geduld bei Rückschlägen",
       "platform": "youtube",
       "url": "https://youtu.be/JKZtYPB55RY",
+      "remote_id": "JKZtYPB55RY",
       "posted_at": "2026-12-10T21:31:30.297190+01:00",
       "views": 255,
       "likes": 2,
@@ -271,6 +276,7 @@
       "title": "Kassenbon Trick",
       "platform": "youtube",
       "url": "https://youtu.be/ihG5Oasic6A",
+      "remote_id": "ihG5Oasic6A",
       "posted_at": "2026-12-11T09:31:35.117400+01:00",
       "views": 188,
       "likes": 2,
@@ -283,6 +289,7 @@
       "title": "Wenn dir alles zu viel wird",
       "platform": "youtube",
       "url": "https://youtu.be/wASW2Aa2qcM",
+      "remote_id": "wASW2Aa2qcM",
       "posted_at": "2026-12-11T12:31:32.277537+01:00",
       "views": 151,
       "likes": 1,
@@ -295,6 +302,7 @@
       "title": "Protein-Märchen im Gym",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795527231900967",
+      "remote_id": "7717795527231900967",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
       "views": 79,
       "likes": 3,
@@ -307,6 +315,7 @@
       "title": "Wohin mit deinen Sorgen?",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717794625909476647",
+      "remote_id": "7717794625909476647",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
       "views": 72,
       "likes": 4,
@@ -319,6 +328,7 @@
       "title": "Der geheime Tastatur-Trick",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717794735770914081",
+      "remote_id": "7717794735770914081",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
       "views": 68,
       "likes": 5,
@@ -331,6 +341,7 @@
       "title": "Das Geheimnis für dickere Arme",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717794899113856295",
+      "remote_id": "7717794899113856295",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
       "views": 68,
       "likes": 7,
@@ -343,6 +354,7 @@
       "title": "Falsch verstanden",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795011227569441",
+      "remote_id": "7717795011227569441",
       "posted_at": "2026-12-09T05:05:03.991766+01:00",
       "views": 63,
       "likes": 3,
@@ -355,6 +367,7 @@
       "title": "Bananen länger frisch halten",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795265888931105",
+      "remote_id": "7717795265888931105",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
       "views": 62,
       "likes": 1,
@@ -367,6 +380,7 @@
       "title": "Einsam unter Menschen",
       "platform": "youtube",
       "url": "https://youtu.be/FBY29xUA5BA",
+      "remote_id": "FBY29xUA5BA",
       "posted_at": "2026-12-10T08:01:33.307240+01:00",
       "views": 56,
       "likes": 0,
@@ -379,6 +393,7 @@
       "title": "Stark bei Kritik",
       "platform": "youtube",
       "url": "https://youtu.be/Ll4Z8VKgS_A",
+      "remote_id": "Ll4Z8VKgS_A",
       "posted_at": "2026-12-11T21:31:31.209034+01:00",
       "views": 27,
       "likes": 1,
@@ -391,6 +406,7 @@
       "title": "Das Geheimnis für dickere Arme",
       "platform": "youtube",
       "url": "https://youtu.be/5rFHI9C4pls",
+      "remote_id": "5rFHI9C4pls",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
       "views": 22,
       "likes": 0,
@@ -403,6 +419,7 @@
       "title": "Kaffee-Trick für frische Bohnen",
       "platform": "youtube",
       "url": "https://youtu.be/XF8DW1yeg_U",
+      "remote_id": "XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
       "views": 19,
       "likes": 0,
@@ -415,6 +432,7 @@
       "title": "Social Autopilot – Testvideo",
       "platform": "youtube",
       "url": "https://youtu.be/rf-UxMomjO4",
+      "remote_id": "rf-UxMomjO4",
       "posted_at": "2026-12-06T22:10:26.632376+01:00",
       "views": 8,
       "likes": 0,
@@ -427,6 +445,7 @@
       "title": "optimale-satzpausen-fur-muskelaufbau",
       "platform": "youtube",
       "url": "https://youtu.be/ZRMyEIunbGQ",
+      "remote_id": "ZRMyEIunbGQ",
       "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 7,
       "likes": 0,
@@ -439,6 +458,7 @@
       "title": "brot-richtig-einfrieren",
       "platform": "youtube",
       "url": "https://youtu.be/ABIc8hBjv4M",
+      "remote_id": "ABIc8hBjv4M",
       "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 3,
       "likes": 0,
@@ -451,6 +471,7 @@
       "title": "Zweifel im Alltag",
       "platform": "youtube",
       "url": "https://youtu.be/vMTB7krXYo0",
+      "remote_id": "vMTB7krXYo0",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
       "views": 1,
       "likes": 0,
@@ -463,6 +484,7 @@
       "title": "Zweifel im Alltag",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717795664947629351",
+      "remote_id": "7717795664947629351",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
       "views": 1,
       "likes": 0,
@@ -475,6 +497,7 @@
       "title": "Keine Angst im Dunkeln",
       "platform": "youtube",
       "url": "https://youtu.be/-HKYm2w_uQI",
+      "remote_id": "-HKYm2w_uQI",
       "posted_at": "2026-12-09T20:50:28.878102+01:00",
       "views": 1,
       "likes": 0,
@@ -487,6 +510,7 @@
       "title": "Geduld bei Rückschlägen",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7718062678391999777",
+      "remote_id": "7718062678391999777",
       "posted_at": "2026-12-10T21:31:30.297190+01:00",
       "views": 1,
       "likes": 0,
@@ -499,6 +523,7 @@
       "title": "Social Autopilot – Testvideo",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7717400965489462550",
+      "remote_id": "7717400965489462550",
       "posted_at": "2026-12-06T22:11:33.478271+01:00",
       "views": 0,
       "likes": 0,
@@ -511,6 +536,7 @@
       "title": "Falsch verstanden",
       "platform": "youtube",
       "url": "https://youtu.be/JubfqSobnnA",
+      "remote_id": "JubfqSobnnA",
       "posted_at": "2026-12-09T05:05:03.991766+01:00",
       "views": 0,
       "likes": 0,
@@ -523,6 +549,7 @@
       "title": "Bananen länger frisch halten",
       "platform": "youtube",
       "url": "https://youtu.be/DdTpWqsqd8Y",
+      "remote_id": "DdTpWqsqd8Y",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
       "views": 0,
       "likes": 0,
@@ -535,6 +562,7 @@
       "title": "Protein-Märchen im Gym",
       "platform": "youtube",
       "url": "https://youtu.be/OWsopG6CM_Y",
+      "remote_id": "OWsopG6CM_Y",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
       "views": 0,
       "likes": 0,
@@ -547,6 +575,7 @@
       "title": "Der Bankdrücken Fehler",
       "platform": "youtube",
       "url": "https://youtu.be/PYUB9I4Y_Cc",
+      "remote_id": "PYUB9I4Y_Cc",
       "posted_at": "2026-12-09T20:50:28.878102+01:00",
       "views": 0,
       "likes": 0,
@@ -559,6 +588,7 @@
       "title": "Der Seitheben-Fehler",
       "platform": "youtube",
       "url": "https://youtu.be/nSBsHK06Qao",
+      "remote_id": "nSBsHK06Qao",
       "posted_at": "2026-12-09T21:31:34.575946+01:00",
       "views": 0,
       "likes": 0,
@@ -571,6 +601,7 @@
       "title": "Knie über Zehen beim Beugen",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7718014337062833447",
+      "remote_id": "7718014337062833447",
       "posted_at": "2026-12-10T14:01:32.706524+01:00",
       "views": 0,
       "likes": 0,
@@ -583,6 +614,7 @@
       "title": "Wenn dir alles zu viel wird",
       "platform": "tiktok",
       "url": null,
+      "remote_id": null,
       "posted_at": "2026-12-11T12:31:32.277537+01:00",
       "views": 0,
       "likes": 0,
@@ -595,6 +627,7 @@
       "title": "Der Latzug Fehler",
       "platform": "tiktok",
       "url": null,
+      "remote_id": null,
       "posted_at": "2026-12-11T19:19:55.479395+01:00",
       "views": 0,
       "likes": 0,
@@ -607,6 +640,7 @@
       "title": "Stark bei Kritik",
       "platform": "tiktok",
       "url": null,
+      "remote_id": null,
       "posted_at": "2026-12-11T21:31:31.209034+01:00",
       "views": 0,
       "likes": 0,
@@ -1193,8 +1227,140 @@
         "video_url": "https://drive.google.com/file/d/1kHNsi5XjMCq_8RmoZXBnWth_l8adtFj3/view?usp=drivesdk"
       }
     ],
+    "pages": {
+      "youtube": {
+        "label": "YouTube",
+        "last": {
+          "title": "Stark bei Kritik",
+          "views": 27,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "url": "https://youtu.be/Ll4Z8VKgS_A",
+          "posted_at": "2026-12-11T21:31:31.209034+01:00"
+        },
+        "followers": 3,
+        "followersDelta": "+3 diese Woche",
+        "views7": 2755,
+        "views7Delta": "erste Woche",
+        "eng7": 28,
+        "eng7Delta": "erste Woche",
+        "trend": {
+          "labels": [
+            "Sa",
+            "So",
+            "Mo",
+            "Di",
+            "Mi",
+            "Do",
+            "Fr"
+          ],
+          "series": [
+            {
+              "name": "YouTube",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1170,
+                1585
+              ]
+            }
+          ]
+        },
+        "top": [
+          {
+            "title": "Wohin mit deinen Sorgen?",
+            "value": 915
+          },
+          {
+            "title": "Der Latzug Fehler",
+            "value": 528
+          },
+          {
+            "title": "Schuld und Vergebung",
+            "value": 294
+          },
+          {
+            "title": "Der geheime Tastatur-Trick",
+            "value": 280
+          },
+          {
+            "title": "Geduld bei Rückschlägen",
+            "value": 255
+          }
+        ]
+      },
+      "tiktok": {
+        "label": "TikTok",
+        "last": {
+          "title": "Geduld bei Rückschlägen",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "url": "https://www.tiktok.com/video/7718062678391999777",
+          "posted_at": "2026-12-10T21:31:30.297190+01:00"
+        },
+        "followers": 2,
+        "followersDelta": "+2 diese Woche",
+        "views7": 414,
+        "views7Delta": "erste Woche",
+        "eng7": 24,
+        "eng7Delta": "erste Woche",
+        "trend": {
+          "labels": [
+            "Sa",
+            "So",
+            "Mo",
+            "Di",
+            "Mi",
+            "Do",
+            "Fr"
+          ],
+          "series": [
+            {
+              "name": "TikTok",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                414
+              ]
+            }
+          ]
+        },
+        "top": [
+          {
+            "title": "Protein-Märchen im Gym",
+            "value": 79
+          },
+          {
+            "title": "Wohin mit deinen Sorgen?",
+            "value": 72
+          },
+          {
+            "title": "Der geheime Tastatur-Trick",
+            "value": 68
+          },
+          {
+            "title": "Das Geheimnis für dickere Arme",
+            "value": 68
+          },
+          {
+            "title": "Falsch verstanden",
+            "value": 63
+          }
+        ]
+      }
+    },
     "learned": [],
-    "updated": "2026-12-11T22:44+01:00"
+    "updated": "2026-12-11T22:52+01:00"
   },
   "errors": [
     {

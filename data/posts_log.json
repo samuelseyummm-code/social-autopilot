@@ -424,5 +424,27 @@
     "status": "ok",
     "remote_id": "T2vemLLXtyg",
     "url": "https://youtu.be/T2vemLLXtyg"
+  },
+  {
+    "id": "der-latzug-fehler",
+    "platform": "youtube",
+    "title": "Der Latzug Fehler",
+    "at": "2026-12-11T18:31:31.065994+01:00",
+    "status": "ok",
+    "remote_id": "FUU5mVvQpd0",
+    "url": "https://youtu.be/FUU5mVvQpd0"
+  },
+  {
+    "id": "der-latzug-fehler",
+    "platform": "tiktok",
+    "title": "Der Latzug Fehler",
+    "at": "2026-12-11T18:31:31.065994+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7718100387764537366",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten",
+    "caption": "Der Latzug Fehler\n\nSchluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n\n#gymtips #latzug #krafttraining #fitnesswissen"
   }
 ]

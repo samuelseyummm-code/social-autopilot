@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T17:01+01:00",
+  "generated_at": "2026-12-11T18:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 1513,
       "views_prev_7d": 0,
-      "posts": 19
+      "posts": 20
     },
     "tiktok": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 400,
       "views_prev_7d": 0,
-      "posts": 11
+      "posts": 12
     },
     "instagram": {
       "followers": null,
@@ -565,6 +565,30 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-latzug-fehler",
+      "title": "Der Latzug Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/FUU5mVvQpd0",
+      "posted_at": "2026-12-11T18:31:31.065994+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-latzug-fehler",
+      "title": "Der Latzug Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-11T18:31:31.065994+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -600,8 +624,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 321,
-      "posts": 4
+      "avg_views": 214,
+      "posts": 6
     },
     {
       "hour": 20,
@@ -821,7 +845,7 @@
       "engDelta": "erste Woche",
       "followers": 4,
       "followersDelta": "+4 diese Woche",
-      "planned": 16
+      "planned": 15
     },
     "trend": {
       "labels": [
@@ -954,16 +978,6 @@
         "video": "videos/vergleiche-dich-nicht.mp4"
       },
       {
-        "id": "der-latzug-fehler",
-        "title": "Der Latzug Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 11.12. 18:30",
-        "body": "Schluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n#gymtips #latzug #krafttraining #fitnesswissen",
-        "status": "freigegeben",
-        "at": "2026-12-11T18:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "stark-bei-kritik",
         "title": "Stark bei Kritik",
         "type": "Post · YouTube + TikTok",
@@ -1076,6 +1090,13 @@
     ],
     "tiktok_drafts": [
       {
+        "id": "der-latzug-fehler",
+        "title": "Der Latzug Fehler",
+        "at": "2026-12-11T18:31:31.065994+01:00",
+        "caption": "Der Latzug Fehler\n\nSchluss mit dem Nackenziehen beim Latzug! Wie breit greifst du normalerweise?\n\n#gymtips #latzug #krafttraining #fitnesswissen",
+        "video_url": "https://drive.google.com/file/d/1JIFKaKJvmH6MG_Vmup_Clnh2Ww8p5_X3/view?usp=drivesdk"
+      },
+      {
         "id": "wenn-dir-alles-zu-viel-wird",
         "title": "Wenn dir alles zu viel wird",
         "at": "2026-12-11T12:31:32.277537+01:00",
@@ -1147,7 +1168,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T17:01+01:00"
+    "updated": "2026-12-11T18:32+01:00"
   },
   "errors": [
     {

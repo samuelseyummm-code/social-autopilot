@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T20:01+01:00",
+  "generated_at": "2026-12-11T21:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 1513,
       "views_prev_7d": 0,
-      "posts": 20
+      "posts": 21
     },
     "tiktok": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 400,
       "views_prev_7d": 0,
-      "posts": 12
+      "posts": 13
     },
     "instagram": {
       "followers": null,
@@ -589,6 +589,30 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "stark-bei-kritik",
+      "title": "Stark bei Kritik",
+      "platform": "youtube",
+      "url": "https://youtu.be/Ll4Z8VKgS_A",
+      "posted_at": "2026-12-11T21:31:31.209034+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "stark-bei-kritik",
+      "title": "Stark bei Kritik",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-11T21:31:31.209034+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -639,8 +663,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 53,
-      "posts": 5
+      "avg_views": 38,
+      "posts": 7
     },
     {
       "hour": 22,
@@ -850,7 +874,7 @@
       "engDelta": "erste Woche",
       "followers": 4,
       "followersDelta": "+4 diese Woche",
-      "planned": 15
+      "planned": 14
     },
     "trend": {
       "labels": [
@@ -983,16 +1007,6 @@
         "video": "videos/vergleiche-dich-nicht.mp4"
       },
       {
-        "id": "stark-bei-kritik",
-        "title": "Stark bei Kritik",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 11.12. 21:30",
-        "body": "Mmeinungsdruck ist anstrengend. Aber dein Wert hängt nicht von fremden Likes ab. Wem möchtest du heute unbedingt gefallen?\n#glaube #identität #zuspruch #stärke #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-11T21:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "der-geheime-folien-trick",
         "title": "Der geheime Folien-Trick",
         "type": "Post · YouTube",
@@ -1095,6 +1109,13 @@
     ],
     "tiktok_drafts": [
       {
+        "id": "stark-bei-kritik",
+        "title": "Stark bei Kritik",
+        "at": "2026-12-11T21:31:31.209034+01:00",
+        "caption": "Stark bei Kritik\n\nMmeinungsdruck ist anstrengend. Aber dein Wert hängt nicht von fremden Likes ab. Wem möchtest du heute unbedingt gefallen?\n\n#glaube #identität #zuspruch #stärke #alltag",
+        "video_url": "https://drive.google.com/file/d/1kpp_K-anaLEuSMGuQNylD0uasuDMG3lw/view?usp=drivesdk"
+      },
+      {
         "id": "der-latzug-fehler",
         "title": "Der Latzug Fehler",
         "at": "2026-12-11T19:19:55.479395+01:00",
@@ -1173,7 +1194,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T20:01+01:00"
+    "updated": "2026-12-11T21:32+01:00"
   },
   "errors": [
     {

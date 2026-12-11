@@ -126,6 +126,9 @@ def post(item: dict) -> dict:
         time.sleep(10)
     if status.get("status") == "FAILED":
         raise RuntimeError(f"TikTok-Upload fehlgeschlagen: {status.get('fail_reason')}")
+    if draft and status.get("status") != "SEND_TO_USER_INBOX":
+        # Nicht als Erfolg zählen, wenn der Entwurf nicht wirklich im TikTok-Posteingang liegt.
+        raise RuntimeError(f"TikTok-Entwurf nicht zugestellt (Status: {status.get('status')})")
     # Feldname ist in der TikTok-API tatsächlich so geschrieben.
     ids = status.get("publicaly_available_post_id") or []
     remote_id = str(ids[0]) if ids else None

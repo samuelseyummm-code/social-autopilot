@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T06:01+01:00",
+  "generated_at": "2026-12-11T12:57+01:00",
   "platforms": {
     "youtube": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 1513,
       "views_prev_7d": 0,
-      "posts": 16
+      "posts": 18
     },
     "tiktok": {
       "followers": 2,
       "followers_7d": 2,
       "views_7d": 400,
       "views_prev_7d": 0,
-      "posts": 10
+      "posts": 11
     },
     "instagram": {
       "followers": null,
@@ -517,6 +517,42 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "kassenbon-trick",
+      "title": "Kassenbon Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/ihG5Oasic6A",
+      "posted_at": "2026-12-11T09:31:35.117400+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wenn-dir-alles-zu-viel-wird",
+      "title": "Wenn dir alles zu viel wird",
+      "platform": "youtube",
+      "url": "https://youtu.be/wASW2Aa2qcM",
+      "posted_at": "2026-12-11T12:31:32.277537+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wenn-dir-alles-zu-viel-wird",
+      "title": "Wenn dir alles zu viel wird",
+      "platform": "tiktok",
+      "url": null,
+      "posted_at": "2026-12-11T12:31:32.277537+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -529,6 +565,16 @@
       "hour": 8,
       "avg_views": 52,
       "posts": 1
+    },
+    {
+      "hour": 9,
+      "avg_views": 0,
+      "posts": 1
+    },
+    {
+      "hour": 12,
+      "avg_views": 0,
+      "posts": 2
     },
     {
       "hour": 14,
@@ -758,7 +804,7 @@
       "engDelta": "erste Woche",
       "followers": 4,
       "followersDelta": "+4 diese Woche",
-      "planned": 19
+      "planned": 17
     },
     "trend": {
       "labels": [
@@ -889,26 +935,6 @@
         "status": "freigegeben",
         "at": "2026-12-10T14:00:00+01:00",
         "video": "videos/vergleiche-dich-nicht.mp4"
-      },
-      {
-        "id": "kassenbon-trick",
-        "title": "Kassenbon Trick",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Fr 11.12. 09:30",
-        "body": "Ein kleiner Handgriff, der dir bei Reklamationen echten Ärger und Geld sparen kann. Wie machst du das mit deinen Belegen?\n#lifehacks #alltagstipps #geldsparen #haushaltstipps #clever",
-        "status": "freigegeben",
-        "at": "2026-12-11T09:30:00+01:00",
-        "video": "videos/kassenbon-trick.mp4"
-      },
-      {
-        "id": "wenn-dir-alles-zu-viel-wird",
-        "title": "Wenn dir alles zu viel wird",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 11.12. 12:30",
-        "body": "Du musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?\n#glaube #mutmacher #jesuschristus #christlichertiktok #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-11T12:30:00+01:00",
-        "video": "videos/wenn-dir-alles-zu-viel-wird.mp4"
       },
       {
         "id": "schuld-und-vergebung",
@@ -1043,6 +1069,13 @@
     ],
     "tiktok_drafts": [
       {
+        "id": "wenn-dir-alles-zu-viel-wird",
+        "title": "Wenn dir alles zu viel wird",
+        "at": "2026-12-11T12:31:32.277537+01:00",
+        "caption": "Wenn dir alles zu viel wird\n\nDu musst nicht alles alleine schaffen. Welcher Gedanke macht dir heute am meisten Druck?\n\n#glaube #mutmacher #jesuschristus #christlichertiktok #hoffnung",
+        "video_url": "https://drive.google.com/file/d/1477MSHnI9RiznE1__YNBUVdpxq8t-p7n/view?usp=drivesdk"
+      },
+      {
         "id": "geduld-bei-ruckschlagen",
         "title": "Geduld bei Rückschlägen",
         "at": "2026-12-10T21:31:30.297190+01:00",
@@ -1107,7 +1140,7 @@
       }
     ],
     "learned": [],
-    "updated": "2026-12-11T06:01+01:00"
+    "updated": "2026-12-11T12:57+01:00"
   },
   "errors": [
     {

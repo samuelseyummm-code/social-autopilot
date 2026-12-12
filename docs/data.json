@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:31+01:00",
+  "generated_at": "2026-12-12T11:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
@@ -1215,7 +1215,7 @@
       "engDelta": "erste Woche",
       "followers": 6,
       "followersDelta": "+6 diese Woche",
-      "planned": 12
+      "planned": 11
     },
     "trend": {
       "labels": [
@@ -1309,16 +1309,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "sicherer-dosenoffner-trick",
-        "title": "Sicherer Dosenöffner-Trick",
-        "type": "Post · YouTube",
-        "meta": "Fällig seit Do 10.12. 11:00",
-        "body": "Schluss mit scharfen Dosenkanten! Wusstest du, wie ein Sicherheitsdosenöffner richtig funktioniert? Schreib es in die Kommentare.\n#lifehack #haushaltstipps #küchenhacks #alltagstipps",
-        "status": "freigegeben",
-        "at": "2026-12-10T11:00:00+01:00",
-        "video": "videos/sicherer-dosenoffner-trick.mp4"
-      },
       {
         "id": "knie-uber-zehen-beim-beugen",
         "title": "Knie über Zehen beim Beugen",
@@ -1649,7 +1639,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T09:31+01:00"
+    "updated": "2026-12-12T11:01+01:00"
   },
   "errors": [
     {

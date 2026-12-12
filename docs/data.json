@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T11:01+01:00",
+  "generated_at": "2026-12-12T12:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 3337,
       "views_prev_7d": 0,
-      "posts": 22
+      "posts": 23
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 535,
       "views_prev_7d": 0,
-      "posts": 13
+      "posts": 14
     },
     "instagram": {
       "followers": null,
@@ -660,6 +660,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "fettige-dosen-sekundenschnell-sauber",
+      "title": "Fettige Dosen sekundenschnell sauber",
+      "platform": "youtube",
+      "url": "https://youtu.be/r2gaTmSUNJA",
+      "remote_id": "r2gaTmSUNJA",
+      "posted_at": "2026-12-12T12:31:31.399458+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "fettige-dosen-sekundenschnell-sauber",
+      "title": "Fettige Dosen sekundenschnell sauber",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-12T12:31:31.399458+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -680,8 +706,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 106,
-      "posts": 2
+      "avg_views": 53,
+      "posts": 4
     },
     {
       "hour": 14,
@@ -1215,7 +1241,7 @@
       "engDelta": "erste Woche",
       "followers": 6,
       "followersDelta": "+6 diese Woche",
-      "planned": 11
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -1310,16 +1336,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "knie-uber-zehen-beim-beugen",
-        "title": "Knie über Zehen beim Beugen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Fällig seit Do 10.12. 12:30",
-        "body": "Lass deine Knie nach vorne wandern! Wer hat dir diesen alten Mythos damals auch erzählt?\n#kniebeugen #legday #beintraining #gymtipps #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-10T12:30:00+01:00",
-        "video": "videos/knie-uber-zehen-beim-beugen.mp4"
-      },
-      {
         "id": "vergleiche-dich-nicht",
         "title": "Vergleiche dich nicht",
         "type": "Post · YouTube",
@@ -1328,16 +1344,6 @@
         "status": "freigegeben",
         "at": "2026-12-10T14:00:00+01:00",
         "video": "videos/vergleiche-dich-nicht.mp4"
-      },
-      {
-        "id": "fettige-dosen-sekundenschnell-sauber",
-        "title": "Fettige Dosen sekundenschnell sauber",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 12.12. 12:30",
-        "body": "Nie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?\n#lifehacks #küchenhacks #haushaltstipps #putzhacks #ordnung",
-        "status": "freigegeben",
-        "at": "2026-12-12T12:30:00+01:00",
-        "video": "videos/fettige-dosen-sekundenschnell-sauber.mp4"
       },
       {
         "id": "mut-bei-neuen-schritten",
@@ -1421,6 +1427,13 @@
       }
     ],
     "tiktok_drafts": [
+      {
+        "id": "fettige-dosen-sekundenschnell-sauber",
+        "title": "Fettige Dosen sekundenschnell sauber",
+        "at": "2026-12-12T12:31:31.399458+01:00",
+        "caption": "Fettige Dosen sekundenschnell sauber\n\nNie wieder nerviger Fettfilm auf Plastikdosen! Kanntest du diesen genialen Küchen-Trick schon?\n\n#lifehacks #küchenhacks #haushaltstipps #putzhacks #ordnung #glaube #hoffnung",
+        "video_url": "https://drive.google.com/file/d/1DxdTa2IbVlPUBPTjcZg4awYHz10h00DX/view?usp=drivesdk"
+      },
       {
         "id": "stark-bei-kritik",
         "title": "Stark bei Kritik",
@@ -1510,13 +1523,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Folien-Trick",
+          "title": "Fettige Dosen sekundenschnell sauber",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/RJ9A477yr_k",
-          "posted_at": "2026-12-12T09:31:29.633164+01:00"
+          "url": "https://youtu.be/r2gaTmSUNJA",
+          "posted_at": "2026-12-12T12:31:31.399458+01:00"
         },
         "followers": 3,
         "followersDelta": "+3 diese Woche",
@@ -1639,7 +1652,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T11:01+01:00"
+    "updated": "2026-12-12T12:32+01:00"
   },
   "errors": [
     {

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T17:01+01:00",
+  "generated_at": "2026-12-12T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 3337,
       "views_prev_7d": 0,
-      "posts": 24
+      "posts": 25
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 535,
       "views_prev_7d": 0,
-      "posts": 14
+      "posts": 15
     },
     "instagram": {
       "followers": null,
@@ -699,6 +699,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-kadenz-fehler",
+      "title": "Der Kadenz-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/XF5zgfMxOag",
+      "remote_id": "XF5zgfMxOag",
+      "posted_at": "2026-12-12T18:31:28.828664+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-kadenz-fehler",
+      "title": "Der Kadenz-Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-12T18:31:28.828664+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -734,8 +760,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 438,
-      "posts": 5
+      "avg_views": 313,
+      "posts": 7
     },
     {
       "hour": 19,
@@ -1254,7 +1280,7 @@
       "engDelta": "erste Woche",
       "followers": 6,
       "followersDelta": "+6 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -1349,16 +1375,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-kadenz-fehler",
-        "title": "Der Kadenz-Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 12.12. 18:30",
-        "body": "Achte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?\n#krafttraining #muskelaufbau #gymbasics #fitnessfehler #trainingsqualität",
-        "status": "freigegeben",
-        "at": "2026-12-12T18:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "klamotten-ohne-bugeleisen-glatten",
         "title": "Klamotten ohne Bügeleisen glätten",
         "type": "Post · YouTube",
@@ -1420,6 +1436,13 @@
       }
     ],
     "tiktok_drafts": [
+      {
+        "id": "der-kadenz-fehler",
+        "title": "Der Kadenz-Fehler",
+        "at": "2026-12-12T18:31:28.828664+01:00",
+        "caption": "Der Kadenz-Fehler\n\nAchte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?\n\n#krafttraining #muskelaufbau #gymbasics #fitnessfehler #trainingsqualität #glaube #hoffnung #lifehacks",
+        "video_url": "https://drive.google.com/file/d/1Tt0f2CQMsvvfSKz-WcF4jY6J8pXZz9DM/view?usp=drivesdk"
+      },
       {
         "id": "fettige-dosen-sekundenschnell-sauber",
         "title": "Fettige Dosen sekundenschnell sauber",
@@ -1516,13 +1539,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Mut bei neuen Schritten",
+          "title": "Der Kadenz-Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/3P6zbtWJzns",
-          "posted_at": "2026-12-12T15:31:31.701481+01:00"
+          "url": "https://youtu.be/XF5zgfMxOag",
+          "posted_at": "2026-12-12T18:31:28.828664+01:00"
         },
         "followers": 3,
         "followersDelta": "+3 diese Woche",
@@ -1645,7 +1668,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T17:01+01:00"
+    "updated": "2026-12-12T18:31+01:00"
   },
   "errors": [
     {

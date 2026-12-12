@@ -508,5 +508,27 @@
     "status": "ok",
     "remote_id": "3P6zbtWJzns",
     "url": "https://youtu.be/3P6zbtWJzns"
+  },
+  {
+    "id": "der-kadenz-fehler",
+    "platform": "youtube",
+    "title": "Der Kadenz-Fehler",
+    "at": "2026-12-12T18:31:28.828664+01:00",
+    "status": "ok",
+    "remote_id": "XF5zgfMxOag",
+    "url": "https://youtu.be/XF5zgfMxOag"
+  },
+  {
+    "id": "der-kadenz-fehler",
+    "platform": "tiktok",
+    "title": "Der Kadenz-Fehler",
+    "at": "2026-12-12T18:31:28.828664+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "publish_id": "v_inbox_file~v2.7718471500260640790",
+    "draft": true,
+    "url": null,
+    "note": "Entwurf in der TikTok-App – dort Caption einfügen und posten",
+    "caption": "Der Kadenz-Fehler\n\nAchte ab jetzt auf eine langsame und kontrollierte Ausführung, statt nur Gewicht zu bewegen. Wie viele Sekunden nimmst du dir für die Wiederholung?\n\n#krafttraining #muskelaufbau #gymbasics #fitnessfehler #trainingsqualität #glaube #hoffnung #lifehacks"
   }
 ]

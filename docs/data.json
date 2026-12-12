@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T20:01+01:00",
+  "generated_at": "2026-12-12T21:27+01:00",
   "platforms": {
     "youtube": {
-      "followers": 3,
-      "followers_7d": 3,
-      "views_7d": 3337,
+      "followers": 5,
+      "followers_7d": 5,
+      "views_7d": 4792,
       "views_prev_7d": 0,
       "posts": 25
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
-      "views_7d": 535,
+      "views_7d": 644,
       "views_prev_7d": 0,
       "posts": 15
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-12",
-      "youtube": 582,
-      "tiktok": 121,
+      "youtube": 2037,
+      "tiktok": 230,
       "instagram": 0
     }
   ],
@@ -213,11 +213,24 @@
       "url": "https://youtu.be/H8mvBIwps_k",
       "remote_id": "H8mvBIwps_k",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 915,
+      "views": 916,
       "likes": 10,
       "comments": 0,
       "shares": 0,
       "engagement": 1.1
+    },
+    {
+      "id": "der-geheime-folien-trick",
+      "title": "Der geheime Folien-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/RJ9A477yr_k",
+      "remote_id": "RJ9A477yr_k",
+      "posted_at": "2026-12-12T09:31:29.633164+01:00",
+      "views": 891,
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.0
     },
     {
       "id": "der-latzug-fehler",
@@ -226,11 +239,11 @@
       "url": "https://youtu.be/FUU5mVvQpd0",
       "remote_id": "FUU5mVvQpd0",
       "posted_at": "2026-12-11T18:31:31.065994+01:00",
-      "views": 849,
+      "views": 875,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.4
+      "engagement": 0.3
     },
     {
       "id": "schuld-und-vergebung",
@@ -239,7 +252,7 @@
       "url": "https://youtu.be/T2vemLLXtyg",
       "remote_id": "T2vemLLXtyg",
       "posted_at": "2026-12-11T15:31:34.969893+01:00",
-      "views": 375,
+      "views": 388,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -259,6 +272,32 @@
       "engagement": 0.7
     },
     {
+      "id": "fettige-dosen-sekundenschnell-sauber",
+      "title": "Fettige Dosen sekundenschnell sauber",
+      "platform": "youtube",
+      "url": "https://youtu.be/r2gaTmSUNJA",
+      "remote_id": "r2gaTmSUNJA",
+      "posted_at": "2026-12-12T12:31:31.399458+01:00",
+      "views": 260,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.8
+    },
+    {
+      "id": "kassenbon-trick",
+      "title": "Kassenbon Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/ihG5Oasic6A",
+      "remote_id": "ihG5Oasic6A",
+      "posted_at": "2026-12-11T09:31:35.117400+01:00",
+      "views": 257,
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "engagement": 1.9
+    },
+    {
       "id": "geduld-bei-ruckschlagen",
       "title": "Geduld bei Rückschlägen",
       "platform": "youtube",
@@ -272,17 +311,17 @@
       "engagement": 0.8
     },
     {
-      "id": "kassenbon-trick",
-      "title": "Kassenbon Trick",
+      "id": "der-kadenz-fehler",
+      "title": "Der Kadenz-Fehler",
       "platform": "youtube",
-      "url": "https://youtu.be/ihG5Oasic6A",
-      "remote_id": "ihG5Oasic6A",
-      "posted_at": "2026-12-11T09:31:35.117400+01:00",
-      "views": 230,
-      "likes": 2,
-      "comments": 1,
+      "url": "https://youtu.be/XF5zgfMxOag",
+      "remote_id": "XF5zgfMxOag",
+      "posted_at": "2026-12-12T18:31:28.828664+01:00",
+      "views": 192,
+      "likes": 3,
+      "comments": 0,
       "shares": 0,
-      "engagement": 1.3
+      "engagement": 1.6
     },
     {
       "id": "stark-bei-kritik",
@@ -291,11 +330,11 @@
       "url": "https://youtu.be/Ll4Z8VKgS_A",
       "remote_id": "Ll4Z8VKgS_A",
       "posted_at": "2026-12-11T21:31:31.209034+01:00",
-      "views": 158,
+      "views": 161,
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 1.3
+      "engagement": 1.2
     },
     {
       "id": "wenn-dir-alles-zu-viel-wird",
@@ -304,11 +343,11 @@
       "url": "https://youtu.be/wASW2Aa2qcM",
       "remote_id": "wASW2Aa2qcM",
       "posted_at": "2026-12-11T12:31:32.277537+01:00",
-      "views": 152,
-      "likes": 1,
+      "views": 158,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.7
+      "engagement": 1.3
     },
     {
       "id": "protein-marchen-im-gym",
@@ -330,11 +369,11 @@
       "url": "https://www.tiktok.com/video/7717794625909476647",
       "remote_id": "7717794625909476647",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 72,
+      "views": 73,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 5.6
+      "engagement": 5.5
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -408,11 +447,24 @@
       "url": "https://www.tiktok.com/video/7718166383019740449",
       "remote_id": "7718166383019740449",
       "posted_at": "2026-12-11T19:19:55.479395+01:00",
-      "views": 60,
+      "views": 61,
       "likes": 8,
       "comments": 0,
       "shares": 0,
-      "engagement": 13.3
+      "engagement": 13.1
+    },
+    {
+      "id": "stark-bei-kritik",
+      "title": "Stark bei Kritik",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7718391913841167649",
+      "remote_id": "7718391913841167649",
+      "posted_at": "2026-12-11T21:31:31.209034+01:00",
+      "views": 58,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "einsam-unter-menschen",
@@ -422,6 +474,32 @@
       "remote_id": "FBY29xUA5BA",
       "posted_at": "2026-12-10T08:01:33.307240+01:00",
       "views": 57,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "fettige-dosen-sekundenschnell-sauber",
+      "title": "Fettige Dosen sekundenschnell sauber",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7718472091221183777",
+      "remote_id": "7718472091221183777",
+      "posted_at": "2026-12-12T12:31:31.399458+01:00",
+      "views": 49,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.0
+    },
+    {
+      "id": "mut-bei-neuen-schritten",
+      "title": "Mut bei neuen Schritten",
+      "platform": "youtube",
+      "url": "https://youtu.be/3P6zbtWJzns",
+      "remote_id": "3P6zbtWJzns",
+      "posted_at": "2026-12-12T15:31:31.701481+01:00",
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -447,7 +525,7 @@
       "url": "https://youtu.be/XF8DW1yeg_U",
       "remote_id": "XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -636,84 +714,6 @@
       "engagement": 0.0
     },
     {
-      "id": "stark-bei-kritik",
-      "title": "Stark bei Kritik",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-11T21:31:31.209034+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-folien-trick",
-      "title": "Der geheime Folien-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/RJ9A477yr_k",
-      "remote_id": "RJ9A477yr_k",
-      "posted_at": "2026-12-12T09:31:29.633164+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "fettige-dosen-sekundenschnell-sauber",
-      "title": "Fettige Dosen sekundenschnell sauber",
-      "platform": "youtube",
-      "url": "https://youtu.be/r2gaTmSUNJA",
-      "remote_id": "r2gaTmSUNJA",
-      "posted_at": "2026-12-12T12:31:31.399458+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "fettige-dosen-sekundenschnell-sauber",
-      "title": "Fettige Dosen sekundenschnell sauber",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-12T12:31:31.399458+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "mut-bei-neuen-schritten",
-      "title": "Mut bei neuen Schritten",
-      "platform": "youtube",
-      "url": "https://youtu.be/3P6zbtWJzns",
-      "remote_id": "3P6zbtWJzns",
-      "posted_at": "2026-12-12T15:31:31.701481+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-kadenz-fehler",
-      "title": "Der Kadenz-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/XF5zgfMxOag",
-      "remote_id": "XF5zgfMxOag",
-      "posted_at": "2026-12-12T18:31:28.828664+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-kadenz-fehler",
       "title": "Der Kadenz-Fehler",
       "platform": "tiktok",
@@ -740,12 +740,12 @@
     },
     {
       "hour": 9,
-      "avg_views": 115,
+      "avg_views": 574,
       "posts": 2
     },
     {
       "hour": 12,
-      "avg_views": 53,
+      "avg_views": 132,
       "posts": 4
     },
     {
@@ -755,17 +755,17 @@
     },
     {
       "hour": 15,
-      "avg_views": 188,
+      "avg_views": 212,
       "posts": 2
     },
     {
       "hour": 18,
-      "avg_views": 313,
+      "avg_views": 344,
       "posts": 7
     },
     {
       "hour": 19,
-      "avg_views": 60,
+      "avg_views": 61,
       "posts": 1
     },
     {
@@ -775,7 +775,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 61,
+      "avg_views": 69,
       "posts": 7
     },
     {
@@ -789,7 +789,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-12T06:01+01:00",
+    "updated": "2026-12-12T21:27+01:00",
     "platforms": {
       "youtube": {
         "rated": 14,
@@ -803,7 +803,7 @@
           },
           {
             "key": 20,
-            "score": 6.14,
+            "score": 6.29,
             "n": 7
           },
           {
@@ -820,7 +820,7 @@
           },
           {
             "key": "Mi",
-            "score": 3.1,
+            "score": 3.2,
             "n": 10
           }
         ],
@@ -837,17 +837,17 @@
           },
           {
             "key": "#lifehacks",
-            "score": 100.67,
+            "score": 101.0,
             "n": 3
           },
           {
             "key": "#alltagstipps",
-            "score": 75.5,
+            "score": 75.75,
             "n": 4
           },
           {
             "key": "#haushaltstipps",
-            "score": 11.0,
+            "score": 11.5,
             "n": 2
           }
         ],
@@ -871,7 +871,7 @@
         "title_length": [
           {
             "key": "kurz (≤40 Zeichen)",
-            "score": 89.14,
+            "score": 89.21,
             "n": 14
           }
         ],
@@ -883,7 +883,7 @@
           },
           {
             "key": "lifehack",
-            "score": 75.5,
+            "score": 75.75,
             "n": 4
           },
           {
@@ -900,7 +900,7 @@
           },
           {
             "key": "pictogram",
-            "score": 4.0,
+            "score": 4.2,
             "n": 5
           }
         ],
@@ -976,10 +976,10 @@
               "#küchentipps"
             ],
             "title_len": 31,
-            "views": 19,
+            "views": 20,
             "niche": "lifehack",
             "style": "pictogram",
-            "score": 19.0
+            "score": 20.0
           },
           {
             "id": "optimale-satzpausen-fur-muskelaufbau",
@@ -1274,12 +1274,12 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 3872,
+      "reach": 5436,
       "reachDelta": "erste Woche",
-      "eng": 63,
+      "eng": 81,
       "engDelta": "erste Woche",
-      "followers": 6,
-      "followersDelta": "+6 diese Woche",
+      "followers": 8,
+      "followersDelta": "+8 diese Woche",
       "planned": 6
     },
     "trend": {
@@ -1302,7 +1302,7 @@
             0,
             1170,
             1585,
-            582
+            2037
           ]
         },
         {
@@ -1314,7 +1314,7 @@
             0,
             0,
             414,
-            121
+            230
           ]
         }
       ]
@@ -1333,23 +1333,23 @@
     "top": [
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
-        "value": 915
+        "value": 916
+      },
+      {
+        "title": "Der geheime Folien-Trick (YouTube)",
+        "value": 891
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
-        "value": 849
+        "value": 875
       },
       {
         "title": "Schuld und Vergebung (YouTube)",
-        "value": 375
+        "value": 388
       },
       {
         "title": "Der geheime Tastatur-Trick (YouTube)",
         "value": 285
-      },
-      {
-        "title": "Geduld bei Rückschlägen (YouTube)",
-        "value": 255
       }
     ],
     "accounts": [
@@ -1540,18 +1540,18 @@
         "label": "YouTube",
         "last": {
           "title": "Der Kadenz-Fehler",
-          "views": 0,
-          "likes": 0,
+          "views": 192,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
           "url": "https://youtu.be/XF5zgfMxOag",
           "posted_at": "2026-12-12T18:31:28.828664+01:00"
         },
-        "followers": 3,
-        "followersDelta": "+3 diese Woche",
-        "views7": 3337,
+        "followers": 5,
+        "followersDelta": "+5 diese Woche",
+        "views7": 4792,
         "views7Delta": "erste Woche",
-        "eng7": 29,
+        "eng7": 46,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -1573,7 +1573,7 @@
                 0,
                 1170,
                 1585,
-                582
+                2037
               ]
             }
           ]
@@ -1581,42 +1581,42 @@
         "top": [
           {
             "title": "Wohin mit deinen Sorgen?",
-            "value": 915
+            "value": 916
+          },
+          {
+            "title": "Der geheime Folien-Trick",
+            "value": 891
           },
           {
             "title": "Der Latzug Fehler",
-            "value": 849
+            "value": 875
           },
           {
             "title": "Schuld und Vergebung",
-            "value": 375
+            "value": 388
           },
           {
             "title": "Der geheime Tastatur-Trick",
             "value": 285
-          },
-          {
-            "title": "Geduld bei Rückschlägen",
-            "value": 255
           }
         ]
       },
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Latzug Fehler",
-          "views": 60,
-          "likes": 8,
+          "title": "Fettige Dosen sekundenschnell sauber",
+          "views": 49,
+          "likes": 1,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7718166383019740449",
-          "posted_at": "2026-12-11T19:19:55.479395+01:00"
+          "url": "https://www.tiktok.com/video/7718472091221183777",
+          "posted_at": "2026-12-12T12:31:31.399458+01:00"
         },
         "followers": 3,
         "followersDelta": "+3 diese Woche",
-        "views7": 535,
+        "views7": 644,
         "views7Delta": "erste Woche",
-        "eng7": 34,
+        "eng7": 35,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -1638,7 +1638,7 @@
                 0,
                 0,
                 414,
-                121
+                230
               ]
             }
           ]
@@ -1650,7 +1650,7 @@
           },
           {
             "title": "Wohin mit deinen Sorgen?",
-            "value": 72
+            "value": 73
           },
           {
             "title": "Der geheime Tastatur-Trick",
@@ -1668,7 +1668,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T20:01+01:00"
+    "updated": "2026-12-12T21:27+01:00"
   },
   "errors": [
     {

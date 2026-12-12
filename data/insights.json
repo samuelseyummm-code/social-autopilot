@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:01+01:00",
+  "updated": "2026-12-12T21:27+01:00",
   "platforms": {
     "youtube": {
       "rated": 14,
@@ -13,7 +13,7 @@
         },
         {
           "key": 20,
-          "score": 6.14,
+          "score": 6.29,
           "n": 7
         },
         {
@@ -30,7 +30,7 @@
         },
         {
           "key": "Mi",
-          "score": 3.1,
+          "score": 3.2,
           "n": 10
         }
       ],
@@ -47,17 +47,17 @@
         },
         {
           "key": "#lifehacks",
-          "score": 100.67,
+          "score": 101.0,
           "n": 3
         },
         {
           "key": "#alltagstipps",
-          "score": 75.5,
+          "score": 75.75,
           "n": 4
         },
         {
           "key": "#haushaltstipps",
-          "score": 11.0,
+          "score": 11.5,
           "n": 2
         }
       ],
@@ -81,7 +81,7 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 89.14,
+          "score": 89.21,
           "n": 14
         }
       ],
@@ -93,7 +93,7 @@
         },
         {
           "key": "lifehack",
-          "score": 75.5,
+          "score": 75.75,
           "n": 4
         },
         {
@@ -110,7 +110,7 @@
         },
         {
           "key": "pictogram",
-          "score": 4.0,
+          "score": 4.2,
           "n": 5
         }
       ],
@@ -186,10 +186,10 @@
             "#küchentipps"
           ],
           "title_len": 31,
-          "views": 19,
+          "views": 20,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 19.0
+          "score": 20.0
         },
         {
           "id": "optimale-satzpausen-fur-muskelaufbau",

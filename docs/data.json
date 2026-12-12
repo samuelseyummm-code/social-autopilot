@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:32+01:00",
+  "generated_at": "2026-12-12T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
@@ -1241,7 +1241,7 @@
       "engDelta": "erste Woche",
       "followers": 6,
       "followersDelta": "+6 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -1335,16 +1335,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "vergleiche-dich-nicht",
-        "title": "Vergleiche dich nicht",
-        "type": "Post · YouTube",
-        "meta": "Fällig seit Do 10.12. 14:00",
-        "body": "Vergleiche dich nicht mit anderen, sondern gehe den Weg, den Gott für dich hat. Bei wem ertappst du dich am häufigsten beim Vergleichen?\n#glaube #identität #selbstwert #bibelvers #jedenTageinbisschenstärker",
-        "status": "freigegeben",
-        "at": "2026-12-10T14:00:00+01:00",
-        "video": "videos/vergleiche-dich-nicht.mp4"
-      },
       {
         "id": "mut-bei-neuen-schritten",
         "title": "Mut bei neuen Schritten",
@@ -1652,7 +1642,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T12:32+01:00"
+    "updated": "2026-12-12T14:01+01:00"
   },
   "errors": [
     {

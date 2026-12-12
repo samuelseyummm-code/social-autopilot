@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T21:27+01:00",
+  "generated_at": "2026-12-12T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 4792,
       "views_prev_7d": 0,
-      "posts": 25
+      "posts": 26
     },
     "tiktok": {
       "followers": 3,
@@ -725,6 +725,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "klamotten-ohne-bugeleisen-glatten",
+      "title": "Klamotten ohne Bügeleisen glätten",
+      "platform": "youtube",
+      "url": "https://youtu.be/s7_Ztaghw-I",
+      "remote_id": "s7_Ztaghw-I",
+      "posted_at": "2026-12-12T21:31:29.927641+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -775,8 +788,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 69,
-      "posts": 7
+      "avg_views": 61,
+      "posts": 8
     },
     {
       "hour": 22,
@@ -1280,7 +1293,7 @@
       "engDelta": "erste Woche",
       "followers": 8,
       "followersDelta": "+8 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -1374,16 +1387,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "klamotten-ohne-bugeleisen-glatten",
-        "title": "Klamotten ohne Bügeleisen glätten",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Sa 12.12. 21:30",
-        "body": "Nie wieder stundenlang bügeln mit diesem einfachen Trockner-Trick! Welcher Haushalts-Trick rettet deinen Morgen?\n#lifehack #haushalt #alltagstipps #haushaltshelfer #clever",
-        "status": "freigegeben",
-        "at": "2026-12-12T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-kniebeugen-fehler",
         "title": "Der Kniebeugen Fehler",
@@ -1539,13 +1542,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Kadenz-Fehler",
-          "views": 192,
-          "likes": 3,
+          "title": "Klamotten ohne Bügeleisen glätten",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/XF5zgfMxOag",
-          "posted_at": "2026-12-12T18:31:28.828664+01:00"
+          "url": "https://youtu.be/s7_Ztaghw-I",
+          "posted_at": "2026-12-12T21:31:29.927641+01:00"
         },
         "followers": 5,
         "followersDelta": "+5 diese Woche",
@@ -1668,7 +1671,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T21:27+01:00"
+    "updated": "2026-12-12T21:31+01:00"
   },
   "errors": [
     {

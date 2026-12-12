@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T08:01+01:00",
+  "generated_at": "2026-12-12T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 3337,
       "views_prev_7d": 0,
-      "posts": 21
+      "posts": 22
     },
     "tiktok": {
       "followers": 3,
@@ -647,6 +647,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-folien-trick",
+      "title": "Der geheime Folien-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/RJ9A477yr_k",
+      "remote_id": "RJ9A477yr_k",
+      "posted_at": "2026-12-12T09:31:29.633164+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -662,8 +675,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 230,
-      "posts": 1
+      "avg_views": 115,
+      "posts": 2
     },
     {
       "hour": 12,
@@ -1202,7 +1215,7 @@
       "engDelta": "erste Woche",
       "followers": 6,
       "followersDelta": "+6 diese Woche",
-      "planned": 14
+      "planned": 12
     },
     "trend": {
       "labels": [
@@ -1297,16 +1310,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-muskelkater-mythos",
-        "title": "Der Muskelkater-Mythos",
-        "type": "Post · YouTube",
-        "meta": "Fällig seit Do 10.12. 09:30",
-        "body": "Muskelkater ist kein verlässlicher Indikator für effektiven Muskelaufbau. Konzentriere dich lieber darauf, im Training messbar stärker zu werden. Hast du nach jedem Workout noch Muskelkater?\n#muskelaufbau #fitnesstipps #krafttraining #muskelkater #gymtipps #trainingswissen",
-        "status": "freigegeben",
-        "at": "2026-12-10T09:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "sicherer-dosenoffner-trick",
         "title": "Sicherer Dosenöffner-Trick",
         "type": "Post · YouTube",
@@ -1335,16 +1338,6 @@
         "status": "freigegeben",
         "at": "2026-12-10T14:00:00+01:00",
         "video": "videos/vergleiche-dich-nicht.mp4"
-      },
-      {
-        "id": "der-geheime-folien-trick",
-        "title": "Der geheime Folien-Trick",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Sa 12.12. 09:30",
-        "body": "Wusstest du, wofür diese seitlichen Laschen an Folienkartons wirklich gedacht sind? Schreib es mir in die Kommentare!\n#lifehacks #haushaltstipps #küchentricks #alltagstricks #wusstestdu",
-        "status": "freigegeben",
-        "at": "2026-12-12T09:30:00+01:00",
-        "video": null
       },
       {
         "id": "fettige-dosen-sekundenschnell-sauber",
@@ -1527,13 +1520,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Stark bei Kritik",
-          "views": 158,
-          "likes": 2,
+          "title": "Der geheime Folien-Trick",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Ll4Z8VKgS_A",
-          "posted_at": "2026-12-11T21:31:31.209034+01:00"
+          "url": "https://youtu.be/RJ9A477yr_k",
+          "posted_at": "2026-12-12T09:31:29.633164+01:00"
         },
         "followers": 3,
         "followersDelta": "+3 diese Woche",
@@ -1656,7 +1649,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-12T08:01+01:00"
+    "updated": "2026-12-12T09:31+01:00"
   },
   "errors": [
     {

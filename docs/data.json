@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T08:01+01:00",
+  "generated_at": "2026-12-13T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 6469,
       "views_prev_7d": 0,
-      "posts": 26
+      "posts": 27
     },
     "tiktok": {
       "followers": 3,
@@ -738,6 +738,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-kniebeugen-fehler",
+      "title": "Der Kniebeugen Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/ZAnGEymwE0I",
+      "remote_id": "ZAnGEymwE0I",
+      "posted_at": "2026-12-13T09:31:34.948890+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -753,8 +766,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 584,
-      "posts": 2
+      "avg_views": 389,
+      "posts": 3
     },
     {
       "hour": 12,
@@ -1414,7 +1427,7 @@
       "engDelta": "erste Woche",
       "followers": 8,
       "followersDelta": "+8 diese Woche",
-      "planned": 10
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -1508,16 +1521,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-kniebeugen-fehler",
-        "title": "Der Kniebeugen Fehler",
-        "type": "Post · YouTube",
-        "meta": "Geplant für So 13.12. 09:30",
-        "body": "Schluss mit veralteten Mythen im Gym! Welchen Übungsfehler sollen wir als Nächstes analysieren?\n#gymtips #krafttraining #kniebeugen #fitnessdeutschland #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-13T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "mehr-saft-aus-zitrusfruchten",
         "title": "Mehr Saft aus Zitrusfrüchten",
@@ -1713,13 +1716,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Klamotten ohne Bügeleisen glätten",
-          "views": 1033,
-          "likes": 3,
+          "title": "Der Kniebeugen Fehler",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/s7_Ztaghw-I",
-          "posted_at": "2026-12-12T21:31:29.927641+01:00"
+          "url": "https://youtu.be/ZAnGEymwE0I",
+          "posted_at": "2026-12-13T09:31:34.948890+01:00"
         },
         "followers": 5,
         "followersDelta": "+5 diese Woche",
@@ -1842,7 +1845,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-13T08:01+01:00"
+    "updated": "2026-12-13T09:31+01:00"
   },
   "errors": [
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T17:01+01:00",
+  "generated_at": "2026-12-13T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 6469,
       "views_prev_7d": 0,
-      "posts": 29
+      "posts": 30
     },
     "tiktok": {
       "followers": 3,
@@ -777,6 +777,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "gedankenkarussell-stoppen",
+      "title": "Gedankenkarussell stoppen",
+      "platform": "youtube",
+      "url": "https://youtu.be/YBqpSeC3JrU",
+      "remote_id": "YBqpSeC3JrU",
+      "posted_at": "2026-12-13T18:31:29.096236+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -812,8 +825,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 425,
-      "posts": 7
+      "avg_views": 372,
+      "posts": 8
     },
     {
       "hour": 19,
@@ -1453,7 +1466,7 @@
       "engDelta": "erste Woche",
       "followers": 8,
       "followersDelta": "+8 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -1547,16 +1560,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "gedankenkarussell-stoppen",
-        "title": "Gedankenkarussell stoppen",
-        "type": "Post · YouTube",
-        "meta": "Geplant für So 13.12. 18:30",
-        "body": "Nachts kreisen oft die Gedanken um Dinge, die wir nicht kontrollieren können. Welcher Gedanke raubt dir aktuell den Schlaf?\n#glaube #frieden #hoffnung #bibelvers #jederntag",
-        "status": "freigegeben",
-        "at": "2026-12-13T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "matratze-milbenfrei-machen",
         "title": "Matratze milbenfrei machen",
@@ -1722,13 +1725,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Kreatin-Fehler",
+          "title": "Gedankenkarussell stoppen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/VgXcjA0lZoo",
-          "posted_at": "2026-12-13T15:31:30.404995+01:00"
+          "url": "https://youtu.be/YBqpSeC3JrU",
+          "posted_at": "2026-12-13T18:31:29.096236+01:00"
         },
         "followers": 5,
         "followersDelta": "+5 diese Woche",
@@ -1851,7 +1854,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-13T17:01+01:00"
+    "updated": "2026-12-13T18:31+01:00"
   },
   "errors": [
     {

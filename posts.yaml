@@ -419,3 +419,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-14 12:30"
   approved: true
+
+- id: du-musst-nicht-stark-sein
+  drive_id: 1amMNAG6iQDE3iNVeCCltbPosv5BRhkaP
+  niche: glaube
+  style: pictogram
+  title: "Du musst nicht stark sein"
+  description: "Du musst nicht immer alles alleine schaffen. Gott sieht deine Müdigkeit und schenkt dir neue Kraft. Fühlst du dich gerade eher energiegeladen oder erschöpft?"
+  hashtags: ["#glaube", "#krafttanken", "#hoffnung", "#erschöpft", "#bibelvers", "#jesus", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-14 15:30"
+  approved: true

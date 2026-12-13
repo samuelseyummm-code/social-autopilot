@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T14:01+01:00",
+  "generated_at": "2026-12-13T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 6469,
       "views_prev_7d": 0,
-      "posts": 28
+      "posts": 29
     },
     "tiktok": {
       "followers": 3,
@@ -764,6 +764,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-kreatin-fehler",
+      "title": "Der Kreatin-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/VgXcjA0lZoo",
+      "remote_id": "VgXcjA0lZoo",
+      "posted_at": "2026-12-13T15:31:30.404995+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -794,8 +807,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 222,
-      "posts": 2
+      "avg_views": 148,
+      "posts": 3
     },
     {
       "hour": 18,
@@ -1440,7 +1453,7 @@
       "engDelta": "erste Woche",
       "followers": 8,
       "followersDelta": "+8 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -1534,16 +1547,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-kreatin-fehler",
-        "title": "Der Kreatin-Fehler",
-        "type": "Post · YouTube",
-        "meta": "Geplant für So 13.12. 15:30",
-        "body": "Machst du diesen Fehler bei der Kreatin-Einnahme auch? Schreib es in die Kommentare!\n#kreatin #krafttraining #muskelaufbau #gymbasics #fitnessfehler",
-        "status": "freigegeben",
-        "at": "2026-12-13T15:30:00+01:00",
-        "video": null
-      },
       {
         "id": "gedankenkarussell-stoppen",
         "title": "Gedankenkarussell stoppen",
@@ -1719,13 +1722,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Mehr Saft aus Zitrusfrüchten",
+          "title": "Der Kreatin-Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/e7RTLBW6wzE",
-          "posted_at": "2026-12-13T12:31:32.040981+01:00"
+          "url": "https://youtu.be/VgXcjA0lZoo",
+          "posted_at": "2026-12-13T15:31:30.404995+01:00"
         },
         "followers": 5,
         "followersDelta": "+5 diese Woche",
@@ -1848,7 +1851,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-13T14:01+01:00"
+    "updated": "2026-12-13T15:31+01:00"
   },
   "errors": [
     {

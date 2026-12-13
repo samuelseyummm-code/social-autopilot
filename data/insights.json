@@ -1,116 +1,121 @@
 {
-  "updated": "2026-12-12T21:27+01:00",
+  "updated": "2026-12-13T06:01+01:00",
   "platforms": {
     "youtube": {
-      "rated": 14,
+      "rated": 16,
       "ready": true,
-      "median_views": 1.0,
+      "median_views": 2.0,
       "best_hours": [
         {
           "key": 18,
-          "score": 597.5,
+          "score": 298.75,
           "n": 2
         },
         {
-          "key": 20,
-          "score": 6.29,
-          "n": 7
+          "key": 21,
+          "score": 33.25,
+          "n": 4
         },
         {
-          "key": 21,
-          "score": 3.33,
-          "n": 3
+          "key": 20,
+          "score": 3.14,
+          "n": 7
         }
       ],
       "best_weekdays": [
         {
           "key": "Di",
-          "score": 405.67,
+          "score": 202.83,
           "n": 3
         },
         {
+          "key": "Do",
+          "score": 78.25,
+          "n": 2
+        },
+        {
           "key": "Mi",
-          "score": 3.2,
+          "score": 1.6,
           "n": 10
         }
       ],
       "best_hashtags": [
         {
+          "key": "#bibelvers",
+          "score": 292.75,
+          "n": 2
+        },
+        {
           "key": "#glaube",
-          "score": 229.25,
-          "n": 4
+          "score": 117.3,
+          "n": 5
         },
         {
           "key": "#hoffnung",
-          "score": 229.25,
-          "n": 4
+          "score": 102.5,
+          "n": 6
+        },
+        {
+          "key": "#ermutigung",
+          "score": 64.25,
+          "n": 2
         },
         {
           "key": "#lifehacks",
-          "score": 101.0,
+          "score": 50.5,
           "n": 3
-        },
-        {
-          "key": "#alltagstipps",
-          "score": 75.75,
-          "n": 4
-        },
-        {
-          "key": "#haushaltstipps",
-          "score": 11.5,
-          "n": 2
         }
       ],
       "worst_hashtags": [
         {
           "key": "#muskelaufbau",
-          "score": 1.75,
+          "score": 0.88,
           "n": 4
         },
         {
           "key": "#fitnesstipps",
-          "score": 2.33,
+          "score": 1.17,
           "n": 3
         },
         {
-          "key": "#jedentageinbisschenstärker",
-          "score": 2.67,
-          "n": 3
+          "key": "#gymtipps",
+          "score": 1.75,
+          "n": 2
         }
       ],
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 89.21,
-          "n": 14
+          "score": 48.81,
+          "n": 16
         }
       ],
       "best_niches": [
         {
           "key": "glaube",
-          "score": 229.25,
-          "n": 4
+          "score": 102.5,
+          "n": 6
         },
         {
           "key": "lifehack",
-          "score": 75.75,
+          "score": 37.88,
           "n": 4
         },
         {
           "key": "gym",
-          "score": 5.8,
+          "score": 2.9,
           "n": 5
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 5.2,
-          "n": 5
+          "score": 24.21,
+          "n": 7
         },
         {
           "key": "pictogram",
-          "score": 4.2,
+          "score": 2.1,
           "n": 5
         }
       ],
@@ -133,7 +138,7 @@
           "views": 915,
           "niche": "glaube",
           "style": null,
-          "score": 915.0
+          "score": 457.5
         },
         {
           "id": "der-geheime-tastatur-trick",
@@ -152,7 +157,7 @@
           "views": 280,
           "niche": "lifehack",
           "style": null,
-          "score": 280.0
+          "score": 140.0
         },
         {
           "id": "das-geheimnis-fur-dickere-arme",
@@ -170,7 +175,7 @@
           "views": 22,
           "niche": "gym",
           "style": "cartoon",
-          "score": 22.0
+          "score": 11.0
         },
         {
           "id": "kaffee-trick-fur-frische-bohnen",
@@ -189,7 +194,7 @@
           "views": 20,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 20.0
+          "score": 10.0
         },
         {
           "id": "optimale-satzpausen-fur-muskelaufbau",
@@ -209,26 +214,45 @@
           "views": 7,
           "niche": "gym",
           "style": null,
-          "score": 7.0
+          "score": 3.5
         },
         {
-          "id": "brot-richtig-einfrieren",
+          "id": "einsam-unter-menschen",
           "platform": "youtube",
-          "title": "brot-richtig-einfrieren",
-          "hour": 21,
-          "weekday": 2,
+          "title": "Einsam unter Menschen",
+          "hour": 8,
+          "weekday": 3,
           "hashtags": [
-            "#lifehacks",
-            "#haushaltstipps",
-            "#küchenhack",
-            "#essenretten",
-            "#alltagstipps"
+            "#einsamkeit",
+            "#glaubeimalltag",
+            "#psalm139",
+            "#hoffnung",
+            "#jedentageinbisschenstärker"
+          ],
+          "title_len": 21,
+          "views": 57,
+          "niche": "glaube",
+          "style": "cartoon",
+          "score": 28.5
+        },
+        {
+          "id": "geduld-bei-ruckschlagen",
+          "platform": "youtube",
+          "title": "Geduld bei Rückschlägen",
+          "hour": 21,
+          "weekday": 3,
+          "hashtags": [
+            "#glaube",
+            "#hoffnung",
+            "#neuanfang",
+            "#ermutigung",
+            "#bibelvers"
           ],
           "title_len": 23,
-          "views": 3,
-          "niche": "lifehack",
+          "views": 256,
+          "niche": "glaube",
           "style": "cartoon",
-          "score": 3.0
+          "score": 128.0
         }
       ],
       "flops": [
@@ -305,6 +329,25 @@
           "score": 0.0
         },
         {
+          "id": "zweifel-im-alltag",
+          "platform": "youtube",
+          "title": "Zweifel im Alltag",
+          "hour": 20,
+          "weekday": 2,
+          "hashtags": [
+            "#glaube",
+            "#zweifel",
+            "#hoffnung",
+            "#b bibelvers",
+            "#jedentageinbisschenstärker"
+          ],
+          "title_len": 17,
+          "views": 1,
+          "niche": "glaube",
+          "style": "cartoon",
+          "score": 0.5
+        },
+        {
           "id": "der-bankdrucken-fehler",
           "platform": "youtube",
           "title": "Der Bankdrücken Fehler",
@@ -322,6 +365,25 @@
           "niche": "gym",
           "style": "cartoon",
           "score": 0.0
+        },
+        {
+          "id": "keine-angst-im-dunkeln",
+          "platform": "youtube",
+          "title": "Keine Angst im Dunkeln",
+          "hour": 20,
+          "weekday": 2,
+          "hashtags": [
+            "#glaube",
+            "#angst",
+            "#bibel",
+            "#ermutigung",
+            "#hoffnung"
+          ],
+          "title_len": 22,
+          "views": 1,
+          "niche": "glaube",
+          "style": "pictogram",
+          "score": 0.5
         },
         {
           "id": "der-seitheben-fehler",
@@ -345,95 +407,116 @@
       ]
     },
     "tiktok": {
-      "rated": 8,
+      "rated": 10,
       "ready": true,
-      "median_views": 65.5,
+      "median_views": 62.5,
       "best_hours": [
         {
           "key": 18,
-          "score": 1.07,
+          "score": 1.12,
           "n": 2
         },
         {
           "key": 20,
-          "score": 0.8,
+          "score": 0.84,
           "n": 4
         }
       ],
       "best_weekdays": [
         {
           "key": "Di",
-          "score": 1.06,
+          "score": 1.11,
           "n": 3
         },
         {
           "key": "Mi",
-          "score": 0.78,
+          "score": 0.82,
           "n": 4
+        },
+        {
+          "key": "Do",
+          "score": 0.01,
+          "n": 2
         }
       ],
       "best_hashtags": [
         {
           "key": "#krafttraining",
-          "score": 1.12,
+          "score": 1.18,
           "n": 2
         },
         {
           "key": "#alltagstipps",
-          "score": 0.99,
+          "score": 1.04,
+          "n": 2
+        },
+        {
+          "key": "#muskelaufbau",
+          "score": 0.63,
+          "n": 2
+        },
+        {
+          "key": "#bibelvers",
+          "score": 0.58,
           "n": 2
         },
         {
           "key": "#glaube",
-          "score": 0.69,
-          "n": 3
+          "score": 0.55,
+          "n": 4
+        }
+      ],
+      "worst_hashtags": [
+        {
+          "key": "#jedentageinbisschenstärker",
+          "score": 0.52,
+          "n": 2
         },
         {
           "key": "#hoffnung",
-          "score": 0.69,
-          "n": 3
+          "score": 0.55,
+          "n": 4
         },
         {
-          "key": "#jedentageinbisschenstärker",
-          "score": 0.49,
-          "n": 2
+          "key": "#glaube",
+          "score": 0.55,
+          "n": 4
         }
       ],
-      "worst_hashtags": [],
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 0.79,
-          "n": 8
+          "score": 0.66,
+          "n": 10
         }
       ],
       "best_niches": [
         {
-          "key": "gym",
-          "score": 1.12,
+          "key": "lifehack",
+          "score": 1.04,
           "n": 2
         },
         {
-          "key": "lifehack",
-          "score": 0.99,
-          "n": 2
+          "key": "gym",
+          "score": 0.78,
+          "n": 3
         },
         {
           "key": "glaube",
-          "score": 0.69,
-          "n": 3
+          "score": 0.55,
+          "n": 4
         }
       ],
       "best_styles": [
         {
           "key": "pictogram",
-          "score": 1.08,
+          "score": 1.14,
           "n": 2
         },
         {
           "key": "cartoon",
-          "score": 0.67,
-          "n": 3
+          "score": 0.42,
+          "n": 5
         }
       ],
       "hits": [],
@@ -467,6 +550,44 @@
             "#jedentageinbisschenstärker"
           ],
           "title_len": 17,
+          "views": 1,
+          "niche": "glaube",
+          "style": "cartoon",
+          "score": 0.02
+        },
+        {
+          "id": "knie-uber-zehen-beim-beugen",
+          "platform": "tiktok",
+          "title": "Knie über Zehen beim Beugen",
+          "hour": 14,
+          "weekday": 3,
+          "hashtags": [
+            "#kniebeugen",
+            "#legday",
+            "#beintraining",
+            "#gymtipps",
+            "#muskelaufbau"
+          ],
+          "title_len": 27,
+          "views": 0,
+          "niche": "gym",
+          "style": "cartoon",
+          "score": 0.0
+        },
+        {
+          "id": "geduld-bei-ruckschlagen",
+          "platform": "tiktok",
+          "title": "Geduld bei Rückschlägen",
+          "hour": 21,
+          "weekday": 3,
+          "hashtags": [
+            "#glaube",
+            "#hoffnung",
+            "#neuanfang",
+            "#ermutigung",
+            "#bibelvers"
+          ],
+          "title_len": 23,
           "views": 1,
           "niche": "glaube",
           "style": "cartoon",

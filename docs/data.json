@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T11:01+01:00",
+  "generated_at": "2026-12-13T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 6469,
       "views_prev_7d": 0,
-      "posts": 27
+      "posts": 28
     },
     "tiktok": {
       "followers": 3,
@@ -751,6 +751,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "mehr-saft-aus-zitrusfruchten",
+      "title": "Mehr Saft aus Zitrusfrüchten",
+      "platform": "youtube",
+      "url": "https://youtu.be/e7RTLBW6wzE",
+      "remote_id": "e7RTLBW6wzE",
+      "posted_at": "2026-12-13T12:31:32.040981+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -771,8 +784,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 140,
-      "posts": 4
+      "avg_views": 112,
+      "posts": 5
     },
     {
       "hour": 14,
@@ -1427,7 +1440,7 @@
       "engDelta": "erste Woche",
       "followers": 8,
       "followersDelta": "+8 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -1521,16 +1534,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "mehr-saft-aus-zitrusfruchten",
-        "title": "Mehr Saft aus Zitrusfrüchten",
-        "type": "Post · YouTube",
-        "meta": "Geplant für So 13.12. 12:30",
-        "body": "Mit diesem einfachen Trick holst du mühelos das Maximum aus jeder Zitrone heraus. Kannst du erraten, wie viel Saft du damit sparst?\n#lifehacks #küchentricks #haushaltstipps #alltagstipps #küchenhacks",
-        "status": "freigegeben",
-        "at": "2026-12-13T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-kreatin-fehler",
         "title": "Der Kreatin-Fehler",
@@ -1716,13 +1719,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Kniebeugen Fehler",
+          "title": "Mehr Saft aus Zitrusfrüchten",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/ZAnGEymwE0I",
-          "posted_at": "2026-12-13T09:31:34.948890+01:00"
+          "url": "https://youtu.be/e7RTLBW6wzE",
+          "posted_at": "2026-12-13T12:31:32.040981+01:00"
         },
         "followers": 5,
         "followersDelta": "+5 diese Woche",
@@ -1845,7 +1848,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-13T11:01+01:00"
+    "updated": "2026-12-13T12:31+01:00"
   },
   "errors": [
     {

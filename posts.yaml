@@ -430,3 +430,14 @@
   platforms: [youtube]
   publish_at: "2026-12-14 15:30"
   approved: true
+
+- id: wenn-der-akku-leer-ist
+  drive_id: 1w-aRAA3tOSBo9qpSktUUh7449KsR7EzG
+  niche: glaube
+  style: cartoon
+  title: "Wenn der Akku leer ist"
+  description: "Du musst nicht immer stark sein. Wann hast du dir das letzte Mal erlaubt, einfach durchzuatmen?"
+  hashtags: ["#krafttanken", "#glaubeimalltag", "#jesaja40", "#innereruhe", "#vertrauen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-14 18:30"
+  approved: true

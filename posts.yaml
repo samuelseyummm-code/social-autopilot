@@ -397,3 +397,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-10 21:30"
   approved: true
+
+- id: der-geheime-spulmaschinen-trick
+  drive_id: 1FbpdJKZdRKKL2uD9qz7DpNO2NgBpOolk
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Spülmaschinen-Trick"
+  description: "Wusstest du, dass fast jede Spülmaschine diesen Hebel hat? Kanntest du diese Funktion schon?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#kuechentricks", "#spuelmaschine", "#alltagstipps", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-14 09:30"
+  approved: true

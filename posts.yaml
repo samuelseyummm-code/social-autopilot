@@ -441,3 +441,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-14 18:30"
   approved: true
+
+- id: der-ladebuchsen-trick
+  drive_id: 14Cxi2aQXDv_0WaDRzwSPEsEghD4CjIPb
+  niche: lifehack
+  style: pictogram
+  title: "Der Ladebuchsen-Trick"
+  description: "Bevor du Geld für ein neues Kabel oder eine Reparatur ausgibst, probier zuerst diesen einfachen Trick! Wann hast du deine Ladebuchse zuletzt gereinigt?"
+  hashtags: ["#lifehacks", "#tippsundtricks", "#handytricks", "#alltagstipps", "#smartphonetipps", "#geldsparen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-14 21:30"
+  approved: true

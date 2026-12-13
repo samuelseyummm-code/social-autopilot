@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T20:44+01:00",
+  "generated_at": "2026-12-13T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 7348,
       "views_prev_7d": 0,
-      "posts": 30
+      "posts": 31
     },
     "tiktok": {
       "followers": 3,
@@ -790,6 +790,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "matratze-milbenfrei-machen",
+      "title": "Matratze milbenfrei machen",
+      "platform": "youtube",
+      "url": "https://youtu.be/g8zOiOoP_Bc",
+      "remote_id": "g8zOiOoP_Bc",
+      "posted_at": "2026-12-13T21:31:31.121219+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -840,8 +853,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 190,
-      "posts": 8
+      "avg_views": 169,
+      "posts": 9
     },
     {
       "hour": 22,
@@ -1466,7 +1479,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -1560,16 +1573,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "matratze-milbenfrei-machen",
-        "title": "Matratze milbenfrei machen",
-        "type": "Post · YouTube",
-        "meta": "Geplant für So 13.12. 21:30",
-        "body": "Wer hätte gedacht, dass das Bettmachen am Morgen eigentlich ungünstig ist? Macht ihr euer Bett direkt nach dem Aufstehen?\n#lifehacks #haushaltstipps #gesundheit #alltagstipps #schlafzimmer",
-        "status": "freigegeben",
-        "at": "2026-12-13T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-spulmaschinen-trick",
         "title": "Der geheime Spülmaschinen-Trick",
@@ -1725,13 +1728,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Gedankenkarussell stoppen",
-          "views": 1,
+          "title": "Matratze milbenfrei machen",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/YBqpSeC3JrU",
-          "posted_at": "2026-12-13T18:31:29.096236+01:00"
+          "url": "https://youtu.be/g8zOiOoP_Bc",
+          "posted_at": "2026-12-13T21:31:31.121219+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -1854,7 +1857,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-13T20:44+01:00"
+    "updated": "2026-12-13T21:31+01:00"
   },
   "errors": [
     {

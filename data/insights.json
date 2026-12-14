@@ -1,121 +1,121 @@
 {
-  "updated": "2026-12-13T20:44+01:00",
+  "updated": "2026-12-14T06:01+01:00",
   "platforms": {
     "youtube": {
-      "rated": 16,
+      "rated": 21,
       "ready": true,
-      "median_views": 2.0,
+      "median_views": 20,
       "best_hours": [
         {
           "key": 18,
-          "score": 298.75,
-          "n": 2
+          "score": 36.83,
+          "n": 3
         },
         {
           "key": 21,
-          "score": 33.25,
-          "n": 4
+          "score": 4.36,
+          "n": 5
         },
         {
           "key": 20,
-          "score": 3.14,
+          "score": 0.31,
           "n": 7
         }
       ],
       "best_weekdays": [
         {
           "key": "Di",
-          "score": 202.83,
+          "score": 20.28,
           "n": 3
         },
         {
-          "key": "Do",
-          "score": 78.25,
-          "n": 2
+          "key": "Fr",
+          "score": 20.15,
+          "n": 5
         },
         {
-          "key": "Mi",
-          "score": 1.6,
-          "n": 10
+          "key": "Do",
+          "score": 7.83,
+          "n": 2
         }
       ],
       "best_hashtags": [
         {
-          "key": "#bibelvers",
-          "score": 292.75,
+          "key": "#christlichertiktok",
+          "score": 26.85,
           "n": 2
+        },
+        {
+          "key": "#bibelvers",
+          "score": 26.12,
+          "n": 3
         },
         {
           "key": "#glaube",
-          "score": 117.3,
-          "n": 5
+          "score": 11.86,
+          "n": 8
         },
         {
           "key": "#hoffnung",
-          "score": 102.5,
-          "n": 6
+          "score": 11.16,
+          "n": 8
         },
         {
-          "key": "#ermutigung",
-          "score": 64.25,
-          "n": 2
-        },
-        {
-          "key": "#lifehacks",
-          "score": 50.5,
-          "n": 3
+          "key": "#krafttraining",
+          "score": 10.44,
+          "n": 5
         }
       ],
       "worst_hashtags": [
         {
           "key": "#muskelaufbau",
-          "score": 0.88,
+          "score": 0.09,
           "n": 4
         },
         {
           "key": "#fitnesstipps",
-          "score": 1.17,
+          "score": 0.12,
           "n": 3
         },
         {
           "key": "#gymtipps",
-          "score": 1.75,
+          "score": 0.17,
           "n": 2
         }
       ],
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 48.81,
-          "n": 16
+          "score": 8.52,
+          "n": 21
         }
       ],
       "best_niches": [
         {
           "key": "glaube",
-          "score": 102.5,
+          "score": 10.86,
+          "n": 9
+        },
+        {
+          "key": "gym",
+          "score": 8.7,
           "n": 6
         },
         {
           "key": "lifehack",
-          "score": 37.88,
-          "n": 4
-        },
-        {
-          "key": "gym",
-          "score": 2.9,
+          "score": 5.78,
           "n": 5
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 24.21,
-          "n": 7
+          "score": 9.98,
+          "n": 11
         },
         {
           "key": "pictogram",
-          "score": 2.1,
+          "score": 0.21,
           "n": 5
         }
       ],
@@ -138,7 +138,7 @@
           "views": 915,
           "niche": "glaube",
           "style": null,
-          "score": 457.5
+          "score": 45.75
         },
         {
           "id": "der-geheime-tastatur-trick",
@@ -157,64 +157,7 @@
           "views": 280,
           "niche": "lifehack",
           "style": null,
-          "score": 140.0
-        },
-        {
-          "id": "das-geheimnis-fur-dickere-arme",
-          "platform": "youtube",
-          "title": "Das Geheimnis für dickere Arme",
-          "hour": 20,
-          "weekday": 1,
-          "hashtags": [
-            "#gymtok",
-            "#trizeps",
-            "#krafttraining",
-            "#fitnessdeutschland"
-          ],
-          "title_len": 30,
-          "views": 22,
-          "niche": "gym",
-          "style": "cartoon",
-          "score": 11.0
-        },
-        {
-          "id": "kaffee-trick-fur-frische-bohnen",
-          "platform": "youtube",
-          "title": "Kaffee-Trick für frische Bohnen",
-          "hour": 20,
-          "weekday": 2,
-          "hashtags": [
-            "#lifehacks",
-            "#kaffee",
-            "#haushaltstipps",
-            "#alltagstipps",
-            "#küchentipps"
-          ],
-          "title_len": 31,
-          "views": 20,
-          "niche": "lifehack",
-          "style": "pictogram",
-          "score": 10.0
-        },
-        {
-          "id": "optimale-satzpausen-fur-muskelaufbau",
-          "platform": "youtube",
-          "title": "optimale-satzpausen-fur-muskelaufbau",
-          "hour": 21,
-          "weekday": 2,
-          "hashtags": [
-            "#muskelaufbau",
-            "#fitnesstipps",
-            "#gymtipps",
-            "#krafttraining",
-            "#trainingsplan",
-            "#jedentageinbisschenstärker"
-          ],
-          "title_len": 36,
-          "views": 7,
-          "niche": "gym",
-          "style": null,
-          "score": 3.5
+          "score": 14.0
         },
         {
           "id": "einsam-unter-menschen",
@@ -233,7 +176,7 @@
           "views": 57,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 28.5
+          "score": 2.85
         },
         {
           "id": "geduld-bei-ruckschlagen",
@@ -252,7 +195,101 @@
           "views": 256,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 128.0
+          "score": 12.8
+        },
+        {
+          "id": "kassenbon-trick",
+          "platform": "youtube",
+          "title": "Kassenbon Trick",
+          "hour": 9,
+          "weekday": 4,
+          "hashtags": [
+            "#lifehacks",
+            "#alltagstipps",
+            "#geldsparen",
+            "#haushaltstipps",
+            "#clever"
+          ],
+          "title_len": 15,
+          "views": 275,
+          "niche": "lifehack",
+          "style": "cartoon",
+          "score": 13.75
+        },
+        {
+          "id": "wenn-dir-alles-zu-viel-wird",
+          "platform": "youtube",
+          "title": "Wenn dir alles zu viel wird",
+          "hour": 12,
+          "weekday": 4,
+          "hashtags": [
+            "#glaube",
+            "#mutmacher",
+            "#jesuschristus",
+            "#christlichertiktok",
+            "#hoffnung"
+          ],
+          "title_len": 27,
+          "views": 159,
+          "niche": "glaube",
+          "style": null,
+          "score": 7.95
+        },
+        {
+          "id": "schuld-und-vergebung",
+          "platform": "youtube",
+          "title": "Schuld und Vergebung",
+          "hour": 15,
+          "weekday": 4,
+          "hashtags": [
+            "#vergebung",
+            "#gnade",
+            "#glaube",
+            "#bibelvers",
+            "#hoffnung"
+          ],
+          "title_len": 20,
+          "views": 396,
+          "niche": "glaube",
+          "style": "cartoon",
+          "score": 19.8
+        },
+        {
+          "id": "der-latzug-fehler",
+          "platform": "youtube",
+          "title": "Der Latzug Fehler",
+          "hour": 18,
+          "weekday": 4,
+          "hashtags": [
+            "#gymtips",
+            "#latzug",
+            "#krafttraining",
+            "#fitnesswissen"
+          ],
+          "title_len": 17,
+          "views": 1015,
+          "niche": "gym",
+          "style": "cartoon",
+          "score": 50.75
+        },
+        {
+          "id": "stark-bei-kritik",
+          "platform": "youtube",
+          "title": "Stark bei Kritik",
+          "hour": 21,
+          "weekday": 4,
+          "hashtags": [
+            "#glaube",
+            "#identität",
+            "#zuspruch",
+            "#stärke",
+            "#alltag"
+          ],
+          "title_len": 16,
+          "views": 170,
+          "niche": "glaube",
+          "style": "cartoon",
+          "score": 8.5
         }
       ],
       "flops": [
@@ -345,7 +382,7 @@
           "views": 1,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 0.5
+          "score": 0.05
         },
         {
           "id": "der-bankdrucken-fehler",
@@ -383,7 +420,46 @@
           "views": 1,
           "niche": "glaube",
           "style": "pictogram",
-          "score": 0.5
+          "score": 0.05
+        },
+        {
+          "id": "optimale-satzpausen-fur-muskelaufbau",
+          "platform": "youtube",
+          "title": "optimale-satzpausen-fur-muskelaufbau",
+          "hour": 21,
+          "weekday": 2,
+          "hashtags": [
+            "#muskelaufbau",
+            "#fitnesstipps",
+            "#gymtipps",
+            "#krafttraining",
+            "#trainingsplan",
+            "#jedentageinbisschenstärker"
+          ],
+          "title_len": 36,
+          "views": 7,
+          "niche": "gym",
+          "style": null,
+          "score": 0.35
+        },
+        {
+          "id": "brot-richtig-einfrieren",
+          "platform": "youtube",
+          "title": "brot-richtig-einfrieren",
+          "hour": 21,
+          "weekday": 2,
+          "hashtags": [
+            "#lifehacks",
+            "#haushaltstipps",
+            "#küchenhack",
+            "#essenretten",
+            "#alltagstipps"
+          ],
+          "title_len": 23,
+          "views": 3,
+          "niche": "lifehack",
+          "style": "cartoon",
+          "score": 0.15
         },
         {
           "id": "der-seitheben-fehler",
@@ -407,63 +483,68 @@
       ]
     },
     "tiktok": {
-      "rated": 10,
+      "rated": 13,
       "ready": true,
-      "median_views": 62.5,
+      "median_views": 62,
       "best_hours": [
         {
           "key": 18,
-          "score": 1.12,
+          "score": 1.13,
           "n": 2
         },
         {
           "key": 20,
-          "score": 0.84,
+          "score": 0.85,
           "n": 4
+        },
+        {
+          "key": 21,
+          "score": 0.48,
+          "n": 2
         }
       ],
       "best_weekdays": [
         {
           "key": "Di",
-          "score": 1.11,
+          "score": 1.12,
+          "n": 3
+        },
+        {
+          "key": "Fr",
+          "score": 0.97,
           "n": 3
         },
         {
           "key": "Mi",
-          "score": 0.82,
+          "score": 0.83,
           "n": 4
-        },
-        {
-          "key": "Do",
-          "score": 0.01,
-          "n": 2
         }
       ],
       "best_hashtags": [
         {
           "key": "#krafttraining",
-          "score": 1.18,
+          "score": 1.12,
+          "n": 3
+        },
+        {
+          "key": "#christlichertiktok",
+          "score": 1.08,
           "n": 2
         },
         {
           "key": "#alltagstipps",
-          "score": 1.04,
+          "score": 1.05,
           "n": 2
         },
         {
-          "key": "#muskelaufbau",
-          "score": 0.63,
+          "key": "#zuspruch",
+          "score": 0.98,
           "n": 2
         },
         {
-          "key": "#bibelvers",
-          "score": 0.58,
+          "key": "#identität",
+          "score": 0.98,
           "n": 2
-        },
-        {
-          "key": "#glaube",
-          "score": 0.55,
-          "n": 4
         }
       ],
       "worst_hashtags": [
@@ -473,50 +554,50 @@
           "n": 2
         },
         {
-          "key": "#hoffnung",
-          "score": 0.55,
-          "n": 4
+          "key": "#bibelvers",
+          "score": 0.59,
+          "n": 2
         },
         {
-          "key": "#glaube",
-          "score": 0.55,
-          "n": 4
+          "key": "#muskelaufbau",
+          "score": 0.64,
+          "n": 2
         }
       ],
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 0.66,
-          "n": 10
+          "score": 0.74,
+          "n": 13
         }
       ],
       "best_niches": [
         {
           "key": "lifehack",
-          "score": 1.04,
+          "score": 1.05,
           "n": 2
         },
         {
           "key": "gym",
-          "score": 0.78,
-          "n": 3
+          "score": 0.84,
+          "n": 4
         },
         {
           "key": "glaube",
-          "score": 0.55,
-          "n": 4
+          "score": 0.69,
+          "n": 6
         }
       ],
       "best_styles": [
         {
           "key": "pictogram",
-          "score": 1.14,
+          "score": 1.15,
           "n": 2
         },
         {
           "key": "cartoon",
-          "score": 0.42,
-          "n": 5
+          "score": 0.58,
+          "n": 7
         }
       ],
       "hits": [],

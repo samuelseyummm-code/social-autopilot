@@ -430,3 +430,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-16 12:30"
   approved: true
+
+- id: uberforderung-im-alltag
+  drive_id: 1CcBR7BLAaSgPaGGNVQCIym9yBUHyLjdF
+  niche: glaube
+  style: pictogram
+  title: "Überforderung im Alltag"
+  description: "Erschöpfung ist kein Versagen, sondern ein Zeichen dafür, dass du Mensch bist. Wann nimmst du dir heute bewusst Zeit für eine Pause?"
+  hashtags: ["#glaube", "#alltag", "#ermutigung", "#ruhe", "#bibel", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-14 21:30"
+  approved: true

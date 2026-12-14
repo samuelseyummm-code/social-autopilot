@@ -507,3 +507,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 21:30"
   approved: true
+
+- id: der-bizeps-curl-fehler
+  drive_id: 1rlDDe_4TDNiSzKZslFYxN6uyABwn72b-
+  niche: gym
+  style: pictogram
+  title: "Der Bizeps-Curl Fehler"
+  description: "Saubere Technik schlägt Ego-Lifting jedes Mal. Trainierst du Curls eher schwer mit Schwung oder strikt kontrolliert?"
+  hashtags: ["#bizeps", "#bizepstraining", "#muskelaufbau", "#krafttraining", "#gymtipps", "#fitnesstipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-16 12:30"
+  approved: true

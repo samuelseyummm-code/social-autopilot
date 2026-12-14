@@ -507,3 +507,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 21:30"
   approved: true
+
+- id: der-ruder-fehler
+  drive_id: 1d4u5viryd3b3DwH-1OKviDR7fPHLeZ6e
+  niche: gym
+  style: pictogram
+  title: "Der Ruder-Fehler"
+  description: "Spürst du deinen Rücken beim Kabelrudern oder brennt immer nur der Bizeps? Mit dieser Anpassung triffst du sofort den Latissimus. Probierst du es im nächsten Training aus?"
+  hashtags: ["#rudern", "#kabelrudern", "#rückentraining", "#muskelaufbau", "#fitnessdeutschland", "#gymtipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-16 12:30"
+  approved: true

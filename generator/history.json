@@ -309,5 +309,12 @@
   "job": "2026-12-14_1204_gym_der-bizeps-curl-fehler",
   "created": "2026-12-14_1204",
   "style": "pictogram"
+ },
+ {
+  "niche": "gym",
+  "title": "Der Ruder-Fehler",
+  "job": "2026-12-14_1211_gym_der-ruder-fehler",
+  "created": "2026-12-14_1211",
+  "style": "pictogram"
  }
 ]

@@ -312,6 +312,11 @@ def main():
     for attempt in range(3):
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
         script = fill_verses(write_script(a.niche, a.topic, feedback, a.hints), a.niche)
+        n_words = sum(len(s['say'].split()) for s in script['scenes'])
+        if n_words < 200:  # unter ca. 75 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
+            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 225 sein (Video über 85 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
+            print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
+            continue
         rv = review(a.niche, script)
         if rv.get('ok'):
             break
@@ -331,6 +336,8 @@ def main():
     text = ' '.join(s['say'] for s in script['scenes'])
     words = make_tts(text, n['style'], os.path.join(job, 'voice.wav'))
     scenes, caps, dur = build_timeline(script, words)
+    if dur < 65:  # harte Sperre: nie ein Video unter ~1 Minute veröffentlichen
+        raise SystemExit(f'Video nur {dur:.0f} s lang (Minimum 65 s) – verworfen')
     style = a.style if a.style != 'auto' else 'pictogram'  # fester Look: schwarz, weiße Figur, Neongrün
     print(f'Stil: {style}', file=sys.stderr)
     json.dump({'theme': n['theme'], 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},

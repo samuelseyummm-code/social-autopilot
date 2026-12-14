@@ -5,6 +5,7 @@ import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { renderMusic } from './music.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const JOB = path.resolve(process.argv[2]);
@@ -12,20 +13,16 @@ const FPS = 30, SR = 48000;
 const tl = JSON.parse(fs.readFileSync(path.join(JOB, 'timeline.json'), 'utf8'));
 const voice = path.join(JOB, 'voice.wav');
 const voiceDur = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice]).toString());
-const DUR = Math.max(voiceDur, tl.duration) + 0.6;
+// Loop: das Video endet direkt nach dem letzten Wort, ohne Nachlauf (Ende geht nahtlos in den Anfang über)
+const DUR = Math.min(Math.max(voiceDur, tl.duration), tl.duration + 0.1);
 
 // ---- sound effects (+ optional soft music bed) ----
 function makeAudio() {
   const N = Math.ceil(DUR * SR), L = new Float32Array(N);
   let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647 - 0.5;
-  if (process.argv.includes('--music')) {
-    const prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]], bar = 2.5;
-    const mtof = m => 440 * Math.pow(2, (m - 69) / 12);
-    for (let i = 0; i < N; i++) {
-      const t = i / SR, ch = prog[Math.floor(t / bar) % 4];
-      let s = 0; for (const m of ch) s += Math.sin(2 * Math.PI * mtof(m) * t);
-      L[i] += s * 0.014;
-    }
+  if (!process.argv.includes('--no-music')) {
+    const M = renderMusic(tl.theme, DUR, SR);
+    for (let i = 0; i < N; i++) L[i] += M[i];
   }
   for (const sc of tl.scenes.slice(1)) { // soft swoosh into each cut
     const st = Math.floor((sc.start - 0.3) * SR), len = Math.floor(0.42 * SR); let lp = 0;
@@ -70,7 +67,7 @@ const ff = spawn('ffmpeg', ['-y', '-v', 'error',
   '-i', voice, '-f', 's16le', '-ar', String(SR), '-ac', '1', '-i', path.join(JOB, 'fx.raw'),
   '-filter_complex',
   '[1:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,volume=1.5,aformat=channel_layouts=stereo[v];' +
-  '[2:a]aformat=channel_layouts=stereo[m];[v][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]',
+  '[2:a]aformat=channel_layouts=stereo[m0];[v]asplit[v1][v2];[m0][v2]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=250[m];[v1][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]',
   '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '19',
   '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-t', String(DUR), out], { stdio: ['pipe', 'inherit', 'inherit'] });
 

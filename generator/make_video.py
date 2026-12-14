@@ -1,6 +1,6 @@
 """Fully automatic short-video generator.
 
-  python3 make_video.py glaube|gym|lifehack [--topic "optional idea"] [--music]
+  python3 make_video.py glaube|gym|lifehack [--topic "optional idea"] [--no-music]
 
 Steps: Gemini writes script + scene plan (JSON)  ->  Bible verses are filled in from a
 public-domain source (Elberfelder 1905)  ->  a second Gemini pass checks facts/safety
@@ -55,7 +55,7 @@ SCENE_TYPES = """Szenen-Typen für "visual" (wähle passend, wechsle oft, jedes 
 - {"type":"number","value":<Zahl>,"unit":"<max 6 Zeichen>","text":"<max 4 Wörter>"}
 - {"type":"compare","left":{"emoji":"..","text":".."},"right":{"emoji":"..","text":".."}}  (links falsch, rechts richtig)
 - {"type":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n oder gleich verse>}
-- {"type":"cta","emoji":"📌","text":"<max 3 Wörter>"}                     (nur letzte Szene)"""
+KEIN "cta" (kein Speichern/Folgen/Abo am Ende!). Die letzte Szene bekommt automatisch das Bild des Hooks."""
 
 
 def api_key():
@@ -127,12 +127,12 @@ Bereich: {n['label']}. {n['brief']}
 Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 
 Regeln:
-- Gesprochene Länge 25–40 Sekunden (70–105 Wörter insgesamt), Du-Form, Alltagssprache, kurze Sätze.
+- Gesprochene Länge 15–25 Sekunden (45–65 Wörter insgesamt), Du-Form, Alltagssprache, kurze Sätze.
 - Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
-- 6–10 Szenen. "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
+- 5–8 Szenen. "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
 - Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
-- Letzte Szene: Aufforderung zum Speichern/Folgen (Typ "cta").
+- LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter).
 - Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in "say".
 - Alles muss sachlich stimmen. Nichts erfinden.
 {scene_types}
@@ -189,7 +189,7 @@ def review(niche, script):
     prompt = f"""Prüfe dieses Kurzvideo-Skript ({NICHES[niche]['label']}) streng auf:
 1) sachliche Fehler, Mythen oder übertriebene/irreführende Behauptungen (auch im Titel und Hook – Clickbait ja, aber es muss stimmen), 2) gefährliche oder gesundheitlich riskante Tipps,
 3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
-4) ob der Hook in Szene 1 wirklich neugierig macht, 5) ob jedes "visual" zur gesprochenen Szene passt.
+4) ob der Hook in Szene 1 wirklich neugierig macht, 6) ob der letzte Satz nahtlos in den Hook übergeht (Loop) und KEIN Abschied/Speichern/Folgen enthält (sonst ok=false), 5) ob jedes "visual" zur gesprochenen Szene passt.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit JSON: {{"ok": true/false, "problems": ["..."]}}  (ok=false nur bei Punkt 1–3 oder einem schwachen Hook)"""
     return gemini_json(prompt, temperature=0.2)
@@ -280,7 +280,7 @@ def build_timeline(script, words):
         idx = [k for k, sc in enumerate(scene_of) if sc == i]
         start = 0.0 if i == 0 else times[idx[0]][0] - 0.08
         scenes.append({'start': max(0.0, start), 'visual': s['visual']})
-    end = times[-1][1] + 1.0
+    end = times[-1][1] + 0.25
     for i, sc in enumerate(scenes):
         sc['end'] = scenes[i + 1]['start'] if i + 1 < len(scenes) else end
     wl = [{'s': s, 'e': e, 'w': w} for w, (s, e) in zip(tokens, times)]
@@ -304,7 +304,7 @@ def main():
     ap.add_argument('niche', choices=list(NICHES)); ap.add_argument('--topic'); ap.add_argument('--hints')
     ap.add_argument('--style', choices=['pictogram', 'cartoon', 'auto'], default='auto',
                     help='auto = alternate between both styles')
-    ap.add_argument('--music', action='store_true', help='synthetic music bed (default: none, add a sound in the app)')
+    ap.add_argument('--no-music', action='store_true', help='ohne Musik (Standard: eigene lizenzfreie Musik je Bereich)')
     a = ap.parse_args()
     n = NICHES[a.niche]
 
@@ -320,6 +320,7 @@ def main():
     else:
         raise SystemExit('Skript hat die Prüfung 3x nicht bestanden')
 
+    script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     script = assign_poses(script)
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
     job = os.path.join(OUT, f"{stamp}_{a.niche}_{slugify(script['title'])}")
@@ -330,12 +331,12 @@ def main():
     text = ' '.join(s['say'] for s in script['scenes'])
     words = make_tts(text, n['style'], os.path.join(job, 'voice.wav'))
     scenes, caps, dur = build_timeline(script, words)
-    style = a.style if a.style != 'auto' else ('cartoon' if len(history()) % 2 else 'pictogram')
+    style = a.style if a.style != 'auto' else 'pictogram'  # fester Look: schwarz, weiße Figur, Neongrün
     print(f'Stil: {style}', file=sys.stderr)
     json.dump({'theme': n['theme'], 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
-    cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--music'] if a.music else [])
+    cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
 
     caption = script['caption'].strip() + '\n\n' + ' '.join(script.get('hashtags', [])[:8])

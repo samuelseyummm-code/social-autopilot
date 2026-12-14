@@ -371,6 +371,7 @@ const SCENES = {
 
 // ---------- pictogram style (black, white figures, neon accent) ----------
 const PG = { bg: '#000', fig: '#f2f2f2', dim: '#7c7c7c', acc: '#c6ff3d', red: '#ff4d5e', ground: 1030 };
+const PDY = 300; // Szenen-Inhalt sitzt tiefer, oben ist Platz für die Untertitel
 const PFONT = '"Avenir Next", "Helvetica Neue", Arial, sans-serif';
 const ICON_CACHE = {};
 
@@ -393,12 +394,23 @@ function icon(e, x, y, size, p = 1, color = PG.acc, glowAmt = 35) {
 }
 
 function pBg(t) {
-  ctx.fillStyle = PG.bg; ctx.fillRect(0, 0, W, H);
-  const g = ctx.createRadialGradient(W / 2, 800, 50, W / 2, 800, 900);
-  g.addColorStop(0, 'rgba(255,255,255,0.05)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  const g = ctx.createRadialGradient(W / 2, H * 0.48, 80, W / 2, H * 0.48, H * 0.78);
+  g.addColorStop(0, '#1e1e1e'); g.addColorStop(1, '#0a0a0a');
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-  ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = 3; ctx.setLineDash([14, 14]);
-  ctx.beginPath(); ctx.moveTo(0, PG.ground); ctx.lineTo(W, PG.ground); ctx.stroke(); ctx.setLineDash([]);
+  // feines Raster, driftet langsam
+  ctx.strokeStyle = 'rgba(255,255,255,0.045)'; ctx.lineWidth = 2; ctx.beginPath();
+  const off = (t * 6) % 90;
+  for (let x = -off; x < W; x += 90) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+  for (let y = -off; y < H; y += 90) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+  ctx.stroke();
+  // langsamer Staub
+  for (let i = 0; i < 46; i++) {
+    const sx = (i * 7919) % 1000 / 1000, sy = (i * 104729) % 1000 / 1000, sp = 8 + (i % 7) * 4;
+    const x = ((sx * W + Math.sin(t * 0.4 + i) * 26) % W + W) % W, y = ((sy * H - t * sp) % H + H) % H;
+    ctx.fillStyle = `rgba(255,255,255,${0.08 + (i % 5) * 0.03})`; ctx.beginPath(); ctx.arc(x, y, 1.5 + (i % 3), 0, 7); ctx.fill();
+  }
+  ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.lineWidth = 3; ctx.setLineDash([14, 14]);
+  ctx.beginPath(); ctx.moveTo(0, PG.ground + PDY); ctx.lineTo(W, PG.ground + PDY); ctx.stroke(); ctx.setLineDash([]);
 }
 
 // pictogram figure: head + robe body + thick arms, feet at (x, y)
@@ -518,17 +530,29 @@ const SCENES_P = {
 function captionsP(t) {
   const g = DATA.captions.find(g => t >= g[0].s - 0.05 && t < g[g.length - 1].gend);
   if (!g) return;
-  ctx.save(); ctx.translate(W / 2, 1190);
-  ctx.font = `800 66px ${PFONT}`; ctx.textBaseline = 'middle';
-  const words = g.map(x => x.w.toUpperCase()), space = 20;
+  const pop = 1 + 0.06 * (1 - easeOut(prog(t, g[0].s - 0.05, g[0].s + 0.2)));
+  ctx.save(); ctx.translate(W / 2, 200); ctx.scale(pop, pop);
+  ctx.font = `800 80px ${PFONT}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  const words = g.map(x => x.w), space = 22;
   const widths = words.map(w => ctx.measureText(w).width);
   const total = widths.reduce((a, b) => a + b, 0) + space * (words.length - 1);
-  const sc = total > 960 ? 960 / total : 1; ctx.scale(sc, sc);
+  const sc = total > 940 ? 940 / total : 1; ctx.scale(sc, sc);
+  const key = words.reduce((b, w, i) => w.length > words[b].length ? i : b, 0);
   let x = -total / 2;
   words.forEach((w, i) => {
     const active = t >= g[i].s && (i === g.length - 1 || t < g[i + 1].s);
-    ctx.fillStyle = active ? PG.acc : '#fff'; if (active) glow(PG.acc, 18);
-    ctx.fillText(w, x, 0); noGlow(); x += widths[i] + space;
+    const spoken = t >= g[i].s;
+    ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 4;
+    ctx.fillStyle = active ? '#fff' : (spoken ? '#cfcfcf' : '#8a8a8a'); ctx.fillText(w, x, 0);
+    ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+    if (i === key && spoken && g.length > 1) { // roter Auswahlrahmen mit Eck-Punkten
+      const bp = back(prog(t, g[i].s, g[i].s + 0.15)), bx = x - 12, by = -54, bw = widths[i] + 24, bh = 108;
+      ctx.save(); ctx.globalAlpha = bp; ctx.strokeStyle = PG.red; ctx.lineWidth = 4; ctx.fillStyle = PG.red;
+      ctx.strokeRect(bx, by, bw, bh);
+      for (const [cx, cy] of [[bx, by], [bx + bw, by], [bx, by + bh], [bx + bw, by + bh]]) { ctx.beginPath(); ctx.arc(cx, cy, 8, 0, 7); ctx.fill(); }
+      ctx.restore();
+    }
+    x += widths[i] + space;
   });
   ctx.restore();
 }
@@ -567,9 +591,9 @@ window.draw = function (t) {
   if (i < 0) i = DATA.scenes.length - 1;
   const sc = DATA.scenes[i], l = t - sc.start;
   if (DATA.style !== 'cartoon') { // default: pictogram style
-    ctx.save(); const pp = 1 + 0.035 * (1 - easeOut(prog(l, 0, 0.3)));
+    ctx.save(); const pp = (1 + 0.09 * (1 - easeOut(prog(l, 0, 0.35)))) * (1 + 0.012 * Math.min(l, 4));
     ctx.translate(W / 2, H / 2); ctx.scale(pp, pp); ctx.translate(-W / 2, -H / 2);
-    pBg(t); (SCENES_P[sc.visual.type] || SCENES_P.icon)(sc.visual, l); ctx.restore();
+    pBg(t); ctx.translate(0, PDY); (SCENES_P[sc.visual.type] || SCENES_P.icon)(sc.visual, l); ctx.restore();
     const fl = 1 - prog(l, 0, 0.1); if (fl > 0 && i > 0) { ctx.fillStyle = `rgba(255,255,255,${fl * 0.12})`; ctx.fillRect(0, 0, W, H); }
     captionsP(t); return;
   }

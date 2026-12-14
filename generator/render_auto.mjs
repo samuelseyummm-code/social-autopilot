@@ -38,6 +38,10 @@ function makeAudio() {
       const x = k / SR; L[bs + k] += Math.sin(2 * Math.PI * (38 + 50 * Math.exp(-x * 6)) * x) * Math.exp(-x * 2.5) * 0.3;
     }
   }
+  // pop/click auf jede Szene + Tick pro Untertitel-Gruppe (UI-Gefühl wie im Beispielvideo)
+  const pop = (t0, f0, g) => { const a = Math.floor(t0 * SR); for (let k = 0; k < 0.12 * SR && a + k < N; k++) { const x = k / SR; if (a + k >= 0) L[a + k] += Math.sin(2 * Math.PI * (f0 + 500 * Math.exp(-x * 40)) * x) * Math.exp(-x * 35) * g; } };
+  for (const sc of tl.scenes.slice(1)) pop(sc.start + 0.02, 330, 0.28);
+  for (const c of (tl.captions || [])) if (c[0]) pop(c[0].s, 900, 0.07);
   const pcm = Buffer.alloc(N * 2);
   for (let i = 0; i < N; i++) pcm.writeInt16LE(Math.max(-1, Math.min(1, L[i])) * 32767 | 0, i * 2);
   fs.writeFileSync(path.join(JOB, 'fx.raw'), pcm);

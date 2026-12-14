@@ -496,3 +496,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 18:30"
   approved: true
+
+- id: wenn-du-dich-unsichtbar-fuhlst
+  drive_id: 14GHWb5w5Up0Gii8DlgInoKGQ2fTcLlJA
+  niche: glaube
+  style: cartoon
+  title: "Wenn du dich unsichtbar fühlst"
+  description: "Egal wie laut die Welt ist oder wer dich gerade übersieht: Für Gott bist du immer im Fokus. Wann hast du dich das letzte Mal so richtig gesehen gefühlt?"
+  hashtags: ["#glaubensimpuls", "#jesussiehtdich", "#nichtallein", "#hoffnung", "#jedentageinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 21:30"
+  approved: true

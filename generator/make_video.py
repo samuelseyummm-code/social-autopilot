@@ -127,7 +127,7 @@ Bereich: {n['label']}. {n['brief']}
 Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 
 Regeln:
-- Gesprochene Länge 85–95 Sekunden (190–215 Wörter insgesamt, NICHT kürzer – das Video muss länger als 80 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
+- Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
 - 14–20 Szenen (alle 4–7 Sekunden ein Bildwechsel). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).

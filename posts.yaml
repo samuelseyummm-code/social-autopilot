@@ -485,3 +485,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 18:30"
   approved: true
+
+- id: der-geheime-router-trick
+  drive_id: 1cs0NxOKDJ1nit-8kjELZ-3N-_k_2tfh8
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Router-Trick"
+  description: "Hättest du gedacht, dass der Standort so viel ausmacht? Probier es aus und schreib in die Kommentare, wie viele Balken du jetzt hast!"
+  hashtags: ["#lifehack", "#wlan", "#alltagstipps", "#router", "#internet", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-15 15:30"
+  approved: true

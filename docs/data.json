@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T08:01+01:00",
+  "generated_at": "2026-12-14T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 7794,
       "views_prev_7d": 0,
-      "posts": 31
+      "posts": 32
     },
     "tiktok": {
       "followers": 3,
@@ -803,6 +803,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-spulmaschinen-trick",
+      "title": "Der geheime Spülmaschinen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/gUkLFItVX5s",
+      "remote_id": "gUkLFItVX5s",
+      "posted_at": "2026-12-14T09:31:30.736953+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -818,8 +831,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 557,
-      "posts": 3
+      "avg_views": 418,
+      "posts": 4
     },
     {
       "hour": 12,
@@ -1560,7 +1573,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 10
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -1654,16 +1667,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-spulmaschinen-trick",
-        "title": "Der geheime Spülmaschinen-Trick",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Mo 14.12. 09:30",
-        "body": "Wusstest du, dass fast jede Spülmaschine diesen Hebel hat? Kanntest du diese Funktion schon?\n#lifehacks #haushaltstipps #kuechentricks #spuelmaschine #alltagstipps",
-        "status": "freigegeben",
-        "at": "2026-12-14T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "das-geheimnis-fur-eine-massive-brust",
         "title": "Das Geheimnis für eine massive Brust",
@@ -1859,13 +1862,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Matratze milbenfrei machen",
-          "views": 318,
-          "likes": 3,
+          "title": "Der geheime Spülmaschinen-Trick",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/g8zOiOoP_Bc",
-          "posted_at": "2026-12-13T21:31:31.121219+01:00"
+          "url": "https://youtu.be/gUkLFItVX5s",
+          "posted_at": "2026-12-14T09:31:30.736953+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -1988,7 +1991,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T08:01+01:00"
+    "updated": "2026-12-14T09:31+01:00"
   },
   "errors": [
     {

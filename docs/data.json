@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T21:32+01:00",
+  "generated_at": "2026-12-14T23:00+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
-      "views_7d": 7794,
+      "views_7d": 8037,
       "views_prev_7d": 0,
       "posts": 35
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
-      "views_7d": 651,
+      "views_7d": 728,
       "views_prev_7d": 0,
       "posts": 17
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-14",
-      "youtube": 446,
-      "tiktok": 1,
+      "youtube": 689,
+      "tiktok": 78,
       "instagram": 0
     }
   ],
@@ -213,7 +213,7 @@
       "url": "https://youtu.be/s7_Ztaghw-I",
       "remote_id": "s7_Ztaghw-I",
       "posted_at": "2026-12-12T21:31:29.927641+01:00",
-      "views": 1027,
+      "views": 1030,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/RJ9A477yr_k",
       "remote_id": "RJ9A477yr_k",
       "posted_at": "2026-12-12T09:31:29.633164+01:00",
-      "views": 923,
+      "views": 951,
       "likes": 10,
       "comments": 0,
       "shares": 0,
@@ -265,7 +265,7 @@
       "url": "https://youtu.be/XF5zgfMxOag",
       "remote_id": "XF5zgfMxOag",
       "posted_at": "2026-12-12T18:31:28.828664+01:00",
-      "views": 817,
+      "views": 831,
       "likes": 5,
       "comments": 0,
       "shares": 0,
@@ -278,7 +278,7 @@
       "url": "https://youtu.be/ZAnGEymwE0I",
       "remote_id": "ZAnGEymwE0I",
       "posted_at": "2026-12-13T09:31:34.948890+01:00",
-      "views": 473,
+      "views": 474,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -291,7 +291,7 @@
       "url": "https://youtu.be/T2vemLLXtyg",
       "remote_id": "T2vemLLXtyg",
       "posted_at": "2026-12-11T15:31:34.969893+01:00",
-      "views": 396,
+      "views": 395,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -304,11 +304,11 @@
       "url": "https://youtu.be/g8zOiOoP_Bc",
       "remote_id": "g8zOiOoP_Bc",
       "posted_at": "2026-12-13T21:31:31.121219+01:00",
-      "views": 318,
+      "views": 314,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.9
+      "engagement": 1.0
     },
     {
       "id": "fettige-dosen-sekundenschnell-sauber",
@@ -363,13 +363,26 @@
       "engagement": 0.8
     },
     {
+      "id": "das-geheimnis-fur-eine-massive-brust",
+      "title": "Das Geheimnis für eine massive Brust",
+      "platform": "youtube",
+      "url": "https://youtu.be/CTZWQrC5_Bg",
+      "remote_id": "CTZWQrC5_Bg",
+      "posted_at": "2026-12-14T12:31:30.069162+01:00",
+      "views": 188,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.5
+    },
+    {
       "id": "stark-bei-kritik",
       "title": "Stark bei Kritik",
       "platform": "youtube",
       "url": "https://youtu.be/Ll4Z8VKgS_A",
       "remote_id": "Ll4Z8VKgS_A",
       "posted_at": "2026-12-11T21:31:31.209034+01:00",
-      "views": 170,
+      "views": 169,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -395,7 +408,7 @@
       "url": "https://youtu.be/VgXcjA0lZoo",
       "remote_id": "VgXcjA0lZoo",
       "posted_at": "2026-12-13T15:31:30.404995+01:00",
-      "views": 143,
+      "views": 146,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -408,7 +421,7 @@
       "url": "https://youtu.be/e7RTLBW6wzE",
       "remote_id": "e7RTLBW6wzE",
       "posted_at": "2026-12-13T12:31:32.040981+01:00",
-      "views": 87,
+      "views": 88,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -426,6 +439,19 @@
       "comments": 0,
       "shares": 1,
       "engagement": 5.1
+    },
+    {
+      "id": "der-kadenz-fehler",
+      "title": "Der Kadenz-Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719121187938356513",
+      "remote_id": "7719121187938356513",
+      "posted_at": "2026-12-12T18:31:28.828664+01:00",
+      "views": 75,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 9.3
     },
     {
       "id": "wohin-mit-deinen-sorgen",
@@ -447,11 +473,11 @@
       "url": "https://www.tiktok.com/video/7717794735770914081",
       "remote_id": "7717794735770914081",
       "posted_at": "2026-12-08T18:43:33.594410+01:00",
-      "views": 69,
+      "views": 70,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "engagement": 7.2
+      "engagement": 7.1
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -460,11 +486,11 @@
       "url": "https://www.tiktok.com/video/7717794899113856295",
       "remote_id": "7717794899113856295",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
-      "views": 68,
-      "likes": 7,
+      "views": 69,
+      "likes": 8,
       "comments": 0,
       "shares": 0,
-      "engagement": 10.3
+      "engagement": 11.6
     },
     {
       "id": "falsch-verstanden",
@@ -525,7 +551,7 @@
       "url": "https://youtu.be/YBqpSeC3JrU",
       "remote_id": "YBqpSeC3JrU",
       "posted_at": "2026-12-13T18:31:29.096236+01:00",
-      "views": 61,
+      "views": 59,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -603,7 +629,7 @@
       "url": "https://youtu.be/XF8DW1yeg_U",
       "remote_id": "XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -636,6 +662,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-spulmaschinen-trick",
+      "title": "Der geheime Spülmaschinen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/gUkLFItVX5s",
+      "remote_id": "gUkLFItVX5s",
+      "posted_at": "2026-12-14T09:31:30.736953+01:00",
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "brot-richtig-einfrieren",
       "title": "brot-richtig-einfrieren",
       "platform": "youtube",
@@ -643,6 +682,19 @@
       "remote_id": "ABIc8hBjv4M",
       "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-screenshot-trick",
+      "title": "Der geheime Screenshot-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/LksRpV0xSsU",
+      "remote_id": "LksRpV0xSsU",
+      "posted_at": "2026-12-14T15:31:38.076217+01:00",
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -792,64 +844,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-kadenz-fehler",
-      "title": "Der Kadenz-Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-12T18:31:28.828664+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-spulmaschinen-trick",
-      "title": "Der geheime Spülmaschinen-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/gUkLFItVX5s",
-      "remote_id": "gUkLFItVX5s",
-      "posted_at": "2026-12-14T09:31:30.736953+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "das-geheimnis-fur-eine-massive-brust",
-      "title": "Das Geheimnis für eine massive Brust",
-      "platform": "youtube",
-      "url": "https://youtu.be/CTZWQrC5_Bg",
-      "remote_id": "CTZWQrC5_Bg",
-      "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "das-geheimnis-fur-eine-massive-brust",
       "title": "Das Geheimnis für eine massive Brust",
       "platform": "tiktok",
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-screenshot-trick",
-      "title": "Der geheime Screenshot-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/LksRpV0xSsU",
-      "remote_id": "LksRpV0xSsU",
-      "posted_at": "2026-12-14T15:31:38.076217+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -896,12 +896,12 @@
     },
     {
       "hour": 9,
-      "avg_views": 418,
+      "avg_views": 426,
       "posts": 4
     },
     {
       "hour": 12,
-      "avg_views": 94,
+      "avg_views": 121,
       "posts": 7
     },
     {
@@ -911,12 +911,12 @@
     },
     {
       "hour": 15,
-      "avg_views": 147,
+      "avg_views": 148,
       "posts": 4
     },
     {
       "hour": 18,
-      "avg_views": 405,
+      "avg_views": 416,
       "posts": 8
     },
     {
@@ -931,7 +931,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 168,
+      "avg_views": 167,
       "posts": 11
     },
     {
@@ -945,7 +945,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-14T06:01+01:00",
+    "updated": "2026-12-14T23:00+01:00",
     "platforms": {
       "youtube": {
         "rated": 21,
@@ -959,7 +959,7 @@
           },
           {
             "key": 21,
-            "score": 4.36,
+            "score": 4.35,
             "n": 5
           },
           {
@@ -976,7 +976,7 @@
           },
           {
             "key": "Fr",
-            "score": 20.15,
+            "score": 20.13,
             "n": 5
           },
           {
@@ -993,17 +993,17 @@
           },
           {
             "key": "#bibelvers",
-            "score": 26.12,
+            "score": 26.1,
             "n": 3
           },
           {
             "key": "#glaube",
-            "score": 11.86,
+            "score": 11.85,
             "n": 8
           },
           {
             "key": "#hoffnung",
-            "score": 11.16,
+            "score": 11.15,
             "n": 8
           },
           {
@@ -1032,14 +1032,14 @@
         "title_length": [
           {
             "key": "kurz (≤40 Zeichen)",
-            "score": 8.52,
+            "score": 8.51,
             "n": 21
           }
         ],
         "best_niches": [
           {
             "key": "glaube",
-            "score": 10.86,
+            "score": 10.85,
             "n": 9
           },
           {
@@ -1056,7 +1056,7 @@
         "best_styles": [
           {
             "key": "cartoon",
-            "score": 9.98,
+            "score": 9.97,
             "n": 11
           },
           {
@@ -1195,10 +1195,10 @@
               "#hoffnung"
             ],
             "title_len": 20,
-            "views": 396,
+            "views": 395,
             "niche": "glaube",
             "style": "cartoon",
-            "score": 19.8
+            "score": 19.75
           },
           {
             "id": "der-latzug-fehler",
@@ -1232,10 +1232,10 @@
               "#alltag"
             ],
             "title_len": 16,
-            "views": 170,
+            "views": 169,
             "niche": "glaube",
             "style": "cartoon",
-            "score": 8.5
+            "score": 8.45
           }
         ],
         "flops": [
@@ -1632,13 +1632,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 8445,
+      "reach": 8765,
       "reachDelta": "erste Woche",
-      "eng": 95,
+      "eng": 104,
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 4
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -1660,7 +1660,7 @@
             1585,
             2037,
             2556,
-            446
+            689
           ]
         },
         {
@@ -1672,7 +1672,7 @@
             414,
             230,
             6,
-            1
+            78
           ]
         }
       ]
@@ -1691,7 +1691,7 @@
     "top": [
       {
         "title": "Klamotten ohne Bügeleisen glätten (YouTube)",
-        "value": 1027
+        "value": 1030
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
@@ -1699,7 +1699,7 @@
       },
       {
         "title": "Der geheime Folien-Trick (YouTube)",
-        "value": 923
+        "value": 951
       },
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
@@ -1707,7 +1707,7 @@
       },
       {
         "title": "Der Kadenz-Fehler (YouTube)",
-        "value": 817
+        "value": 831
       }
     ],
     "accounts": [
@@ -1750,6 +1750,16 @@
         "body": "Sorgen können uns komplett lähmen und rauben die Kraft für das Hier und Jetzt. Welcher Vers hilft dir am meisten, wenn die Angst zu groß wird?\n#angst#vertrauen#glaube#zukunft#bibelvers#jedenbildungseinbisschenstärker",
         "status": "freigegeben",
         "at": "2026-12-15T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-router-trick",
+        "title": "Der geheime Router-Trick",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Di 15.12. 15:30",
+        "body": "Hättest du gedacht, dass der Standort so viel ausmacht? Probier es aus und schreib in die Kommentare, wie viele Balken du jetzt hast!\n#lifehack #wlan #alltagstipps #router #internet",
+        "status": "freigegeben",
+        "at": "2026-12-15T15:30:00+01:00",
         "video": null
       },
       {
@@ -1894,9 +1904,9 @@
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
-        "views7": 7794,
+        "views7": 8037,
         "views7Delta": "erste Woche",
-        "eng7": 59,
+        "eng7": 60,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -1918,7 +1928,7 @@
                 1585,
                 2037,
                 2556,
-                446
+                689
               ]
             }
           ]
@@ -1926,7 +1936,7 @@
         "top": [
           {
             "title": "Klamotten ohne Bügeleisen glätten",
-            "value": 1027
+            "value": 1030
           },
           {
             "title": "Der Latzug Fehler",
@@ -1934,7 +1944,7 @@
           },
           {
             "title": "Der geheime Folien-Trick",
-            "value": 923
+            "value": 951
           },
           {
             "title": "Wohin mit deinen Sorgen?",
@@ -1942,26 +1952,26 @@
           },
           {
             "title": "Der Kadenz-Fehler",
-            "value": 817
+            "value": 831
           }
         ]
       },
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Fettige Dosen sekundenschnell sauber",
-          "views": 54,
-          "likes": 2,
+          "title": "Der Kadenz-Fehler",
+          "views": 75,
+          "likes": 7,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7718472091221183777",
-          "posted_at": "2026-12-12T12:31:31.399458+01:00"
+          "url": "https://www.tiktok.com/video/7719121187938356513",
+          "posted_at": "2026-12-12T18:31:28.828664+01:00"
         },
         "followers": 3,
         "followersDelta": "+3 diese Woche",
-        "views7": 651,
+        "views7": 728,
         "views7Delta": "erste Woche",
-        "eng7": 36,
+        "eng7": 44,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -1983,7 +1993,7 @@
                 414,
                 230,
                 6,
-                1
+                78
               ]
             }
           ]
@@ -1994,26 +2004,26 @@
             "value": 79
           },
           {
+            "title": "Der Kadenz-Fehler",
+            "value": 75
+          },
+          {
             "title": "Wohin mit deinen Sorgen?",
             "value": 73
           },
           {
             "title": "Der geheime Tastatur-Trick",
-            "value": 69
+            "value": 70
           },
           {
             "title": "Das Geheimnis für dickere Arme",
-            "value": 68
-          },
-          {
-            "title": "Falsch verstanden",
-            "value": 63
+            "value": 69
           }
         ]
       }
     },
     "learned": [],
-    "updated": "2026-12-14T21:32+01:00"
+    "updated": "2026-12-14T23:00+01:00"
   },
   "errors": [
     {

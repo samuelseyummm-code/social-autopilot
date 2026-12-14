@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:01+01:00",
+  "updated": "2026-12-14T23:00+01:00",
   "platforms": {
     "youtube": {
       "rated": 21,
@@ -13,7 +13,7 @@
         },
         {
           "key": 21,
-          "score": 4.36,
+          "score": 4.35,
           "n": 5
         },
         {
@@ -30,7 +30,7 @@
         },
         {
           "key": "Fr",
-          "score": 20.15,
+          "score": 20.13,
           "n": 5
         },
         {
@@ -47,17 +47,17 @@
         },
         {
           "key": "#bibelvers",
-          "score": 26.12,
+          "score": 26.1,
           "n": 3
         },
         {
           "key": "#glaube",
-          "score": 11.86,
+          "score": 11.85,
           "n": 8
         },
         {
           "key": "#hoffnung",
-          "score": 11.16,
+          "score": 11.15,
           "n": 8
         },
         {
@@ -86,14 +86,14 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 8.52,
+          "score": 8.51,
           "n": 21
         }
       ],
       "best_niches": [
         {
           "key": "glaube",
-          "score": 10.86,
+          "score": 10.85,
           "n": 9
         },
         {
@@ -110,7 +110,7 @@
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 9.98,
+          "score": 9.97,
           "n": 11
         },
         {
@@ -249,10 +249,10 @@
             "#hoffnung"
           ],
           "title_len": 20,
-          "views": 396,
+          "views": 395,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 19.8
+          "score": 19.75
         },
         {
           "id": "der-latzug-fehler",
@@ -286,10 +286,10 @@
             "#alltag"
           ],
           "title_len": 16,
-          "views": 170,
+          "views": 169,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 8.5
+          "score": 8.45
         }
       ],
       "flops": [

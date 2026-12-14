@@ -35,7 +35,7 @@ def post(item: dict) -> dict:
         body = {
             "snippet": {
                 "title": item["title"][:100],
-                "description": caption({**item, "title": ""}, 5000),
+                "description": (caption({**item, "title": ""}, 4980).rstrip() + "\n\n#Shorts"),  # senkrecht + unter 3 Min = Short
                 "tags": [h.lstrip("#") for h in item.get("hashtags", [])],
                 "categoryId": str(cfg.get("category_id", "22")),
             },

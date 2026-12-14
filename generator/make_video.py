@@ -311,7 +311,14 @@ def main():
     feedback = None
     for attempt in range(3):
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
-        script = fill_verses(write_script(a.niche, a.topic, feedback, a.hints), a.niche)
+        raw = write_script(a.niche, a.topic, feedback, a.hints)
+        if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
+            raw = next((x for x in raw if isinstance(x, dict) and 'scenes' in x), None)
+        if not isinstance(raw, dict) or not raw.get('scenes'):
+            print('  Antwort hatte nicht das erwartete Format, neuer Versuch', file=sys.stderr)
+            feedback = 'Antworte ausschließlich mit EINEM JSON-Objekt {"title":...,"scenes":[...],"caption":...,"hashtags":[...]}, keine Liste.'
+            continue
+        script = fill_verses(raw, a.niche)
         n_words = sum(len(s['say'].split()) for s in script['scenes'])
         if n_words < 200:  # unter ca. 75 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
             feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 225 sein (Video über 85 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'

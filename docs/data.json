@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:31+01:00",
+  "generated_at": "2026-12-14T17:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -1612,7 +1612,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 3
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -1725,6 +1725,16 @@
         "status": "freigegeben",
         "at": "2026-12-15T09:30:00+01:00",
         "video": "videos/der-uberstretching-fehler-beim-schulterd.mp4"
+      },
+      {
+        "id": "angst-vor-der-zukunft",
+        "title": "Angst vor der Zukunft",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 15.12. 12:30",
+        "body": "Sorgen können uns komplett lähmen und rauben die Kraft für das Hier und Jetzt. Welcher Vers hilft dir am meisten, wenn die Angst zu groß wird?\n#angst#vertrauen#glaube#zukunft#bibelvers#jedenbildungseinbisschenstärker",
+        "status": "freigegeben",
+        "at": "2026-12-15T12:30:00+01:00",
+        "video": null
       },
       {
         "id": "der-ruder-fehler",
@@ -1977,7 +1987,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T15:31+01:00"
+    "updated": "2026-12-14T17:01+01:00"
   },
   "errors": [
     {

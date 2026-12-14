@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-14T11:01+01:00",
+  "generated_at": "2026-12-14T12:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 7794,
       "views_prev_7d": 0,
-      "posts": 32
+      "posts": 33
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 651,
       "views_prev_7d": 0,
-      "posts": 15
+      "posts": 16
     },
     "instagram": {
       "followers": null,
@@ -816,6 +816,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "das-geheimnis-fur-eine-massive-brust",
+      "title": "Das Geheimnis für eine massive Brust",
+      "platform": "youtube",
+      "url": "https://youtu.be/CTZWQrC5_Bg",
+      "remote_id": "CTZWQrC5_Bg",
+      "posted_at": "2026-12-14T12:31:30.069162+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "das-geheimnis-fur-eine-massive-brust",
+      "title": "Das Geheimnis für eine massive Brust",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-14T12:31:30.069162+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -836,8 +862,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 131,
-      "posts": 5
+      "avg_views": 94,
+      "posts": 7
     },
     {
       "hour": 14,
@@ -1573,7 +1599,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -1668,16 +1694,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "das-geheimnis-fur-eine-massive-brust",
-        "title": "Das Geheimnis für eine massive Brust",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 14.12. 12:30",
-        "body": "Muskelaufbau entsteht vor allem in der Dehnung unter Last. Trainierst du deine Brust schon mit vollem Bewegungsumfang oder hebst du noch fürs Ego?\n#brusttraining #muskelaufbautipps #fitnesswissen #gymtipps #hypertrophie",
-        "status": "freigegeben",
-        "at": "2026-12-14T12:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "du-musst-nicht-stark-sein",
         "title": "Du musst nicht stark sein",
         "type": "Post · YouTube",
@@ -1759,6 +1775,13 @@
       }
     ],
     "tiktok_drafts": [
+      {
+        "id": "das-geheimnis-fur-eine-massive-brust",
+        "title": "Das Geheimnis für eine massive Brust",
+        "at": "2026-12-14T12:31:30.069162+01:00",
+        "caption": "Das Geheimnis für eine massive Brust\n\nMuskelaufbau entsteht vor allem in der Dehnung unter Last. Trainierst du deine Brust schon mit vollem Bewegungsumfang oder hebst du noch fürs Ego?\n\n#brusttraining #muskelaufbautipps #fitnesswissen #gymtipps #hypertrophie #christlichertiktok #bibelvers #glaube",
+        "video_url": "https://drive.google.com/file/d/1IFAMofctUSaSO44r_gxLx_g8VAYTl9v4/view?usp=drivesdk"
+      },
       {
         "id": "der-kadenz-fehler",
         "title": "Der Kadenz-Fehler",
@@ -1862,13 +1885,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Spülmaschinen-Trick",
+          "title": "Das Geheimnis für eine massive Brust",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/gUkLFItVX5s",
-          "posted_at": "2026-12-14T09:31:30.736953+01:00"
+          "url": "https://youtu.be/CTZWQrC5_Bg",
+          "posted_at": "2026-12-14T12:31:30.069162+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -1991,7 +2014,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T11:01+01:00"
+    "updated": "2026-12-14T12:32+01:00"
   },
   "errors": [
     {

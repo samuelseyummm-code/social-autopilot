@@ -452,3 +452,14 @@
   platforms: [youtube]
   publish_at: "2026-12-14 15:30"
   approved: true
+
+- id: der-uberstretching-fehler-beim-schulterd
+  video: videos/der-uberstretching-fehler-beim-schulterd.mp4
+  niche: gym
+  style: pictogram
+  title: "Der Überstretching-Fehler beim Schulterdrücken"
+  description: "Schluss mit halben Gains! Achtest du beim Schulterdrücken auf die kontinuierliche Spannung im Muskel? Schreib es in die Kommentare!"
+  hashtags: ["#fitnessdeutschland", "#krafttraining", "#schultertraining", "#gymtipps", "#muskelaufbau", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-15 09:30"
+  approved: true

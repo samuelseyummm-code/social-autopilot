@@ -463,3 +463,14 @@
   platforms: [youtube]
   publish_at: "2026-12-15 09:30"
   approved: true
+
+- id: nie-gut-genug
+  drive_id: 1K6xfLvIwCY_lVENYc9rNWWOnLSCc2xgo
+  niche: glaube
+  style: pictogram
+  title: "Nie gut genug?"
+  description: "Du musst dir Liebe nicht erarbeiten. Für Gott bist du längst wertvoll. In welchen Momenten spürst du den Leistungsdruck am meisten?"
+  hashtags: ["#selbstwert", "#glaube", "#dubistgenug", "#bibelvers", "#jesaja43", "#hoffnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 12:30"
+  approved: true

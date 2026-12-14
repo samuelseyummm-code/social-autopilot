@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T14:01+01:00",
+  "generated_at": "2026-12-14T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 7794,
       "views_prev_7d": 0,
-      "posts": 33
+      "posts": 34
     },
     "tiktok": {
       "followers": 3,
@@ -842,6 +842,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-screenshot-trick",
+      "title": "Der geheime Screenshot-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/LksRpV0xSsU",
+      "remote_id": "LksRpV0xSsU",
+      "posted_at": "2026-12-14T15:31:38.076217+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -872,8 +885,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 196,
-      "posts": 3
+      "avg_views": 147,
+      "posts": 4
     },
     {
       "hour": 18,
@@ -1599,7 +1612,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 2
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -1702,6 +1715,16 @@
         "status": "freigegeben",
         "at": "2026-12-14T21:30:00+01:00",
         "video": null
+      },
+      {
+        "id": "der-uberstretching-fehler-beim-schulterd",
+        "title": "Der Überstretching-Fehler beim Schulterdrücken",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Di 15.12. 09:30",
+        "body": "Schluss mit halben Gains! Achtest du beim Schulterdrücken auf die kontinuierliche Spannung im Muskel? Schreib es in die Kommentare!\n#fitnessdeutschland #krafttraining #schultertraining #gymtipps #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-15T09:30:00+01:00",
+        "video": "videos/der-uberstretching-fehler-beim-schulterd.mp4"
       },
       {
         "id": "der-ruder-fehler",
@@ -1825,13 +1848,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Das Geheimnis für eine massive Brust",
+          "title": "Der geheime Screenshot-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/CTZWQrC5_Bg",
-          "posted_at": "2026-12-14T12:31:30.069162+01:00"
+          "url": "https://youtu.be/LksRpV0xSsU",
+          "posted_at": "2026-12-14T15:31:38.076217+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -1954,7 +1977,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T14:01+01:00"
+    "updated": "2026-12-14T15:31+01:00"
   },
   "errors": [
     {

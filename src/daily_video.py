@@ -21,7 +21,7 @@ from common import POSTS_FILE, ROOT, config, load_yaml, now
 GEN = ROOT / "generator"
 NICHES = ["glaube", "lifehack", "gym"]
 DAYS_AHEAD = 1    # plant heute + morgen
-MAX_PER_RUN = 10  # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
+MAX_PER_RUN = 6   # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
 
 
 def free_slots(posts: list) -> list[str]:

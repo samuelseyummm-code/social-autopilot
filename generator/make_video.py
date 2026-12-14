@@ -127,12 +127,12 @@ Bereich: {n['label']}. {n['brief']}
 Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 
 Regeln:
-- Gesprochene Länge 15–25 Sekunden (45–65 Wörter insgesamt), Du-Form, Alltagssprache, kurze Sätze.
+- Gesprochene Länge 85–95 Sekunden (190–215 Wörter insgesamt, NICHT kürzer – das Video muss länger als 80 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
-- 5–8 Szenen. "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
+- 14–20 Szenen (alle 4–7 Sekunden ein Bildwechsel). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
 - Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
-- LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter).
+- LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in "say".
 - Alles muss sachlich stimmen. Nichts erfinden.
 {scene_types}

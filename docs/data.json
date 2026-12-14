@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:32+01:00",
+  "generated_at": "2026-12-14T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -1599,7 +1599,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 8
+      "planned": 2
     },
     "trend": {
       "labels": [
@@ -1694,83 +1694,23 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "du-musst-nicht-stark-sein",
-        "title": "Du musst nicht stark sein",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Mo 14.12. 15:30",
-        "body": "Du musst nicht immer alles alleine schaffen. Gott sieht deine Müdigkeit und schenkt dir neue Kraft. Fühlst du dich gerade eher energiegeladen oder erschöpft?\n#glaube #krafttanken #hoffnung #erschöpft #bibelvers #jesus",
-        "status": "freigegeben",
-        "at": "2026-12-14T15:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "wenn-der-akku-leer-ist",
-        "title": "Wenn der Akku leer ist",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 14.12. 18:30",
-        "body": "Du musst nicht immer stark sein. Wann hast du dir das letzte Mal erlaubt, einfach durchzuatmen?\n#krafttanken #glaubeimalltag #jesaja40 #innereruhe #vertrauen",
-        "status": "freigegeben",
-        "at": "2026-12-14T18:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "der-ladebuchsen-trick",
-        "title": "Der Ladebuchsen-Trick",
+        "id": "uberforderung-im-alltag",
+        "title": "Überforderung im Alltag",
         "type": "Post · YouTube + TikTok",
         "meta": "Geplant für Mo 14.12. 21:30",
-        "body": "Bevor du Geld für ein neues Kabel oder eine Reparatur ausgibst, probier zuerst diesen einfachen Trick! Wann hast du deine Ladebuchse zuletzt gereinigt?\n#lifehacks #tippsundtricks #handytricks #alltagstipps #smartphonetipps #geldsparen",
+        "body": "Erschöpfung ist kein Versagen, sondern ein Zeichen dafür, dass du Mensch bist. Wann nimmst du dir heute bewusst Zeit für eine Pause?\n#glaube #alltag #ermutigung #ruhe #bibel",
         "status": "freigegeben",
         "at": "2026-12-14T21:30:00+01:00",
         "video": null
       },
       {
-        "id": "das-geheimnis-fur-einen-breiten-rucken",
-        "title": "Das Geheimnis für einen breiten Rücken",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Di 15.12. 09:30",
-        "body": "Mit diesem einfachen Griff- und Technik-Tipp spürst du deinen Latissimus endlich richtig. Spürst du deinen Rücken beim Latziehen schon optimal?\n#rückentraining #muskelaufbau #gymtipps #latissimus #fitnesstipps",
-        "status": "freigegeben",
-        "at": "2026-12-15T09:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "nie-gut-genug",
-        "title": "Nie gut genug?",
+        "id": "der-ruder-fehler",
+        "title": "Der Ruder-Fehler",
         "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 12:30",
-        "body": "Du musst dir Liebe nicht erarbeiten. Für Gott bist du längst wertvoll. In welchen Momenten spürst du den Leistungsdruck am meisten?\n#selbstwert #glaube #dubistgenug #bibelvers #jesaja43 #hoffnung",
+        "meta": "Geplant für Mi 16.12. 12:30",
+        "body": "Spürst du deinen Rücken beim Kabelrudern oder brennt immer nur der Bizeps? Mit dieser Anpassung triffst du sofort den Latissimus. Probierst du es im nächsten Training aus?\n#rudern #kabelrudern #rückentraining #muskelaufbau #fitnessdeutschland #gymtipps",
         "status": "freigegeben",
-        "at": "2026-12-15T12:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "wenn-du-innerlich-weinst",
-        "title": "Wenn du innerlich weinst",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Di 15.12. 15:30",
-        "body": "Du musst vor Gott keine starke Rolle spielen. Er sieht dein Herz genau da, wo es wehtut. Fällt es dir schwer, schwach zu sein?\n#glaube #hoffnung #bibelvers #jesus #trost #gebete",
-        "status": "freigegeben",
-        "at": "2026-12-15T15:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "der-geheime-scanner-trick",
-        "title": "Der geheime Scanner-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 18:30",
-        "body": "Schluss mit teuren Scanner-Apps mit nerviger Werbung! Dein Smartphone kann Dokumente längst von alleine perfekt digitalisieren. Wusstest du das schon oder nutzt du noch eine extra App?\n#lifehacks #smartphonetricks #iphonetrick #androidtipps #tippsundtricks #alltagshacks",
-        "status": "freigegeben",
-        "at": "2026-12-15T18:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "wenn-du-dich-unsichtbar-fuhlst",
-        "title": "Wenn du dich unsichtbar fühlst",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 21:30",
-        "body": "Egal wie laut die Welt ist oder wer dich gerade übersieht: Für Gott bist du immer im Fokus. Wann hast du dich das letzte Mal so richtig gesehen gefühlt?\n#glaubensimpuls #jesussiehtdich #nichtallein #hoffnung #jedentageinbisschenstärker",
-        "status": "freigegeben",
-        "at": "2026-12-15T21:30:00+01:00",
+        "at": "2026-12-16T12:30:00+01:00",
         "video": null
       }
     ],
@@ -2014,7 +1954,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T12:32+01:00"
+    "updated": "2026-12-14T14:01+01:00"
   },
   "errors": [
     {

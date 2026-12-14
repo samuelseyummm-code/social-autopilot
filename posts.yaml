@@ -441,3 +441,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-14 21:30"
   approved: true
+
+- id: der-geheime-screenshot-trick
+  drive_id: 1mvSK0IJNZkMrVl3J76cTwbU2NjFqPweM
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Screenshot-Trick"
+  description: "Schluss mit 10 Screenshots für eine einzige Website! Mit der Funktion 'Ganze Seite' sparst du enorm viel Zeit und Speicherplatz. Kanntest du diese Tricks schon?"
+  hashtags: ["#lifehacks", "#smartphonetricks", "#iphonetips", "#androidtricks", "#tippsundtricks", "#produktivität", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-14 15:30"
+  approved: true

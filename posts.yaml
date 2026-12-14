@@ -474,3 +474,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 12:30"
   approved: true
+
+- id: wenn-du-innerlich-weinst
+  drive_id: 1iy5Shxp7HziE_bOlobo6hhVT8FpAx8Pi
+  niche: glaube
+  style: cartoon
+  title: "Wenn du innerlich weinst"
+  description: "Du musst vor Gott keine starke Rolle spielen. Er sieht dein Herz genau da, wo es wehtut. Fällt es dir schwer, schwach zu sein?"
+  hashtags: ["#glaube", "#hoffnung", "#bibelvers", "#jesus", "#trost", "#gebete", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-15 15:30"
+  approved: true

@@ -474,3 +474,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-15 12:30"
   approved: true
+
+- id: die-last-der-erwartungen
+  drive_id: 1cc4l9ap0R5rvG9sEoeoCXpkpg0F4NWxl
+  niche: glaube
+  style: pictogram
+  title: "Die Last der Erwartungen"
+  description: "Der Druck, es allen recht zu machen, macht auf Dauer kaputt. Du darfst lernen, Lasten abzugeben. Bei wem fällt es dir am schwersten, nein zu sagen?"
+  hashtags: ["#jedenTageinbisschenstaerker", "#glaube", "#druck", "#alltag", "#bibelvers", "#ruhe", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 18:30"
+  approved: true

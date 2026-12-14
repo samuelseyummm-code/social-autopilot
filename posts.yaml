@@ -463,3 +463,14 @@
   platforms: [youtube]
   publish_at: "2026-12-15 09:30"
   approved: true
+
+- id: angst-vor-der-zukunft
+  drive_id: 1Rm2H52EyH2EafXEQv_AGqRtUCa4Q4dY-
+  niche: glaube
+  style: pictogram
+  title: "Angst vor der Zukunft"
+  description: "Sorgen können uns komplett lähmen und rauben die Kraft für das Hier und Jetzt. Welcher Vers hilft dir am meisten, wenn die Angst zu groß wird?"
+  hashtags: ["#angst#vertrauen#glaube#zukunft#bibelvers#jedenbildungseinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 12:30"
+  approved: true

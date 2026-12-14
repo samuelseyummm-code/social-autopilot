@@ -452,3 +452,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-14 21:30"
   approved: true
+
+- id: das-geheimnis-fur-einen-breiten-rucken
+  drive_id: 1a80MvPLOV6t7WaMikHMwknLmqPx_aAX7
+  niche: gym
+  style: cartoon
+  title: "Das Geheimnis für einen breiten Rücken"
+  description: "Mit diesem einfachen Griff- und Technik-Tipp spürst du deinen Latissimus endlich richtig. Spürst du deinen Rücken beim Latziehen schon optimal?"
+  hashtags: ["#rückentraining", "#muskelaufbau", "#gymtipps", "#latissimus", "#fitnesstipps", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-15 09:30"
+  approved: true

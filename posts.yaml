@@ -485,3 +485,14 @@
   platforms: [youtube]
   publish_at: "2026-12-15 15:30"
   approved: true
+
+- id: der-geheime-scanner-trick
+  drive_id: 1ycqKokIAw8TrlIne5sRc4gPU2sd3-kBJ
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Scanner-Trick"
+  description: "Schluss mit teuren Scanner-Apps mit nerviger Werbung! Dein Smartphone kann Dokumente längst von alleine perfekt digitalisieren. Wusstest du das schon oder nutzt du noch eine extra App?"
+  hashtags: ["#lifehacks", "#smartphonetricks", "#iphonetrick", "#androidtipps", "#tippsundtricks", "#alltagshacks", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 18:30"
+  approved: true

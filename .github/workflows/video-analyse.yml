@@ -1,0 +1,27 @@
+name: Video analysieren (Gemini)
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "YouTube-Link (öffentlich oder nicht gelistet)"
+        required: true
+      frage:
+        description: "Was soll Gemini beantworten?"
+        required: true
+        default: "Beschreibe dieses Video genau auf Deutsch: Bildstil, Figuren/Animation, Farben, Schriftart und Untertitel, Schnitt-Tempo (Sekunden pro Szene), Kamerabewegungen, Übergänge, Musik und Soundeffekte, Sprecher, Aufbau und Hook in den ersten 3 Sekunden, Loop-Ende, Länge. Sei konkret mit Zeitangaben."
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Gemini sieht sich das Video an
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          URL: ${{ inputs.url }}
+          FRAGE: ${{ inputs.frage }}
+        run: python tools/video_analyse.py "$URL" "$FRAGE"

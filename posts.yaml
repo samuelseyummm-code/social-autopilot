@@ -507,3 +507,14 @@
   platforms: [youtube]
   publish_at: "2026-12-16 09:30"
   approved: true
+
+- id: der-geheime-pfannen-trick
+  drive_id: 1pZPR87K2KoD1tOfTlMVQWkGakBYxn76l
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Pfannen-Trick"
+  description: "Kanntest du den Wassertropfen-Test schon oder hast du deine Pfannen bisher auch immer zu heiß gemacht? Schreib es in die Kommentare!"
+  hashtags: ["#lifehacks", "#küchentricks", "#haushaltstipps", "#kochen", "#alltagsweisheiten", "#jedenTageinbisschenstärker", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-16 18:30"
+  approved: true

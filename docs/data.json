@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15T14:01+01:00",
+  "generated_at": "2026-12-15T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8102,
       "views_prev_7d": 0,
-      "posts": 37
+      "posts": 38
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 730,
       "views_prev_7d": 0,
-      "posts": 26
+      "posts": 27
     },
     "instagram": {
       "followers": null,
@@ -1024,6 +1024,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-router-trick",
+      "title": "Der geheime Router-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/oN7eQY-5jRg",
+      "remote_id": "oN7eQY-5jRg",
+      "posted_at": "2026-12-15T15:31:33.083658+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wenn-die-eigenen-fehler-dich-festhalten",
+      "title": "Wenn die eigenen Fehler dich festhalten",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T15:31:33.083658+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1059,8 +1085,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 148,
-      "posts": 4
+      "avg_views": 99,
+      "posts": 6
     },
     {
       "hour": 18,
@@ -1880,7 +1906,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -1974,16 +2000,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-router-trick",
-        "title": "Der geheime Router-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 15:30",
-        "body": "Hättest du gedacht, dass der Standort so viel ausmacht? Probier es aus und schreib in die Kommentare, wie viele Balken du jetzt hast!\n#lifehack #wlan #alltagstipps #router #internet",
-        "status": "freigegeben",
-        "at": "2026-12-15T15:30:00+01:00",
-        "video": null
-      },
       {
         "id": "die-last-der-erwartungen",
         "title": "Die Last der Erwartungen",
@@ -2166,13 +2182,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Angst vor der Zukunft",
+          "title": "Der geheime Router-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/--6GIVPY4cM",
-          "posted_at": "2026-12-15T12:31:31.836132+01:00"
+          "url": "https://youtu.be/oN7eQY-5jRg",
+          "posted_at": "2026-12-15T15:31:33.083658+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2295,7 +2311,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T14:01+01:00"
+    "updated": "2026-12-15T15:31+01:00"
   },
   "errors": [
     {

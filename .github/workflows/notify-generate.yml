@@ -1,0 +1,35 @@
+name: Video-Bot melden
+on:
+  workflow_run:
+    workflows: ["Video-Bot (täglich neues Video)"]
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      RESULT: ${{ github.event.workflow_run.conclusion }}
+      RUN_URL: ${{ github.event.workflow_run.html_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Per ntfy melden
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+          sys.path.insert(0, "src")
+          import notify
+          ok = os.environ["RESULT"] == "success"
+          last = subprocess.run(["git", "log", "-1", "--format=%s"], capture_output=True, text=True).stdout.strip()
+          notify.send("🎬 Video-Bot fertig" if ok else "⚠️ Video-Bot fehlgeschlagen",
+                      f"Letzter Eintrag: {last}" if ok else f"Der Lauf ist nicht durchgelaufen ({os.environ['RESULT']}).",
+                      tags=["clapper"] if ok else ["warning"], priority=3 if ok else 4,
+                      click=os.environ.get("RUN_URL"))
+          PY

@@ -4,6 +4,7 @@ from __future__ import annotations
 import importlib
 import os
 import traceback
+from datetime import timedelta
 
 import learn
 import notify
@@ -12,7 +13,7 @@ from common import (caption as post_caption, LOG_FILE, POSTS_FILE, STATE_FILE, c
 
 REQUIRED = {
     "youtube": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
-    "tiktok": ("TT_CLIENT_KEY", "TT_CLIENT_SECRET", "TT_REFRESH_TOKEN"),
+    "tiktok": ("TT_CLIENT_KEY", "TT_CLIENT_SECRET", "TT_REFRESH_TOKEN"),  # bei mode: buffer -> BUFFER_API_KEY
     "instagram": ("IG_USER_ID", "IG_ACCESS_TOKEN"),
 }
 MAX_ATTEMPTS = 3
@@ -74,11 +75,15 @@ def main() -> None:
     def entries(pid, platform):
         return [e for e in log if e["id"] == pid and e["platform"] == platform]
 
+    tt = cfg["platforms"].get("tiktok", {})
+    via_buffer = tt.get("enabled") and tt.get("mode") == "buffer"
+    horizon = current + timedelta(hours=float(tt.get("buffer_lookahead_hours", 30))) if via_buffer else current
     posted_items = 0
     max_items = int(os.environ.get("MAX_ITEMS_PER_RUN") or 2)  # nachholen ohne Spam-Welle
     for item in sorted(posts, key=due_time):
         pid = item["id"]
-        if item.get("skip") or due_time(item) > current:
+        due = due_time(item)
+        if item.get("skip") or due > horizon:
             continue
         if posted_items >= max_items:
             print(f"[post] Limit {max_items} pro Lauf erreicht – Rest beim nächsten Lauf.")
@@ -88,12 +93,15 @@ def main() -> None:
         for p in item.get("platforms", []):
             if not cfg["platforms"].get(p, {}).get("enabled", False):
                 continue
+            buf = p == "tiktok" and via_buffer
+            if due > current and not buf:
+                continue  # nur Buffer plant im Voraus ein
             done = entries(pid, p)
             if any(e["status"] == "ok" for e in done):
                 continue
             if len([e for e in done if e["status"] == "error"]) >= MAX_ATTEMPTS:
                 continue
-            if not has_env(*REQUIRED[p]):
+            if not has_env(*(("BUFFER_API_KEY",) if buf else REQUIRED[p])):
                 print(f"[{p}] Zugangsdaten fehlen – {pid} übersprungen")
                 continue
             todo.append(p)
@@ -119,7 +127,7 @@ def main() -> None:
             entry = {"id": pid, "platform": p, "title": item["title"], "at": current.isoformat()}
             try:
                 final = with_learned_hashtags(item)
-                result = module.post(final)
+                result = module.post(final, due) if p == "tiktok" else module.post(final)
                 entry.update(status="ok", **result)
                 if result.get("draft"):
                     entry["caption"] = post_caption(final)
@@ -128,11 +136,18 @@ def main() -> None:
                                 f"„{item['title']}“ liegt in deiner {LABEL[p]}-App. Öffnen, Caption "
                                 f"einfügen und auf Posten tippen:\n{post_caption(item)}",
                                 tags=["inbox_tray"], priority=4)
+                elif result.get("scheduled"):
+                    notify.send(f"🗓️ {LABEL[p]}: in Buffer eingeplant",
+                                f"„{item['title']}“ – Buffer postet es um {due.strftime('%d.%m. %H:%M')}.",
+                                tags=["calendar"], priority=2)
                 else:
                     notify.send(f"✅ {LABEL[p]}: gepostet", f"„{item['title']}“", tags=["white_check_mark"],
                                 click=result.get("url"))
                 print(f"[{p}] {pid} gepostet: {result}")
             except Exception as e:  # noqa: BLE001 – jede Plattform unabhängig
+                if type(e).__name__ == "Deferred":  # Buffer voll (Limit) – kein Fehlversuch, später wieder
+                    print(f"[{p}] {pid} zurückgestellt: {e}")
+                    continue
                 traceback.print_exc()
                 entry.update(status="error", error=str(e)[:500])
                 tries = len([x for x in entries(pid, p) if x["status"] == "error"]) + 1

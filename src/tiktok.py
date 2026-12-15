@@ -68,8 +68,11 @@ def _chunking(size: int) -> tuple[int, int]:
     return chunk, math.floor(size / chunk)  # letzter Chunk nimmt den Rest auf
 
 
-def post(item: dict) -> dict:
+def post(item: dict, due=None) -> dict:
     cfg = config()["platforms"]["tiktok"]
+    if cfg.get("mode") == "buffer":
+        import buffer
+        return buffer.post(item, due)
     draft = cfg.get("mode", "draft") == "draft"
     privacy = None
     if not draft:

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:35+01:00",
+  "generated_at": "2026-12-15T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -1732,7 +1732,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 5
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -1867,6 +1867,16 @@
         "video": null
       },
       {
+        "id": "der-waden-fehler",
+        "title": "Der Waden-Fehler",
+        "type": "Post · YouTube",
+        "meta": "Geplant für Mi 16.12. 09:30",
+        "body": "Machst du diesen Fehler beim Wadentraining auch? Schreib es in die Kommentare!\n#waden #fitness #muskelaufbau #gymtips #beintraining",
+        "status": "freigegeben",
+        "at": "2026-12-16T09:30:00+01:00",
+        "video": null
+      },
+      {
         "id": "der-ruder-fehler",
         "title": "Der Ruder-Fehler",
         "type": "Post · YouTube + TikTok",
@@ -1874,6 +1884,26 @@
         "body": "Spürst du deinen Rücken beim Kabelrudern oder brennt immer nur der Bizeps? Mit dieser Anpassung triffst du sofort den Latissimus. Probierst du es im nächsten Training aus?\n#rudern #kabelrudern #rückentraining #muskelaufbau #fitnessdeutschland #gymtipps",
         "status": "freigegeben",
         "at": "2026-12-16T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-pfannen-trick",
+        "title": "Der geheime Pfannen-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 16.12. 18:30",
+        "body": "Kanntest du den Wassertropfen-Test schon oder hast du deine Pfannen bisher auch immer zu heiß gemacht? Schreib es in die Kommentare!\n#lifehacks #küchentricks #haushaltstipps #kochen #alltagsweisheiten #jedenTageinbisschenstärker",
+        "status": "freigegeben",
+        "at": "2026-12-16T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "wenn-die-eigenen-fehler-dich-festhalten",
+        "title": "Wenn die eigenen Fehler dich festhalten",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 16.12. 21:30",
+        "body": "Vergebung anzunehmen ist oft schwerer, als sie zu erbitten. Welchen Fehler aus der Vergangenheit trägst du heute noch mit dir herum?\n#vergebung #glaube #identität #freiheit #bibelimpuls #jedenbundestärker",
+        "status": "freigegeben",
+        "at": "2026-12-16T21:30:00+01:00",
         "video": null
       }
     ],
@@ -2117,7 +2147,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T06:35+01:00"
+    "updated": "2026-12-15T08:01+01:00"
   },
   "errors": [
     {

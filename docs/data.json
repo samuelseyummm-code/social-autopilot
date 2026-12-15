@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T17:01+01:00",
+  "generated_at": "2026-12-15T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8102,
       "views_prev_7d": 0,
-      "posts": 38
+      "posts": 39
     },
     "tiktok": {
       "followers": 3,
@@ -1050,6 +1050,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/Sn_sXcLS8ng",
+      "remote_id": "Sn_sXcLS8ng",
+      "posted_at": "2026-12-15T18:31:31.701462+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1090,8 +1103,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 416,
-      "posts": 8
+      "avg_views": 370,
+      "posts": 9
     },
     {
       "hour": 19,
@@ -1906,7 +1919,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2000,16 +2013,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "die-last-der-erwartungen",
-        "title": "Die Last der Erwartungen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 18:30",
-        "body": "Der Druck, es allen recht zu machen, macht auf Dauer kaputt. Du darfst lernen, Lasten abzugeben. Bei wem fällt es dir am schwersten, nein zu sagen?\n#jedenTageinbisschenstaerker #glaube #druck #alltag #bibelvers #ruhe",
-        "status": "freigegeben",
-        "at": "2026-12-15T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-koffer-pack-trick",
         "title": "Der geheime Koffer-Pack-Trick",
@@ -2182,13 +2185,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Router-Trick",
+          "title": "Die Last der Erwartungen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/oN7eQY-5jRg",
-          "posted_at": "2026-12-15T15:31:33.083658+01:00"
+          "url": "https://youtu.be/Sn_sXcLS8ng",
+          "posted_at": "2026-12-15T18:31:31.701462+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2311,7 +2314,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T17:01+01:00"
+    "updated": "2026-12-15T18:31+01:00"
   },
   "errors": [
     {

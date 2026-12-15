@@ -529,3 +529,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-16 21:30"
   approved: true
+
+- id: der-geheime-koffer-pack-trick
+  drive_id: 1ymjPXjj_-Y15J9BqgMQ1Up1uQgx2xe7W
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Koffer-Pack-Trick"
+  description: "Koffer packen leicht gemacht mit dem ultimativen Roll-Trick für mehr Platz im Handgepäck. Wie viele Taschen nimmst du normalerweise für ein Wochenende mit?"
+  hashtags: ["#koffer", "#reise", "#lifehack", "#ordnung", "#hacks", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-15 21:30"
+  approved: true

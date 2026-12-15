@@ -133,14 +133,15 @@ Regeln:
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
 - Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
-- Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in "say".
+- STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Nie Drama erfinden, das nicht stimmt.
+- Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in \"say\".
 - Alles muss sachlich stimmen. Nichts erfinden.
 {scene_types}
 {f'Das hat bei unseren Zuschauern bisher funktioniert bzw. nicht funktioniert (beachten!): {hints}' if hints else ''}
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
 
 Antworte NUR mit JSON:
-{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text, 1–2 Sätze + Frage an die Zuschauer>","hashtags":["#...", "..."]}}
+{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
 Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur echte, gebräuchliche Wörter (keine erfundenen Wortbildungen, keine Tippfehler), zum Thema des Videos.
 """
     return gemini_json(prompt)

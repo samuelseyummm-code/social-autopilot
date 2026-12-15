@@ -318,6 +318,12 @@ def main():
             print('  Antwort hatte nicht das erwartete Format, neuer Versuch', file=sys.stderr)
             feedback = 'Antworte ausschließlich mit EINEM JSON-Objekt {"title":...,"scenes":[...],"caption":...,"hashtags":[...]}, keine Liste.'
             continue
+        good = [x for x in raw['scenes'] if isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip()]
+        if len(good) < max(8, int(len(raw['scenes']) * 0.8)):
+            print(f'  Szenen unvollständig ({len(good)}/{len(raw["scenes"])}), neuer Versuch', file=sys.stderr)
+            feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt mit "type"). Halte das JSON-Format exakt ein.'
+            continue
+        raw['scenes'] = good
         script = fill_verses(raw, a.niche)
         n_words = sum(len(s['say'].split()) for s in script['scenes'])
         if n_words < 200:  # unter ca. 75 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant

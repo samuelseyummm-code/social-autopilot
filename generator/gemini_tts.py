@@ -53,7 +53,13 @@ def tts(text, voice, style, model):
                                      {'Content-Type': 'application/json', 'x-goog-api-key': api_key()})
         try:
             r = json.load(urllib.request.urlopen(req, timeout=300))
-            return base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+            try:
+                return base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+            except (KeyError, IndexError, TypeError):  # Antwort ohne Audio (z.B. finishReason OTHER) -> erneut versuchen
+                if attempt < 4:
+                    print('  TTS ohne Audio, neuer Versuch', file=sys.stderr)
+                    time.sleep(8); continue
+                raise
         except urllib.error.HTTPError as e:
             full = e.read().decode()
             msg = full[:300]

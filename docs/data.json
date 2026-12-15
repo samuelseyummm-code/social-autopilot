@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T20:01+01:00",
+  "generated_at": "2026-12-15T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8102,
       "views_prev_7d": 0,
-      "posts": 39
+      "posts": 40
     },
     "tiktok": {
       "followers": 3,
@@ -1063,6 +1063,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-koffer-pack-trick",
+      "title": "Der geheime Koffer-Pack-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/nntgINg_JoE",
+      "remote_id": "nntgINg_JoE",
+      "posted_at": "2026-12-15T21:31:31.388390+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1118,8 +1131,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 168,
-      "posts": 11
+      "avg_views": 154,
+      "posts": 12
     },
     {
       "hour": 22,
@@ -1919,7 +1932,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2013,16 +2026,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-koffer-pack-trick",
-        "title": "Der geheime Koffer-Pack-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 21:30",
-        "body": "Koffer packen leicht gemacht mit dem ultimativen Roll-Trick für mehr Platz im Handgepäck. Wie viele Taschen nimmst du normalerweise für ein Wochenende mit?\n#koffer #reise #lifehack #ordnung #hacks",
-        "status": "freigegeben",
-        "at": "2026-12-15T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-waden-fehler",
         "title": "Der Waden-Fehler",
@@ -2185,13 +2188,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Die Last der Erwartungen",
+          "title": "Der geheime Koffer-Pack-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Sn_sXcLS8ng",
-          "posted_at": "2026-12-15T18:31:31.701462+01:00"
+          "url": "https://youtu.be/nntgINg_JoE",
+          "posted_at": "2026-12-15T21:31:31.388390+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2314,7 +2317,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T20:01+01:00"
+    "updated": "2026-12-15T21:31+01:00"
   },
   "errors": [
     {

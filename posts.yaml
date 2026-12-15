@@ -496,3 +496,14 @@
   platforms: [youtube]
   publish_at: "2026-12-15 15:30"
   approved: true
+
+- id: der-waden-fehler
+  drive_id: 15fbvRmI-9-fHxbcYHsJv5Xzxm9PqGN0f
+  niche: gym
+  style: pictogram
+  title: "Der Waden-Fehler"
+  description: "Machst du diesen Fehler beim Wadentraining auch? Schreib es in die Kommentare!"
+  hashtags: ["#waden", "#fitness", "#muskelaufbau", "#gymtips", "#beintraining", "auto"]
+  platforms: [youtube]
+  publish_at: "2026-12-16 09:30"
+  approved: true

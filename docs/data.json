@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:31+01:00",
+  "generated_at": "2026-12-15T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 730,
       "views_prev_7d": 0,
-      "posts": 24
+      "posts": 26
     },
     "instagram": {
       "followers": null,
@@ -998,6 +998,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-schulterdrucken-fehler",
+      "title": "Der Schulterdrücken Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T14:01:38.246049+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-pfannen-trick",
+      "title": "Der geheime Pfannen-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T14:01:38.246049+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1029,7 +1055,7 @@
     {
       "hour": 14,
       "avg_views": 0,
-      "posts": 1
+      "posts": 3
     },
     {
       "hour": 15,
@@ -2269,7 +2295,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T12:31+01:00"
+    "updated": "2026-12-15T14:01+01:00"
   },
   "errors": [
     {

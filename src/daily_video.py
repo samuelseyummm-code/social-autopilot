@@ -7,6 +7,7 @@ kommt die Nische, die bei deinen Zuschauern am besten läuft, öfter dran.
 from __future__ import annotations
 
 import json
+import re
 import os
 import random
 import shutil
@@ -22,6 +23,17 @@ GEN = ROOT / "generator"
 NICHES = ["glaube", "lifehack", "gym"]
 DAYS_AHEAD = 1    # plant heute + morgen
 MAX_PER_RUN = 6   # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
+
+
+def clean_hashtags(raw: list) -> list[str]:
+    """Hashtags säubern: zusammengeklebte trennen, Leerzeichen/Sonderzeichen raus, Doppelte raus, max. 6."""
+    out: list[str] = []
+    for item in raw:
+        for t in re.findall(r"[\wäöüÄÖÜß]+", str(item)):
+            tag = "#" + t.lower()
+            if 3 <= len(tag) <= 30 and tag not in out:
+                out.append(tag)
+    return out[:6]
 
 
 def free_slots(posts: list) -> list[str]:
@@ -86,7 +98,7 @@ def make_one(posts: list, when: str) -> bool:
     dest.parent.mkdir(exist_ok=True)
     shutil.copy(video, dest)
 
-    tags = ["#" + t.replace(" ", "").lstrip("#") for t in script.get("hashtags", []) if t.strip()][:6] + ["auto"]
+    tags = clean_hashtags(script.get("hashtags", [])) + ["auto"]
     cfg = config()
     plats = [p for p in ("youtube", "tiktok") if cfg["platforms"].get(p, {}).get("enabled")
              and (not cfg["platforms"][p].get("slots") or when[-5:] in cfg["platforms"][p]["slots"])]

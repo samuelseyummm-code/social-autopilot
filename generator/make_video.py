@@ -140,7 +140,9 @@ Regeln:
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
 
 Antworte NUR mit JSON:
-{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text, 1–2 Sätze + Frage an die Zuschauer>","hashtags":["#...", "..."]}}"""
+{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text, 1–2 Sätze + Frage an die Zuschauer>","hashtags":["#...", "..."]}}
+Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur echte, gebräuchliche Wörter (keine erfundenen Wortbildungen, keine Tippfehler), zum Thema des Videos.
+"""
     return gemini_json(prompt)
 
 

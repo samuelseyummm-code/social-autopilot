@@ -57,7 +57,7 @@ def main() -> None:
 def link_tiktok_drafts(module, log: list) -> None:
     """Entwürfe haben erst nach dem Posten in der App eine Video-ID: hier zuordnen."""
     open_drafts = [e for e in log if e["platform"] == "tiktok" and e["status"] == "ok"
-                   and e.get("draft") and not e.get("remote_id")]
+                   and (e.get("draft") or e.get("scheduled")) and not e.get("remote_id")]
     if not open_drafts:
         return
     try:
@@ -72,7 +72,10 @@ def link_tiktok_drafts(module, log: list) -> None:
         cands = [v for v in videos if str(v["id"]) not in taken and v.get("create_time", 0) >= since]
         match = next((v for v in cands if title and title in
                       (v.get("video_description", "") + " " + v.get("title", "")).lower()), None)
-        match = match or (min(cands, key=lambda v: v["create_time"]) if cands else None)
+        if entry.get("scheduled"):  # über Buffer geplant: nur sicher per Text zuordnen, nie raten
+            pass
+        else:
+            match = match or (min(cands, key=lambda v: v["create_time"]) if cands else None)
         if match:
             entry["remote_id"] = str(match["id"])
             entry["url"] = f"https://www.tiktok.com/video/{match['id']}"

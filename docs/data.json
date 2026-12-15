@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15T11:01+01:00",
+  "generated_at": "2026-12-15T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8102,
       "views_prev_7d": 0,
-      "posts": 36
+      "posts": 37
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 730,
       "views_prev_7d": 0,
-      "posts": 23
+      "posts": 24
     },
     "instagram": {
       "followers": null,
@@ -972,6 +972,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "youtube",
+      "url": "https://youtu.be/--6GIVPY4cM",
+      "remote_id": "--6GIVPY4cM",
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-ruder-fehler",
+      "title": "Der Ruder-Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -997,8 +1023,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 129,
-      "posts": 7
+      "avg_views": 100,
+      "posts": 9
     },
     {
       "hour": 14,
@@ -1828,7 +1854,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -1922,16 +1948,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "angst-vor-der-zukunft",
-        "title": "Angst vor der Zukunft",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 15.12. 12:30",
-        "body": "Sorgen können uns komplett lähmen und rauben die Kraft für das Hier und Jetzt. Welcher Vers hilft dir am meisten, wenn die Angst zu groß wird?\n#angst#vertrauen#glaube#zukunft#bibelvers#jedenbildungseinbisschenstärker",
-        "status": "freigegeben",
-        "at": "2026-12-15T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-router-trick",
         "title": "Der geheime Router-Trick",
@@ -2124,13 +2140,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Überstretching-Fehler beim Schulterdrücken",
+          "title": "Angst vor der Zukunft",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Ktpn3GZwHKc",
-          "posted_at": "2026-12-15T09:31:29.027645+01:00"
+          "url": "https://youtu.be/--6GIVPY4cM",
+          "posted_at": "2026-12-15T12:31:31.836132+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2253,7 +2269,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T11:01+01:00"
+    "updated": "2026-12-15T12:31+01:00"
   },
   "errors": [
     {

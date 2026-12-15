@@ -29,8 +29,8 @@ platforms:
     buffer_org_id: "6b20dce35f73abc8d213dfb6"
     buffer_channel_id: "6b20df83b77058c040cc44aa"
     buffer_lookahead_hours: 30   # so weit im Voraus wird bei Buffer eingeplant
-    # Vom Nutzer am 09.12. so gewünscht: 3 TikTok-Entwürfe pro Tag (mehr nimmt TikTok als Entwurf nicht an)
-    slots: ["12:30", "18:30", "21:30"]
+    # 15.12.: wie YouTube 5 Videos pro Tag (Buffer postet selbst)
+    slots: ["09:30", "12:30", "15:30", "18:30", "21:30"]
     # Bis das TikTok-Audit durch ist, ist nur SELF_ONLY (privat) erlaubt.
     privacy: SELF_ONLY       # PUBLIC_TO_EVERYONE | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR | SELF_ONLY
   instagram:

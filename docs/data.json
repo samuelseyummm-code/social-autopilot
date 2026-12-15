@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15T08:04+01:00",
+  "generated_at": "2026-12-15T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8102,
       "views_prev_7d": 0,
-      "posts": 35
+      "posts": 36
     },
     "tiktok": {
       "followers": 3,
       "followers_7d": 3,
       "views_7d": 730,
       "views_prev_7d": 0,
-      "posts": 19
+      "posts": 21
     },
     "instagram": {
       "followers": null,
@@ -907,6 +907,45 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-uberstretching-fehler-beim-schulterd",
+      "title": "Der Überstretching-Fehler beim Schulterdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/Ktpn3GZwHKc",
+      "remote_id": "Ktpn3GZwHKc",
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-uberstretching-fehler-beim-schulterd",
+      "title": "Der Überstretching-Fehler beim Schulterdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-router-trick",
+      "title": "Der geheime Router-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -922,8 +961,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 426,
-      "posts": 4
+      "avg_views": 244,
+      "posts": 7
     },
     {
       "hour": 12,
@@ -1758,7 +1797,7 @@
       "engDelta": "erste Woche",
       "followers": 9,
       "followersDelta": "+9 diese Woche",
-      "planned": 8
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -1853,16 +1892,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-uberstretching-fehler-beim-schulterd",
-        "title": "Der Überstretching-Fehler beim Schulterdrücken",
-        "type": "Post · YouTube",
-        "meta": "Geplant für Di 15.12. 09:30",
-        "body": "Schluss mit halben Gains! Achtest du beim Schulterdrücken auf die kontinuierliche Spannung im Muskel? Schreib es in die Kommentare!\n#fitnessdeutschland #krafttraining #schultertraining #gymtipps #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-15T09:30:00+01:00",
-        "video": "videos/der-uberstretching-fehler-beim-schulterd.mp4"
-      },
-      {
         "id": "angst-vor-der-zukunft",
         "title": "Angst vor der Zukunft",
         "type": "Post · YouTube + TikTok",
@@ -1875,7 +1904,7 @@
       {
         "id": "der-geheime-router-trick",
         "title": "Der geheime Router-Trick",
-        "type": "Post · YouTube",
+        "type": "Post · YouTube + TikTok",
         "meta": "Geplant für Di 15.12. 15:30",
         "body": "Hättest du gedacht, dass der Standort so viel ausmacht? Probier es aus und schreib in die Kommentare, wie viele Balken du jetzt hast!\n#lifehack #wlan #alltagstipps #router #internet",
         "status": "freigegeben",
@@ -1893,9 +1922,19 @@
         "video": null
       },
       {
+        "id": "der-geheime-koffer-pack-trick",
+        "title": "Der geheime Koffer-Pack-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 15.12. 21:30",
+        "body": "Koffer packen leicht gemacht mit dem ultimativen Roll-Trick für mehr Platz im Handgepäck. Wie viele Taschen nimmst du normalerweise für ein Wochenende mit?\n#koffer #reise #lifehack #ordnung #hacks",
+        "status": "freigegeben",
+        "at": "2026-12-15T21:30:00+01:00",
+        "video": null
+      },
+      {
         "id": "der-waden-fehler",
         "title": "Der Waden-Fehler",
-        "type": "Post · YouTube",
+        "type": "Post · YouTube + TikTok",
         "meta": "Geplant für Mi 16.12. 09:30",
         "body": "Machst du diesen Fehler beim Wadentraining auch? Schreib es in die Kommentare!\n#waden #fitness #muskelaufbau #gymtips #beintraining",
         "status": "freigegeben",
@@ -1910,6 +1949,16 @@
         "body": "Spürst du deinen Rücken beim Kabelrudern oder brennt immer nur der Bizeps? Mit dieser Anpassung triffst du sofort den Latissimus. Probierst du es im nächsten Training aus?\n#rudern #kabelrudern #rückentraining #muskelaufbau #fitnessdeutschland #gymtipps",
         "status": "freigegeben",
         "at": "2026-12-16T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-schulterdrucken-fehler",
+        "title": "Der Schulterdrücken Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 16.12. 15:30",
+        "body": "Schulterdrücken Technik verbessern für einen starken und gesunden Oberkörper ohne Schmerzen im Gelenk. Welchen Fehler machst du im Training?\n#fitness #training #muskelaufbau #gesundheit #krafttraining",
+        "status": "freigegeben",
+        "at": "2026-12-16T15:30:00+01:00",
         "video": null
       },
       {
@@ -2044,13 +2093,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Überforderung im Alltag",
-          "views": 7,
-          "likes": 2,
+          "title": "Der Überstretching-Fehler beim Schulterdrücken",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/-ZcussrrAu0",
-          "posted_at": "2026-12-14T21:31:38.354433+01:00"
+          "url": "https://youtu.be/Ktpn3GZwHKc",
+          "posted_at": "2026-12-15T09:31:29.027645+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2173,7 +2222,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T08:04+01:00"
+    "updated": "2026-12-15T09:31+01:00"
   },
   "errors": [
     {

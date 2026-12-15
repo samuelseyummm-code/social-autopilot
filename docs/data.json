@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:00+01:00",
+  "generated_at": "2026-12-15T01:33+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-15",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-16",
       "youtube": 0,
@@ -202,6 +196,12 @@
       "date": "2026-12-14",
       "youtube": 689,
       "tiktok": 78,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-15",
+      "youtube": 0,
+      "tiktok": 0,
       "instagram": 0
     }
   ],
@@ -941,11 +941,11 @@
     }
   ],
   "report": {
-    "generated_at": "2026-12-07T19:28+01:00",
-    "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **tiktok**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower 0\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Social Autopilot – Testvideo“ (youtube, 0 Aufrufe)"
+    "generated_at": "2026-12-15T01:33+01:00",
+    "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-14T23:00+01:00",
+    "updated": "2026-12-15T01:33+01:00",
     "platforms": {
       "youtube": {
         "rated": 21,
@@ -1642,25 +1642,25 @@
     },
     "trend": {
       "labels": [
-        "Di",
         "Mi",
         "Do",
         "Fr",
         "Sa",
         "So",
-        "Mo"
+        "Mo",
+        "Di"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
             0,
-            0,
             1170,
             1585,
             2037,
             2556,
-            689
+            689,
+            0
           ]
         },
         {
@@ -1668,11 +1668,11 @@
           "values": [
             0,
             0,
-            0,
             414,
             230,
             6,
-            78
+            78,
+            0
           ]
         }
       ]
@@ -1910,25 +1910,25 @@
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
                 0,
-                0,
                 1170,
                 1585,
                 2037,
                 2556,
-                689
+                689,
+                0
               ]
             }
           ]
@@ -1975,13 +1975,13 @@
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
@@ -1989,11 +1989,11 @@
               "values": [
                 0,
                 0,
-                0,
                 414,
                 230,
                 6,
-                78
+                78,
+                0
               ]
             }
           ]
@@ -2023,7 +2023,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-14T23:00+01:00"
+    "updated": "2026-12-15T01:33+01:00"
   },
   "errors": [
     {

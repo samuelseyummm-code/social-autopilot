@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:01+01:00",
+  "generated_at": "2026-12-15T08:04+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 730,
       "views_prev_7d": 0,
-      "posts": 17
+      "posts": 19
     },
     "instagram": {
       "followers": null,
@@ -881,6 +881,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T08:04:33.531876+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-15T08:04:33.531876+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -891,8 +917,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 57,
-      "posts": 1
+      "avg_views": 19,
+      "posts": 3
     },
     {
       "hour": 9,
@@ -2147,7 +2173,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-15T08:01+01:00"
+    "updated": "2026-12-15T08:04+01:00"
   },
   "errors": [
     {

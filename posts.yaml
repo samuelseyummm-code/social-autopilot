@@ -573,3 +573,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-17 12:30"
   approved: true
+
+- id: der-geheime-staubsauger-trick
+  drive_id: 15NcXWrT9TS_NIijavm-RTcfVrtc5iqVz
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Staubsauger-Trick"
+  description: "Verlorenen Schmuck wiederfinden: Mit diesem einfachen Alltags-Trick spürst du Ohrringe und Schrauben im Teppich in wenigen Sekunden auf. Welches wichtige Kleinteil hast du zuletzt ewig gesucht?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#tricks", "#alltagshacks", "#ordnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-17 15:30"
+  approved: true

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:56+01:00",
+  "generated_at": "2026-12-16T03:54+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 4,
       "views_7d": 1139,
       "views_prev_7d": 0,
-      "posts": 27
+      "posts": 28
     },
     "instagram": {
       "followers": null,
@@ -1076,9 +1076,27 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "allen-gefallen-wollen",
+      "title": "Allen gefallen wollen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-16T03:54:23.547149+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
+    {
+      "hour": 3,
+      "avg_views": 0,
+      "posts": 1
+    },
     {
       "hour": 5,
       "avg_views": 32,
@@ -1932,7 +1950,7 @@
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
-      "planned": 7
+      "planned": 10
     },
     "trend": {
       "labels": [
@@ -2095,6 +2113,36 @@
         "status": "freigegeben",
         "at": "2026-12-17T12:30:00+01:00",
         "video": null
+      },
+      {
+        "id": "der-geheime-staubsauger-trick",
+        "title": "Der geheime Staubsauger-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 17.12. 15:30",
+        "body": "Verlorenen Schmuck wiederfinden: Mit diesem einfachen Alltags-Trick spürst du Ohrringe und Schrauben im Teppich in wenigen Sekunden auf. Welches wichtige Kleinteil hast du zuletzt ewig gesucht?\n#lifehacks #haushaltstipps #tricks #alltagshacks #ordnung",
+        "status": "freigegeben",
+        "at": "2026-12-17T15:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-reiverschluss-trick",
+        "title": "Der geheime Reißverschluss-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 17.12. 18:30",
+        "body": "Reißverschluss reparieren ohne Schneider: Mit diesem einfachen Alltagsgegenstand machst du klemmende Reißverschlüsse in Sekunden wieder leichtgängig. Kanntest du die geniale Wirkung von Graphit schon?\n#lifehacks #haushaltstipps #kleidung #alltagstricks #geldsparen",
+        "status": "freigegeben",
+        "at": "2026-12-17T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "umgang-mit-hartem-neid",
+        "title": "Umgang mit hartem Neid",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 17.12. 21:30",
+        "body": "Warum Neid und Vergleiche dich innerlich komplett ausbrennen. Wie gehst du damit um, wenn es bei anderen scheinbar besser läuft?\n#glaube #hoffnung #stärke #alltag #gott",
+        "status": "freigegeben",
+        "at": "2026-12-17T21:30:00+01:00",
+        "video": "videos/umgang-mit-hartem-neid.mp4"
       }
     ],
     "tiktok_drafts": [
@@ -2337,7 +2385,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T01:56+01:00"
+    "updated": "2026-12-16T03:54+01:00"
   },
   "errors": [
     {

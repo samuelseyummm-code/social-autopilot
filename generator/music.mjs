@@ -9,7 +9,43 @@ const STYLE = {
   glaube: { bpm: 72, prog: [[60, MAJ], [55, MAJ], [57, MIN], [53, MAJ]], bass: [36, 31, 33, 29], vol: 0.7 },
 };
 
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+const MUSIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), 'music');
+
+// Echter Track aus music/<bereich>/ (lizenziert, siehe music/LIZENZEN.md); sonst Eigenbau-Beat.
 export function renderMusic(niche, dur, SR) {
+  try {
+    const dir = path.join(MUSIC_DIR, niche);
+    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.(mp3|wav|m4a|ogg)$/i.test(f)) : [];
+    if (files.length) {
+      const pick = files[Math.floor(Math.random() * files.length)];
+      console.log('Musik:', niche + '/' + pick);
+      const buf = execFileSync('ffmpeg', ['-v', 'error', '-i', path.join(dir, pick),
+        '-af', 'silenceremove=start_periods=1:start_threshold=-45dB', '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 });
+      const src = new Float32Array(buf.buffer, buf.byteOffset, Math.floor(buf.length / 4));
+      const N = Math.ceil(dur * SR), L = new Float32Array(N), xf = Math.floor(0.5 * SR);
+      if (src.length > xf * 4) {
+        // laengere Tracks: nicht immer ab Sekunde 0, sondern ab einem zufaelligen Punkt im ersten Drittel
+        let pos = src.length > N * 1.3 ? Math.floor(Math.random() * Math.min(src.length - N, src.length / 3)) : 0;
+        for (let i = 0; i < N; i++) {
+          if (pos >= src.length) pos = 0; // zu kurz -> nahtlos wiederholen
+          L[i] = src[pos++];
+        }
+        let sq = 0; for (let i = 0; i < N; i++) sq += L[i] * L[i];
+        const rms = Math.sqrt(sq / N) || 1, g = 0.16 / rms; // gleiche Lautstaerke fuer alle Tracks
+        for (let i = 0; i < N; i++) L[i] = Math.max(-0.95, Math.min(0.95, L[i] * g));
+        for (let i = 0; i < xf && i < N; i++) L[i] *= i / xf; // weicher Einstieg
+        return L;
+      }
+    }
+  } catch (e) { console.log('Musik-Datei fehlgeschlagen, nutze Eigenbau:', e.message); }
+  return renderSynth(niche, dur, SR);
+}
+
+function renderSynth(niche, dur, SR) {
   const S = STYLE[niche] || STYLE.lifehack;
   const N = Math.ceil(dur * SR), L = new Float32Array(N);
   let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647) * 2 - 1;

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:01+01:00",
+  "generated_at": "2026-12-16T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 4,
       "views_7d": 1139,
       "views_prev_7d": 0,
-      "posts": 28
+      "posts": 29
     },
     "instagram": {
       "followers": null,
@@ -1089,6 +1089,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-etiketten-trick",
+      "title": "Der geheime Etiketten-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-16T08:01:32.588115+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1104,8 +1117,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 63,
-      "posts": 3
+      "avg_views": 48,
+      "posts": 4
     },
     {
       "hour": 9,
@@ -2385,7 +2398,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T06:01+01:00"
+    "updated": "2026-12-16T08:01+01:00"
   },
   "errors": [
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T17:01+01:00",
+  "generated_at": "2026-12-16T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8395,
       "views_prev_7d": 0,
-      "posts": 43
+      "posts": 44
     },
     "tiktok": {
       "followers": 4,
@@ -1180,6 +1180,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-pfannen-trick",
+      "title": "Der geheime Pfannen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/3DDtX72ZFbw",
+      "remote_id": "3DDtX72ZFbw",
+      "posted_at": "2026-12-16T18:31:29.676267+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1225,8 +1238,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 372,
-      "posts": 9
+      "avg_views": 335,
+      "posts": 10
     },
     {
       "hour": 19,
@@ -2041,7 +2054,7 @@
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2135,16 +2148,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-pfannen-trick",
-        "title": "Der geheime Pfannen-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 16.12. 18:30",
-        "body": "Kanntest du den Wassertropfen-Test schon oder hast du deine Pfannen bisher auch immer zu heiß gemacht? Schreib es in die Kommentare!\n#lifehacks #küchentricks #haushaltstipps #kochen #alltagsweisheiten #jedenTageinbisschenstärker",
-        "status": "freigegeben",
-        "at": "2026-12-16T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "wenn-die-eigenen-fehler-dich-festhalten",
         "title": "Wenn die eigenen Fehler dich festhalten",
@@ -2317,13 +2320,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Schulterdrücken Fehler",
+          "title": "Der geheime Pfannen-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/hcvgfekZUdI",
-          "posted_at": "2026-12-16T15:31:37.268011+01:00"
+          "url": "https://youtu.be/3DDtX72ZFbw",
+          "posted_at": "2026-12-16T18:31:29.676267+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2446,7 +2449,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T17:01+01:00"
+    "updated": "2026-12-16T18:31+01:00"
   },
   "errors": [
     {

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T21:31+01:00",
+  "generated_at": "2026-12-16T01:56+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
-      "views_7d": 8102,
+      "views_7d": 8290,
       "views_prev_7d": 0,
       "posts": 40
     },
     "tiktok": {
-      "followers": 3,
-      "followers_7d": 3,
-      "views_7d": 730,
+      "followers": 4,
+      "followers_7d": 4,
+      "views_7d": 1139,
       "views_prev_7d": 0,
       "posts": 27
     },
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-16",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-17",
       "youtube": 0,
@@ -203,6 +197,12 @@
       "youtube": 65,
       "tiktok": 2,
       "instagram": 0
+    },
+    {
+      "date": "2026-12-16",
+      "youtube": 188,
+      "tiktok": 409,
+      "instagram": 0
     }
   ],
   "videos": [
@@ -213,7 +213,7 @@
       "url": "https://youtu.be/s7_Ztaghw-I",
       "remote_id": "s7_Ztaghw-I",
       "posted_at": "2026-12-12T21:31:29.927641+01:00",
-      "views": 1030,
+      "views": 1032,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/RJ9A477yr_k",
       "remote_id": "RJ9A477yr_k",
       "posted_at": "2026-12-12T09:31:29.633164+01:00",
-      "views": 951,
+      "views": 952,
       "likes": 10,
       "comments": 0,
       "shares": 0,
@@ -296,6 +296,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.8
+    },
+    {
+      "id": "das-geheimnis-fur-eine-massive-brust",
+      "title": "Das Geheimnis für eine massive Brust",
+      "platform": "youtube",
+      "url": "https://youtu.be/CTZWQrC5_Bg",
+      "remote_id": "CTZWQrC5_Bg",
+      "posted_at": "2026-12-14T12:31:30.069162+01:00",
+      "views": 343,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.3
     },
     {
       "id": "matratze-milbenfrei-machen",
@@ -361,19 +374,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.8
-    },
-    {
-      "id": "das-geheimnis-fur-eine-massive-brust",
-      "title": "Das Geheimnis für eine massive Brust",
-      "platform": "youtube",
-      "url": "https://youtu.be/CTZWQrC5_Bg",
-      "remote_id": "CTZWQrC5_Bg",
-      "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 242,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.4
     },
     {
       "id": "stark-bei-kritik",
@@ -447,11 +447,11 @@
       "url": "https://www.tiktok.com/video/7719121187938356513",
       "remote_id": "7719121187938356513",
       "posted_at": "2026-12-12T18:31:28.828664+01:00",
-      "views": 76,
+      "views": 77,
       "likes": 7,
       "comments": 0,
       "shares": 0,
-      "engagement": 9.2
+      "engagement": 9.1
     },
     {
       "id": "wohin-mit-deinen-sorgen",
@@ -465,6 +465,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 5.5
+    },
+    {
+      "id": "uberforderung-im-alltag",
+      "title": "Überforderung im Alltag",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719446399024221479",
+      "remote_id": "7719446399024221479",
+      "posted_at": "2026-12-14T21:31:38.354433+01:00",
+      "views": 73,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.7
+    },
+    {
+      "id": "der-geheime-koffer-pack-trick",
+      "title": "Der geheime Koffer-Pack-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719631093506395425",
+      "remote_id": "7719631093506395425",
+      "posted_at": "2026-12-15T11:01:28.848792+01:00",
+      "views": 72,
+      "likes": 12,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 18.1
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -486,11 +512,50 @@
       "url": "https://www.tiktok.com/video/7717794899113856295",
       "remote_id": "7717794899113856295",
       "posted_at": "2026-12-08T20:42:45.368110+01:00",
-      "views": 69,
+      "views": 70,
       "likes": 8,
       "comments": 0,
       "shares": 0,
-      "engagement": 11.6
+      "engagement": 11.4
+    },
+    {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719584741485268263",
+      "remote_id": "7719584741485268263",
+      "posted_at": "2026-12-15T08:04:33.531876+01:00",
+      "views": 67,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.5
+    },
+    {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719491724413766951",
+      "remote_id": "7719491724413766951",
+      "posted_at": "2026-12-15T08:04:33.531876+01:00",
+      "views": 66,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 6.1
+    },
+    {
+      "id": "der-geheime-router-trick",
+      "title": "Der geheime Router-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719538187630136615",
+      "remote_id": "7719538187630136615",
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 66,
+      "likes": 12,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 19.7
     },
     {
       "id": "falsch-verstanden",
@@ -504,6 +569,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 4.8
+    },
+    {
+      "id": "das-geheimnis-fur-eine-massive-brust",
+      "title": "Das Geheimnis für eine massive Brust",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719400750849330465",
+      "remote_id": "7719400750849330465",
+      "posted_at": "2026-12-14T12:31:30.069162+01:00",
+      "views": 63,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 6.3
     },
     {
       "id": "bananen-langer-frisch-halten",
@@ -603,11 +681,24 @@
       "url": "https://youtu.be/3P6zbtWJzns",
       "remote_id": "3P6zbtWJzns",
       "posted_at": "2026-12-12T15:31:31.701481+01:00",
-      "views": 49,
+      "views": 51,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-router-trick",
+      "title": "Der geheime Router-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/oN7eQY-5jRg",
+      "remote_id": "oN7eQY-5jRg",
+      "posted_at": "2026-12-15T15:31:33.083658+01:00",
+      "views": 29,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 3.4
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -634,6 +725,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-uberstretching-fehler-beim-schulterd",
+      "title": "Der Überstretching-Fehler beim Schulterdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/Ktpn3GZwHKc",
+      "remote_id": "Ktpn3GZwHKc",
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 21,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/Sn_sXcLS8ng",
+      "remote_id": "Sn_sXcLS8ng",
+      "posted_at": "2026-12-15T18:31:31.701462+01:00",
+      "views": 21,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.8
     },
     {
       "id": "test-001",
@@ -668,11 +785,11 @@
       "url": "https://youtu.be/-ZcussrrAu0",
       "remote_id": "-ZcussrrAu0",
       "posted_at": "2026-12-14T21:31:38.354433+01:00",
-      "views": 7,
+      "views": 8,
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 28.6
+      "engagement": 25.0
     },
     {
       "id": "der-geheime-spulmaschinen-trick",
@@ -681,7 +798,7 @@
       "url": "https://youtu.be/gUkLFItVX5s",
       "remote_id": "gUkLFItVX5s",
       "posted_at": "2026-12-14T09:31:30.736953+01:00",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -701,13 +818,52 @@
       "engagement": 0.0
     },
     {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "youtube",
+      "url": "https://youtu.be/--6GIVPY4cM",
+      "remote_id": "--6GIVPY4cM",
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-koffer-pack-trick",
+      "title": "Der geheime Koffer-Pack-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/nntgINg_JoE",
+      "remote_id": "nntgINg_JoE",
+      "posted_at": "2026-12-15T21:31:31.388390+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-screenshot-trick",
       "title": "Der geheime Screenshot-Trick",
       "platform": "youtube",
       "url": "https://youtu.be/LksRpV0xSsU",
       "remote_id": "LksRpV0xSsU",
       "posted_at": "2026-12-14T15:31:38.076217+01:00",
-      "views": 4,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "falsch-verstanden",
+      "title": "Falsch verstanden",
+      "platform": "youtube",
+      "url": "https://youtu.be/JubfqSobnnA",
+      "remote_id": "JubfqSobnnA",
+      "posted_at": "2026-12-09T05:05:03.991766+01:00",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -792,19 +948,6 @@
       "engagement": 0.0
     },
     {
-      "id": "falsch-verstanden",
-      "title": "Falsch verstanden",
-      "platform": "youtube",
-      "url": "https://youtu.be/JubfqSobnnA",
-      "remote_id": "JubfqSobnnA",
-      "posted_at": "2026-12-09T05:05:03.991766+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "bananen-langer-frisch-halten",
       "title": "Bananen länger frisch halten",
       "platform": "youtube",
@@ -857,103 +1000,12 @@
       "engagement": 0.0
     },
     {
-      "id": "das-geheimnis-fur-eine-massive-brust",
-      "title": "Das Geheimnis für eine massive Brust",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "uberforderung-im-alltag",
-      "title": "Überforderung im Alltag",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-14T21:31:38.354433+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "angst-vor-der-zukunft",
-      "title": "Angst vor der Zukunft",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T08:04:33.531876+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "die-last-der-erwartungen",
-      "title": "Die Last der Erwartungen",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T08:04:33.531876+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-uberstretching-fehler-beim-schulterd",
-      "title": "Der Überstretching-Fehler beim Schulterdrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/Ktpn3GZwHKc",
-      "remote_id": "Ktpn3GZwHKc",
-      "posted_at": "2026-12-15T09:31:29.027645+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-uberstretching-fehler-beim-schulterd",
       "title": "Der Überstretching-Fehler beim Schulterdrücken",
       "platform": "tiktok",
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-15T09:31:29.027645+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-router-trick",
-      "title": "Der geheime Router-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T09:31:29.027645+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-koffer-pack-trick",
-      "title": "Der geheime Koffer-Pack-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T11:01:28.848792+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -967,19 +1019,6 @@
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-15T11:01:28.848792+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "angst-vor-der-zukunft",
-      "title": "Angst vor der Zukunft",
-      "platform": "youtube",
-      "url": "https://youtu.be/--6GIVPY4cM",
-      "remote_id": "--6GIVPY4cM",
-      "posted_at": "2026-12-15T12:31:31.836132+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1026,51 +1065,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-router-trick",
-      "title": "Der geheime Router-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/oN7eQY-5jRg",
-      "remote_id": "oN7eQY-5jRg",
-      "posted_at": "2026-12-15T15:31:33.083658+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "wenn-die-eigenen-fehler-dich-festhalten",
       "title": "Wenn die eigenen Fehler dich festhalten",
       "platform": "tiktok",
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-15T15:31:33.083658+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "die-last-der-erwartungen",
-      "title": "Die Last der Erwartungen",
-      "platform": "youtube",
-      "url": "https://youtu.be/Sn_sXcLS8ng",
-      "remote_id": "Sn_sXcLS8ng",
-      "posted_at": "2026-12-15T18:31:31.701462+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-koffer-pack-trick",
-      "title": "Der geheime Koffer-Pack-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/nntgINg_JoE",
-      "remote_id": "nntgINg_JoE",
-      "posted_at": "2026-12-15T21:31:31.388390+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1086,22 +1086,22 @@
     },
     {
       "hour": 8,
-      "avg_views": 19,
+      "avg_views": 63,
       "posts": 3
     },
     {
       "hour": 9,
-      "avg_views": 244,
+      "avg_views": 256,
       "posts": 7
     },
     {
       "hour": 11,
-      "avg_views": 0,
+      "avg_views": 36,
       "posts": 2
     },
     {
       "hour": 12,
-      "avg_views": 100,
+      "avg_views": 119,
       "posts": 9
     },
     {
@@ -1111,12 +1111,12 @@
     },
     {
       "hour": 15,
-      "avg_views": 99,
+      "avg_views": 104,
       "posts": 6
     },
     {
       "hour": 18,
-      "avg_views": 370,
+      "avg_views": 372,
       "posts": 9
     },
     {
@@ -1131,7 +1131,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 154,
+      "avg_views": 161,
       "posts": 12
     },
     {
@@ -1145,124 +1145,124 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-15T06:01+01:00",
+    "updated": "2026-12-16T01:56+01:00",
     "platforms": {
       "youtube": {
-        "rated": 26,
+        "rated": 31,
         "ready": true,
-        "median_views": 53.0,
+        "median_views": 88,
         "best_hours": [
           {
             "key": 18,
-            "score": 14.34,
-            "n": 4
+            "score": 7.05,
+            "n": 5
           },
           {
             "key": 9,
-            "score": 11.57,
-            "n": 2
+            "score": 6.44,
+            "n": 3
           },
           {
             "key": 21,
-            "score": 4.61,
-            "n": 6
+            "score": 2.89,
+            "n": 7
           }
         ],
         "best_weekdays": [
           {
             "key": "Sa",
-            "score": 11.91,
+            "score": 7.17,
             "n": 5
           },
           {
             "key": "Di",
-            "score": 7.65,
+            "score": 4.61,
             "n": 3
           },
           {
             "key": "Fr",
-            "score": 7.6,
+            "score": 4.57,
             "n": 5
           }
         ],
         "best_hashtags": [
           {
+            "key": "#gymtips",
+            "score": 8.46,
+            "n": 2
+          },
+          {
             "key": "#clever",
-            "score": 12.31,
+            "score": 7.41,
             "n": 2
           },
           {
             "key": "#christlichertiktok",
-            "score": 10.13,
+            "score": 6.11,
             "n": 2
-          },
-          {
-            "key": "#bibelvers",
-            "score": 9.85,
-            "n": 3
           },
           {
             "key": "#lifehack",
-            "score": 9.71,
+            "score": 5.85,
             "n": 2
           },
           {
-            "key": "#küchentricks",
-            "score": 8.97,
+            "key": "#gymbasics",
+            "score": 5.55,
             "n": 2
           }
         ],
         "worst_hashtags": [
           {
             "key": "#fitnesstipps",
-            "score": 0.04,
+            "score": 0.03,
             "n": 3
           },
           {
             "key": "#gymtipps",
-            "score": 0.07,
+            "score": 0.04,
             "n": 2
           },
           {
             "key": "#jedentageinbisschenstärker",
-            "score": 0.43,
+            "score": 0.26,
             "n": 5
           }
         ],
         "title_length": [
           {
             "key": "kurz (≤40 Zeichen)",
-            "score": 4.88,
-            "n": 26
+            "score": 2.86,
+            "n": 31
           }
         ],
         "best_niches": [
           {
             "key": "lifehack",
-            "score": 6.73,
-            "n": 8
+            "score": 3.7,
+            "n": 10
           },
           {
             "key": "gym",
-            "score": 5.05,
-            "n": 7
+            "score": 3.15,
+            "n": 9
           },
           {
             "key": "glaube",
-            "score": 3.78,
-            "n": 10
+            "score": 2.13,
+            "n": 11
           }
         ],
         "best_styles": [
           {
             "key": "cartoon",
-            "score": 5.07,
-            "n": 12
+            "score": 2.99,
+            "n": 14
           },
           {
             "key": "pictogram",
-            "score": 4.5,
-            "n": 9
+            "score": 2.62,
+            "n": 12
           }
         ],
         "hits": [
@@ -1284,7 +1284,7 @@
             "views": 915,
             "niche": "glaube",
             "style": null,
-            "score": 17.26
+            "score": 10.4
           },
           {
             "id": "der-geheime-tastatur-trick",
@@ -1303,7 +1303,7 @@
             "views": 280,
             "niche": "lifehack",
             "style": null,
-            "score": 5.28
+            "score": 3.18
           },
           {
             "id": "geduld-bei-ruckschlagen",
@@ -1322,7 +1322,7 @@
             "views": 256,
             "niche": "glaube",
             "style": "cartoon",
-            "score": 4.83
+            "score": 2.91
           },
           {
             "id": "kassenbon-trick",
@@ -1341,26 +1341,7 @@
             "views": 275,
             "niche": "lifehack",
             "style": "cartoon",
-            "score": 5.19
-          },
-          {
-            "id": "wenn-dir-alles-zu-viel-wird",
-            "platform": "youtube",
-            "title": "Wenn dir alles zu viel wird",
-            "hour": 12,
-            "weekday": 4,
-            "hashtags": [
-              "#glaube",
-              "#mutmacher",
-              "#jesuschristus",
-              "#christlichertiktok",
-              "#hoffnung"
-            ],
-            "title_len": 27,
-            "views": 159,
-            "niche": "glaube",
-            "style": null,
-            "score": 3.0
+            "score": 3.12
           },
           {
             "id": "schuld-und-vergebung",
@@ -1379,7 +1360,7 @@
             "views": 395,
             "niche": "glaube",
             "style": "cartoon",
-            "score": 7.45
+            "score": 4.49
           },
           {
             "id": "der-latzug-fehler",
@@ -1397,26 +1378,7 @@
             "views": 1015,
             "niche": "gym",
             "style": "cartoon",
-            "score": 19.15
-          },
-          {
-            "id": "stark-bei-kritik",
-            "platform": "youtube",
-            "title": "Stark bei Kritik",
-            "hour": 21,
-            "weekday": 4,
-            "hashtags": [
-              "#glaube",
-              "#identität",
-              "#zuspruch",
-              "#stärke",
-              "#alltag"
-            ],
-            "title_len": 16,
-            "views": 169,
-            "niche": "glaube",
-            "style": "cartoon",
-            "score": 3.19
+            "score": 11.53
           },
           {
             "id": "der-geheime-folien-trick",
@@ -1435,7 +1397,7 @@
             "views": 951,
             "niche": "lifehack",
             "style": "pictogram",
-            "score": 17.94
+            "score": 10.81
           },
           {
             "id": "fettige-dosen-sekundenschnell-sauber",
@@ -1454,7 +1416,7 @@
             "views": 295,
             "niche": "lifehack",
             "style": "pictogram",
-            "score": 5.57
+            "score": 3.35
           },
           {
             "id": "der-kadenz-fehler",
@@ -1473,7 +1435,7 @@
             "views": 831,
             "niche": "gym",
             "style": "pictogram",
-            "score": 15.68
+            "score": 9.44
           },
           {
             "id": "klamotten-ohne-bugeleisen-glatten",
@@ -1492,7 +1454,45 @@
             "views": 1030,
             "niche": "lifehack",
             "style": "cartoon",
-            "score": 19.43
+            "score": 11.7
+          },
+          {
+            "id": "der-kniebeugen-fehler",
+            "platform": "youtube",
+            "title": "Der Kniebeugen Fehler",
+            "hour": 9,
+            "weekday": 6,
+            "hashtags": [
+              "#gymtips",
+              "#krafttraining",
+              "#kniebeugen",
+              "#fitnessdeutschland",
+              "#muskelaufbau"
+            ],
+            "title_len": 21,
+            "views": 474,
+            "niche": "gym",
+            "style": "pictogram",
+            "score": 5.39
+          },
+          {
+            "id": "matratze-milbenfrei-machen",
+            "platform": "youtube",
+            "title": "Matratze milbenfrei machen",
+            "hour": 21,
+            "weekday": 6,
+            "hashtags": [
+              "#lifehacks",
+              "#haushaltstipps",
+              "#gesundheit",
+              "#alltagstipps",
+              "#schlafzimmer"
+            ],
+            "title_len": 26,
+            "views": 316,
+            "niche": "lifehack",
+            "style": "cartoon",
+            "score": 3.59
           }
         ],
         "flops": [
@@ -1527,7 +1527,7 @@
             "views": 22,
             "niche": "gym",
             "style": "cartoon",
-            "score": 0.42
+            "score": 0.25
           },
           {
             "id": "falsch-verstanden",
@@ -1603,7 +1603,7 @@
             "views": 1,
             "niche": "glaube",
             "style": "cartoon",
-            "score": 0.02
+            "score": 0.01
           },
           {
             "id": "kaffee-trick-fur-frische-bohnen",
@@ -1622,7 +1622,7 @@
             "views": 20,
             "niche": "lifehack",
             "style": "pictogram",
-            "score": 0.38
+            "score": 0.23
           },
           {
             "id": "der-bankdrucken-fehler",
@@ -1660,7 +1660,7 @@
             "views": 1,
             "niche": "glaube",
             "style": "pictogram",
-            "score": 0.02
+            "score": 0.01
           },
           {
             "id": "optimale-satzpausen-fur-muskelaufbau",
@@ -1680,7 +1680,7 @@
             "views": 7,
             "niche": "gym",
             "style": null,
-            "score": 0.13
+            "score": 0.08
           },
           {
             "id": "brot-richtig-einfrieren",
@@ -1699,7 +1699,7 @@
             "views": 3,
             "niche": "lifehack",
             "style": "cartoon",
-            "score": 0.06
+            "score": 0.03
           },
           {
             "id": "der-seitheben-fehler",
@@ -1926,53 +1926,53 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 8832,
+      "reach": 9429,
       "reachDelta": "erste Woche",
-      "eng": 106,
+      "eng": 147,
       "engDelta": "erste Woche",
-      "followers": 9,
-      "followersDelta": "+9 diese Woche",
-      "planned": 5
+      "followers": 10,
+      "followersDelta": "+10 diese Woche",
+      "planned": 7
     },
     "trend": {
       "labels": [
-        "Mi",
         "Do",
         "Fr",
         "Sa",
         "So",
         "Mo",
-        "Di"
+        "Di",
+        "Mi"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
-            0,
             1170,
             1585,
             2037,
             2556,
             689,
-            65
+            65,
+            188
           ]
         },
         {
           "name": "TikTok",
           "values": [
             0,
-            0,
             414,
             230,
             6,
             78,
-            2
+            2,
+            409
           ]
         }
       ]
     },
     "good": [
-      "YouTube: Posts um 18 Uhr laufen 14.3× so gut",
+      "YouTube: Posts um 18 Uhr laufen 7.0× so gut",
       "YouTube: „Wohin mit deinen Sorgen?“ ist ein Hit",
       "YouTube: „Der geheime Tastatur-Trick“ ist ein Hit"
     ],
@@ -1985,7 +1985,7 @@
     "top": [
       {
         "title": "Klamotten ohne Bügeleisen glätten (YouTube)",
-        "value": 1030
+        "value": 1032
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
@@ -1993,7 +1993,7 @@
       },
       {
         "title": "Der geheime Folien-Trick (YouTube)",
-        "value": 951
+        "value": 952
       },
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
@@ -2009,13 +2009,13 @@
         "name": "YouTube",
         "handle": "bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 15.12."
+        "sub": "verbunden · Zahlen vom 16.12."
       },
       {
         "name": "TikTok",
         "handle": "@bess.erjedentag",
         "on": true,
-        "sub": "verbunden · Zahlen vom 15.12."
+        "sub": "verbunden · Zahlen vom 16.12."
       },
       {
         "name": "Instagram",
@@ -2074,6 +2074,26 @@
         "body": "Vergebung anzunehmen ist oft schwerer, als sie zu erbitten. Welchen Fehler aus der Vergangenheit trägst du heute noch mit dir herum?\n#vergebung #glaube #identität #freiheit #bibelimpuls #jedenbundestärker",
         "status": "freigegeben",
         "at": "2026-12-16T21:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "allen-gefallen-wollen",
+        "title": "Allen gefallen wollen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 17.12. 09:30",
+        "body": "People Pleasing stoppen und lernen, Nein zu sagen: Fällt es dir schwer, Grenzen zu setzen, ohne dich schuldig zu fühlen? Schreib deine Gedanken in die Kommentare.\n#peoplepleasing #grenzensetzen #selbstwert #glaube #bibelvers",
+        "status": "freigegeben",
+        "at": "2026-12-17T09:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-etiketten-trick",
+        "title": "Der geheime Etiketten-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 17.12. 12:30",
+        "body": "Aufkleber entfernen ohne Klebereste: Mit diesen einfachen Tricks kriegst du jedes Preisschild sofort sauber ab. Welches Etikett hat dich bisher den letzten Nerv gekostet?\n#lifehacks #haushaltstipps #putzen #haushalt #alltagstipps",
+        "status": "freigegeben",
+        "at": "2026-12-17T12:30:00+01:00",
         "video": null
       }
     ],
@@ -2189,7 +2209,7 @@
         "label": "YouTube",
         "last": {
           "title": "Der geheime Koffer-Pack-Trick",
-          "views": 0,
+          "views": 4,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -2198,31 +2218,31 @@
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
-        "views7": 8102,
+        "views7": 8290,
         "views7Delta": "erste Woche",
-        "eng7": 62,
+        "eng7": 64,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
-            "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
             "Mo",
-            "Di"
+            "Di",
+            "Mi"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
-                0,
                 1170,
                 1585,
                 2037,
                 2556,
                 689,
-                65
+                65,
+                188
               ]
             }
           ]
@@ -2230,7 +2250,7 @@
         "top": [
           {
             "title": "Klamotten ohne Bügeleisen glätten",
-            "value": 1030
+            "value": 1032
           },
           {
             "title": "Der Latzug Fehler",
@@ -2238,7 +2258,7 @@
           },
           {
             "title": "Der geheime Folien-Trick",
-            "value": 951
+            "value": 952
           },
           {
             "title": "Wohin mit deinen Sorgen?",
@@ -2253,41 +2273,41 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Kadenz-Fehler",
-          "views": 76,
-          "likes": 7,
+          "title": "Der geheime Koffer-Pack-Trick",
+          "views": 72,
+          "likes": 12,
           "comments": 0,
-          "shares": 0,
-          "url": "https://www.tiktok.com/video/7719121187938356513",
-          "posted_at": "2026-12-12T18:31:28.828664+01:00"
+          "shares": 1,
+          "url": "https://www.tiktok.com/video/7719631093506395425",
+          "posted_at": "2026-12-15T11:01:28.848792+01:00"
         },
-        "followers": 3,
-        "followersDelta": "+3 diese Woche",
-        "views7": 730,
+        "followers": 4,
+        "followersDelta": "+4 diese Woche",
+        "views7": 1139,
         "views7Delta": "erste Woche",
-        "eng7": 44,
+        "eng7": 83,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
-            "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
             "Mo",
-            "Di"
+            "Di",
+            "Mi"
           ],
           "series": [
             {
               "name": "TikTok",
               "values": [
                 0,
-                0,
                 414,
                 230,
                 6,
                 78,
-                2
+                2,
+                409
               ]
             }
           ]
@@ -2299,25 +2319,25 @@
           },
           {
             "title": "Der Kadenz-Fehler",
-            "value": 76
+            "value": 77
           },
           {
             "title": "Wohin mit deinen Sorgen?",
             "value": 73
           },
           {
-            "title": "Der geheime Tastatur-Trick",
-            "value": 70
+            "title": "Überforderung im Alltag",
+            "value": 73
           },
           {
-            "title": "Das Geheimnis für dickere Arme",
-            "value": 69
+            "title": "Der geheime Koffer-Pack-Trick",
+            "value": 72
           }
         ]
       }
     },
     "learned": [],
-    "updated": "2026-12-15T21:31+01:00"
+    "updated": "2026-12-16T01:56+01:00"
   },
   "errors": [
     {

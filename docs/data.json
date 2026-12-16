@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:06+01:00",
+  "generated_at": "2026-12-16T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8395,
       "views_prev_7d": 0,
-      "posts": 44
+      "posts": 45
     },
     "tiktok": {
       "followers": 4,
@@ -1193,6 +1193,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wenn-die-eigenen-fehler-dich-festhalten",
+      "title": "Wenn die eigenen Fehler dich festhalten",
+      "platform": "youtube",
+      "url": "https://youtu.be/BtO6hykiO1U",
+      "remote_id": "BtO6hykiO1U",
+      "posted_at": "2026-12-16T21:31:35.453320+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1253,8 +1266,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 161,
-      "posts": 12
+      "avg_views": 149,
+      "posts": 13
     },
     {
       "hour": 22,
@@ -2054,7 +2067,7 @@
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2148,16 +2161,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "wenn-die-eigenen-fehler-dich-festhalten",
-        "title": "Wenn die eigenen Fehler dich festhalten",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 16.12. 21:30",
-        "body": "Vergebung anzunehmen ist oft schwerer, als sie zu erbitten. Welchen Fehler aus der Vergangenheit trägst du heute noch mit dir herum?\n#vergebung #glaube #identität #freiheit #bibelimpuls #jedenbundestärker",
-        "status": "freigegeben",
-        "at": "2026-12-16T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "allen-gefallen-wollen",
         "title": "Allen gefallen wollen",
@@ -2320,13 +2323,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Pfannen-Trick",
+          "title": "Wenn die eigenen Fehler dich festhalten",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/3DDtX72ZFbw",
-          "posted_at": "2026-12-16T18:31:29.676267+01:00"
+          "url": "https://youtu.be/BtO6hykiO1U",
+          "posted_at": "2026-12-16T21:31:35.453320+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2449,7 +2452,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T20:06+01:00"
+    "updated": "2026-12-16T21:31+01:00"
   },
   "errors": [
     {

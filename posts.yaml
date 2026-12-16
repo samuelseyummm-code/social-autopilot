@@ -562,3 +562,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-17 09:30"
   approved: true
+
+- id: der-geheime-etiketten-trick
+  drive_id: 177NNXu-AT1xQUsWVZZcIFYXPbT6tWYdu
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Etiketten-Trick"
+  description: "Aufkleber entfernen ohne Klebereste: Mit diesen einfachen Tricks kriegst du jedes Preisschild sofort sauber ab. Welches Etikett hat dich bisher den letzten Nerv gekostet?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#putzen", "#haushalt", "#alltagstipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-17 12:30"
+  approved: true

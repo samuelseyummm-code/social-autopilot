@@ -16,12 +16,15 @@ import { fileURLToPath } from 'node:url';
 const MUSIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), 'music');
 
 // Echter Track aus music/<bereich>/ (lizenziert, siehe music/LIZENZEN.md); sonst Eigenbau-Beat.
-export function renderMusic(niche, dur, SR) {
+export function renderMusic(niche, dur, SR, track) {
   try {
     const dir = path.join(MUSIC_DIR, niche);
     const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.(mp3|wav|m4a|ogg)$/i.test(f)) : [];
     if (files.length) {
-      const pick = files[Math.floor(Math.random() * files.length)];
+      // fester Track aus timeline.json (vom Skript passend gewählt); sonst Standard aus tracks.json – nie zufällig
+      let pick = track && files.includes(track) ? track : null;
+      if (!pick) { try { const T = JSON.parse(fs.readFileSync(path.join(MUSIC_DIR, 'tracks.json'), 'utf8'))[niche] || []; pick = (T.find(t => t.default) || T[0] || {}).file; } catch {} }
+      if (!pick || !files.includes(pick)) pick = files.sort()[0];
       console.log('Musik:', niche + '/' + pick);
       const buf = execFileSync('ffmpeg', ['-v', 'error', '-i', path.join(dir, pick),
         '-af', 'silenceremove=start_periods=1:start_threshold=-45dB', '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 });
@@ -29,7 +32,7 @@ export function renderMusic(niche, dur, SR) {
       const N = Math.ceil(dur * SR), L = new Float32Array(N), xf = Math.floor(0.5 * SR);
       if (src.length > xf * 4) {
         // laengere Tracks: nicht immer ab Sekunde 0, sondern ab einem zufaelligen Punkt im ersten Drittel
-        let pos = src.length > N * 1.3 ? Math.floor(Math.random() * Math.min(src.length - N, src.length / 3)) : 0;
+        let pos = 0; // immer ab dem Anfang des Tracks
         for (let i = 0; i < N; i++) {
           if (pos >= src.length) pos = 0; // zu kurz -> nahtlos wiederholen
           L[i] = src[pos++];

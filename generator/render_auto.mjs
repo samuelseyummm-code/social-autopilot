@@ -21,7 +21,7 @@ function makeAudio() {
   const N = Math.ceil(DUR * SR), L = new Float32Array(N);
   let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647 - 0.5;
   if (!process.argv.includes('--no-music')) {
-    const M = renderMusic(tl.theme, DUR, SR);
+    const M = renderMusic(tl.theme, DUR, SR, tl.music);
     for (let i = 0; i < N; i++) L[i] += M[i];
   }
   for (const sc of tl.scenes.slice(1)) { // soft swoosh into each cut

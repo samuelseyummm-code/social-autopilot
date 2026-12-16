@@ -121,6 +121,9 @@ def write_script(niche, topic, feedback=None, hints=None):
     # Bible verse cards only in the faith niche
     scene_types = SCENE_TYPES if niche == 'glaube' else '\n'.join(
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
+    tracks = music_tracks(niche)
+    music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
+                  '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
     prompt = f"""Du schreibst virale deutsche Kurzvideos (TikTok/Reels, 9:16) für den Kanal "Jeden Tag ein bisschen stärker".
 Bereich: {n['label']}. {n['brief']}
 {f'Thema-Idee: {topic}' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
@@ -140,11 +143,32 @@ Regeln:
 {f'Das hat bei unseren Zuschauern bisher funktioniert bzw. nicht funktioniert (beachten!): {hints}' if hints else ''}
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
 
+{music_rule}
 Antworte NUR mit JSON:
-{{"title":"<kurzer Titel>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
+{{"title":"<kurzer Titel>","music":"<key aus der Musikliste>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
 Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur echte, gebräuchliche Wörter (keine erfundenen Wortbildungen, keine Tippfehler), zum Thema des Videos.
 """
     return gemini_json(prompt)
+
+
+def music_tracks(niche):
+    try:
+        with open(os.path.join(DIR, 'music', 'tracks.json'), encoding='utf-8') as f:
+            return json.load(f).get(niche, [])
+    except (OSError, ValueError):
+        return []
+
+
+def pick_music(niche, wish):
+    """Fester Track je Bereich: der vom Skript gewählte (wenn gültig), sonst der Standard-Track. Nie zufällig."""
+    tracks = music_tracks(niche)
+    for t in tracks:
+        if t['key'] == wish:
+            return t['file']
+    for t in tracks:
+        if t.get('default'):
+            return t['file']
+    return tracks[0]['file'] if tracks else None
 
 
 BOOKS_DE = {1: '1. Mose', 2: '2. Mose', 5: '5. Mose', 6: 'Josua', 19: 'Psalm', 20: 'Sprüche', 21: 'Prediger',
@@ -356,7 +380,9 @@ def main():
         raise SystemExit(f'Video nur {dur:.0f} s lang (Minimum 65 s) – verworfen')
     style = a.style if a.style != 'auto' else 'pictogram'  # fester Look: schwarz, weiße Figur, Neongrün
     print(f'Stil: {style}', file=sys.stderr)
-    json.dump({'theme': n['theme'], 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
+    track = pick_music(a.niche, script.get('music'))
+    print('Musik:', track, '(Wunsch:', script.get('music'), ')')
+    json.dump({'theme': n['theme'], 'music': track, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])

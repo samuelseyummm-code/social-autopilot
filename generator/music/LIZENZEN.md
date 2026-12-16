@@ -13,5 +13,5 @@ mit Verweis auf die Pixabay-Lizenz (Track-Link unten).
 | lifehack | emand_edroff-forre-del-rio-grande-483499.mp3 | emand_edroff | 483499 |
 | glaube | nesrality-chopin-nocturne-op9-1-remix-7613.mp3 | nesrality (Chopin) | 7613 |
 
-Neue Tracks: MP3 in den passenden Ordner legen und hier eintragen.
-Der Bot wählt pro Video zufällig einen Track aus dem Ordner.
+Neue Tracks: MP3 in den passenden Ordner legen, hier eintragen und in tracks.json mit Stimmung ("wann") anlegen.
+Der Skript-Schreiber wählt je Video den Track, dessen Stimmung passt (tracks.json); sonst der Standard-Track. Nie zufällig.

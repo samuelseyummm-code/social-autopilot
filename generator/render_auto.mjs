@@ -71,7 +71,7 @@ const ff = spawn('ffmpeg', ['-y', '-v', 'error',
   '-i', voice, '-f', 's16le', '-ar', String(SR), '-ac', '1', '-i', path.join(JOB, 'fx.raw'),
   '-filter_complex',
   '[1:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,volume=1.5,aformat=channel_layouts=stereo[v];' +
-  '[2:a]aformat=channel_layouts=stereo[m0];[v]asplit[v1][v2];[m0][v2]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=250[m];[v1][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]',
+  '[2:a]aformat=channel_layouts=stereo,volume=0.55[m];[v][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]',
   '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '19',
   '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-t', String(DUR), out], { stdio: ['pipe', 'inherit', 'inherit'] });
 

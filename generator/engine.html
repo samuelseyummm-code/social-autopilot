@@ -486,7 +486,7 @@ const SCENES_P = {
   do(v, l) { pHero(v, l, 'happy'); pIcon(v, l); pBadge(890, 860, true, prog(l, 0.4, 0.6)); label(v.text, W / 2, 330, 72, prog(l, 0.1, 0.4), PG.acc); },
   step(v, l) {
     const p = back(prog(l, 0, 0.3));
-    ctx.save(); ctx.translate(W / 2, 220); ctx.scale(p, p); ctx.strokeStyle = PG.acc; ctx.lineWidth = 8; glow(PG.acc, 25);
+    ctx.save(); ctx.translate(W / 2, 485); ctx.scale(p * 0.85, p * 0.85); ctx.strokeStyle = PG.acc; ctx.lineWidth = 8; glow(PG.acc, 25);
     ctx.beginPath(); ctx.arc(0, 0, 62, 0, 7); ctx.stroke(); ctx.fillStyle = PG.acc; ctx.font = `900 76px ${PFONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(v.n || 1), 0, 4); noGlow(); ctx.restore();
     pHero(v, l, 'point'); pIcon(v, l); label(v.text, W / 2, 360, 66, prog(l, 0.15, 0.45));
   },

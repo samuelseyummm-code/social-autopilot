@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T08:01+01:00",
+  "generated_at": "2026-12-16T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8297,
       "views_prev_7d": 0,
-      "posts": 40
+      "posts": 41
     },
     "tiktok": {
       "followers": 4,
       "followers_7d": 4,
       "views_7d": 1139,
       "views_prev_7d": 0,
-      "posts": 29
+      "posts": 30
     },
     "instagram": {
       "followers": null,
@@ -1102,6 +1102,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-waden-fehler",
+      "title": "Der Waden-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/0AmYMhfnTyc",
+      "remote_id": "0AmYMhfnTyc",
+      "posted_at": "2026-12-16T09:31:40.835729+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-staubsauger-trick",
+      "title": "Der geheime Staubsauger-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-16T09:31:40.835729+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1122,8 +1148,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 257,
-      "posts": 7
+      "avg_views": 200,
+      "posts": 9
     },
     {
       "hour": 11,
@@ -1963,7 +1989,7 @@
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
-      "planned": 10
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -2057,16 +2083,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-waden-fehler",
-        "title": "Der Waden-Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 16.12. 09:30",
-        "body": "Machst du diesen Fehler beim Wadentraining auch? Schreib es in die Kommentare!\n#waden #fitness #muskelaufbau #gymtips #beintraining",
-        "status": "freigegeben",
-        "at": "2026-12-16T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-ruder-fehler",
         "title": "Der Ruder-Fehler",
@@ -2269,13 +2285,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Koffer-Pack-Trick",
-          "views": 5,
+          "title": "Der Waden-Fehler",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/nntgINg_JoE",
-          "posted_at": "2026-12-15T21:31:31.388390+01:00"
+          "url": "https://youtu.be/0AmYMhfnTyc",
+          "posted_at": "2026-12-16T09:31:40.835729+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2398,7 +2414,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T08:01+01:00"
+    "updated": "2026-12-16T09:31+01:00"
   },
   "errors": [
     {

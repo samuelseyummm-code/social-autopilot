@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T11:01+01:00",
+  "generated_at": "2026-12-16T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
       "views_7d": 8297,
       "views_prev_7d": 0,
-      "posts": 41
+      "posts": 42
     },
     "tiktok": {
       "followers": 4,
       "followers_7d": 4,
       "views_7d": 1139,
       "views_prev_7d": 0,
-      "posts": 30
+      "posts": 31
     },
     "instagram": {
       "followers": null,
@@ -1128,6 +1128,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-ruder-fehler",
+      "title": "Der Ruder-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/AYt06Ud4egE",
+      "remote_id": "AYt06Ud4egE",
+      "posted_at": "2026-12-16T12:31:32.963025+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-reiverschluss-trick",
+      "title": "Der geheime Reißverschluss-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-16T12:31:32.963025+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1158,8 +1184,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 119,
-      "posts": 9
+      "avg_views": 98,
+      "posts": 11
     },
     {
       "hour": 14,
@@ -1989,7 +2015,7 @@
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2083,16 +2109,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-ruder-fehler",
-        "title": "Der Ruder-Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 16.12. 12:30",
-        "body": "Spürst du deinen Rücken beim Kabelrudern oder brennt immer nur der Bizeps? Mit dieser Anpassung triffst du sofort den Latissimus. Probierst du es im nächsten Training aus?\n#rudern #kabelrudern #rückentraining #muskelaufbau #fitnessdeutschland #gymtipps",
-        "status": "freigegeben",
-        "at": "2026-12-16T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-schulterdrucken-fehler",
         "title": "Der Schulterdrücken Fehler",
@@ -2285,13 +2301,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Waden-Fehler",
+          "title": "Der Ruder-Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/0AmYMhfnTyc",
-          "posted_at": "2026-12-16T09:31:40.835729+01:00"
+          "url": "https://youtu.be/AYt06Ud4egE",
+          "posted_at": "2026-12-16T12:31:32.963025+01:00"
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
@@ -2414,7 +2430,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T11:01+01:00"
+    "updated": "2026-12-16T12:31+01:00"
   },
   "errors": [
     {

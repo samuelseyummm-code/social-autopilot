@@ -531,12 +531,12 @@ function captionsP(t) {
   const g = DATA.captions.find(g => t >= g[0].s - 0.05 && t < g[g.length - 1].gend);
   if (!g) return;
   const pop = 1 + 0.06 * (1 - easeOut(prog(t, g[0].s - 0.05, g[0].s + 0.2)));
-  ctx.save(); ctx.translate(W / 2, 200); ctx.scale(pop, pop);
+  ctx.save(); ctx.translate(W / 2, 430); ctx.scale(pop, pop);
   ctx.font = `800 80px ${PFONT}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   const words = g.map(x => x.w), space = 22;
   const widths = words.map(w => ctx.measureText(w).width);
   const total = widths.reduce((a, b) => a + b, 0) + space * (words.length - 1);
-  const sc = total > 940 ? 940 / total : 1; ctx.scale(sc, sc);
+  const sc = total > 860 ? 860 / total : 1; ctx.scale(sc, sc);
   const key = words.reduce((b, w, i) => w.length > words[b].length ? i : b, 0);
   let x = -total / 2;
   words.forEach((w, i) => {

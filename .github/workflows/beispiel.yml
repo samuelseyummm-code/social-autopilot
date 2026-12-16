@@ -8,6 +8,8 @@ on:
       topic:
         description: "Thema"
         default: "Der Schulterdrücken Fehler"
+permissions:
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -43,6 +45,11 @@ jobs:
           V=$(ls -t generator/out/*/video.mp4 out/*/video.mp4 2>/dev/null | head -1)
           cp "$V" beispiel/video.mp4
           for t in 1 8 20 35 50 70; do ffmpeg -v error -ss $t -i "$V" -frames:v 1 -vf scale=540:-1 beispiel/still_$t.jpg || true; done
+      - name: Auf Zweig "beispiel" ablegen
+        run: |
+          cd beispiel && git init -q -b beispiel && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Beispiel-Video"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" beispiel
       - uses: actions/upload-artifact@v4
         with:
           name: beispiel

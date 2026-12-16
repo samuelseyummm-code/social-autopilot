@@ -595,3 +595,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-17 18:30"
   approved: true
+
+- id: umgang-mit-hartem-neid
+  video: videos/umgang-mit-hartem-neid.mp4
+  niche: glaube
+  style: pictogram
+  title: "Umgang mit hartem Neid"
+  description: "Warum Neid und Vergleiche dich innerlich komplett ausbrennen. Wie gehst du damit um, wenn es bei anderen scheinbar besser läuft?"
+  hashtags: ["#glaube", "#hoffnung", "#stärke", "#alltag", "#gott", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-17 21:30"
+  approved: true

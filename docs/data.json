@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T15:31+01:00",
+  "generated_at": "2026-12-16T16:50+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 6,
-      "views_7d": 8297,
+      "views_7d": 8395,
       "views_prev_7d": 0,
       "posts": 43
     },
     "tiktok": {
       "followers": 4,
       "followers_7d": 4,
-      "views_7d": 1139,
+      "views_7d": 1322,
       "views_prev_7d": 0,
       "posts": 32
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-16",
-      "youtube": 195,
-      "tiktok": 409,
+      "youtube": 293,
+      "tiktok": 592,
       "instagram": 0
     }
   ],
@@ -304,7 +304,7 @@
       "url": "https://youtu.be/CTZWQrC5_Bg",
       "remote_id": "CTZWQrC5_Bg",
       "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 346,
+      "views": 350,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -493,6 +493,19 @@
       "engagement": 18.1
     },
     {
+      "id": "der-waden-fehler",
+      "title": "Der Waden-Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719816592246312231",
+      "remote_id": "7719816592246312231",
+      "posted_at": "2026-12-15T11:01:28.848792+01:00",
+      "views": 71,
+      "likes": 13,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 18.3
+    },
+    {
       "id": "der-geheime-tastatur-trick",
       "title": "Der geheime Tastatur-Trick",
       "platform": "tiktok",
@@ -525,11 +538,11 @@
       "url": "https://www.tiktok.com/video/7719584741485268263",
       "remote_id": "7719584741485268263",
       "posted_at": "2026-12-15T08:04:33.531876+01:00",
-      "views": 67,
+      "views": 68,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "engagement": 4.5
+      "engagement": 4.4
     },
     {
       "id": "angst-vor-der-zukunft",
@@ -556,6 +569,19 @@
       "comments": 0,
       "shares": 1,
       "engagement": 19.7
+    },
+    {
+      "id": "der-ruder-fehler",
+      "title": "Der Ruder-Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719862989716753703",
+      "remote_id": "7719862989716753703",
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
+      "views": 65,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.6
     },
     {
       "id": "falsch-verstanden",
@@ -668,11 +694,24 @@
       "url": "https://www.tiktok.com/video/7718472091221183777",
       "remote_id": "7718472091221183777",
       "posted_at": "2026-12-12T12:31:31.399458+01:00",
-      "views": 55,
+      "views": 56,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "engagement": 3.6
+    },
+    {
+      "id": "der-ruder-fehler",
+      "title": "Der Ruder-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/AYt06Ud4egE",
+      "remote_id": "AYt06Ud4egE",
+      "posted_at": "2026-12-16T12:31:32.963025+01:00",
+      "views": 53,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "mut-bei-neuen-schritten",
@@ -688,17 +727,43 @@
       "engagement": 0.0
     },
     {
+      "id": "der-schulterdrucken-fehler",
+      "title": "Der Schulterdrücken Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719909350554340641",
+      "remote_id": "7719909350554340641",
+      "posted_at": "2026-12-15T14:01:38.246049+01:00",
+      "views": 45,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.4
+    },
+    {
       "id": "der-geheime-router-trick",
       "title": "Der geheime Router-Trick",
       "platform": "youtube",
       "url": "https://youtu.be/oN7eQY-5jRg",
       "remote_id": "oN7eQY-5jRg",
       "posted_at": "2026-12-15T15:31:33.083658+01:00",
-      "views": 29,
+      "views": 34,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "engagement": 3.4
+      "engagement": 2.9
+    },
+    {
+      "id": "der-waden-fehler",
+      "title": "Der Waden-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/0AmYMhfnTyc",
+      "remote_id": "0AmYMhfnTyc",
+      "posted_at": "2026-12-16T09:31:40.835729+01:00",
+      "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -712,6 +777,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/Sn_sXcLS8ng",
+      "remote_id": "Sn_sXcLS8ng",
+      "posted_at": "2026-12-15T18:31:31.701462+01:00",
+      "views": 23,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.3
     },
     {
       "id": "kaffee-trick-fur-frische-bohnen",
@@ -738,19 +816,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
-    },
-    {
-      "id": "die-last-der-erwartungen",
-      "title": "Die Last der Erwartungen",
-      "platform": "youtube",
-      "url": "https://youtu.be/Sn_sXcLS8ng",
-      "remote_id": "Sn_sXcLS8ng",
-      "posted_at": "2026-12-15T18:31:31.701462+01:00",
-      "views": 21,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 4.8
     },
     {
       "id": "test-001",
@@ -792,12 +857,38 @@
       "engagement": 25.0
     },
     {
+      "id": "der-geheime-koffer-pack-trick",
+      "title": "Der geheime Koffer-Pack-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/nntgINg_JoE",
+      "remote_id": "nntgINg_JoE",
+      "posted_at": "2026-12-15T21:31:31.388390+01:00",
+      "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-spulmaschinen-trick",
       "title": "Der geheime Spülmaschinen-Trick",
       "platform": "youtube",
       "url": "https://youtu.be/gUkLFItVX5s",
       "remote_id": "gUkLFItVX5s",
       "posted_at": "2026-12-14T09:31:30.736953+01:00",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "youtube",
+      "url": "https://youtu.be/--6GIVPY4cM",
+      "remote_id": "--6GIVPY4cM",
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
       "views": 7,
       "likes": 0,
       "comments": 0,
@@ -812,32 +903,6 @@
       "remote_id": "ABIc8hBjv4M",
       "posted_at": "2026-12-09T21:12:00+01:00",
       "views": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-koffer-pack-trick",
-      "title": "Der geheime Koffer-Pack-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/nntgINg_JoE",
-      "remote_id": "nntgINg_JoE",
-      "posted_at": "2026-12-15T21:31:31.388390+01:00",
-      "views": 5,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "angst-vor-der-zukunft",
-      "title": "Angst vor der Zukunft",
-      "platform": "youtube",
-      "url": "https://youtu.be/--6GIVPY4cM",
-      "remote_id": "--6GIVPY4cM",
-      "posted_at": "2026-12-15T12:31:31.836132+01:00",
-      "views": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1013,45 +1078,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-waden-fehler",
-      "title": "Der Waden-Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T11:01:28.848792+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-ruder-fehler",
-      "title": "Der Ruder-Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T12:31:31.836132+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-schulterdrucken-fehler",
-      "title": "Der Schulterdrücken Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-15T14:01:38.246049+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-pfannen-trick",
       "title": "Der geheime Pfannen-Trick",
       "platform": "tiktok",
@@ -1104,38 +1130,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-waden-fehler",
-      "title": "Der Waden-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/0AmYMhfnTyc",
-      "remote_id": "0AmYMhfnTyc",
-      "posted_at": "2026-12-16T09:31:40.835729+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-staubsauger-trick",
       "title": "Der geheime Staubsauger-Trick",
       "platform": "tiktok",
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-16T09:31:40.835729+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-ruder-fehler",
-      "title": "Der Ruder-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/AYt06Ud4egE",
-      "remote_id": "AYt06Ud4egE",
-      "posted_at": "2026-12-16T12:31:32.963025+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1200,27 +1200,27 @@
     },
     {
       "hour": 9,
-      "avg_views": 200,
+      "avg_views": 203,
       "posts": 9
     },
     {
       "hour": 11,
-      "avg_views": 36,
+      "avg_views": 72,
       "posts": 2
     },
     {
       "hour": 12,
-      "avg_views": 98,
+      "avg_views": 109,
       "posts": 11
     },
     {
       "hour": 14,
-      "avg_views": 0,
+      "avg_views": 15,
       "posts": 3
     },
     {
       "hour": 15,
-      "avg_views": 78,
+      "avg_views": 79,
       "posts": 8
     },
     {
@@ -1254,7 +1254,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-16T06:01+01:00",
+    "updated": "2026-12-16T16:50+01:00",
     "platforms": {
       "youtube": {
         "rated": 31,
@@ -2035,9 +2035,9 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 9436,
+      "reach": 9717,
       "reachDelta": "erste Woche",
-      "eng": 147,
+      "eng": 165,
       "engDelta": "erste Woche",
       "followers": 10,
       "followersDelta": "+10 diese Woche",
@@ -2063,7 +2063,7 @@
             2556,
             689,
             65,
-            195
+            293
           ]
         },
         {
@@ -2075,7 +2075,7 @@
             6,
             78,
             2,
-            409
+            592
           ]
         }
       ]
@@ -2327,7 +2327,7 @@
         },
         "followers": 6,
         "followersDelta": "+6 diese Woche",
-        "views7": 8297,
+        "views7": 8395,
         "views7Delta": "erste Woche",
         "eng7": 64,
         "eng7Delta": "erste Woche",
@@ -2351,7 +2351,7 @@
                 2556,
                 689,
                 65,
-                195
+                293
               ]
             }
           ]
@@ -2382,19 +2382,19 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der geheime Koffer-Pack-Trick",
-          "views": 72,
-          "likes": 12,
+          "title": "Der Schulterdrücken Fehler",
+          "views": 45,
+          "likes": 2,
           "comments": 0,
-          "shares": 1,
-          "url": "https://www.tiktok.com/video/7719631093506395425",
-          "posted_at": "2026-12-15T11:01:28.848792+01:00"
+          "shares": 0,
+          "url": "https://www.tiktok.com/video/7719909350554340641",
+          "posted_at": "2026-12-15T14:01:38.246049+01:00"
         },
         "followers": 4,
         "followersDelta": "+4 diese Woche",
-        "views7": 1139,
+        "views7": 1322,
         "views7Delta": "erste Woche",
-        "eng7": 83,
+        "eng7": 101,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -2416,7 +2416,7 @@
                 6,
                 78,
                 2,
-                409
+                592
               ]
             }
           ]
@@ -2446,7 +2446,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T15:31+01:00"
+    "updated": "2026-12-16T16:50+01:00"
   },
   "errors": [
     {

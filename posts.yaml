@@ -617,3 +617,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-18 09:30"
   approved: true
+
+- id: der-geheime-backpapier-trick
+  drive_id: 16xcHehTND_ms-xZ-jtfUpbnqAOxroo0O
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Backpapier-Trick"
+  description: "Backpapier Trick für jedes Backblech ohne Verrutschen! Kanntest du diese geniale Methode mit Wasser schon?"
+  hashtags: ["#küchenhacks", "#lifehacks", "#backen", "#haushaltstipps", "#küchentricks", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-18 12:30"
+  approved: true

@@ -639,3 +639,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-18 15:30"
   approved: true
+
+- id: dokumente-ohne-schatten-scannen
+  drive_id: 1dxJHr1rN-o9qP44mutJTUY1TqbSHD4Y-
+  niche: lifehack
+  style: pictogram
+  title: "Dokumente ohne Schatten scannen"
+  description: "Dokumente scannen ohne Schatten funktioniert mit diesem simplen iPhone-Trick in Sekundenschnelle. Hättest du gedacht, dass der Blitz das Problem so einfach löst? Schreib es in die Kommentare!"
+  hashtags: ["#lifehacks", "#alltagstipps", "#produktivität", "#smartphone", "#büro", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-18 18:30"
+  approved: true

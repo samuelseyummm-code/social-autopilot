@@ -28,9 +28,13 @@ def anrufen(meldung: str) -> bool:
     say = f'<Say language="de-DE" voice={quoteattr(stimme)}>{escape(text)}</Say>'
     play = f"<Play>{escape(audio)}</Play>" if audio else ""
     twiml = f'<Response>{play}<Pause length="1"/>{say}<Pause length="1"/>{say}</Response>'
+    api = f"https://api.twilio.com/2010-04-01/Accounts/{sid}/Calls.json"
     try:
-        r = requests.post(f"https://api.twilio.com/2010-04-01/Accounts/{sid}/Calls.json",
-                          auth=(sid, token), data={"To": an, "From": von, "Twiml": twiml}, timeout=30)
+        r = requests.post(api, auth=(sid, token), data={"To": an, "From": von, "Twiml": twiml}, timeout=30)
+        if r.status_code == 400:  # Testkonto: eigener Text nicht erlaubt -> feste Twilio-Ansage, Handy klingelt trotzdem
+            print("[anruf] Eigener Text abgelehnt – versuche feste Ansage ohne Sprechtext")
+            r = requests.post(api, auth=(sid, token), timeout=30, data={
+                "To": an, "From": von, "Url": "http://demo.twilio.com/docs/voice.xml"})
     except requests.RequestException as e:
         print(f"[anruf] fehlgeschlagen: {type(e).__name__}")
         return False

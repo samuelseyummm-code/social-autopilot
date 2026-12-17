@@ -628,3 +628,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-18 12:30"
   approved: true
+
+- id: der-geheime-display-trick
+  video: videos/der-geheime-display-trick.mp4
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Display-Trick"
+  description: "Handy Display reinigen ohne Kratzer mit diesem einfachen Haushaltstrick. Wie oft putzt du dein Smartphone?"
+  hashtags: ["#lifehack", "#smartphone", "#haushalt", "#alltagstipp", "#reinigung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-18 15:30"
+  approved: true

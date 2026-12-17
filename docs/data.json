@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:01+01:00",
+  "generated_at": "2026-12-17T15:12+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1533,
       "views_prev_7d": 0,
-      "posts": 34
+      "posts": 36
     },
     "instagram": {
       "followers": null,
@@ -1258,6 +1258,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-display-trick",
+      "title": "Der geheime Display-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-17T15:12:46.219552+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "dokumente-ohne-schatten-scannen",
+      "title": "Dokumente ohne Schatten scannen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-17T15:12:46.219552+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1298,8 +1324,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 94,
-      "posts": 8
+      "avg_views": 75,
+      "posts": 10
     },
     {
       "hour": 18,
@@ -2253,7 +2279,7 @@
       "engDelta": "+1317 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+9 diese Woche",
-      "planned": 5
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -2395,6 +2421,26 @@
         "body": "Backpapier Trick für jedes Backblech ohne Verrutschen! Kanntest du diese geniale Methode mit Wasser schon?\n#küchenhacks #lifehacks #backen #haushaltstipps #küchentricks",
         "status": "freigegeben",
         "at": "2026-12-18T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-display-trick",
+        "title": "Der geheime Display-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 18.12. 15:30",
+        "body": "Handy Display reinigen ohne Kratzer mit diesem einfachen Haushaltstrick. Wie oft putzt du dein Smartphone?\n#lifehack #smartphone #haushalt #alltagstipp #reinigung",
+        "status": "freigegeben",
+        "at": "2026-12-18T15:30:00+01:00",
+        "video": "videos/der-geheime-display-trick.mp4"
+      },
+      {
+        "id": "dokumente-ohne-schatten-scannen",
+        "title": "Dokumente ohne Schatten scannen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 18.12. 18:30",
+        "body": "Dokumente scannen ohne Schatten funktioniert mit diesem simplen iPhone-Trick in Sekundenschnelle. Hättest du gedacht, dass der Blitz das Problem so einfach löst? Schreib es in die Kommentare!\n#lifehacks #alltagstipps #produktivität #smartphone #büro",
+        "status": "freigegeben",
+        "at": "2026-12-18T18:30:00+01:00",
         "video": null
       }
     ],
@@ -2638,7 +2684,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T14:01+01:00"
+    "updated": "2026-12-17T15:12+01:00"
   },
   "errors": [
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T08:01+01:00",
+  "generated_at": "2026-12-17T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
       "views_7d": 7330,
       "views_prev_7d": 1170,
-      "posts": 45
+      "posts": 46
     },
     "tiktok": {
       "followers": 4,
@@ -1219,6 +1219,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "allen-gefallen-wollen",
+      "title": "Allen gefallen wollen",
+      "platform": "youtube",
+      "url": "https://youtu.be/fvK4eoOIk74",
+      "remote_id": "fvK4eoOIk74",
+      "posted_at": "2026-12-17T09:31:42.749031+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1239,8 +1252,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 204,
-      "posts": 9
+      "avg_views": 184,
+      "posts": 10
     },
     {
       "hour": 11,
@@ -2214,7 +2227,7 @@
       "engDelta": "+1300 % zur Vorwoche",
       "followers": 10,
       "followersDelta": "+8 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2308,16 +2321,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "allen-gefallen-wollen",
-        "title": "Allen gefallen wollen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 17.12. 09:30",
-        "body": "People Pleasing stoppen und lernen, Nein zu sagen: Fällt es dir schwer, Grenzen zu setzen, ohne dich schuldig zu fühlen? Schreib deine Gedanken in die Kommentare.\n#peoplepleasing #grenzensetzen #selbstwert #glaube #bibelvers",
-        "status": "freigegeben",
-        "at": "2026-12-17T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-etiketten-trick",
         "title": "Der geheime Etiketten-Trick",
@@ -2480,13 +2483,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Wenn die eigenen Fehler dich festhalten",
-          "views": 3,
+          "title": "Allen gefallen wollen",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/BtO6hykiO1U",
-          "posted_at": "2026-12-16T21:31:35.453320+01:00"
+          "url": "https://youtu.be/fvK4eoOIk74",
+          "posted_at": "2026-12-17T09:31:42.749031+01:00"
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
@@ -2609,7 +2612,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T08:01+01:00"
+    "updated": "2026-12-17T09:31+01:00"
   },
   "errors": [
     {

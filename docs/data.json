@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:31+01:00",
+  "generated_at": "2026-12-17T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1533,
       "views_prev_7d": 0,
-      "posts": 33
+      "posts": 34
     },
     "instagram": {
       "followers": null,
@@ -1245,6 +1245,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-backpapier-trick",
+      "title": "Der geheime Backpapier-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-17T14:01:42.322651+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1280,8 +1293,8 @@
     },
     {
       "hour": 14,
-      "avg_views": 46,
-      "posts": 3
+      "avg_views": 35,
+      "posts": 4
     },
     {
       "hour": 15,
@@ -2240,7 +2253,7 @@
       "engDelta": "+1317 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+9 diese Woche",
-      "planned": 4
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2372,6 +2385,16 @@
         "body": "Handy Display richtig reinigen ohne Schlieren und Kratzer. Mit diesem einfachen Haushalts-Trick bleibt dein Smartphone tagelang sauber. Wie oft putzt du dein Handy?\n#handy #lifehack #haushalt #smartphone #reinigung",
         "status": "freigegeben",
         "at": "2026-12-18T09:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-backpapier-trick",
+        "title": "Der geheime Backpapier-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 18.12. 12:30",
+        "body": "Backpapier Trick für jedes Backblech ohne Verrutschen! Kanntest du diese geniale Methode mit Wasser schon?\n#küchenhacks #lifehacks #backen #haushaltstipps #küchentricks",
+        "status": "freigegeben",
+        "at": "2026-12-18T12:30:00+01:00",
         "video": null
       }
     ],
@@ -2615,7 +2638,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T12:31+01:00"
+    "updated": "2026-12-17T14:01+01:00"
   },
   "errors": [
     {

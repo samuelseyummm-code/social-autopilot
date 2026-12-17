@@ -7,6 +7,7 @@ Einmalig: im Telegram-Bot @CallMeBot_txtbot auf Start drücken.
 from __future__ import annotations
 
 import os
+import re
 import sys
 
 import requests
@@ -39,6 +40,8 @@ def anrufen(meldung: str) -> bool:
     if r is None or r.status_code >= 300:
         print(f"[anruf] CallMeBot-Fehler HTTP {r.status_code if r is not None else '?'}")
         return False
+    antwort = re.sub(r"<[^>]+>", " ", r.text)
+    print("[anruf] Antwort:", re.sub(r"\s+", " ", antwort).strip()[:400])
     print("[anruf] Anruf gestartet")
     return True
 

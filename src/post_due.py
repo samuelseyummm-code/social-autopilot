@@ -6,6 +6,7 @@ import os
 import traceback
 from datetime import timedelta
 
+import anruf
 import learn
 import notify
 from common import (caption as post_caption, LOG_FILE, POSTS_FILE, STATE_FILE, config, has_env, load_json,
@@ -154,6 +155,9 @@ def main() -> None:
                 notify.send(f"⚠️ {LABEL[p]}: Upload fehlgeschlagen",
                             f"„{item['title']}“ (Versuch {tries}/{MAX_ATTEMPTS})\n{str(e)[:200]}",
                             tags=["warning"], priority=4)
+                if tries >= MAX_ATTEMPTS:  # endgültig gescheitert -> Notfall
+                    anruf.anrufen(f"{LABEL[p]}: Das Video {item['title']} konnte nach "
+                                  f"{MAX_ATTEMPTS} Versuchen nicht hochgeladen werden.")
             log.append(entry)
             save_json(LOG_FILE, log)  # sofort sichern, damit nichts doppelt gepostet wird
 

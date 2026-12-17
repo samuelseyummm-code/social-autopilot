@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:01+01:00",
+  "generated_at": "2026-12-17T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 4,
       "views_7d": 1494,
       "views_prev_7d": 0,
-      "posts": 32
+      "posts": 33
     },
     "instagram": {
       "followers": null,
@@ -1206,6 +1206,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-wisch-trick",
+      "title": "Der geheime Wisch-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-17T08:01:31.138286+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1221,8 +1234,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 48,
-      "posts": 4
+      "avg_views": 38,
+      "posts": 5
     },
     {
       "hour": 9,
@@ -2596,7 +2609,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T06:01+01:00"
+    "updated": "2026-12-17T08:01+01:00"
   },
   "errors": [
     {

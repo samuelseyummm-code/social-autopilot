@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      ANRUF_TELEGRAM: ${{ vars.ANRUF_TELEGRAM }}
+      ANRUF_TELEGRAM: ${{ vars.ANRUF_TELEGRAM || '@samuelseyum' }}
       ANRUF_NAME: ${{ vars.ANRUF_NAME }}
       ANRUF_STIMME: ${{ vars.ANRUF_STIMME }}
       GH_TOKEN: ${{ github.token }}

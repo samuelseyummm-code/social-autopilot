@@ -26,7 +26,7 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-      ANRUF_TELEGRAM: ${{ vars.ANRUF_TELEGRAM }}
+      ANRUF_TELEGRAM: ${{ vars.ANRUF_TELEGRAM || '@samuelseyum' }}
       ANRUF_NAME: ${{ vars.ANRUF_NAME }}
       ANRUF_STIMME: ${{ vars.ANRUF_STIMME }}
       NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}

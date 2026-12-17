@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T15:12+01:00",
+  "generated_at": "2026-12-17T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
       "views_7d": 7336,
       "views_prev_7d": 1170,
-      "posts": 47
+      "posts": 48
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 5,
       "views_7d": 1533,
       "views_prev_7d": 0,
-      "posts": 36
+      "posts": 37
     },
     "instagram": {
       "followers": null,
@@ -1284,6 +1284,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-staubsauger-trick",
+      "title": "Der geheime Staubsauger-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/QmmASUj390I",
+      "remote_id": "QmmASUj390I",
+      "posted_at": "2026-12-17T15:31:40.625881+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "umgang-mit-unbezahlter-arbeit",
+      "title": "Umgang mit unbezahlter Arbeit",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-17T15:31:40.625881+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1324,8 +1350,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 75,
-      "posts": 10
+      "avg_views": 62,
+      "posts": 12
     },
     {
       "hour": 18,
@@ -2374,16 +2400,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-geheime-staubsauger-trick",
-        "title": "Der geheime Staubsauger-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 17.12. 15:30",
-        "body": "Verlorenen Schmuck wiederfinden: Mit diesem einfachen Alltags-Trick spürst du Ohrringe und Schrauben im Teppich in wenigen Sekunden auf. Welches wichtige Kleinteil hast du zuletzt ewig gesucht?\n#lifehacks #haushaltstipps #tricks #alltagshacks #ordnung",
-        "status": "freigegeben",
-        "at": "2026-12-17T15:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "der-geheime-reiverschluss-trick",
         "title": "Der geheime Reißverschluss-Trick",
         "type": "Post · YouTube + TikTok",
@@ -2441,6 +2457,16 @@
         "body": "Dokumente scannen ohne Schatten funktioniert mit diesem simplen iPhone-Trick in Sekundenschnelle. Hättest du gedacht, dass der Blitz das Problem so einfach löst? Schreib es in die Kommentare!\n#lifehacks #alltagstipps #produktivität #smartphone #büro",
         "status": "freigegeben",
         "at": "2026-12-18T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "umgang-mit-unbezahlter-arbeit",
+        "title": "Umgang mit unbezahlter Arbeit",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Fr 18.12. 21:30",
+        "body": "Umgang mit unbezahlter Arbeit und das Gefühl, übersehen zu werden. Wie gehst du damit um, wenn niemand deine Leistung anerkennt?\n#alltag #glaube #hoffnung #stärke #motivation",
+        "status": "freigegeben",
+        "at": "2026-12-18T21:30:00+01:00",
         "video": null
       }
     ],
@@ -2555,13 +2581,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Etiketten-Trick",
+          "title": "Der geheime Staubsauger-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/XX4vvXS6pE8",
-          "posted_at": "2026-12-17T12:31:33.706118+01:00"
+          "url": "https://youtu.be/QmmASUj390I",
+          "posted_at": "2026-12-17T15:31:40.625881+01:00"
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
@@ -2684,7 +2710,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T15:12+01:00"
+    "updated": "2026-12-17T15:31+01:00"
   },
   "errors": [
     {

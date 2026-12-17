@@ -650,3 +650,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-18 18:30"
   approved: true
+
+- id: umgang-mit-unbezahlter-arbeit
+  drive_id: 1K4BqZJiuOAEBY3tajSalUumyuc_Qq8Fp
+  niche: glaube
+  style: pictogram
+  title: "Umgang mit unbezahlter Arbeit"
+  description: "Umgang mit unbezahlter Arbeit und das Gefühl, übersehen zu werden. Wie gehst du damit um, wenn niemand deine Leistung anerkennt?"
+  hashtags: ["#alltag", "#glaube", "#hoffnung", "#stärke", "#motivation", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-18 21:30"
+  approved: true

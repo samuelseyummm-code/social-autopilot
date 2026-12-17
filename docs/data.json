@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:01+01:00",
+  "generated_at": "2026-12-17T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
       "views_7d": 7336,
       "views_prev_7d": 1170,
-      "posts": 48
+      "posts": 49
     },
     "tiktok": {
       "followers": 5,
@@ -1310,6 +1310,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-reiverschluss-trick",
+      "title": "Der geheime Reißverschluss-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/0DcuiArvgyU",
+      "remote_id": "0DcuiArvgyU",
+      "posted_at": "2026-12-17T18:31:39.635658+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1355,8 +1368,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 336,
-      "posts": 10
+      "avg_views": 305,
+      "posts": 11
     },
     {
       "hour": 19,
@@ -2305,7 +2318,7 @@
       "engDelta": "+1317 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+9 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2399,16 +2412,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-reiverschluss-trick",
-        "title": "Der geheime Reißverschluss-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 17.12. 18:30",
-        "body": "Reißverschluss reparieren ohne Schneider: Mit diesem einfachen Alltagsgegenstand machst du klemmende Reißverschlüsse in Sekunden wieder leichtgängig. Kanntest du die geniale Wirkung von Graphit schon?\n#lifehacks #haushaltstipps #kleidung #alltagstricks #geldsparen",
-        "status": "freigegeben",
-        "at": "2026-12-17T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "umgang-mit-hartem-neid",
         "title": "Umgang mit hartem Neid",
@@ -2581,13 +2584,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Staubsauger-Trick",
+          "title": "Der geheime Reißverschluss-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/QmmASUj390I",
-          "posted_at": "2026-12-17T15:31:40.625881+01:00"
+          "url": "https://youtu.be/0DcuiArvgyU",
+          "posted_at": "2026-12-17T18:31:39.635658+01:00"
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
@@ -2710,7 +2713,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T17:01+01:00"
+    "updated": "2026-12-17T18:31+01:00"
   },
   "errors": [
     {

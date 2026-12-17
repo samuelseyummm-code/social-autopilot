@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T20:01+01:00",
+  "generated_at": "2026-12-17T21:30+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
       "views_7d": 7336,
       "views_prev_7d": 1170,
-      "posts": 49
+      "posts": 50
     },
     "tiktok": {
       "followers": 5,
@@ -1323,6 +1323,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "umgang-mit-hartem-neid",
+      "title": "Umgang mit hartem Neid",
+      "platform": "youtube",
+      "url": "https://youtu.be/Z-pv6os4UQ0",
+      "remote_id": "Z-pv6os4UQ0",
+      "posted_at": "2026-12-17T21:30:15.680816+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1383,8 +1396,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 150,
-      "posts": 13
+      "avg_views": 139,
+      "posts": 14
     },
     {
       "hour": 22,
@@ -2318,7 +2331,7 @@
       "engDelta": "+1317 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+9 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2412,16 +2425,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "umgang-mit-hartem-neid",
-        "title": "Umgang mit hartem Neid",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 17.12. 21:30",
-        "body": "Warum Neid und Vergleiche dich innerlich komplett ausbrennen. Wie gehst du damit um, wenn es bei anderen scheinbar besser läuft?\n#glaube #hoffnung #stärke #alltag #gott",
-        "status": "freigegeben",
-        "at": "2026-12-17T21:30:00+01:00",
-        "video": "videos/umgang-mit-hartem-neid.mp4"
-      },
       {
         "id": "der-geheime-wisch-trick",
         "title": "Der geheime Wisch-Trick",
@@ -2584,13 +2587,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Reißverschluss-Trick",
+          "title": "Umgang mit hartem Neid",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/0DcuiArvgyU",
-          "posted_at": "2026-12-17T18:31:39.635658+01:00"
+          "url": "https://youtu.be/Z-pv6os4UQ0",
+          "posted_at": "2026-12-17T21:30:15.680816+01:00"
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
@@ -2713,7 +2716,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T20:01+01:00"
+    "updated": "2026-12-17T21:30+01:00"
   },
   "errors": [
     {

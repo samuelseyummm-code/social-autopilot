@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Film</title>
+<style>
+html,body{margin:0;height:100%;background:#050608;color:#aab2c0;font:500 12px/1.2 ui-monospace,Menlo,Consolas,monospace;overflow:hidden}
+#wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#stage{position:relative;cursor:pointer;line-height:0}#stage canvas{display:block;border-radius:6px}
+#play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(10,12,16,.55);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);transition:opacity .25s;display:grid;place-items:center}
+#play::after{content:"";margin-left:7px;border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+.on #play{opacity:0;pointer-events:none}#tracks{display:block;cursor:ew-resize}#err{white-space:pre-wrap;color:#ff8f7d;padding:24px;display:none;max-width:800px}
+body.bare #tracks{display:none}
+</style></head><body><div id="wrap"><div id="stage"><canvas id="c"></canvas><div id="play"></div></div><canvas id="tracks"></canvas><div id="err"></div></div>
+<script>

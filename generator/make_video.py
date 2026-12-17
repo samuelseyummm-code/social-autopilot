@@ -144,8 +144,9 @@ Regeln:
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
 
 {music_rule}
+- REGIE (Skill director): Jede Szene hat EINE Hauptsache (das Icon/den Gegenstand), die sich ändert oder etwas zeigt. Kein Bild, in dem nichts passiert. Die Auflösung ("payoff") ist der stärkste Moment des Videos: dort kommt die Antwort auf die große Frage, kurz und klar.
 Antworte NUR mit JSON:
-{{"title":"<kurzer Titel>","music":"<key aus der Musikliste>","scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
+{{"title":"<kurzer Titel>","music":"<key aus der Musikliste>","payoff":<Nummer der Szene (ab 1), in der die große Frage aufgelöst wird – etwa bei zwei Dritteln>,"scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
 Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur echte, gebräuchliche Wörter (keine erfundenen Wortbildungen, keine Tippfehler), zum Thema des Videos.
 """
     return gemini_json(prompt)
@@ -326,6 +327,31 @@ def build_timeline(script, words):
     return scenes, groups, end
 
 
+def qa_check(video):
+    """Director-Check (wie scripts/direct.mjs check): zu dunkel, ausgebrannt, Standbild-Strecken, Stille."""
+    problems = []
+    try:
+        out = subprocess.run(['ffmpeg', '-v', 'info', '-i', video, '-vf', 'fps=2,scale=270:-1,signalstats,metadata=print:key=lavfi.signalstats.YAVG',
+                              '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        yavg = [float(x) for x in re.findall(r'YAVG=([\d.]+)', out)]
+        if yavg:
+            dark = sum(1 for y in yavg if y < 6) / len(yavg)
+            hot = sum(1 for y in yavg if y > 170) / len(yavg)
+            if dark > 0.3: problems.append(f'zu dunkel ({dark:.0%} der Bilder)')
+            if hot > 0.05: problems.append(f'ausgebrannt ({hot:.0%} der Bilder)')
+        fr = subprocess.run(['ffmpeg', '-v', 'info', '-i', video, '-vf', 'scale=270:-1,freezedetect=n=0.0008:d=6', '-an', '-f', 'null', '-'],
+                            capture_output=True, text=True).stderr
+        frozen = re.findall(r'freeze_start: ([\d.]+)', fr)
+        if frozen: problems.append('tote Strecke ohne Bewegung ab ' + ', '.join(f'{float(x):.0f}s' for x in frozen[:3]))
+        si = subprocess.run(['ffmpeg', '-v', 'info', '-i', video, '-af', 'silencedetect=n=-45dB:d=2.5', '-vn', '-f', 'null', '-'],
+                            capture_output=True, text=True).stderr
+        silent = re.findall(r'silence_start: ([\d.]+)', si)
+        if silent: problems.append('Stille ab ' + ', '.join(f'{float(x):.0f}s' for x in silent[:3]))
+    except Exception as e:  # Check selbst kaputt -> nicht blockieren
+        print('QA-Check übersprungen:', e, file=sys.stderr)
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('niche', choices=list(NICHES)); ap.add_argument('--topic'); ap.add_argument('--hints')
@@ -381,12 +407,29 @@ def main():
     style = a.style if a.style != 'auto' else 'pictogram'  # fester Look: schwarz, weiße Figur, Neongrün
     print(f'Stil: {style}', file=sys.stderr)
     track = pick_music(a.niche, script.get('music'))
-    print('Musik:', track, '(Wunsch:', script.get('music'), ')')
-    json.dump({'theme': n['theme'], 'music': track, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
+    print('Musik:', track, '(Wunsch:', script.get('music'), ')', file=sys.stderr)
+    try:
+        payoff = int(script.get('payoff')) - 1
+    except (TypeError, ValueError):
+        payoff = -1
+    if not 2 <= payoff < len(scenes) - 1:
+        payoff = round(len(scenes) * 0.66)
+    json.dump({'theme': n['theme'], 'music': track, 'payoff': payoff, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
+    problems = qa_check(os.path.join(job, 'video.mp4'))
+    if problems:
+        print('QUALITÄTS-CHECK: ' + '; '.join(problems), file=sys.stderr)
+        if os.environ.get('QA_RETRY'):
+            raise SystemExit('Qualitäts-Check zweimal nicht bestanden – Video wird nicht veröffentlicht')
+        # neu schreiben und neu bauen (einmal); das fehlerhafte Video wird nie gepostet
+        env = dict(os.environ, QA_RETRY='1')
+        r = subprocess.run([sys.executable] + sys.argv, env=env, stdout=subprocess.PIPE, text=True)
+        sys.stdout.write(r.stdout)
+        raise SystemExit(r.returncode)
+    print('Qualitäts-Check bestanden', file=sys.stderr)
 
     caption = script['caption'].strip() + '\n\n' + ' '.join(script.get('hashtags', [])[:8])
     open(os.path.join(job, 'caption.txt'), 'w', encoding='utf8').write(caption)

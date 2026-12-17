@@ -20,28 +20,54 @@ const DUR = Math.min(Math.max(voiceDur, tl.duration), tl.duration + 0.1);
 function makeAudio() {
   const N = Math.ceil(DUR * SR), L = new Float32Array(N);
   let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647 - 0.5;
+  // Director-Sound: jede sichtbare Bewegung hat ihren Ton, Treffer exakt auf dem Aufsetz-Frame,
+  // Musik setzt kurz vor der Auflösung aus, die Auflösung ist der lauteste Moment.
+  const scenes = tl.scenes, n = scenes.length;
+  const PAY = Number.isInteger(tl.payoff) && tl.payoff > 0 && tl.payoff < n ? tl.payoff : Math.round(n * 0.66);
+  const payT = scenes[PAY] ? scenes[PAY].start : null;
   if (!process.argv.includes('--no-music')) {
     const M = renderMusic(tl.theme, DUR, SR, tl.music);
-    for (let i = 0; i < N; i++) L[i] += M[i];
-  }
-  for (const sc of tl.scenes.slice(1)) { // soft swoosh into each cut
-    const st = Math.floor((sc.start - 0.3) * SR), len = Math.floor(0.42 * SR); let lp = 0;
-    for (let k = 0; k < len; k++) {
-      const i = st + k; if (i < 0 || i >= N) continue;
-      const x = k / len; lp += (rnd() - lp) * (0.02 + 0.12 * x);
-      L[i] += lp * Math.pow(Math.sin(Math.PI * x), 2) * 0.35;
+    for (let i = 0; i < N; i++) {
+      let g = 1;
+      if (payT !== null) { // Musik raus 0,7 s vor der Auflösung, mit dem Schlag wieder rein
+        const t = i / SR, a = payT - 0.7;
+        if (t > a - 0.25 && t < payT) g = 1 - Math.min(1, (t - (a - 0.25)) / 0.25);
+        else if (t >= payT && t < payT + 0.3) g = (t - payT) / 0.3;
+      }
+      L[i] += M[i] * g;
     }
   }
-  if (tl.scenes[1]) { // low boom on the first cut after the hook
-    const bs = Math.floor(tl.scenes[1].start * SR);
-    for (let k = 0; k < 1.2 * SR && bs + k < N; k++) {
-      const x = k / SR; L[bs + k] += Math.sin(2 * Math.PI * (38 + 50 * Math.exp(-x * 6)) * x) * Math.exp(-x * 2.5) * 0.3;
-    }
-  }
-  // pop/click auf jede Szene + Tick pro Untertitel-Gruppe (UI-Gefühl wie im Beispielvideo)
-  const pop = (t0, f0, g) => { const a = Math.floor(t0 * SR); for (let k = 0; k < 0.12 * SR && a + k < N; k++) { const x = k / SR; if (a + k >= 0) L[a + k] += Math.sin(2 * Math.PI * (f0 + 500 * Math.exp(-x * 40)) * x) * Math.exp(-x * 35) * g; } };
-  for (const sc of tl.scenes.slice(1)) pop(sc.start + 0.02, 330, 0.28);
-  for (const c of (tl.captions || [])) if (c[0]) pop(c[0].s, 900, 0.07);
+  const add = (t0, len, fn) => { const a = Math.floor(t0 * SR); for (let k = 0; k < len * SR; k++) { const i = a + k; if (i >= 0 && i < N) L[i] += fn(k / SR, k / (len * SR)); } };
+  // Luft: Whoosh (gefiltertes Rauschen, schwillt an und ab)
+  const whoosh = (t0, len, g) => { let lp = 0; add(t0, len, (x, q) => { lp += (rnd() - lp) * (0.03 + 0.25 * q); return lp * Math.pow(Math.sin(Math.PI * q), 2) * g; }); };
+  // weicher Aufsetzer (Icon landet): tiefer Ton + kurzer Klick
+  const thock = (t0, f, g) => add(t0, 0.25, x => (Math.sin(2 * Math.PI * (f + f * 1.5 * Math.exp(-x * 30)) * x) * Math.exp(-x * 22) + (x < 0.004 ? rnd() * 1.5 : 0)) * g);
+  // Holz-Klick (Nummer, Schalter)
+  const click = (t0, g) => add(t0, 0.06, x => Math.sin(2 * Math.PI * 1800 * x) * Math.exp(-x * 120) * g);
+  // richtig: heller Zwei-Ton
+  const ding = (t0, g) => add(t0, 0.7, x => (Math.sin(2 * Math.PI * 1047 * x) + 0.6 * Math.sin(2 * Math.PI * 1568 * x) * (x > 0.08)) * Math.exp(-x * 6) * g);
+  // falsch: dumpfer Ton
+  const dunk = (t0, g) => add(t0, 0.4, x => (Math.sin(2 * Math.PI * 110 * x) + 0.5 * Math.sin(2 * Math.PI * 104 * x)) * Math.exp(-x * 9) * g);
+  // ruhiger Glockenton (Vers)
+  const chime = (t0, g) => add(t0, 1.6, x => (Math.sin(2 * Math.PI * 784 * x) + 0.4 * Math.sin(2 * Math.PI * 1568 * x)) * Math.exp(-x * 2.5) * Math.min(1, x / 0.01) * g);
+  // Steigen vor der Auflösung + großer Schlag
+  const riser = (t1, len, g) => { let lp = 0; add(t1 - len, len, (x, q) => { lp += (rnd() - lp) * (0.02 + 0.5 * q * q); return lp * q * q * g; }); };
+  const boom = (t0, g) => add(t0, 1.6, x => (Math.sin(2 * Math.PI * (40 + 70 * Math.exp(-x * 7)) * x) * Math.exp(-x * 2.2) + (x < 0.02 ? rnd() * (1 - x / 0.02) : 0)) * g);
+
+  scenes.forEach((sc, i) => {
+    const d = sc.end - sc.start, ty = sc.visual?.type, at = (o) => o < d - 0.05; // nur Töne, deren Bewegung noch sichtbar ist
+    if (i === 0) return; // Bild 0 läuft schon (Loop)
+    if (i === PAY) { riser(sc.start, 1.1, 0.5); boom(sc.start, 0.75); }
+    if (ty === 'verse') { if (at(0.2)) chime(sc.start + 0.2, 0.22); return; }
+    if (ty === 'compare') { if (at(0.35)) thock(sc.start + 0.35, 150, 0.3); if (at(0.7)) thock(sc.start + 0.7, 190, 0.3);
+      if (at(0.6)) dunk(sc.start + 0.6, 0.25); if (at(1.05)) ding(sc.start + 1.05, 0.13); return; }
+    if (ty === 'number') { for (let k = 0.1; k < Math.min(1.2, d - 0.1); k += 0.1) click(sc.start + k, 0.12 + 0.12 * k); return; }
+    if (ty === 'step' && at(0.25)) click(sc.start + 0.25, 0.3);
+    if (i !== PAY) whoosh(sc.start + 0.12, 0.55, 0.28);           // Icon holt Schwung und steigt auf
+    if (at(0.75)) thock(sc.start + 0.75, 160, i === PAY ? 0.2 : 0.32); // Icon setzt auf (ICON_LAND)
+    if (ty === 'dont' && at(1.0)) dunk(sc.start + 1.0, 0.3);       // Badge landet (BADGE_LAND)
+    if (ty === 'do' && at(1.0)) ding(sc.start + 1.0, 0.14);
+  });
   const pcm = Buffer.alloc(N * 2);
   for (let i = 0; i < N; i++) pcm.writeInt16LE(Math.max(-1, Math.min(1, L[i])) * 32767 | 0, i * 2);
   fs.writeFileSync(path.join(JOB, 'fx.raw'), pcm);

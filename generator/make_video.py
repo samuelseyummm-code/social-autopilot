@@ -255,7 +255,7 @@ Antworte NUR mit JSON: {{"poses": ["<pose für Szene 0>", "..."]}}"""
 
 
 def make_tts(text, style, wav):
-    for attempt in range(3):
+    for attempt in range(5):
         pcm = gemini_tts.tts_any(text, 'Leda', style)
         import wave
         with wave.open(wav, 'wb') as w:
@@ -362,7 +362,7 @@ def main():
     n = NICHES[a.niche]
 
     feedback = None
-    for attempt in range(3):
+    for attempt in range(5):
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
         raw = write_script(a.niche, a.topic, feedback, a.hints)
         if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
@@ -389,7 +389,7 @@ def main():
         feedback = '; '.join(rv.get('problems', []))
         print(f'  Prüfung: {feedback}', file=sys.stderr)
     else:
-        raise SystemExit('Skript hat die Prüfung 3x nicht bestanden')
+        raise SystemExit('Skript hat die Prüfung 5x nicht bestanden')
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     script = assign_poses(script)

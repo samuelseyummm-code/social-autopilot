@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T12:28+01:00",
+  "generated_at": "2026-12-17T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
       "views_7d": 7336,
       "views_prev_7d": 1170,
-      "posts": 46
+      "posts": 47
     },
     "tiktok": {
       "followers": 5,
@@ -1232,6 +1232,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-etiketten-trick",
+      "title": "Der geheime Etiketten-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/XX4vvXS6pE8",
+      "remote_id": "XX4vvXS6pE8",
+      "posted_at": "2026-12-17T12:31:33.706118+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1262,8 +1275,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 111,
-      "posts": 11
+      "avg_views": 102,
+      "posts": 12
     },
     {
       "hour": 14,
@@ -2227,7 +2240,7 @@
       "engDelta": "+1317 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+9 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -2321,16 +2334,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-etiketten-trick",
-        "title": "Der geheime Etiketten-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 17.12. 12:30",
-        "body": "Aufkleber entfernen ohne Klebereste: Mit diesen einfachen Tricks kriegst du jedes Preisschild sofort sauber ab. Welches Etikett hat dich bisher den letzten Nerv gekostet?\n#lifehacks #haushaltstipps #putzen #haushalt #alltagstipps",
-        "status": "freigegeben",
-        "at": "2026-12-17T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-staubsauger-trick",
         "title": "Der geheime Staubsauger-Trick",
@@ -2483,13 +2486,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Allen gefallen wollen",
+          "title": "Der geheime Etiketten-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/fvK4eoOIk74",
-          "posted_at": "2026-12-17T09:31:42.749031+01:00"
+          "url": "https://youtu.be/XX4vvXS6pE8",
+          "posted_at": "2026-12-17T12:31:33.706118+01:00"
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
@@ -2612,7 +2615,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T12:28+01:00"
+    "updated": "2026-12-17T12:31+01:00"
   },
   "errors": [
     {

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T11:01+01:00",
+  "generated_at": "2026-12-17T12:28+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 4,
-      "views_7d": 7330,
+      "views_7d": 7336,
       "views_prev_7d": 1170,
       "posts": 46
     },
     "tiktok": {
-      "followers": 4,
-      "followers_7d": 4,
-      "views_7d": 1494,
+      "followers": 5,
+      "followers_7d": 5,
+      "views_7d": 1533,
       "views_prev_7d": 0,
       "posts": 33
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-17",
-      "youtube": 105,
-      "tiktok": 172,
+      "youtube": 111,
+      "tiktok": 211,
       "instagram": 0
     }
   ],
@@ -506,30 +506,30 @@
       "engagement": 19.2
     },
     {
-      "id": "der-ruder-fehler",
-      "title": "Der Ruder-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/AYt06Ud4egE",
-      "remote_id": "AYt06Ud4egE",
-      "posted_at": "2026-12-16T12:31:32.963025+01:00",
-      "views": 72,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "wenn-die-eigenen-fehler-dich-festhalten",
       "title": "Wenn die eigenen Fehler dich festhalten",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7720002184565329185",
       "remote_id": "7720002184565329185",
       "posted_at": "2026-12-15T15:31:33.083658+01:00",
-      "views": 71,
+      "views": 73,
       "likes": 9,
       "comments": 0,
       "shares": 0,
-      "engagement": 12.7
+      "engagement": 12.3
+    },
+    {
+      "id": "der-ruder-fehler",
+      "title": "Der Ruder-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/AYt06Ud4egE",
+      "remote_id": "AYt06Ud4egE",
+      "posted_at": "2026-12-16T12:31:32.963025+01:00",
+      "views": 73,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -603,11 +603,11 @@
       "url": "https://www.tiktok.com/video/7719538187630136615",
       "remote_id": "7719538187630136615",
       "posted_at": "2026-12-15T09:31:29.027645+01:00",
-      "views": 67,
+      "views": 68,
       "likes": 12,
       "comments": 0,
       "shares": 1,
-      "engagement": 19.4
+      "engagement": 19.1
     },
     {
       "id": "angst-vor-der-zukunft",
@@ -785,7 +785,7 @@
       "url": "https://youtu.be/0AmYMhfnTyc",
       "remote_id": "0AmYMhfnTyc",
       "posted_at": "2026-12-16T09:31:40.835729+01:00",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -803,6 +803,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 2.8
+    },
+    {
+      "id": "allen-gefallen-wollen",
+      "title": "Allen gefallen wollen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720187693501582631",
+      "remote_id": "7720187693501582631",
+      "posted_at": "2026-12-16T03:54:23.547149+01:00",
+      "views": 36,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 5.6
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -870,6 +883,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-pfannen-trick",
+      "title": "Der geheime Pfannen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/3DDtX72ZFbw",
+      "remote_id": "3DDtX72ZFbw",
+      "posted_at": "2026-12-16T18:31:29.676267+01:00",
+      "views": 10,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 10.0
+    },
+    {
       "id": "test-001",
       "title": "Social Autopilot – Testvideo",
       "platform": "youtube",
@@ -933,19 +959,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-pfannen-trick",
-      "title": "Der geheime Pfannen-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/3DDtX72ZFbw",
-      "remote_id": "3DDtX72ZFbw",
-      "posted_at": "2026-12-16T18:31:29.676267+01:00",
-      "views": 6,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 16.7
     },
     {
       "id": "brot-richtig-einfrieren",
@@ -1143,19 +1156,6 @@
       "engagement": 0.0
     },
     {
-      "id": "allen-gefallen-wollen",
-      "title": "Allen gefallen wollen",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-16T03:54:23.547149+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-etiketten-trick",
       "title": "Der geheime Etiketten-Trick",
       "platform": "tiktok",
@@ -1237,7 +1237,7 @@
   "hours": [
     {
       "hour": 3,
-      "avg_views": 0,
+      "avg_views": 36,
       "posts": 1
     },
     {
@@ -1272,7 +1272,7 @@
     },
     {
       "hour": 15,
-      "avg_views": 93,
+      "avg_views": 94,
       "posts": 8
     },
     {
@@ -1306,7 +1306,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-17T06:01+01:00",
+    "updated": "2026-12-17T12:28+01:00",
     "platforms": {
       "youtube": {
         "rated": 35,
@@ -2221,12 +2221,12 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 8824,
-      "reachDelta": "+654 % zur Vorwoche",
-      "eng": 168,
-      "engDelta": "+1300 % zur Vorwoche",
-      "followers": 10,
-      "followersDelta": "+8 diese Woche",
+      "reach": 8869,
+      "reachDelta": "+658 % zur Vorwoche",
+      "eng": 170,
+      "engDelta": "+1317 % zur Vorwoche",
+      "followers": 11,
+      "followersDelta": "+9 diese Woche",
       "planned": 5
     },
     "trend": {
@@ -2249,7 +2249,7 @@
             689,
             65,
             293,
-            105
+            111
           ]
         },
         {
@@ -2261,7 +2261,7 @@
             78,
             2,
             592,
-            172
+            211
           ]
         }
       ]
@@ -2493,8 +2493,8 @@
         },
         "followers": 6,
         "followersDelta": "+4 diese Woche",
-        "views7": 7330,
-        "views7Delta": "+526 % zur Vorwoche",
+        "views7": 7336,
+        "views7Delta": "+527 % zur Vorwoche",
         "eng7": 53,
         "eng7Delta": "+342 % zur Vorwoche",
         "trend": {
@@ -2517,7 +2517,7 @@
                 689,
                 65,
                 293,
-                105
+                111
               ]
             }
           ]
@@ -2548,19 +2548,19 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Wenn die eigenen Fehler dich festhalten",
-          "views": 71,
-          "likes": 9,
+          "title": "Allen gefallen wollen",
+          "views": 36,
+          "likes": 2,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7720002184565329185",
-          "posted_at": "2026-12-15T15:31:33.083658+01:00"
+          "url": "https://www.tiktok.com/video/7720187693501582631",
+          "posted_at": "2026-12-16T03:54:23.547149+01:00"
         },
-        "followers": 4,
-        "followersDelta": "+4 diese Woche",
-        "views7": 1494,
+        "followers": 5,
+        "followersDelta": "+5 diese Woche",
+        "views7": 1533,
         "views7Delta": "erste Woche",
-        "eng7": 115,
+        "eng7": 117,
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
@@ -2582,7 +2582,7 @@
                 78,
                 2,
                 592,
-                172
+                211
               ]
             }
           ]
@@ -2612,7 +2612,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-17T11:01+01:00"
+    "updated": "2026-12-17T12:28+01:00"
   },
   "errors": [
     {

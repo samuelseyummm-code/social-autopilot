@@ -7,6 +7,7 @@ Variablen: ANRUF_NAME (Name des Anrufers), ANRUF_STIMME (Twilio-Stimme),
 from __future__ import annotations
 
 import os
+import re
 import sys
 from xml.sax.saxutils import escape, quoteattr
 
@@ -34,7 +35,12 @@ def anrufen(meldung: str) -> bool:
         print(f"[anruf] fehlgeschlagen: {type(e).__name__}")
         return False
     if r.status_code >= 300:  # Antwort nicht komplett ausgeben: sie kann Nummern enthalten
-        print(f"[anruf] Twilio-Fehler HTTP {r.status_code}")
+        try:
+            d = r.json()
+            grund = f"{d.get('code')}: {re.sub(r'[0-9]{5,}', '***', str(d.get('message')))}"
+        except ValueError:
+            grund = "ohne Angabe"
+        print(f"[anruf] Twilio-Fehler HTTP {r.status_code} – {grund}")
         return False
     print("[anruf] Anruf gestartet")
     return True

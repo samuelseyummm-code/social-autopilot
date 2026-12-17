@@ -13,13 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
-      TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
-      TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
-      ANRUF_AN: ${{ secrets.ANRUF_AN }}
+      ANRUF_TELEGRAM: ${{ vars.ANRUF_TELEGRAM }}
       ANRUF_NAME: ${{ vars.ANRUF_NAME }}
       ANRUF_STIMME: ${{ vars.ANRUF_STIMME }}
-      ANRUF_AUDIO_URL: ${{ vars.ANRUF_AUDIO_URL }}
       GH_TOKEN: ${{ github.token }}
       WORKFLOW: ${{ github.event.workflow_run.name }}
       WORKFLOW_ID: ${{ github.event.workflow_run.workflow_id }}

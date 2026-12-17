@@ -1,50 +1,43 @@
-"""Notfall-Anruf über Twilio. Ohne die Twilio-Secrets passiert nichts.
+"""Notfall-Anruf über CallMeBot (Telegram-Sprachanruf, kostenlos).
 
-Secrets:   TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_FROM, ANRUF_AN
-Variablen: ANRUF_NAME (Name des Anrufers), ANRUF_STIMME (Twilio-Stimme),
-           ANRUF_AUDIO_URL (eigene Aufnahme als MP3, läuft vor der Meldung)
+Variablen: ANRUF_TELEGRAM (@Benutzername, Pflicht), ANRUF_NAME (Name des Anrufers),
+           ANRUF_STIMME (CallMeBot-Stimme, z. B. de-DE-Standard-B)
+Einmalig: im Telegram-Bot @CallMeBot_txtbot auf Start drücken.
 """
 from __future__ import annotations
 
 import os
-import re
 import sys
-from xml.sax.saxutils import escape, quoteattr
 
 import requests
 
+API = "https://api.callmebot.com/start.php"
+
 
 def anrufen(meldung: str) -> bool:
-    keys = ("TWILIO_ACCOUNT_SID", "TWILIO_AUTH_TOKEN", "TWILIO_FROM", "ANRUF_AN")
-    werte = [os.environ.get(k, "").strip() for k in keys]
-    if not all(werte):
-        print("[anruf] Twilio-Secrets fehlen – kein Anruf")
+    user = os.environ.get("ANRUF_TELEGRAM", "").strip()
+    if not user:
+        print("[anruf] ANRUF_TELEGRAM fehlt – kein Anruf")
         return False
-    sid, token, von, an = werte
+    if not user.startswith("@"):
+        user = "@" + user
     name = os.environ.get("ANRUF_NAME", "").strip() or "dein Autopilot"
-    stimme = os.environ.get("ANRUF_STIMME", "").strip() or "Polly.Vicki-Neural"
-    audio = os.environ.get("ANRUF_AUDIO_URL", "").strip()
+    stimme = os.environ.get("ANRUF_STIMME", "").strip() or "de-DE-Standard-B"
     text = f"Hallo, hier ist {name}. Notfall beim Social Autopilot. {meldung}"
-    say = f'<Say language="de-DE" voice={quoteattr(stimme)}>{escape(text)}</Say>'
-    play = f"<Play>{escape(audio)}</Play>" if audio else ""
-    twiml = f'<Response>{play}<Pause length="1"/>{say}<Pause length="1"/>{say}</Response>'
-    api = f"https://api.twilio.com/2010-04-01/Accounts/{sid}/Calls.json"
-    try:
-        r = requests.post(api, auth=(sid, token), data={"To": an, "From": von, "Twiml": twiml}, timeout=30)
-        if r.status_code == 400:  # Testkonto: eigener Text nicht erlaubt -> feste Twilio-Ansage, Handy klingelt trotzdem
-            print("[anruf] Eigener Text abgelehnt – versuche feste Ansage ohne Sprechtext")
-            r = requests.post(api, auth=(sid, token), timeout=30, data={
-                "To": an, "From": von, "Url": "http://demo.twilio.com/docs/voice.xml"})
-    except requests.RequestException as e:
-        print(f"[anruf] fehlgeschlagen: {type(e).__name__}")
-        return False
-    if r.status_code >= 300:  # Antwort nicht komplett ausgeben: sie kann Nummern enthalten
+    r = None
+    for lang in (stimme, None):  # zweiter Versuch ohne Stimmwahl
+        params = {"user": user, "text": text, "rpt": 2}
+        if lang:
+            params["lang"] = lang
         try:
-            d = r.json()
-            grund = f"{d.get('code')}: {re.sub(r'[0-9]{5,}', '***', str(d.get('message')))}"
-        except ValueError:
-            grund = "ohne Angabe"
-        print(f"[anruf] Twilio-Fehler HTTP {r.status_code} – {grund}")
+            r = requests.get(API, params=params, timeout=60)
+        except requests.RequestException as e:
+            print(f"[anruf] fehlgeschlagen: {type(e).__name__}")
+            return False
+        if r.status_code < 300:
+            break
+    if r is None or r.status_code >= 300:
+        print(f"[anruf] CallMeBot-Fehler HTTP {r.status_code if r is not None else '?'}")
         return False
     print("[anruf] Anruf gestartet")
     return True

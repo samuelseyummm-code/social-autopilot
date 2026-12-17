@@ -41,7 +41,11 @@ def anrufen(meldung: str) -> bool:
         print(f"[anruf] CallMeBot-Fehler HTTP {r.status_code if r is not None else '?'}")
         return False
     antwort = re.sub(r"<[^>]+>", " ", r.text)
-    print("[anruf] Antwort:", re.sub(r"\s+", " ", antwort).strip()[:400])
+    antwort = re.sub(r"\s+", " ", antwort).strip()
+    print("[anruf] Antwort:", antwort[-300:])
+    if re.search(r"ERROR|not authorized|not received", antwort, re.I) or "Starting Telegram" not in antwort:
+        print("[anruf] CallMeBot hat den Anruf NICHT gestartet")
+        return False
     print("[anruf] Anruf gestartet")
     return True
 

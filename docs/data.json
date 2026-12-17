@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T21:31+01:00",
+  "generated_at": "2026-12-17T01:53+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
-      "followers_7d": 6,
-      "views_7d": 8395,
-      "views_prev_7d": 0,
+      "followers_7d": 4,
+      "views_7d": 7225,
+      "views_prev_7d": 1170,
       "posts": 45
     },
     "tiktok": {
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-17",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-18",
       "youtube": 0,
@@ -202,6 +196,12 @@
       "date": "2026-12-16",
       "youtube": 293,
       "tiktok": 592,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-17",
+      "youtube": 0,
+      "tiktok": 0,
       "instagram": 0
     }
   ],
@@ -2061,47 +2061,47 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 9717,
-      "reachDelta": "erste Woche",
-      "eng": 165,
-      "engDelta": "erste Woche",
+      "reach": 8547,
+      "reachDelta": "+631 % zur Vorwoche",
+      "eng": 153,
+      "engDelta": "+1175 % zur Vorwoche",
       "followers": 10,
-      "followersDelta": "+10 diese Woche",
+      "followersDelta": "+8 diese Woche",
       "planned": 5
     },
     "trend": {
       "labels": [
-        "Do",
         "Fr",
         "Sa",
         "So",
         "Mo",
         "Di",
-        "Mi"
+        "Mi",
+        "Do"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
-            1170,
             1585,
             2037,
             2556,
             689,
             65,
-            293
+            293,
+            0
           ]
         },
         {
           "name": "TikTok",
           "values": [
-            0,
             414,
             230,
             6,
             78,
             2,
-            592
+            592,
+            0
           ]
         }
       ]
@@ -2332,32 +2332,32 @@
           "posted_at": "2026-12-16T21:31:35.453320+01:00"
         },
         "followers": 6,
-        "followersDelta": "+6 diese Woche",
-        "views7": 8395,
-        "views7Delta": "erste Woche",
-        "eng7": 64,
-        "eng7Delta": "erste Woche",
+        "followersDelta": "+4 diese Woche",
+        "views7": 7225,
+        "views7Delta": "+518 % zur Vorwoche",
+        "eng7": 52,
+        "eng7Delta": "+333 % zur Vorwoche",
         "trend": {
           "labels": [
-            "Do",
             "Fr",
             "Sa",
             "So",
             "Mo",
             "Di",
-            "Mi"
+            "Mi",
+            "Do"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
-                1170,
                 1585,
                 2037,
                 2556,
                 689,
                 65,
-                293
+                293,
+                0
               ]
             }
           ]
@@ -2404,25 +2404,25 @@
         "eng7Delta": "erste Woche",
         "trend": {
           "labels": [
-            "Do",
             "Fr",
             "Sa",
             "So",
             "Mo",
             "Di",
-            "Mi"
+            "Mi",
+            "Do"
           ],
           "series": [
             {
               "name": "TikTok",
               "values": [
-                0,
                 414,
                 230,
                 6,
                 78,
                 2,
-                592
+                592,
+                0
               ]
             }
           ]
@@ -2452,7 +2452,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-16T21:31+01:00"
+    "updated": "2026-12-17T01:53+01:00"
   },
   "errors": [
     {

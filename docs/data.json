@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T17:01+01:00",
+  "generated_at": "2026-12-18T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 6687,
       "views_prev_7d": 2755,
-      "posts": 53
+      "posts": 54
     },
     "tiktok": {
       "followers": 5,
@@ -1440,6 +1440,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "dokumente-ohne-schatten-scannen",
+      "title": "Dokumente ohne Schatten scannen",
+      "platform": "youtube",
+      "url": "https://youtu.be/b-RrHw0QEEA",
+      "remote_id": "b-RrHw0QEEA",
+      "posted_at": "2026-12-18T18:31:38.973271+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1485,8 +1498,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 307,
-      "posts": 11
+      "avg_views": 282,
+      "posts": 12
     },
     {
       "hour": 19,
@@ -2493,7 +2506,7 @@
       "engDelta": "+235 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2587,16 +2600,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "dokumente-ohne-schatten-scannen",
-        "title": "Dokumente ohne Schatten scannen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 18.12. 18:30",
-        "body": "Dokumente scannen ohne Schatten funktioniert mit diesem simplen iPhone-Trick in Sekundenschnelle. Hättest du gedacht, dass der Blitz das Problem so einfach löst? Schreib es in die Kommentare!\n#lifehacks #alltagstipps #produktivität #smartphone #büro",
-        "status": "freigegeben",
-        "at": "2026-12-18T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "umgang-mit-unbezahlter-arbeit",
         "title": "Umgang mit unbezahlter Arbeit",
@@ -2769,13 +2772,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Display-Trick",
+          "title": "Dokumente ohne Schatten scannen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Gp7yAFlaFK8",
-          "posted_at": "2026-12-18T15:31:42.960207+01:00"
+          "url": "https://youtu.be/b-RrHw0QEEA",
+          "posted_at": "2026-12-18T18:31:38.973271+01:00"
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
@@ -2898,7 +2901,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T17:01+01:00"
+    "updated": "2026-12-18T18:31+01:00"
   },
   "errors": [
     {

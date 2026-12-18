@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T14:45+01:00",
+  "generated_at": "2026-12-18T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 6687,
       "views_prev_7d": 2755,
-      "posts": 52
+      "posts": 53
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 3,
       "views_7d": 1515,
       "views_prev_7d": 414,
-      "posts": 41
+      "posts": 42
     },
     "instagram": {
       "followers": null,
@@ -1414,6 +1414,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-display-trick",
+      "title": "Der geheime Display-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/Gp7yAFlaFK8",
+      "remote_id": "Gp7yAFlaFK8",
+      "posted_at": "2026-12-18T15:31:42.960207+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-backofen-trick",
+      "title": "Der geheime Backofen-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-18T15:31:42.960207+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1454,8 +1480,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 71,
-      "posts": 12
+      "avg_views": 61,
+      "posts": 14
     },
     {
       "hour": 18,
@@ -2467,7 +2493,7 @@
       "engDelta": "+235 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -2561,16 +2587,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-display-trick",
-        "title": "Der geheime Display-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 18.12. 15:30",
-        "body": "Handy Display reinigen ohne Kratzer mit diesem einfachen Haushaltstrick. Wie oft putzt du dein Smartphone?\n#lifehack #smartphone #haushalt #alltagstipp #reinigung",
-        "status": "freigegeben",
-        "at": "2026-12-18T15:30:00+01:00",
-        "video": "videos/der-geheime-display-trick.mp4"
-      },
       {
         "id": "dokumente-ohne-schatten-scannen",
         "title": "Dokumente ohne Schatten scannen",
@@ -2753,13 +2769,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Backpapier-Trick",
+          "title": "Der geheime Display-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/lfwyQIhP4YI",
-          "posted_at": "2026-12-18T12:31:47.361662+01:00"
+          "url": "https://youtu.be/Gp7yAFlaFK8",
+          "posted_at": "2026-12-18T15:31:42.960207+01:00"
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
@@ -2882,7 +2898,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T14:45+01:00"
+    "updated": "2026-12-18T15:31+01:00"
   },
   "errors": [
     {

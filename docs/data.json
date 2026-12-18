@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T11:57+01:00",
+  "generated_at": "2026-12-18T12:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 6687,
       "views_prev_7d": 2755,
-      "posts": 51
+      "posts": 52
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 3,
       "views_7d": 1515,
       "views_prev_7d": 414,
-      "posts": 39
+      "posts": 40
     },
     "instagram": {
       "followers": null,
@@ -1375,6 +1375,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-backpapier-trick",
+      "title": "Der geheime Backpapier-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/lfwyQIhP4YI",
+      "remote_id": "lfwyQIhP4YI",
+      "posted_at": "2026-12-18T12:31:47.361662+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "groll-endlich-loslassen",
+      "title": "Groll endlich loslassen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-18T12:31:47.361662+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1405,8 +1431,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 182,
-      "posts": 12
+      "avg_views": 156,
+      "posts": 14
     },
     {
       "hour": 14,
@@ -2428,7 +2454,7 @@
       "engDelta": "+235 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2522,16 +2548,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-backpapier-trick",
-        "title": "Der geheime Backpapier-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 18.12. 12:30",
-        "body": "Backpapier Trick für jedes Backblech ohne Verrutschen! Kanntest du diese geniale Methode mit Wasser schon?\n#küchenhacks #lifehacks #backen #haushaltstipps #küchentricks",
-        "status": "freigegeben",
-        "at": "2026-12-18T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-display-trick",
         "title": "Der geheime Display-Trick",
@@ -2724,13 +2740,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Wisch-Trick",
+          "title": "Der geheime Backpapier-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/PvIeYDk55Ng",
-          "posted_at": "2026-12-18T09:31:40.812004+01:00"
+          "url": "https://youtu.be/lfwyQIhP4YI",
+          "posted_at": "2026-12-18T12:31:47.361662+01:00"
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
@@ -2853,7 +2869,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T11:57+01:00"
+    "updated": "2026-12-18T12:32+01:00"
   },
   "errors": [
     {

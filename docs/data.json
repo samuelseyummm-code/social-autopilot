@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:32+01:00",
+  "generated_at": "2026-12-18T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 1515,
       "views_prev_7d": 414,
-      "posts": 40
+      "posts": 41
     },
     "instagram": {
       "followers": null,
@@ -1401,6 +1401,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-schuh-trick",
+      "title": "Der geheime Schuh-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-18T14:01:42.748523+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1436,8 +1449,8 @@
     },
     {
       "hour": 14,
-      "avg_views": 35,
-      "posts": 4
+      "avg_views": 28,
+      "posts": 5
     },
     {
       "hour": 15,
@@ -2869,7 +2882,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T12:32+01:00"
+    "updated": "2026-12-18T14:01+01:00"
   },
   "errors": [
     {

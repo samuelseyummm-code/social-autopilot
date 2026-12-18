@@ -683,3 +683,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-19 15:30"
   approved: true
+
+- id: der-geheime-schuh-trick
+  drive_id: 11ZDeBvRCNF_KPSo0cBu5DMoW_f0MjDyT
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Schuh-Trick"
+  description: "Schuhe richtig entgiften und von Gerüchen befreien ohne teure Chemie. Kennst du diesen genialen Haushalts-Trick bereits?"
+  hashtags: ["#haushalt", "#lifehack", "#schuhe", "#tipps", "#alltag", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-19 18:30"
+  approved: true

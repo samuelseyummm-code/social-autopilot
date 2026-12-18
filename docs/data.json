@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T08:01+01:00",
+  "generated_at": "2026-12-18T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 6685,
       "views_prev_7d": 2755,
-      "posts": 50
+      "posts": 51
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 3,
       "views_7d": 1469,
       "views_prev_7d": 414,
-      "posts": 38
+      "posts": 39
     },
     "instagram": {
       "followers": null,
@@ -1349,6 +1349,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-wisch-trick",
+      "title": "Der geheime Wisch-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/PvIeYDk55Ng",
+      "remote_id": "PvIeYDk55Ng",
+      "posted_at": "2026-12-18T09:31:40.812004+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-fensterputz-trick",
+      "title": "Der geheime Fensterputz-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-18T09:31:40.812004+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1369,8 +1395,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 194,
-      "posts": 10
+      "avg_views": 162,
+      "posts": 12
     },
     {
       "hour": 11,
@@ -2402,7 +2428,7 @@
       "engDelta": "+233 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2496,16 +2522,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-wisch-trick",
-        "title": "Der geheime Wisch-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 18.12. 09:30",
-        "body": "Handy Display richtig reinigen ohne Schlieren und Kratzer. Mit diesem einfachen Haushalts-Trick bleibt dein Smartphone tagelang sauber. Wie oft putzt du dein Handy?\n#handy #lifehack #haushalt #smartphone #reinigung",
-        "status": "freigegeben",
-        "at": "2026-12-18T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-backpapier-trick",
         "title": "Der geheime Backpapier-Trick",
@@ -2698,13 +2714,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Umgang mit hartem Neid",
-          "views": 19,
+          "title": "Der geheime Wisch-Trick",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Z-pv6os4UQ0",
-          "posted_at": "2026-12-17T21:30:15.680816+01:00"
+          "url": "https://youtu.be/PvIeYDk55Ng",
+          "posted_at": "2026-12-18T09:31:40.812004+01:00"
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
@@ -2827,7 +2843,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T08:01+01:00"
+    "updated": "2026-12-18T09:31+01:00"
   },
   "errors": [
     {

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T11:01+01:00",
+  "generated_at": "2026-12-18T11:57+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
-      "views_7d": 6685,
+      "views_7d": 6687,
       "views_prev_7d": 2755,
       "posts": 51
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 3,
-      "views_7d": 1469,
+      "views_7d": 1515,
       "views_prev_7d": 414,
       "posts": 39
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-18",
-      "youtube": 934,
-      "tiktok": 350,
+      "youtube": 936,
+      "tiktok": 396,
       "instagram": 0
     }
   ],
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/RJ9A477yr_k",
       "remote_id": "RJ9A477yr_k",
       "posted_at": "2026-12-12T09:31:29.633164+01:00",
-      "views": 957,
+      "views": 958,
       "likes": 10,
       "comments": 0,
       "shares": 0,
@@ -447,11 +447,11 @@
       "url": "https://www.tiktok.com/video/7720234214649515303",
       "remote_id": "7720234214649515303",
       "posted_at": "2026-12-16T08:01:32.588115+01:00",
-      "views": 89,
+      "views": 91,
       "likes": 12,
       "comments": 0,
       "shares": 4,
-      "engagement": 18.0
+      "engagement": 17.6
     },
     {
       "id": "der-geheime-reiverschluss-trick",
@@ -478,6 +478,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 1.1
+    },
+    {
+      "id": "umgang-mit-hartem-neid",
+      "title": "Umgang mit hartem Neid",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720373185266339111",
+      "remote_id": "7720373185266339111",
+      "posted_at": "2026-12-16T15:31:37.268011+01:00",
+      "views": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "der-ruder-fehler",
@@ -582,19 +595,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 12.3
-    },
-    {
-      "id": "umgang-mit-hartem-neid",
-      "title": "Umgang mit hartem Neid",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720373185266339111",
-      "remote_id": "7720373185266339111",
-      "posted_at": "2026-12-16T15:31:37.268011+01:00",
-      "views": 73,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -883,6 +883,19 @@
       "engagement": 5.3
     },
     {
+      "id": "der-geheime-wisch-trick",
+      "title": "Der geheime Wisch-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720558618835291431",
+      "remote_id": "7720558618835291431",
+      "posted_at": "2026-12-17T08:01:31.138286+01:00",
+      "views": 34,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.9
+    },
+    {
       "id": "der-geheime-pfannen-trick",
       "title": "Der geheime Pfannen-Trick",
       "platform": "youtube",
@@ -967,7 +980,7 @@
       "url": "https://youtu.be/Z-pv6os4UQ0",
       "remote_id": "Z-pv6os4UQ0",
       "posted_at": "2026-12-17T21:30:15.680816+01:00",
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1260,19 +1273,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-wisch-trick",
-      "title": "Der geheime Wisch-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-17T08:01:31.138286+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "allen-gefallen-wollen",
       "title": "Allen gefallen wollen",
       "platform": "youtube",
@@ -1390,7 +1390,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 47,
+      "avg_views": 53,
       "posts": 6
     },
     {
@@ -1415,7 +1415,7 @@
     },
     {
       "hour": 15,
-      "avg_views": 70,
+      "avg_views": 71,
       "posts": 12
     },
     {
@@ -1449,7 +1449,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-18T06:01+01:00",
+    "updated": "2026-12-18T11:57+01:00",
     "platforms": {
       "youtube": {
         "rated": 40,
@@ -2422,13 +2422,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 8154,
-      "reachDelta": "+157 % zur Vorwoche",
-      "eng": 173,
-      "engDelta": "+233 % zur Vorwoche",
+      "reach": 8202,
+      "reachDelta": "+159 % zur Vorwoche",
+      "eng": 174,
+      "engDelta": "+235 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 8
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -2450,7 +2450,7 @@
             65,
             293,
             111,
-            934
+            936
           ]
         },
         {
@@ -2462,7 +2462,7 @@
             2,
             592,
             211,
-            350
+            396
           ]
         }
       ]
@@ -2489,7 +2489,7 @@
       },
       {
         "title": "Der geheime Folien-Trick (YouTube)",
-        "value": 957
+        "value": 958
       },
       {
         "title": "Wohin mit deinen Sorgen? (YouTube)",
@@ -2560,6 +2560,16 @@
         "body": "Umgang mit unbezahlter Arbeit und das Gefühl, übersehen zu werden. Wie gehst du damit um, wenn niemand deine Leistung anerkennt?\n#alltag #glaube #hoffnung #stärke #motivation",
         "status": "freigegeben",
         "at": "2026-12-18T21:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "groll-endlich-loslassen",
+        "title": "Groll endlich loslassen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Sa 19.12. 09:30",
+        "body": "Vergebung lernen und inneren Frieden finden: Wenn du Bitterkeit festhältst, schadest du dir am Ende nur selbst. Welchen Groll möchtest du heute endlich bei Gott ablegen?\n#vergebung #glaube #innererfrieden #bibelvers #hoffnung",
+        "status": "freigegeben",
+        "at": "2026-12-19T09:30:00+01:00",
         "video": null
       },
       {
@@ -2724,7 +2734,7 @@
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
-        "views7": 6685,
+        "views7": 6687,
         "views7Delta": "+143 % zur Vorwoche",
         "eng7": 39,
         "eng7Delta": "+39 % zur Vorwoche",
@@ -2748,7 +2758,7 @@
                 65,
                 293,
                 111,
-                934
+                936
               ]
             }
           ]
@@ -2764,7 +2774,7 @@
           },
           {
             "title": "Der geheime Folien-Trick",
-            "value": 957
+            "value": 958
           },
           {
             "title": "Wohin mit deinen Sorgen?",
@@ -2779,20 +2789,20 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Umgang mit hartem Neid",
-          "views": 73,
-          "likes": 0,
+          "title": "Der geheime Wisch-Trick",
+          "views": 34,
+          "likes": 1,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7720373185266339111",
-          "posted_at": "2026-12-16T15:31:37.268011+01:00"
+          "url": "https://www.tiktok.com/video/7720558618835291431",
+          "posted_at": "2026-12-17T08:01:31.138286+01:00"
         },
         "followers": 5,
         "followersDelta": "+3 diese Woche",
-        "views7": 1469,
-        "views7Delta": "+255 % zur Vorwoche",
-        "eng7": 134,
-        "eng7Delta": "+458 % zur Vorwoche",
+        "views7": 1515,
+        "views7Delta": "+266 % zur Vorwoche",
+        "eng7": 135,
+        "eng7Delta": "+462 % zur Vorwoche",
         "trend": {
           "labels": [
             "Sa",
@@ -2813,7 +2823,7 @@
                 2,
                 592,
                 211,
-                350
+                396
               ]
             }
           ]
@@ -2825,25 +2835,25 @@
           },
           {
             "title": "Der geheime Etiketten-Trick",
-            "value": 89
+            "value": 91
           },
           {
             "title": "Der geheime Reißverschluss-Trick",
             "value": 88
           },
           {
-            "title": "Protein-Märchen im Gym",
-            "value": 79
+            "title": "Umgang mit hartem Neid",
+            "value": 83
           },
           {
-            "title": "Der Kadenz-Fehler",
-            "value": 78
+            "title": "Protein-Märchen im Gym",
+            "value": 79
           }
         ]
       }
     },
     "learned": [],
-    "updated": "2026-12-18T11:01+01:00"
+    "updated": "2026-12-18T11:57+01:00"
   },
   "errors": [
     {

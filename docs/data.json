@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T21:28+01:00",
+  "generated_at": "2026-12-18T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 6687,
       "views_prev_7d": 2755,
-      "posts": 54
+      "posts": 55
     },
     "tiktok": {
       "followers": 5,
@@ -1453,6 +1453,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "umgang-mit-unbezahlter-arbeit",
+      "title": "Umgang mit unbezahlter Arbeit",
+      "platform": "youtube",
+      "url": "https://youtu.be/8jCpRlCWAwc",
+      "remote_id": "8jCpRlCWAwc",
+      "posted_at": "2026-12-18T21:31:37.822193+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1513,8 +1526,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 141,
-      "posts": 14
+      "avg_views": 132,
+      "posts": 15
     },
     {
       "hour": 22,
@@ -2506,7 +2519,7 @@
       "engDelta": "+235 % zur Vorwoche",
       "followers": 11,
       "followersDelta": "+6 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2600,16 +2613,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "umgang-mit-unbezahlter-arbeit",
-        "title": "Umgang mit unbezahlter Arbeit",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 18.12. 21:30",
-        "body": "Umgang mit unbezahlter Arbeit und das Gefühl, übersehen zu werden. Wie gehst du damit um, wenn niemand deine Leistung anerkennt?\n#alltag #glaube #hoffnung #stärke #motivation",
-        "status": "freigegeben",
-        "at": "2026-12-18T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "groll-endlich-loslassen",
         "title": "Groll endlich loslassen",
@@ -2772,13 +2775,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Dokumente ohne Schatten scannen",
+          "title": "Umgang mit unbezahlter Arbeit",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/b-RrHw0QEEA",
-          "posted_at": "2026-12-18T18:31:38.973271+01:00"
+          "url": "https://youtu.be/8jCpRlCWAwc",
+          "posted_at": "2026-12-18T21:31:37.822193+01:00"
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
@@ -2901,7 +2904,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-18T21:28+01:00"
+    "updated": "2026-12-18T21:31+01:00"
   },
   "errors": [
     {

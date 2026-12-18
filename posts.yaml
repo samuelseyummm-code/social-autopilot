@@ -672,3 +672,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-19 12:30"
   approved: true
+
+- id: der-geheime-fensterputz-trick
+  drive_id: 1Udc_fLEvctzp71BMPJsTT7ZXKUuUN7GG
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Fensterputz-Trick"
+  description: "Fenster streifenfrei putzen gelingt dir mit diesem einfachen Haushalts-Trick in wenigen Minuten ganz ohne teure Spezialreiniger. Welches Putzmittel nutzt du bisher im Alltag?"
+  hashtags: ["#fensterputzen", "#haushaltstipps", "#putzen", "#alltagstricks", "#sauberkeit", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-19 15:30"
+  approved: true

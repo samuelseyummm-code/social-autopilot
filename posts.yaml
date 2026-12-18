@@ -694,3 +694,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-19 18:30"
   approved: true
+
+- id: der-geheime-backofen-trick
+  drive_id: 12NIsk13rIEHonnkrQ4F4ockQ7o_ou7x9
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Backofen-Trick"
+  description: "Backofenscheibe reinigen ohne Werkzeug: Mit diesem Klick-Mechanismus entfernst du den Schmutz zwischen den Scheiben in Sekunden. Kanntest du diese Funktion schon?"
+  hashtags: ["#haushaltstipps", "#lifehacks", "#kuechentricks", "#putzhacks", "#alltagstricks", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-19 21:30"
+  approved: true

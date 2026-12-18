@@ -661,3 +661,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-18 21:30"
   approved: true
+
+- id: der-bauchpressen-fehler
+  drive_id: 1xWgcHO6_Y5q4cSD3sbefGStDNWV8EVMl
+  niche: gym
+  style: pictogram
+  title: "Der Bauchpressen Fehler"
+  description: "Bauchmuskeln richtig trainieren und Fett verlieren. Wie oft in der Woche trainierst du deinen Bauch im Gym?"
+  hashtags: ["#bauchtraining", "#sixpack", "#fitness", "#abnehmen", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-19 12:30"
+  approved: true

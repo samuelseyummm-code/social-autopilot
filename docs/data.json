@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:01+01:00",
+  "generated_at": "2026-12-19T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
@@ -13,7 +13,7 @@
       "followers_7d": 2,
       "views_7d": 1602,
       "views_prev_7d": 644,
-      "posts": 42
+      "posts": 44
     },
     "instagram": {
       "followers": null,
@@ -1466,6 +1466,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-kreuzheben-fehler",
+      "title": "Der Kreuzheben Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-19T08:01:38.720268+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-wasser-vakuum-trick",
+      "title": "Der Wasser-Vakuum-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-19T08:01:38.720268+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1481,8 +1507,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 53,
-      "posts": 6
+      "avg_views": 40,
+      "posts": 8
     },
     {
       "hour": 9,
@@ -2927,7 +2953,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T06:01+01:00"
+    "updated": "2026-12-19T08:01+01:00"
   },
   "errors": [
     {

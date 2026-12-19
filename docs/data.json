@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T17:01+01:00",
+  "generated_at": "2026-12-19T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
       "views_7d": 5213,
       "views_prev_7d": 4792,
-      "posts": 58
+      "posts": 59
     },
     "tiktok": {
       "followers": 5,
@@ -1570,6 +1570,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-schuh-trick",
+      "title": "Der geheime Schuh-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/KCSo6jVzP2Q",
+      "remote_id": "KCSo6jVzP2Q",
+      "posted_at": "2026-12-19T18:31:34.711734+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1615,8 +1628,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 283,
-      "posts": 12
+      "avg_views": 261,
+      "posts": 13
     },
     {
       "hour": 19,
@@ -2606,7 +2619,7 @@
       "engDelta": "+89 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2700,16 +2713,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-schuh-trick",
-        "title": "Der geheime Schuh-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 19.12. 18:30",
-        "body": "Schuhe richtig entgiften und von Gerüchen befreien ohne teure Chemie. Kennst du diesen genialen Haushalts-Trick bereits?\n#haushalt #lifehack #schuhe #tipps #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-19T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-backofen-trick",
         "title": "Der geheime Backofen-Trick",
@@ -2882,13 +2885,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Fensterputz-Trick",
+          "title": "Der geheime Schuh-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/HRhZY9__9Mo",
-          "posted_at": "2026-12-19T15:31:38.774568+01:00"
+          "url": "https://youtu.be/KCSo6jVzP2Q",
+          "posted_at": "2026-12-19T18:31:34.711734+01:00"
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
@@ -3011,7 +3014,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T17:01+01:00"
+    "updated": "2026-12-19T18:31+01:00"
   },
   "errors": [
     {

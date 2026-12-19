@@ -55,12 +55,16 @@ wie ein animierter Kurzfilm. Der Erzähler spricht dich direkt an ("Du stehst im
    {"kind":"bubble","text":"<max 6 Wörter direkte Rede>","from":<0|1>}
    {"kind":"doc","head":"<Absender, max 4 Wörter>","title":"<1–2 Wörter>","rows":[["<Feld>","<Wert>"],… max 3],"highlight":<Zeile 0-2>,"stamp":"<1–2 Wörter>"}
    {"kind":"phone","from":"<Name>","text":"<kurze Nachricht>"}
+   {"kind":"item","emoji":"<1 Emoji aus der Liste>","text":"<1–2 Wörter>"}   (zeigt den GEGENSTAND groß, über den gerade gesprochen wird)
    {"kind":"number","value":"<Zahl>","unit":"<max 5 Zeichen>","text":"<2–3 Wörter>"}
    {"kind":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n>}   (NUR Glaube)
    {"kind":"choice","a":"<2–3 Wörter>","b":"<2–3 Wörter>"}   (höchstens einmal, in der vorletzten Szene: Zuschauer soll in den Kommentaren wählen)}
 REGIE-REGELN: 1–2 Figuren pro Szene. Der Ort bleibt mehrere Szenen gleich und wechselt nur, wenn die Geschichte den Ort wechselt.
 Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Reaktion) → medium (zwei Figuren reden). "trans":"whip" bei Ortswechsel oder Überraschung, sonst "cut".
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
+GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er als "item" zu sehen sein. Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
+ABWECHSLUNG: höchstens 2 "close" hintereinander; nie zweimal hintereinander dieselbe Einstellung mit derselben Pose. "point" nur, wenn die Figur wirklich auf etwas zeigt.
+Emojis für "item" nur aus dieser Liste: {ICONS}.
 Einblendungen nur, wenn sie eine Info sichtbar machen (Zahl, Rechnung/Vertrag/Studie als doc, Nachricht als phone) – etwa jede 3.–4. Szene. Sprechblasen nur für kurze direkte Rede einer Figur.
 Passende Orte: Gym → gym, park; Lifehack → kitchen, bedroom, office, street_night, park; Glaube → church, park, bedroom, street_night.
 Figuren: du (du selbst), freund (Kumpel), opa (älterer Mann/Mentor), frau (Freundin/Mutter/Kollegin), trainer (Coach im Gym).
@@ -82,6 +86,7 @@ KEIN "cta" (kein Speichern/Folgen/Abo am Ende!). Die letzte Szene bekommt automa
 
 ICONS_OK = json.load(open(os.path.join(DIR, 'icons_ok.json'), encoding='utf8'))  # sauber als Silhouette
 SCENE_TYPES = SCENE_TYPES.replace('{ICONS}', ' '.join(ICONS_OK))
+STORY_TYPES = STORY_TYPES.replace('{ICONS}', ' '.join(ICONS_OK))
 
 
 def _emo_ok(e):
@@ -136,10 +141,23 @@ def story_clean(script):
             c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
         v['chars'] = chars
         ov = v.get('overlay')
-        if not isinstance(ov, dict) or ov.get('kind') not in ('bubble', 'doc', 'phone', 'number', 'verse', 'choice'):
+        if isinstance(ov, dict) and ov.get('kind') == 'item' and not _emo_ok(ov.get('emoji')):
+            ov['emoji'] = '💡'
+        if not isinstance(ov, dict) or ov.get('kind') not in ('bubble', 'doc', 'phone', 'number', 'verse', 'choice', 'item'):
             v['overlay'] = None
         if v.get('trans') not in ('cut', 'whip'):
             v['trans'] = 'cut'
+    # Abwechslung erzwingen: max. 2 Nahaufnahmen in Folge, keine identischen Bilder hintereinander
+    run, prev = 0, None
+    for sc in script['scenes']:
+        v = sc['visual']
+        run = run + 1 if v['shot'] == 'close' else 0
+        if run > 2:
+            v['shot'] = 'medium' if len(v['chars']) > 1 else 'wide'; run = 0
+        sig = (v['loc'], v['shot'], tuple((c['who'], c['pose']) for c in v['chars']), (v['overlay'] or {}).get('kind'))
+        if sig == prev:
+            v['shot'] = {'close': 'medium', 'medium': 'wide', 'wide': 'close'}[v['shot']]
+        prev = (v['loc'], v['shot'], tuple((c['who'], c['pose']) for c in v['chars']), (v['overlay'] or {}).get('kind'))
     return script
 
 
@@ -488,8 +506,11 @@ Du bekommst {len(imgs)} Bilder in dieser Reihenfolge, je eins pro Szene: {json.d
 Prüfe jedes Bild streng: Zeigt es, was im Satz passiert? Passen Ort, Figur(en), Pose und Gesichtsausdruck zur Aussage
 (z. B. Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone)? Ist die Einblendung (Zahl, Dokument, Nachricht,
 Sprechblase) richtig, lesbar und passend? Verdeckt etwas das Gesicht, überlappt Text, fehlt etwas Wichtiges?
+SEI STRENG: Nennt der Satz einen Gegenstand/ein Hilfsmittel, das NICHT im Bild zu sehen ist → Fehler (füge "item" hinzu).
+Sieht ein Bild fast genauso aus wie das vorherige (gleiche Einstellung, gleiche Pose, keine Einblendung) → Fehler (andere Einstellung/Pose/Einblendung).
+Ein Arm, der ins Leere zeigt, ohne dass auf etwas gezeigt wird → Fehler.
 Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
-overlay kind bubble|doc|phone|number|choice (oder null).
+overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß, emoji aus {' '.join(ICONS_OK)}) oder null.
 Für jedes Bild, das NICHT passt: das komplette verbesserte "visual" der Szene im selben Format.
 Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual": {{...}}}}]}}  Leere Liste, wenn alles passt."""
     try:

@@ -286,6 +286,13 @@ function overlay(ov, l, dur, sc) {
     ctx.font = '700 230px Fred'; ctx.textAlign = 'center'; ctx.lineWidth = 22; ctx.strokeStyle = OL; const v = String(ov.value ?? ''); const shown = /^\d+$/.test(v) ? String(Math.round(Number(v) * eout(prog(l, .2, 1.1)))) : v;
     ctx.strokeText(shown + (ov.unit ? ' ' + ov.unit : ''), 0, 0); ctx.fillStyle = '#ffd84a'; ctx.fillText(shown + (ov.unit ? ' ' + ov.unit : ''), 0, 0);
     if (ov.text) { ctx.font = '700 64px Fred'; ctx.lineWidth = 14; ctx.strokeText(String(ov.text).toUpperCase().slice(0, 22), 0, 110); ctx.fillStyle = '#fff'; ctx.fillText(String(ov.text).toUpperCase().slice(0, 22), 0, 110); } ctx.restore(); }
+  if (k === 'item') { const p = prog(l, .2, .65); if (p <= 0) return; const out = 1 - prog(l, dur - .2, dur), a = antic(p);
+    ctx.save(); ctx.translate(540, 560 + (1 - a) * 260 + Math.sin(l * 2.2) * 8 * sm(prog(l, .65, 1.2))); ctx.rotate(.08 * settle(l, .65, 9, 4)); const sc = .55 + .45 * eio(p); ctx.scale(sc, sc); ctx.globalAlpha = sm(Math.min(p * 2, out * 3));
+    ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = '#fffaf0'; ctx.beginPath(); ctx.arc(0, 0, 210, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.strokeStyle = OL; ctx.lineWidth = 10; ctx.stroke(); ctx.strokeStyle = '#ffd84a'; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(0, 0, 186, 0, 7); ctx.stroke();
+    ctx.font = '220px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ov.emoji || '❓', 0, 14);
+    if (ov.text) { ctx.font = '700 66px Fred'; ctx.lineWidth = 16; ctx.strokeStyle = OL; const tx = String(ov.text).toUpperCase().slice(0, 20); ctx.strokeText(tx, 0, 290); ctx.fillStyle = '#fff'; ctx.fillText(tx, 0, 290); }
+    ctx.restore(); }
   if (k === 'verse') flyIn(l, dur, () => { ctx.font = '600 50px Fred'; const lines = wrapText(ctx, ov.text || '', 520).slice(0, 8), h = 200 + lines.length * 64;
     ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14; ctx.fillStyle = '#f6ecd4'; rr(ctx, -310, -h / 2, 620, h, 26); ctx.fill(); ctx.shadowColor = 'transparent';
     ctx.strokeStyle = '#b8954a'; ctx.lineWidth = 6; rr(ctx, -290, -h / 2 + 20, 580, h - 40, 18); ctx.stroke(); ctx.fillStyle = '#3a2a14'; ctx.textAlign = 'center';
@@ -312,12 +319,12 @@ function subs(t) { const C = DATA.captions || []; let g = null, w = null; for (c
 function stage(v) { const chars = (v.chars || []).slice(0, 2); const xs = chars.length === 2 ? [330, 760] : [chars[0]?.x === 'right' ? 720 : 520]; return chars.map((c, i) => ({ ...c, x: xs[i] })); }
 function camOf(v, l, dur, i) {
   const st = stage(v), f = st[Math.min(v.focus || 0, st.length - 1)] || { x: 540 }, headY = FEET - 830 * GS, dir = i % 2 ? 1 : -1, k = eio(prog(l, 0, dur));
-  const shot = v.overlay && ['doc', 'phone', 'number', 'verse'].includes(v.overlay.kind) ? 'wide' : v.shot;
+  const shot = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind) ? 'wide' : v.shot;
   let c; if (shot === 'close') c = { x: f.x, y: headY + 95, z: 2.05 }; else if (shot === 'medium') c = { x: st.length ? st.reduce((a, b) => a + b.x, 0) / st.length : 540, y: FEET - 520 * GS, z: 1.4 }; else c = { x: 540, y: 960, z: 1.0 };
   c.z *= 1 + .05 * k; c.x += dir * 30 * (k - .5); if (v.shot !== 'close') c.y += 0; return c; }
 const BUF = mk(W, H);
 function scene(sc, l, i, t) {
-  const v = sc.visual || {}, dur = sc.end - sc.start, L = LOC[v.loc] || LOC.street_night, ly = layers(v.loc in LOC ? v.loc : 'street_night'), set = (v.shot === 'close' || v.shot === 'medium') && !(v.overlay && ['doc', 'phone', 'number', 'verse'].includes(v.overlay.kind)) ? ly.soft : ly.sharp, cam = camOf(v, l, dur, i);
+  const v = sc.visual || {}, dur = sc.end - sc.start, L = LOC[v.loc] || LOC.street_night, ly = layers(v.loc in LOC ? v.loc : 'street_night'), set = (v.shot === 'close' || v.shot === 'medium') && !(v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind)) ? ly.soft : ly.sharp, cam = camOf(v, l, dur, i);
   ctx.save(); ctx.translate(W / 2, 960); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y);
   for (const [k, f] of [['far', .35], ['mid', .7], ['gnd', 1]]) ctx.drawImage(set[k], OX + (cam.x - 540) * (1 - f), 0);
   weather(L.weather, t, false);

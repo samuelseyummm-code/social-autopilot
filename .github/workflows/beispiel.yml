@@ -5,6 +5,9 @@ on:
       niche:
         description: "glaube, lifehack, gym"
         default: gym
+      style:
+        description: "pictogram oder story"
+        default: story
       topic:
         description: "Thema"
         default: "Der Schulterdrücken Fehler"
@@ -38,7 +41,7 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-small-v1
       - name: Video bauen
-        run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "${{ inputs.niche }}" --topic "${{ inputs.topic }}" --style pictogram
+        run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "${{ inputs.niche }}" --topic "${{ inputs.topic }}" --style "${{ inputs.style }}"
       - name: Standbilder
         run: |
           mkdir -p beispiel

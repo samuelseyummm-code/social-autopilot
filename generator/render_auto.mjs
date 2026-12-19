@@ -54,7 +54,22 @@ function makeAudio() {
   const riser = (t1, len, g) => { let lp = 0; add(t1 - len, len, (x, q) => { lp += (rnd() - lp) * (0.02 + 0.5 * q * q); return lp * q * q * g; }); };
   const boom = (t0, g) => add(t0, 1.6, x => (Math.sin(2 * Math.PI * (40 + 70 * Math.exp(-x * 7)) * x) * Math.exp(-x * 2.2) + (x < 0.02 ? rnd() * (1 - x / 0.02) : 0)) * g);
 
-  scenes.forEach((sc, i) => {
+  if (tl.style === 'story') {
+    // Zeichentrick: Atmosphäre je Ort + Ton zu jeder sichtbaren Aktion
+    const amb = (t0, t1, kind) => { let lp = 0, lp2 = 0; add(t0, t1 - t0, (x, q) => { const r = rnd(); lp += (r - lp) * (kind === 'rain' ? .55 : .03); lp2 += (lp - lp2) * .5;
+      const fade = Math.min(1, x / .3, (t1 - t0 - x) / .3); return (kind === 'rain' ? (r - lp2) * .16 : lp * .5) * fade; }); };
+    scenes.forEach((sc, i) => { const v = sc.visual || {}, d = sc.end - sc.start, ov = v.overlay || {};
+      if (v.loc === 'street_night') amb(sc.start, sc.end, 'rain'); else if (v.loc === 'park') amb(sc.start, sc.end, 'wind');
+      if (i > 0 && v.trans === 'whip') whoosh(sc.start - .1, .45, .5);
+      if (i === PAY) { riser(sc.start, 1.1, 0.5); boom(sc.start, 0.75); }
+      if (['doc', 'phone', 'verse'].includes(ov.kind)) { whoosh(sc.start + .2, .45, .3); if (.85 < d) thock(sc.start + .8, 220, .2); }
+      if (ov.kind === 'doc' && ov.stamp && d * .5 < d - .1) { boom(sc.start + d * .5, .35); thock(sc.start + d * .5, 120, .5); }
+      if (ov.kind === 'bubble') click(sc.start + .22, .35);
+      if (ov.kind === 'number') for (let k = .2; k < Math.min(1.1, d - .1); k += .08) click(sc.start + k, .1 + .1 * k);
+      if (ov.kind === 'choice') { click(sc.start + .3, .4); click(sc.start + .5, .4); }
+      if ((v.chars || []).some(c => c.expr === 'shock')) thock(sc.start + .1, 300, .18);
+    });
+  } else scenes.forEach((sc, i) => {
     const d = sc.end - sc.start, ty = sc.visual?.type, at = (o) => o < d - 0.05; // nur Töne, deren Bewegung noch sichtbar ist
     if (i === 0) return; // Bild 0 läuft schon (Loop)
     if (i === PAY) { riser(sc.start, 1.1, 0.5); boom(sc.start, 0.75); }
@@ -79,7 +94,7 @@ const browser = await puppeteer.launch({
 });
 const page = await browser.newPage();
 await page.setViewport({ width: 1080, height: 1920 });
-await page.goto(pathToFileURL(path.join(DIR, 'engine.html')).href);
+await page.goto(pathToFileURL(path.join(DIR, tl.style === 'story' ? 'story.html' : 'engine.html')).href);
 await page.evaluate(d => window.setData(d), tl);
 const frame = t => page.evaluate(t => { window.draw(t); return document.getElementById('c').toDataURL('image/jpeg', 0.93); }, t)
   .then(u => Buffer.from(u.split(',')[1], 'base64'));

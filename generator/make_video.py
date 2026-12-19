@@ -46,6 +46,26 @@ NICHES = {
     },
 }
 
+STORY_TYPES = """STIL: Zeichentrick-Geschichte. Erzähle das Thema als kleine Geschichte mit DIR (dem Zuschauer, Figur "du") als Hauptfigur,
+wie ein animierter Kurzfilm. Der Erzähler spricht dich direkt an ("Du stehst im Gym …"). Fakten und Tipps stecken IN der Geschichte.
+"visual" jeder Szene (alle Felder kurz!):
+{"loc":"<street_night|gym|kitchen|bedroom|office|church|park>","shot":"<wide|medium|close>","trans":"<cut|whip>",
+ "chars":[{"who":"<du|freund|opa|frau|trainer>","pose":"<stand|point|facepalm|shrug|think|lift|curl|pray|phone|cheer|walk|sit|pockets>","expr":"<neutral|happy|sad|shock|angry|worried|think>"}],
+ "focus":<0 oder 1>, "overlay": null ODER eins von:
+   {"kind":"bubble","text":"<max 6 Wörter direkte Rede>","from":<0|1>}
+   {"kind":"doc","head":"<Absender, max 4 Wörter>","title":"<1–2 Wörter>","rows":[["<Feld>","<Wert>"],… max 3],"highlight":<Zeile 0-2>,"stamp":"<1–2 Wörter>"}
+   {"kind":"phone","from":"<Name>","text":"<kurze Nachricht>"}
+   {"kind":"number","value":"<Zahl>","unit":"<max 5 Zeichen>","text":"<2–3 Wörter>"}
+   {"kind":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n>}   (NUR Glaube)
+   {"kind":"choice","a":"<2–3 Wörter>","b":"<2–3 Wörter>"}   (höchstens einmal, in der vorletzten Szene: Zuschauer soll in den Kommentaren wählen)}
+REGIE-REGELN: 1–2 Figuren pro Szene. Der Ort bleibt mehrere Szenen gleich und wechselt nur, wenn die Geschichte den Ort wechselt.
+Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Reaktion) → medium (zwei Figuren reden). "trans":"whip" bei Ortswechsel oder Überraschung, sonst "cut".
+Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
+Einblendungen nur, wenn sie eine Info sichtbar machen (Zahl, Rechnung/Vertrag/Studie als doc, Nachricht als phone) – etwa jede 3.–4. Szene. Sprechblasen nur für kurze direkte Rede einer Figur.
+Passende Orte: Gym → gym, park; Lifehack → kitchen, bedroom, office, street_night, park; Glaube → church, park, bedroom, street_night.
+Figuren: du (du selbst), freund (Kumpel), opa (älterer Mann/Mentor), frau (Freundin/Mutter/Kollegin), trainer (Coach im Gym).
+Bei verse-Einblendungen ist "say" GENAU "{VERS}"."""
+
 SCENE_TYPES = """Szenen-Typen für "visual" (wähle passend, wechsle oft, jedes Feld kurz!):
 - {"type":"hook","emoji":"<1 Emoji>","text":"<max 4 Wörter, Knaller>"}      (nur Szene 1)
 - {"type":"icon","emoji":"<1 Emoji>","text":"<max 4 Wörter>"}
@@ -90,6 +110,36 @@ Antworte NUR mit JSON: {{"icons": ["<Emoji für nr 0>", "..."]}}"""
     for n, (i, h) in enumerate(slots):
         h['emoji'] = icons[n] if n < len(icons) and _emo_ok(icons[n]) else '💡'
     print(f'Icons ersetzt: {len(slots)}', file=sys.stderr)
+    return script
+
+
+STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'pictogram')  # 'story' = Zeichentrick-Geschichte
+STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
+STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer']
+STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', 'pray', 'phone', 'cheer', 'walk', 'sit', 'pockets']
+STORY_EXPR = ['neutral', 'happy', 'sad', 'shock', 'angry', 'worried', 'think']
+
+
+def story_clean(script):
+    """Story-Stil: nur bekannte Orte/Figuren/Posen; fehlende Werte sinnvoll ergänzen."""
+    last_loc = 'street_night'
+    for k, sc in enumerate(script['scenes']):
+        v = sc['visual']
+        loc = v.get('loc') if v.get('loc') in STORY_LOCS else last_loc
+        v['loc'] = last_loc = loc
+        if v.get('shot') not in ('wide', 'medium', 'close'):
+            v['shot'] = 'wide' if k == 0 else 'close'
+        chars = [c for c in (v.get('chars') or []) if isinstance(c, dict)][:2] or [{'who': 'du'}]
+        for c in chars:
+            c['who'] = c.get('who') if c.get('who') in STORY_WHO else 'du'
+            c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES else 'stand'
+            c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
+        v['chars'] = chars
+        ov = v.get('overlay')
+        if not isinstance(ov, dict) or ov.get('kind') not in ('bubble', 'doc', 'phone', 'number', 'verse', 'choice'):
+            v['overlay'] = None
+        if v.get('trans') not in ('cut', 'whip'):
+            v['trans'] = 'cut'
     return script
 
 
@@ -154,12 +204,14 @@ def history():
         return []
 
 
-def write_script(niche, topic, feedback=None, hints=None):
+def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
     n = NICHES[niche]
     used = [h['title'] for h in history() if h['niche'] == niche][-60:]
     # Bible verse cards only in the faith niche
     scene_types = SCENE_TYPES if niche == 'glaube' else '\n'.join(
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
+    if style == 'story':
+        scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l)
     tracks = music_tracks(niche)
     music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
                   '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
@@ -171,7 +223,7 @@ Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 Regeln:
 - Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
-- 22–28 Szenen (alle 3–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
+- 24–32 Szenen (alle 2,5–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
 - Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
@@ -183,7 +235,7 @@ Regeln:
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
 
 {music_rule}
-- REGIE (Skill director): Jede Szene hat EINE Hauptsache (das Icon/den Gegenstand), die sich ändert oder etwas zeigt. Kein Bild, in dem nichts passiert. Die Auflösung ("payoff") ist der stärkste Moment des Videos: dort kommt die Antwort auf die große Frage, kurz und klar.
+- REGIE (Skill director): Jede Szene hat EINE Hauptsache (Figur, Icon oder Einblendung), die sich ändert oder etwas zeigt. Kein Bild, in dem nichts passiert. Die Auflösung ("payoff") ist der stärkste Moment des Videos: dort kommt die Antwort auf die große Frage, kurz und klar.
 Antworte NUR mit JSON:
 {{"title":"<kurzer Titel>","music":"<key aus der Musikliste>","payoff":<Nummer der Szene (ab 1), in der die große Frage aufgelöst wird – etwa bei zwei Dritteln>,"scenes":[{{"say":"...","visual":{{...}}}}],"caption":"<Post-Text: der ERSTE Satz enthält das Such-Stichwort, wonach jemand suchen würde (TikTok-/YouTube-Suche); 1–2 Sätze + eine konkrete Frage an die Zuschauer>","hashtags":["#...", "..."]}}
 Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur echte, gebräuchliche Wörter (keine erfundenen Wortbildungen, keine Tippfehler), zum Thema des Videos.
@@ -241,6 +293,14 @@ def fetch_verse(v):
 
 
 def fill_verses(script, niche):
+    for s in script['scenes']:  # Story-Stil: Vers als Einblendung
+        ov = s['visual'].get('overlay')
+        if isinstance(ov, dict) and ov.get('kind') == 'verse':
+            if niche != 'glaube':
+                s['visual']['overlay'] = None
+                continue
+            text, ref = fetch_verse(ov)
+            s['say'] = text; ov['text'] = text; ov['ref'] = ref
     if niche != 'glaube':
         script['scenes'] = [s for s in script['scenes'] if s['visual'].get('type') != 'verse']
     for s in script['scenes']:
@@ -439,16 +499,17 @@ def qa_check(video):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('niche', choices=list(NICHES)); ap.add_argument('--topic'); ap.add_argument('--hints')
-    ap.add_argument('--style', choices=['pictogram', 'cartoon', 'auto'], default='auto',
+    ap.add_argument('--style', choices=['pictogram', 'cartoon', 'story', 'auto'], default='auto',
                     help='auto = alternate between both styles')
     ap.add_argument('--no-music', action='store_true', help='ohne Musik (Standard: eigene lizenzfreie Musik je Bereich)')
     a = ap.parse_args()
     n = NICHES[a.niche]
+    style = a.style if a.style != 'auto' else STYLE_DEFAULT
 
     feedback = None
     for attempt in range(5):
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
-        raw = write_script(a.niche, a.topic, feedback, a.hints)
+        raw = write_script(a.niche, a.topic, feedback, a.hints, style)
         if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
             raw = next((x for x in raw if isinstance(x, dict) and 'scenes' in x), None)
         if not isinstance(raw, dict) or not raw.get('scenes'):
@@ -458,7 +519,7 @@ def main():
         good = [x for x in raw['scenes'] if isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip()]
         if len(good) < max(8, int(len(raw['scenes']) * 0.8)):
             print(f'  Szenen unvollständig ({len(good)}/{len(raw["scenes"])}), neuer Versuch', file=sys.stderr)
-            feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt mit "type"). Halte das JSON-Format exakt ein.'
+            feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt). Halte das JSON-Format exakt ein.'
             continue
         raw['scenes'] = good
         script = fill_verses(raw, a.niche)
@@ -476,8 +537,11 @@ def main():
         raise SystemExit('Skript hat die Prüfung 5x nicht bestanden')
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
-    script = enforce_icons(script)
-    script = assign_poses(script)
+    if style == 'story':
+        script = story_clean(script)
+    else:
+        script = enforce_icons(script)
+        script = assign_poses(script)
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
     job = os.path.join(OUT, f"{stamp}_{a.niche}_{slugify(script['title'])}")
     os.makedirs(job, exist_ok=True)
@@ -489,7 +553,6 @@ def main():
     scenes, caps, dur = build_timeline(script, words)
     if dur < 65:  # harte Sperre: nie ein Video unter ~1 Minute veröffentlichen
         raise SystemExit(f'Video nur {dur:.0f} s lang (Minimum 65 s) – verworfen')
-    style = a.style if a.style != 'auto' else 'pictogram'  # fester Look: schwarz, weiße Figur, Neongrün
     print(f'Stil: {style}', file=sys.stderr)
     track = pick_music(a.niche, script.get('music'))
     print('Musik:', track, '(Wunsch:', script.get('music'), ')', file=sys.stderr)
@@ -505,7 +568,7 @@ def main():
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
     tl_path = os.path.join(job, 'timeline.json')
-    for runde in range(2):  # Bildkontrolle: falsche Bilder austauschen und neu rendern (max. 2 Runden)
+    for runde in range(2 if style != 'story' else 0):  # Bildkontrolle (Piktogramm-Icons): falsche Bilder austauschen und neu rendern (max. 2 Runden)
         fixes = visual_check(os.path.join(job, 'video.mp4'), scenes, script)
         if not fixes:
             print('Bildkontrolle: alle Bilder passen', file=sys.stderr)

@@ -749,3 +749,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-20 15:30"
   approved: true
+
+- id: der-geheime-mikrowellen-trick
+  drive_id: 18pYs5UHxkRIOpN3O8FbR4fgyApIaX_SC
+  niche: lifehack
+  style: pictogram
+  title: "Der geheime Mikrowellen-Trick"
+  description: "Mikrowelle richtig benutzen: Mit diesen 3 einfachen Tricks wird dein Essen nie wieder außen kochend heiß und innen gefroren! Kanntest du den Donut-Trick schon?"
+  hashtags: ["#mikrowelle", "#lifehacks", "#kuechentricks", "#haushaltstipps", "#essenaufwaermen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-20 18:30"
+  approved: true

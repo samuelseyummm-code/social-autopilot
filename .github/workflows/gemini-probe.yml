@@ -1,0 +1,19 @@
+name: Gemini-Bild-Test (Kontingent prüfen)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/gemini_image_probe.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Bilder auf Zweig "probe"
+        if: always()
+        run: |
+          [ -d probe ] && [ "$(ls probe)" ] || exit 0
+          cd probe && git init -q -b probe && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm probe
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe

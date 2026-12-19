@@ -716,3 +716,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-19 09:30"
   approved: true
+
+- id: der-kreuzheben-fehler
+  drive_id: 1sSHaAML3kTkgJPfmtRZnSHyXo-YOz9Er
+  niche: gym
+  style: pictogram
+  title: "Der Kreuzheben Fehler"
+  description: "Kreuzheben Technik richtig lernen: Spürst du beim Heben deinen unteren Rücken statt der Beine? Welche Deadlift-Variante machst du am liebsten?"
+  hashtags: ["#kreuzheben", "#krafttraining", "#rückentraining", "#muskelaufbau", "#fitnesswissen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-20 09:30"
+  approved: true

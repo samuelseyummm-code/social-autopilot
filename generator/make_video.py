@@ -64,7 +64,7 @@ Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Rea
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
 GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er als "item" zu sehen sein. Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
 ABWECHSLUNG: höchstens 2 "close" hintereinander; nie zweimal hintereinander dieselbe Einstellung mit derselben Pose. "point" nur, wenn die Figur wirklich auf etwas zeigt.
-Emojis für "item" nur aus dieser Liste: {ICONS}.
+Für "item" jedes gängige, farbige Emoji, das den Gegenstand GENAU zeigt (z. B. 🪚 Säge, 🔑 Schlüssel, 🥤 Shake).
 Einblendungen nur, wenn sie eine Info sichtbar machen (Zahl, Rechnung/Vertrag/Studie als doc, Nachricht als phone) – etwa jede 3.–4. Szene. Sprechblasen nur für kurze direkte Rede einer Figur.
 Passende Orte: Gym → gym, park; Lifehack → kitchen, bedroom, office, street_night, park; Glaube → church, park, bedroom, street_night.
 Figuren: du (du selbst), freund (Kumpel), opa (älterer Mann/Mentor), frau (Freundin/Mutter/Kollegin), trainer (Coach im Gym).
@@ -125,12 +125,18 @@ STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', '
 STORY_EXPR = ['neutral', 'happy', 'sad', 'shock', 'angry', 'worried', 'think']
 
 
-def story_clean(script):
+STORY_NICHE_LOCS = {'gym': ['gym', 'park', 'street_night', 'kitchen', 'bedroom'],
+                    'lifehack': ['kitchen', 'bedroom', 'office', 'street_night', 'park', 'gym'],
+                    'glaube': STORY_LOCS}
+
+
+def story_clean(script, niche=None):
     """Story-Stil: nur bekannte Orte/Figuren/Posen; fehlende Werte sinnvoll ergänzen."""
     last_loc = 'street_night'
     for k, sc in enumerate(script['scenes']):
         v = sc['visual']
-        loc = v.get('loc') if v.get('loc') in STORY_LOCS else last_loc
+        allowed = STORY_NICHE_LOCS.get(niche, STORY_LOCS)
+        loc = v.get('loc') if v.get('loc') in allowed else (last_loc if last_loc in allowed else allowed[0])
         v['loc'] = last_loc = loc
         if v.get('shot') not in ('wide', 'medium', 'close'):
             v['shot'] = 'wide' if k == 0 else 'close'
@@ -141,7 +147,7 @@ def story_clean(script):
             c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
         v['chars'] = chars
         ov = v.get('overlay')
-        if isinstance(ov, dict) and ov.get('kind') == 'item' and not _emo_ok(ov.get('emoji')):
+        if isinstance(ov, dict) and ov.get('kind') == 'item' and not (isinstance(ov.get('emoji'), str) and 0 < len(ov['emoji']) <= 8):
             ov['emoji'] = '💡'
         if not isinstance(ov, dict) or ov.get('kind') not in ('bubble', 'doc', 'phone', 'number', 'verse', 'choice', 'item'):
             v['overlay'] = None
@@ -510,7 +516,7 @@ SEI STRENG: Nennt der Satz einen Gegenstand/ein Hilfsmittel, das NICHT im Bild z
 Sieht ein Bild fast genauso aus wie das vorherige (gleiche Einstellung, gleiche Pose, keine Einblendung) → Fehler (andere Einstellung/Pose/Einblendung).
 Ein Arm, der ins Leere zeigt, ohne dass auf etwas gezeigt wird → Fehler.
 Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
-overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß, emoji aus {' '.join(ICONS_OK)}) oder null.
+overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß als farbiges Emoji) oder null.
 Für jedes Bild, das NICHT passt: das komplette verbesserte "visual" der Szene im selben Format.
 Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual": {{...}}}}]}}  Leere Liste, wenn alles passt."""
     try:
@@ -596,7 +602,7 @@ def main():
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     if style == 'story':
-        script = story_clean(script)
+        script = story_clean(script, a.niche)
     else:
         script = enforce_icons(script)
         script = assign_poses(script)
@@ -637,7 +643,7 @@ def main():
                 old_ov, new = scenes[i]['visual'].get('overlay'), f['visual']
                 if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
                     new['overlay'] = old_ov  # Verstext nie ändern
-                scenes[i]['visual'] = story_clean({'scenes': [{'visual': new}]})['scenes'][0]['visual']
+                scenes[i]['visual'] = story_clean({'scenes': [{'visual': new}]}, a.niche)['scenes'][0]['visual']
             tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
             json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
             subprocess.run(cmd, check=True)

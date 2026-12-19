@@ -56,8 +56,41 @@ SCENE_TYPES = """Szenen-Typen für "visual" (wähle passend, wechsle oft, jedes 
 - {"type":"compare","left":{"emoji":"..","text":".."},"right":{"emoji":"..","text":".."}}  (links falsch, rechts richtig)
 - {"type":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n oder gleich verse>}
 EMOJI-REGEL: Jedes Emoji zeigt genau den GEGENSTAND oder die HANDLUNG, um die es im Satz geht (Handgelenk-Fehler → ✋, Wasser trinken → 💧, Schlaf → 😴, Geld → 💶).
-Nur gängige, einfache Emojis. KEINE abstrakten Formen (▲ ■ ● 🔺 ⬛), keine Flaggen, keine Ortsnadel als Platzhalter, keine seltenen/neuen Emojis.
+Nur Emojis aus dieser geprüften Liste: {ICONS}. KEINE abstrakten Formen (▲ ■ ● 🔺 ⬛), keine Flaggen, keine Ortsnadel als Platzhalter, keine seltenen/neuen Emojis.
 KEIN "cta" (kein Speichern/Folgen/Abo am Ende!). Die letzte Szene bekommt automatisch das Bild des Hooks."""
+
+
+ICONS_OK = json.load(open(os.path.join(DIR, 'icons_ok.json'), encoding='utf8'))  # sauber als Silhouette
+SCENE_TYPES = SCENE_TYPES.replace('{ICONS}', ' '.join(ICONS_OK))
+
+
+def _emo_ok(e):
+    return isinstance(e, str) and e.replace('\ufe0f', '') in {x.replace('\ufe0f', '') for x in ICONS_OK}
+
+
+def enforce_icons(script):
+    """Jedes Emoji muss aus der geprüften Icon-Liste sein; sonst lässt der Bot ein passendes aus der Liste wählen."""
+    slots = []
+    for i, sc in enumerate(script['scenes']):
+        v = sc['visual']
+        for key, holder in [('emoji', v)] + [('emoji', v[k]) for k in ('left', 'right') if isinstance(v.get(k), dict)]:
+            if key in holder and not _emo_ok(holder[key]):
+                slots.append((i, holder))
+    if not slots:
+        return script
+    ask = [{'nr': n, 'gesagt': script['scenes'][i]['say'], 'text': h.get('text'), 'alt': h.get('emoji')} for n, (i, h) in enumerate(slots)]
+    prompt = f"""Wähle für jede Szene das passendste Icon, NUR aus dieser Liste: {' '.join(ICONS_OK)}
+Das Icon soll den Gegenstand/die Handlung des gesagten Satzes zeigen.
+Szenen: {json.dumps(ask, ensure_ascii=False)}
+Antworte NUR mit JSON: {{"icons": ["<Emoji für nr 0>", "..."]}}"""
+    try:
+        icons = gemini_json(prompt, temperature=0.2).get('icons', [])
+    except (Exception, SystemExit):
+        icons = []
+    for n, (i, h) in enumerate(slots):
+        h['emoji'] = icons[n] if n < len(icons) and _emo_ok(icons[n]) else '💡'
+    print(f'Icons ersetzt: {len(slots)}', file=sys.stderr)
+    return script
 
 
 def api_key():
@@ -358,7 +391,7 @@ def visual_check(video, scenes, script):
 Du bekommst {len(imgs)} Bilder in dieser Reihenfolge, je eins pro Szene: {json.dumps(info, ensure_ascii=False)}
 Prüfe jedes Bild streng: Zeigt das Icon klar das, worum es im gesagten Satz geht? Ist das Icon erkennbar
 (kein leeres/weißes Quadrat, kein Klecks, keine abstrakte Form)? Passt die Überschrift? Überlappt etwas?
-Für jedes Bild, das NICHT passt: ein besseres, gängiges Emoji für einen konkreten Gegenstand/eine Handlung
+Für jedes Bild, das NICHT passt: ein besseres Emoji NUR aus dieser Liste: {' '.join(ICONS_OK)}
 und eine passende Überschrift (max 4 Wörter, Großbuchstaben).
 Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "emoji": "<1 Emoji>", "text": "<max 4 Wörter>"}}]}}
 Leere Liste, wenn alles passt."""
@@ -373,7 +406,7 @@ Leere Liste, wenn alles passt."""
             i = int(f['szene'])
         except (KeyError, TypeError, ValueError):
             continue
-        if i in idx and f.get('emoji'):
+        if i in idx and _emo_ok(f.get('emoji')):
             fixes[i] = f
     return fixes
 
@@ -443,6 +476,7 @@ def main():
         raise SystemExit('Skript hat die Prüfung 5x nicht bestanden')
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
+    script = enforce_icons(script)
     script = assign_poses(script)
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
     job = os.path.join(OUT, f"{stamp}_{a.niche}_{slugify(script['title'])}")

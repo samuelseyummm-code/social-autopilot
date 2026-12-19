@@ -727,3 +727,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-20 09:30"
   approved: true
+
+- id: der-wasser-vakuum-trick
+  drive_id: 1gWuQQesbreMHvz7ic2A9AEA484-RDvdr
+  niche: lifehack
+  style: pictogram
+  title: "Der Wasser-Vakuum-Trick"
+  description: "Lebensmittel vakuumieren ohne Gerät: Mit dieser Methode schützt du dein Essen vor Gefrierbrand und sparst bares Geld. Wusstest du schon, dass normaler Wasserdruck jedes teure Vakuumiergerät ersetzen kann?"
+  hashtags: ["#lifehacks", "#haushaltstipps", "#küchentricks", "#geldsparen", "#lebensmittel", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-20 12:30"
+  approved: true

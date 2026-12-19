@@ -55,6 +55,8 @@ SCENE_TYPES = """Szenen-Typen für "visual" (wähle passend, wechsle oft, jedes 
 - {"type":"number","value":<Zahl>,"unit":"<max 6 Zeichen>","text":"<max 4 Wörter>"}
 - {"type":"compare","left":{"emoji":"..","text":".."},"right":{"emoji":"..","text":".."}}  (links falsch, rechts richtig)
 - {"type":"verse","book_nr":<1-66>,"chapter":<n>,"verse":<n>,"verse_end":<n oder gleich verse>}
+EMOJI-REGEL: Jedes Emoji zeigt genau den GEGENSTAND oder die HANDLUNG, um die es im Satz geht (Handgelenk-Fehler → ✋, Wasser trinken → 💧, Schlaf → 😴, Geld → 💶).
+Nur gängige, einfache Emojis. KEINE abstrakten Formen (▲ ■ ● 🔺 ⬛), keine Flaggen, keine Ortsnadel als Platzhalter, keine seltenen/neuen Emojis.
 KEIN "cta" (kein Speichern/Folgen/Abo am Ende!). Die letzte Szene bekommt automatisch das Bild des Hooks."""
 
 
@@ -65,12 +67,12 @@ def api_key():
 TEXT_FALLBACKS = ['gemini-2.5-flash', 'gemini-flash-lite-latest']
 
 
-def gemini_json(prompt, temperature=0.9):
+def gemini_json(prompt, temperature=0.9, images=None):
     """Fragt Gemini; ist ein Modell überlastet (503/429/500), wird das nächste versucht."""
     last = None
     for model in [TEXT_MODEL] + TEXT_FALLBACKS:
         try:
-            return _gemini_json(prompt, temperature, model)
+            return _gemini_json(prompt, temperature, model, images)
         except _Busy as e:
             last = e
             print(f'  {model} überlastet, nehme nächstes Modell', file=sys.stderr)
@@ -81,8 +83,12 @@ class _Busy(Exception):
     pass
 
 
-def _gemini_json(prompt, temperature, model):
-    body = {'contents': [{'parts': [{'text': prompt}]}],
+def _gemini_json(prompt, temperature, model, images=None):
+    parts = [{'text': prompt}]
+    for im in images or []:  # Bilder (JPEG-Bytes) für die Bildkontrolle
+        import base64
+        parts.append({'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(im).decode()}})
+    body = {'contents': [{'parts': parts}],
             'generationConfig': {'temperature': temperature, 'responseMimeType': 'application/json'}}
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
     for attempt in range(4):
@@ -327,6 +333,51 @@ def build_timeline(script, words):
     return scenes, groups, end
 
 
+def frame_jpg(video, t):
+    return subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1',
+                           '-vf', 'scale=300:-1', '-q:v', '6', '-f', 'image2', '-'], capture_output=True).stdout
+
+
+def visual_check(video, scenes, script):
+    """Bot schaut sich jedes Szenenbild selbst an: passt das Bild zum Gesagten? Liefert Korrekturen je Szene."""
+    idx, imgs, info = [], [], []
+    for i, sc in enumerate(scenes):
+        v = sc['visual']
+        if v.get('type') in ('verse', 'number') or i == len(scenes) - 1:
+            continue
+        t = sc['start'] + min(1.4, max(0.3, (sc['end'] - sc['start']) - 0.2))
+        jpg = frame_jpg(video, t)
+        if not jpg:
+            continue
+        idx.append(i); imgs.append(jpg)
+        info.append({'bild': len(imgs), 'szene': i, 'gesagt': script['scenes'][i]['say'], 'typ': v.get('type'),
+                     'emoji': v.get('emoji') or [v.get('left', {}).get('emoji'), v.get('right', {}).get('emoji')], 'text': v.get('text')})
+    if not imgs:
+        return {}
+    prompt = f"""Du bist Bildkontrolle für ein Erklärvideo (Strichmännchen + neongrünes Icon + Überschrift).
+Du bekommst {len(imgs)} Bilder in dieser Reihenfolge, je eins pro Szene: {json.dumps(info, ensure_ascii=False)}
+Prüfe jedes Bild streng: Zeigt das Icon klar das, worum es im gesagten Satz geht? Ist das Icon erkennbar
+(kein leeres/weißes Quadrat, kein Klecks, keine abstrakte Form)? Passt die Überschrift? Überlappt etwas?
+Für jedes Bild, das NICHT passt: ein besseres, gängiges Emoji für einen konkreten Gegenstand/eine Handlung
+und eine passende Überschrift (max 4 Wörter, Großbuchstaben).
+Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "emoji": "<1 Emoji>", "text": "<max 4 Wörter>"}}]}}
+Leere Liste, wenn alles passt."""
+    try:
+        res = gemini_json(prompt, temperature=0.2, images=imgs)
+    except (Exception, SystemExit) as e:
+        print('Bildkontrolle übersprungen:', e, file=sys.stderr)
+        return {}
+    fixes = {}
+    for f in res.get('fixes', []) if isinstance(res, dict) else []:
+        try:
+            i = int(f['szene'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if i in idx and f.get('emoji'):
+            fixes[i] = f
+    return fixes
+
+
 def qa_check(video):
     """Director-Check (wie scripts/direct.mjs check): zu dunkel, ausgebrannt, Standbild-Strecken, Stille."""
     problems = []
@@ -419,6 +470,23 @@ def main():
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
+    tl_path = os.path.join(job, 'timeline.json')
+    for runde in range(2):  # Bildkontrolle: falsche Bilder austauschen und neu rendern (max. 2 Runden)
+        fixes = visual_check(os.path.join(job, 'video.mp4'), scenes, script)
+        if not fixes:
+            print('Bildkontrolle: alle Bilder passen', file=sys.stderr)
+            break
+        for i, f in fixes.items():
+            v = scenes[i]['visual']
+            print(f"Bildkontrolle Szene {i}: {f.get('problem', '')} -> {f['emoji']} {f.get('text', '')}", file=sys.stderr)
+            if v.get('type') == 'compare':
+                continue  # Vergleich: zwei Icons, nicht automatisch tauschen
+            v['emoji'] = f['emoji']
+            if f.get('text'):
+                v['text'] = str(f['text'])[:40]
+        tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
+        json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
+        subprocess.run(cmd, check=True)
     problems = qa_check(os.path.join(job, 'video.mp4'))
     if problems:
         print('QUALITÄTS-CHECK: ' + '; '.join(problems), file=sys.stderr)

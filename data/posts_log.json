@@ -1192,5 +1192,26 @@
     "scheduled": true,
     "scheduled_for": "2026-12-20T17:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-geheime-fensterputz-trick",
+    "platform": "youtube",
+    "title": "Der geheime Fensterputz-Trick",
+    "at": "2026-12-19T15:31:38.774568+01:00",
+    "status": "ok",
+    "remote_id": "HRhZY9__9Mo",
+    "url": "https://youtu.be/HRhZY9__9Mo"
+  },
+  {
+    "id": "der-geheime-glasdeckel-trick",
+    "platform": "tiktok",
+    "title": "Der geheime Glasdeckel-Trick",
+    "at": "2026-12-19T15:31:38.774568+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "buffer_post_id": "6b2695563f69accb1ccd6cca",
+    "scheduled": true,
+    "scheduled_for": "2026-12-20T20:30:00.000Z",
+    "url": null
   }
 ]

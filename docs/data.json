@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T14:07+01:00",
+  "generated_at": "2026-12-19T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
       "views_7d": 5213,
       "views_prev_7d": 4792,
-      "posts": 57
+      "posts": 58
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
       "views_7d": 1641,
       "views_prev_7d": 644,
-      "posts": 46
+      "posts": 47
     },
     "instagram": {
       "followers": null,
@@ -1544,6 +1544,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-fensterputz-trick",
+      "title": "Der geheime Fensterputz-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/HRhZY9__9Mo",
+      "remote_id": "HRhZY9__9Mo",
+      "posted_at": "2026-12-19T15:31:38.774568+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-glasdeckel-trick",
+      "title": "Der geheime Glasdeckel-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-19T15:31:38.774568+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1584,8 +1610,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 81,
-      "posts": 14
+      "avg_views": 71,
+      "posts": 16
     },
     {
       "hour": 18,
@@ -2580,7 +2606,7 @@
       "engDelta": "+89 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -2674,16 +2700,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-fensterputz-trick",
-        "title": "Der geheime Fensterputz-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 19.12. 15:30",
-        "body": "Fenster streifenfrei putzen gelingt dir mit diesem einfachen Haushalts-Trick in wenigen Minuten ganz ohne teure Spezialreiniger. Welches Putzmittel nutzt du bisher im Alltag?\n#fensterputzen #haushaltstipps #putzen #alltagstricks #sauberkeit",
-        "status": "freigegeben",
-        "at": "2026-12-19T15:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-schuh-trick",
         "title": "Der geheime Schuh-Trick",
@@ -2866,13 +2882,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Bauchpressen Fehler",
+          "title": "Der geheime Fensterputz-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/tLTH1p1Lo58",
-          "posted_at": "2026-12-19T12:31:39.586166+01:00"
+          "url": "https://youtu.be/HRhZY9__9Mo",
+          "posted_at": "2026-12-19T15:31:38.774568+01:00"
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
@@ -2995,7 +3011,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T14:07+01:00"
+    "updated": "2026-12-19T15:31+01:00"
   },
   "errors": [
     {

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T21:31+01:00",
+  "generated_at": "2026-12-20T00:25+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
-      "followers_7d": 3,
-      "views_7d": 5213,
-      "views_prev_7d": 4792,
+      "followers_7d": 2,
+      "views_7d": 2657,
+      "views_prev_7d": 7348,
       "posts": 60
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
-      "views_7d": 1641,
-      "views_prev_7d": 644,
+      "views_7d": 1635,
+      "views_prev_7d": 650,
       "posts": 47
     },
     "instagram": {
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-20",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-21",
       "youtube": 0,
@@ -202,6 +196,12 @@
       "date": "2026-12-19",
       "youtube": 563,
       "tiktok": 356,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-20",
+      "youtube": 0,
+      "tiktok": 0,
       "instagram": 0
     }
   ],
@@ -2626,47 +2626,47 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 6854,
-      "reachDelta": "+26 % zur Vorwoche",
-      "eng": 153,
-      "engDelta": "+89 % zur Vorwoche",
+      "reach": 4292,
+      "reachDelta": "−46 % zur Vorwoche",
+      "eng": 142,
+      "engDelta": "+54 % zur Vorwoche",
       "followers": 13,
-      "followersDelta": "+5 diese Woche",
+      "followersDelta": "+4 diese Woche",
       "planned": 5
     },
     "trend": {
       "labels": [
-        "So",
         "Mo",
         "Di",
         "Mi",
         "Do",
         "Fr",
-        "Sa"
+        "Sa",
+        "So"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
-            2556,
             689,
             65,
             293,
             111,
             936,
-            563
+            563,
+            0
           ]
         },
         {
           "name": "TikTok",
           "values": [
-            6,
             78,
             2,
             592,
             211,
             396,
-            356
+            356,
+            0
           ]
         }
       ]
@@ -2897,32 +2897,32 @@
           "posted_at": "2026-12-19T21:31:35.240347+01:00"
         },
         "followers": 8,
-        "followersDelta": "+3 diese Woche",
-        "views7": 5213,
-        "views7Delta": "+9 % zur Vorwoche",
-        "eng7": 23,
-        "eng7Delta": "−50 % zur Vorwoche",
+        "followersDelta": "+2 diese Woche",
+        "views7": 2657,
+        "views7Delta": "−64 % zur Vorwoche",
+        "eng7": 13,
+        "eng7Delta": "−77 % zur Vorwoche",
         "trend": {
           "labels": [
-            "So",
             "Mo",
             "Di",
             "Mi",
             "Do",
             "Fr",
-            "Sa"
+            "Sa",
+            "So"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
-                2556,
                 689,
                 65,
                 293,
                 111,
                 936,
-                563
+                563,
+                0
               ]
             }
           ]
@@ -2963,31 +2963,31 @@
         },
         "followers": 5,
         "followersDelta": "+2 diese Woche",
-        "views7": 1641,
-        "views7Delta": "+155 % zur Vorwoche",
-        "eng7": 130,
-        "eng7Delta": "+271 % zur Vorwoche",
+        "views7": 1635,
+        "views7Delta": "+152 % zur Vorwoche",
+        "eng7": 129,
+        "eng7Delta": "+258 % zur Vorwoche",
         "trend": {
           "labels": [
-            "So",
             "Mo",
             "Di",
             "Mi",
             "Do",
             "Fr",
-            "Sa"
+            "Sa",
+            "So"
           ],
           "series": [
             {
               "name": "TikTok",
               "values": [
-                6,
                 78,
                 2,
                 592,
                 211,
                 396,
-                356
+                356,
+                0
               ]
             }
           ]
@@ -3017,7 +3017,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T21:31+01:00"
+    "updated": "2026-12-20T00:25+01:00"
   },
   "errors": [
     {

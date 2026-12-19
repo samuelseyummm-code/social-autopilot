@@ -7,7 +7,6 @@ mit Verweis auf die Pixabay-Lizenz (Track-Link unten).
 
 | Bereich | Datei | Künstler | Pixabay-ID |
 |---|---|---|---|
-| gym | sub_clair-phonk-606923.mp3 | sub_clair | 606923 |
 | gym | leberch-up-from-ash-sped-up-616140.mp3 | leberch | 616140 |
 | lifehack | echobeats-timeless-type-beat-315481.mp3 | echobeats | 315481 |
 | lifehack | emand_edroff-forre-del-rio-grande-483499.mp3 | emand_edroff | 483499 |

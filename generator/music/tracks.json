@@ -1,18 +1,31 @@
 {
   "gym": [
-    {"key": "phonk", "file": "sub_clair-phonk-606923.mp3", "default": true,
-     "wann": "hart, aggressiv, 144 BPM: Motivation, Disziplin, Kraft, Pushen, harte Wahrheiten"},
-    {"key": "aufstieg", "file": "leberch-up-from-ash-sped-up-616140.mp3",
-     "wann": "episch, aufbauend, ruhiger: Technikfehler, Verletzung/Schmerz, Comeback, Durchhalten, Erklärvideos"}
+    {
+      "key": "aufstieg",
+      "file": "leberch-up-from-ash-sped-up-616140.mp3",
+      "wann": "episch, aufbauend: alle Gym-Videos",
+      "default": true
+    }
   ],
   "lifehack": [
-    {"key": "timeless", "file": "echobeats-timeless-type-beat-315481.mp3", "default": true,
-     "wann": "cool, dunkel, treibend: Geheimtricks, Geld, Produktivität, Technik, 'das weiß fast keiner'"},
-    {"key": "rio", "file": "emand_edroff-forre-del-rio-grande-483499.mp3",
-     "wann": "leicht, locker, freundlich: Haushalt, Küche, Alltag, entspannte Tipps"}
+    {
+      "key": "timeless",
+      "file": "echobeats-timeless-type-beat-315481.mp3",
+      "default": true,
+      "wann": "cool, dunkel, treibend: Geheimtricks, Geld, Produktivität, Technik, 'das weiß fast keiner'"
+    },
+    {
+      "key": "rio",
+      "file": "emand_edroff-forre-del-rio-grande-483499.mp3",
+      "wann": "leicht, locker, freundlich: Haushalt, Küche, Alltag, entspannte Tipps"
+    }
   ],
   "glaube": [
-    {"key": "nocturne", "file": "nesrality-chopin-nocturne-op9-1-remix-7613.mp3", "default": true,
-     "wann": "ruhig, emotional, Klavier: alle Glaubens-Videos"}
+    {
+      "key": "nocturne",
+      "file": "nesrality-chopin-nocturne-op9-1-remix-7613.mp3",
+      "default": true,
+      "wann": "ruhig, emotional, Klavier: alle Glaubens-Videos"
+    }
   ]
 }

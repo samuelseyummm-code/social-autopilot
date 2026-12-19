@@ -113,7 +113,7 @@ Antworte NUR mit JSON: {{"icons": ["<Emoji für nr 0>", "..."]}}"""
     return script
 
 
-STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'pictogram')  # 'story' = Zeichentrick-Geschichte
+STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'story')  # 'story' = Zeichentrick-Geschichte
 STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
 STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer']
 STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', 'pray', 'phone', 'cheer', 'walk', 'sit', 'pockets']
@@ -471,6 +471,43 @@ Leere Liste, wenn alles passt."""
     return fixes
 
 
+def visual_check_story(video, scenes, script):
+    """Zeichentrick-Stil: Bot schaut jedes Szenenbild an – passen Ort, Figuren, Pose, Mimik, Einblendung zum Satz?"""
+    idx, imgs, info = [], [], []
+    for i, sc in enumerate(scenes[:-1]):
+        t = sc['start'] + min(1.2, max(0.3, (sc['end'] - sc['start']) * 0.6))
+        jpg = frame_jpg(video, t)
+        if not jpg:
+            continue
+        idx.append(i); imgs.append(jpg)
+        info.append({'bild': len(imgs), 'szene': i, 'gesagt': script['scenes'][i]['say'], 'visual': sc['visual']})
+    if not imgs:
+        return {}
+    prompt = f"""Du bist Regie-Kontrolle für einen Zeichentrick-Kurzfilm (Comicfiguren, Orte, Einblendungen).
+Du bekommst {len(imgs)} Bilder in dieser Reihenfolge, je eins pro Szene: {json.dumps(info, ensure_ascii=False)}
+Prüfe jedes Bild streng: Zeigt es, was im Satz passiert? Passen Ort, Figur(en), Pose und Gesichtsausdruck zur Aussage
+(z. B. Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone)? Ist die Einblendung (Zahl, Dokument, Nachricht,
+Sprechblase) richtig, lesbar und passend? Verdeckt etwas das Gesicht, überlappt Text, fehlt etwas Wichtiges?
+Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
+overlay kind bubble|doc|phone|number|choice (oder null).
+Für jedes Bild, das NICHT passt: das komplette verbesserte "visual" der Szene im selben Format.
+Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual": {{...}}}}]}}  Leere Liste, wenn alles passt."""
+    try:
+        res = gemini_json(prompt, temperature=0.2, images=imgs)
+    except (Exception, SystemExit) as e:
+        print('Regie-Kontrolle übersprungen:', e, file=sys.stderr)
+        return {}
+    fixes = {}
+    for f in res.get('fixes', []) if isinstance(res, dict) else []:
+        try:
+            i = int(f['szene'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if i in idx and isinstance(f.get('visual'), dict):
+            fixes[i] = f
+    return fixes
+
+
 def qa_check(video):
     """Director-Check (wie scripts/direct.mjs check): zu dunkel, ausgebrannt, Standbild-Strecken, Stille."""
     problems = []
@@ -568,7 +605,22 @@ def main():
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
     tl_path = os.path.join(job, 'timeline.json')
-    for runde in range(2 if style != 'story' else 0):  # Bildkontrolle (Piktogramm-Icons): falsche Bilder austauschen und neu rendern (max. 2 Runden)
+    for runde in range(2):  # Kontrollrunde: Video anschauen, falsche Bilder verbessern, neu rendern (max. 2 Runden)
+        if style == 'story':
+            fixes = visual_check_story(os.path.join(job, 'video.mp4'), scenes, script)
+            if not fixes:
+                print('Regie-Kontrolle: alle Bilder passen', file=sys.stderr)
+                break
+            for i, f in fixes.items():
+                print(f"Regie-Kontrolle Szene {i}: {f.get('problem', '')}", file=sys.stderr)
+                old_ov, new = scenes[i]['visual'].get('overlay'), f['visual']
+                if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
+                    new['overlay'] = old_ov  # Verstext nie ändern
+                scenes[i]['visual'] = story_clean({'scenes': [{'visual': new}]})['scenes'][0]['visual']
+            tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
+            json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
+            subprocess.run(cmd, check=True)
+            continue
         fixes = visual_check(os.path.join(job, 'video.mp4'), scenes, script)
         if not fixes:
             print('Bildkontrolle: alle Bilder passen', file=sys.stderr)

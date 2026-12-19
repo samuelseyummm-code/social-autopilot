@@ -4135,7 +4135,7 @@
       "date": "2026-12-19",
       "platform": "youtube",
       "remote_id": "0DcuiArvgyU",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "shares": 0
@@ -4243,8 +4243,8 @@
       "date": "2026-12-19",
       "platform": "youtube",
       "remote_id": "Gp7yAFlaFK8",
-      "views": 45,
-      "likes": 0,
+      "views": 50,
+      "likes": 1,
       "comments": 0,
       "shares": 0
     },
@@ -4324,7 +4324,7 @@
       "date": "2026-12-19",
       "platform": "youtube",
       "remote_id": "PvIeYDk55Ng",
-      "views": 28,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "shares": 0
@@ -4441,7 +4441,7 @@
       "date": "2026-12-19",
       "platform": "youtube",
       "remote_id": "b-RrHw0QEEA",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "shares": 0
@@ -4513,7 +4513,7 @@
       "date": "2026-12-19",
       "platform": "youtube",
       "remote_id": "lfwyQIhP4YI",
-      "views": 453,
+      "views": 455,
       "likes": 0,
       "comments": 1,
       "shares": 0
@@ -4523,6 +4523,15 @@
       "platform": "youtube",
       "remote_id": "nSBsHK06Qao",
       "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "youtube",
+      "remote_id": "nlidX4UBq7Q",
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0
@@ -4747,7 +4756,7 @@
       "date": "2026-12-19",
       "platform": "tiktok",
       "remote_id": "7719538187630136615",
-      "views": 68,
+      "views": 69,
       "likes": 12,
       "comments": 0,
       "shares": 1
@@ -4846,7 +4855,7 @@
       "date": "2026-12-19",
       "platform": "tiktok",
       "remote_id": "7720327172312861991",
-      "views": 88,
+      "views": 89,
       "likes": 4,
       "comments": 0,
       "shares": 0
@@ -4873,7 +4882,7 @@
       "date": "2026-12-19",
       "platform": "tiktok",
       "remote_id": "7720605159096732967",
-      "views": 79,
+      "views": 80,
       "likes": 1,
       "comments": 0,
       "shares": 0
@@ -4902,6 +4911,15 @@
       "remote_id": "7720744356537175335",
       "views": 79,
       "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "tiktok",
+      "remote_id": "7720929673743437089",
+      "views": 36,
+      "likes": 0,
       "comments": 0,
       "shares": 0
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:01+01:00",
+  "updated": "2026-12-19T11:29+01:00",
   "platforms": {
     "youtube": {
       "rated": 45,
@@ -792,12 +792,12 @@
       "best_hashtags": [
         {
           "key": "#haushaltstipps",
-          "score": 1.18,
+          "score": 1.19,
           "n": 5
         },
         {
           "key": "#lifehacks",
-          "score": 1.15,
+          "score": 1.16,
           "n": 6
         },
         {

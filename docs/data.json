@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T11:01+01:00",
+  "generated_at": "2026-12-19T11:29+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
-      "views_7d": 5196,
+      "views_7d": 5213,
       "views_prev_7d": 4792,
       "posts": 56
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
-      "views_7d": 1602,
+      "views_7d": 1641,
       "views_prev_7d": 644,
       "posts": 45
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-19",
-      "youtube": 546,
-      "tiktok": 317,
+      "youtube": 563,
+      "tiktok": 356,
       "instagram": 0
     }
   ],
@@ -304,7 +304,7 @@
       "url": "https://youtu.be/lfwyQIhP4YI",
       "remote_id": "lfwyQIhP4YI",
       "posted_at": "2026-12-18T12:31:47.361662+01:00",
-      "views": 453,
+      "views": 455,
       "likes": 0,
       "comments": 1,
       "shares": 0,
@@ -473,7 +473,7 @@
       "url": "https://www.tiktok.com/video/7720327172312861991",
       "remote_id": "7720327172312861991",
       "posted_at": "2026-12-16T12:31:32.963025+01:00",
-      "views": 88,
+      "views": 89,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -519,6 +519,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-backpapier-trick",
+      "title": "Der geheime Backpapier-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720605159096732967",
+      "remote_id": "7720605159096732967",
+      "posted_at": "2026-12-17T14:01:42.322651+01:00",
+      "views": 80,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.2
+    },
+    {
       "id": "protein-marchen-im-gym",
       "title": "Protein-Märchen im Gym",
       "platform": "tiktok",
@@ -530,19 +543,6 @@
       "comments": 0,
       "shares": 1,
       "engagement": 5.1
-    },
-    {
-      "id": "der-geheime-backpapier-trick",
-      "title": "Der geheime Backpapier-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720605159096732967",
-      "remote_id": "7720605159096732967",
-      "posted_at": "2026-12-17T14:01:42.322651+01:00",
-      "views": 79,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.3
     },
     {
       "id": "umgang-mit-unbezahlter-arbeit",
@@ -701,6 +701,19 @@
       "engagement": 2.9
     },
     {
+      "id": "der-geheime-router-trick",
+      "title": "Der geheime Router-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7719538187630136615",
+      "remote_id": "7719538187630136615",
+      "posted_at": "2026-12-15T09:31:29.027645+01:00",
+      "views": 69,
+      "likes": 12,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 18.8
+    },
+    {
       "id": "der-schulterdrucken-fehler",
       "title": "Der Schulterdrücken Fehler",
       "platform": "tiktok",
@@ -725,19 +738,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 4.4
-    },
-    {
-      "id": "der-geheime-router-trick",
-      "title": "Der geheime Router-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7719538187630136615",
-      "remote_id": "7719538187630136615",
-      "posted_at": "2026-12-15T09:31:29.027645+01:00",
-      "views": 68,
-      "likes": 12,
-      "comments": 0,
-      "shares": 1,
-      "engagement": 19.1
     },
     {
       "id": "der-ruder-fehler",
@@ -896,6 +896,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-display-trick",
+      "title": "Der geheime Display-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/Gp7yAFlaFK8",
+      "remote_id": "Gp7yAFlaFK8",
+      "posted_at": "2026-12-18T15:31:42.960207+01:00",
+      "views": 50,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.0
+    },
+    {
       "id": "der-schulterdrucken-fehler",
       "title": "Der Schulterdrücken Fehler",
       "platform": "youtube",
@@ -903,19 +916,6 @@
       "remote_id": "hcvgfekZUdI",
       "posted_at": "2026-12-16T15:31:37.268011+01:00",
       "views": 48,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-display-trick",
-      "title": "Der geheime Display-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/Gp7yAFlaFK8",
-      "remote_id": "Gp7yAFlaFK8",
-      "posted_at": "2026-12-18T15:31:42.960207+01:00",
-      "views": 45,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -961,6 +961,19 @@
       "engagement": 5.3
     },
     {
+      "id": "groll-endlich-loslassen",
+      "title": "Groll endlich loslassen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720929673743437089",
+      "remote_id": "7720929673743437089",
+      "posted_at": "2026-12-18T12:31:47.361662+01:00",
+      "views": 36,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-wisch-trick",
       "title": "Der geheime Wisch-Trick",
       "platform": "tiktok",
@@ -974,6 +987,19 @@
       "engagement": 2.9
     },
     {
+      "id": "der-geheime-wisch-trick",
+      "title": "Der geheime Wisch-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/PvIeYDk55Ng",
+      "remote_id": "PvIeYDk55Ng",
+      "posted_at": "2026-12-18T09:31:40.812004+01:00",
+      "views": 34,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-pfannen-trick",
       "title": "Der geheime Pfannen-Trick",
       "platform": "youtube",
@@ -985,19 +1011,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 3.6
-    },
-    {
-      "id": "der-geheime-wisch-trick",
-      "title": "Der geheime Wisch-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/PvIeYDk55Ng",
-      "remote_id": "PvIeYDk55Ng",
-      "posted_at": "2026-12-18T09:31:40.812004+01:00",
-      "views": 28,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -1084,7 +1097,7 @@
       "url": "https://youtu.be/0DcuiArvgyU",
       "remote_id": "0DcuiArvgyU",
       "posted_at": "2026-12-17T18:31:39.635658+01:00",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1195,6 +1208,19 @@
       "engagement": 0.0
     },
     {
+      "id": "dokumente-ohne-schatten-scannen",
+      "title": "Dokumente ohne Schatten scannen",
+      "platform": "youtube",
+      "url": "https://youtu.be/b-RrHw0QEEA",
+      "remote_id": "b-RrHw0QEEA",
+      "posted_at": "2026-12-18T18:31:38.973271+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "keine-angst-im-dunkeln",
       "title": "Keine Angst im Dunkeln",
       "platform": "youtube",
@@ -1215,19 +1241,6 @@
       "remote_id": "LksRpV0xSsU",
       "posted_at": "2026-12-14T15:31:38.076217+01:00",
       "views": 3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "dokumente-ohne-schatten-scannen",
-      "title": "Dokumente ohne Schatten scannen",
-      "platform": "youtube",
-      "url": "https://youtu.be/b-RrHw0QEEA",
-      "remote_id": "b-RrHw0QEEA",
-      "posted_at": "2026-12-18T18:31:38.973271+01:00",
-      "views": 2,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1416,19 +1429,6 @@
       "engagement": 0.0
     },
     {
-      "id": "groll-endlich-loslassen",
-      "title": "Groll endlich loslassen",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-18T12:31:47.361662+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-schuh-trick",
       "title": "Der geheime Schuh-Trick",
       "platform": "tiktok",
@@ -1548,7 +1548,7 @@
     },
     {
       "hour": 12,
-      "avg_views": 188,
+      "avg_views": 191,
       "posts": 14
     },
     {
@@ -1592,7 +1592,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-19T06:01+01:00",
+    "updated": "2026-12-19T11:29+01:00",
     "platforms": {
       "youtube": {
         "rated": 45,
@@ -2385,12 +2385,12 @@
         "best_hashtags": [
           {
             "key": "#haushaltstipps",
-            "score": 1.18,
+            "score": 1.19,
             "n": 5
           },
           {
             "key": "#lifehacks",
-            "score": 1.15,
+            "score": 1.16,
             "n": 6
           },
           {
@@ -2548,13 +2548,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 6798,
-      "reachDelta": "+25 % zur Vorwoche",
-      "eng": 152,
-      "engDelta": "+88 % zur Vorwoche",
+      "reach": 6854,
+      "reachDelta": "+26 % zur Vorwoche",
+      "eng": 153,
+      "engDelta": "+89 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 8
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -2576,7 +2576,7 @@
             293,
             111,
             936,
-            546
+            563
           ]
         },
         {
@@ -2588,7 +2588,7 @@
             592,
             211,
             396,
-            317
+            356
           ]
         }
       ]
@@ -2727,6 +2727,16 @@
         "status": "freigegeben",
         "at": "2026-12-20T18:30:00+01:00",
         "video": null
+      },
+      {
+        "id": "der-geheime-glasdeckel-trick",
+        "title": "Der geheime Glasdeckel-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für So 20.12. 21:30",
+        "body": "Festes Glas öffnen: So kriegst du jedes festsitzende Gurkenglas oder Marmeladenglas in zwei Sekunden auf, ganz ohne Kraftaufwand. Mit diesem einfachen Hebel-Trick schonst du deine Hände und verbiegst keinen Deckel. Wie hast du Gläser bisher immer aufgemacht?\n#lifehacks #küchentricks #haushaltstipps #alltagstipps #küchenhack",
+        "status": "freigegeben",
+        "at": "2026-12-20T21:30:00+01:00",
+        "video": null
       }
     ],
     "tiktok_drafts": [
@@ -2850,10 +2860,10 @@
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
-        "views7": 5196,
-        "views7Delta": "+8 % zur Vorwoche",
-        "eng7": 22,
-        "eng7Delta": "−52 % zur Vorwoche",
+        "views7": 5213,
+        "views7Delta": "+9 % zur Vorwoche",
+        "eng7": 23,
+        "eng7Delta": "−50 % zur Vorwoche",
         "trend": {
           "labels": [
             "So",
@@ -2874,7 +2884,7 @@
                 293,
                 111,
                 936,
-                546
+                563
               ]
             }
           ]
@@ -2905,18 +2915,18 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Umgang mit unbezahlter Arbeit",
-          "views": 79,
-          "likes": 1,
+          "title": "Groll endlich loslassen",
+          "views": 36,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7720744356537175335",
-          "posted_at": "2026-12-17T15:31:40.625881+01:00"
+          "url": "https://www.tiktok.com/video/7720929673743437089",
+          "posted_at": "2026-12-18T12:31:47.361662+01:00"
         },
         "followers": 5,
         "followersDelta": "+2 diese Woche",
-        "views7": 1602,
-        "views7Delta": "+149 % zur Vorwoche",
+        "views7": 1641,
+        "views7Delta": "+155 % zur Vorwoche",
         "eng7": 130,
         "eng7Delta": "+271 % zur Vorwoche",
         "trend": {
@@ -2939,7 +2949,7 @@
                 592,
                 211,
                 396,
-                317
+                356
               ]
             }
           ]
@@ -2955,21 +2965,21 @@
           },
           {
             "title": "Der geheime Reißverschluss-Trick",
-            "value": 88
+            "value": 89
           },
           {
             "title": "Umgang mit hartem Neid",
             "value": 83
           },
           {
-            "title": "Protein-Märchen im Gym",
-            "value": 79
+            "title": "Der geheime Backpapier-Trick",
+            "value": 80
           }
         ]
       }
     },
     "learned": [],
-    "updated": "2026-12-19T11:01+01:00"
+    "updated": "2026-12-19T11:29+01:00"
   },
   "errors": [
     {

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T08:01+01:00",
+  "generated_at": "2026-12-19T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
       "views_7d": 5196,
       "views_prev_7d": 4792,
-      "posts": 55
+      "posts": 56
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
       "views_7d": 1602,
       "views_prev_7d": 644,
-      "posts": 44
+      "posts": 45
     },
     "instagram": {
       "followers": null,
@@ -1492,6 +1492,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "groll-endlich-loslassen",
+      "title": "Groll endlich loslassen",
+      "platform": "youtube",
+      "url": "https://youtu.be/nlidX4UBq7Q",
+      "remote_id": "nlidX4UBq7Q",
+      "posted_at": "2026-12-19T09:31:37.361222+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "wenn-menschen-dich-enttauschen",
+      "title": "Wenn Menschen dich enttäuschen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-19T09:31:37.361222+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1512,8 +1538,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 164,
-      "posts": 12
+      "avg_views": 141,
+      "posts": 14
     },
     {
       "hour": 11,
@@ -2528,7 +2554,7 @@
       "engDelta": "+88 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2622,16 +2648,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "groll-endlich-loslassen",
-        "title": "Groll endlich loslassen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 19.12. 09:30",
-        "body": "Vergebung lernen und inneren Frieden finden: Wenn du Bitterkeit festhältst, schadest du dir am Ende nur selbst. Welchen Groll möchtest du heute endlich bei Gott ablegen?\n#vergebung #glaube #innererfrieden #bibelvers #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-19T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-bauchpressen-fehler",
         "title": "Der Bauchpressen Fehler",
@@ -2824,13 +2840,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Umgang mit unbezahlter Arbeit",
+          "title": "Groll endlich loslassen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/8jCpRlCWAwc",
-          "posted_at": "2026-12-18T21:31:37.822193+01:00"
+          "url": "https://youtu.be/nlidX4UBq7Q",
+          "posted_at": "2026-12-19T09:31:37.361222+01:00"
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
@@ -2953,7 +2969,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T08:01+01:00"
+    "updated": "2026-12-19T09:31+01:00"
   },
   "errors": [
     {

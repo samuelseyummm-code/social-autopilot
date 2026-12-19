@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T21:29+01:00",
+  "generated_at": "2026-12-19T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
       "views_7d": 5213,
       "views_prev_7d": 4792,
-      "posts": 59
+      "posts": 60
     },
     "tiktok": {
       "followers": 5,
@@ -1583,6 +1583,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-backofen-trick",
+      "title": "Der geheime Backofen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/A4GbNrszAFw",
+      "remote_id": "A4GbNrszAFw",
+      "posted_at": "2026-12-19T21:31:35.240347+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1643,8 +1656,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 132,
-      "posts": 15
+      "avg_views": 124,
+      "posts": 16
     },
     {
       "hour": 22,
@@ -2619,7 +2632,7 @@
       "engDelta": "+89 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2713,16 +2726,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-backofen-trick",
-        "title": "Der geheime Backofen-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 19.12. 21:30",
-        "body": "Backofenscheibe reinigen ohne Werkzeug: Mit diesem Klick-Mechanismus entfernst du den Schmutz zwischen den Scheiben in Sekunden. Kanntest du diese Funktion schon?\n#haushaltstipps #lifehacks #kuechentricks #putzhacks #alltagstricks",
-        "status": "freigegeben",
-        "at": "2026-12-19T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-kreuzheben-fehler",
         "title": "Der Kreuzheben Fehler",
@@ -2885,13 +2888,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Schuh-Trick",
+          "title": "Der geheime Backofen-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/KCSo6jVzP2Q",
-          "posted_at": "2026-12-19T18:31:34.711734+01:00"
+          "url": "https://youtu.be/A4GbNrszAFw",
+          "posted_at": "2026-12-19T21:31:35.240347+01:00"
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
@@ -3014,7 +3017,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T21:29+01:00"
+    "updated": "2026-12-19T21:31+01:00"
   },
   "errors": [
     {

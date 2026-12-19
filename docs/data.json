@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T11:29+01:00",
+  "generated_at": "2026-12-19T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 8,
       "followers_7d": 3,
       "views_7d": 5213,
       "views_prev_7d": 4792,
-      "posts": 56
+      "posts": 57
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
       "views_7d": 1641,
       "views_prev_7d": 644,
-      "posts": 45
+      "posts": 46
     },
     "instagram": {
       "followers": null,
@@ -1518,6 +1518,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-bauchpressen-fehler",
+      "title": "Der Bauchpressen Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/tLTH1p1Lo58",
+      "remote_id": "tLTH1p1Lo58",
+      "posted_at": "2026-12-19T12:31:39.586166+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-mikrowellen-trick",
+      "title": "Der geheime Mikrowellen-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-19T12:31:39.586166+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1548,8 +1574,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 191,
-      "posts": 14
+      "avg_views": 167,
+      "posts": 16
     },
     {
       "hour": 14,
@@ -2554,7 +2580,7 @@
       "engDelta": "+89 % zur Vorwoche",
       "followers": 13,
       "followersDelta": "+5 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2648,16 +2674,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-bauchpressen-fehler",
-        "title": "Der Bauchpressen Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 19.12. 12:30",
-        "body": "Bauchmuskeln richtig trainieren und Fett verlieren. Wie oft in der Woche trainierst du deinen Bauch im Gym?\n#bauchtraining #sixpack #fitness #abnehmen #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-19T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-fensterputz-trick",
         "title": "Der geheime Fensterputz-Trick",
@@ -2850,13 +2866,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Groll endlich loslassen",
+          "title": "Der Bauchpressen Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/nlidX4UBq7Q",
-          "posted_at": "2026-12-19T09:31:37.361222+01:00"
+          "url": "https://youtu.be/tLTH1p1Lo58",
+          "posted_at": "2026-12-19T12:31:39.586166+01:00"
         },
         "followers": 8,
         "followersDelta": "+3 diese Woche",
@@ -2979,7 +2995,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-19T11:29+01:00"
+    "updated": "2026-12-19T12:31+01:00"
   },
   "errors": [
     {

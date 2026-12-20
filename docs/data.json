@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:57+01:00",
+  "generated_at": "2026-12-20T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3872,
       "views_prev_7d": 7348,
-      "posts": 64
+      "posts": 65
     },
     "tiktok": {
       "followers": 5,
@@ -1713,6 +1713,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-glasdeckel-trick",
+      "title": "Der geheime Glasdeckel-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/OBx_ZNqj92M",
+      "remote_id": "OBx_ZNqj92M",
+      "posted_at": "2026-12-20T21:31:36.904858+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1773,8 +1786,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 156,
-      "posts": 16
+      "avg_views": 146,
+      "posts": 17
     },
     {
       "hour": 22,
@@ -2826,7 +2839,7 @@
       "engDelta": "+91 % zur Vorwoche",
       "followers": 16,
       "followersDelta": "+7 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -2920,16 +2933,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-glasdeckel-trick",
-        "title": "Der geheime Glasdeckel-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 20.12. 21:30",
-        "body": "Festes Glas öffnen: So kriegst du jedes festsitzende Gurkenglas oder Marmeladenglas in zwei Sekunden auf, ganz ohne Kraftaufwand. Mit diesem einfachen Hebel-Trick schonst du deine Hände und verbiegst keinen Deckel. Wie hast du Gläser bisher immer aufgemacht?\n#lifehacks #küchentricks #haushaltstipps #alltagstipps #küchenhack",
-        "status": "freigegeben",
-        "at": "2026-12-20T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-griff-fehler-beim-kreuzheben",
         "title": "Der Griff-Fehler beim Kreuzheben",
@@ -3092,13 +3095,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Mikrowellen-Trick",
+          "title": "Der geheime Glasdeckel-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/g06MOueGRZY",
-          "posted_at": "2026-12-20T18:31:39.899259+01:00"
+          "url": "https://youtu.be/OBx_ZNqj92M",
+          "posted_at": "2026-12-20T21:31:36.904858+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3221,7 +3224,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-20T20:57+01:00"
+    "updated": "2026-12-20T21:31+01:00"
   },
   "errors": [
     {

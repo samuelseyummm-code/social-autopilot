@@ -793,3 +793,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-21 12:30"
   approved: true
+
+- id: der-geheime-kabel-trick
+  drive_id: 1yOaz4kYfQGApYwg7FKOhfXGYRTdBSRYE
+  niche: lifehack
+  style: story
+  title: "Der geheime Kabel-Trick"
+  description: "Mit diesem einfachen Kugelschreiber-Trick bricht dein Ladekabel nie wieder ab! Hast du das schon gewusst?"
+  hashtags: ["#lifehack", "#handy", "#trick", "#alltag", "#geldsparen", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-21 15:30"
+  approved: true

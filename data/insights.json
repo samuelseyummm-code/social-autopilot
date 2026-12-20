@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:01+01:00",
+  "updated": "2026-12-20T11:36+01:00",
   "platforms": {
     "youtube": {
       "rated": 50,
@@ -42,7 +42,7 @@
       "best_hashtags": [
         {
           "key": "#haushalt",
-          "score": 30.78,
+          "score": 30.8,
           "n": 2
         },
         {
@@ -482,10 +482,10 @@
             "#alltagstipps"
           ],
           "title_len": 27,
-          "views": 1032,
+          "views": 1033,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 30.81
+          "score": 30.84
         }
       ],
       "flops": [

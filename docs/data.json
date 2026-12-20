@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T11:01+01:00",
+  "generated_at": "2026-12-20T11:36+01:00",
   "platforms": {
     "youtube": {
-      "followers": 10,
-      "followers_7d": 4,
-      "views_7d": 3755,
+      "followers": 11,
+      "followers_7d": 5,
+      "views_7d": 3872,
       "views_prev_7d": 7348,
       "posts": 61
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
-      "views_7d": 2014,
+      "views_7d": 2064,
       "views_prev_7d": 650,
       "posts": 50
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-20",
-      "youtube": 1098,
-      "tiktok": 379,
+      "youtube": 1215,
+      "tiktok": 429,
       "instagram": 0
     }
   ],
@@ -226,7 +226,7 @@
       "url": "https://youtu.be/XX4vvXS6pE8",
       "remote_id": "XX4vvXS6pE8",
       "posted_at": "2026-12-17T12:31:33.706118+01:00",
-      "views": 1032,
+      "views": 1033,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -291,7 +291,7 @@
       "url": "https://youtu.be/A4GbNrszAFw",
       "remote_id": "A4GbNrszAFw",
       "posted_at": "2026-12-19T21:31:35.240347+01:00",
-      "views": 478,
+      "views": 502,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -356,7 +356,7 @@
       "url": "https://youtu.be/CTZWQrC5_Bg",
       "remote_id": "CTZWQrC5_Bg",
       "posted_at": "2026-12-14T12:31:30.069162+01:00",
-      "views": 353,
+      "views": 354,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -473,7 +473,7 @@
       "url": "https://www.tiktok.com/video/7721115357406088487",
       "remote_id": "7721115357406088487",
       "posted_at": "2026-12-18T15:31:42.960207+01:00",
-      "views": 99,
+      "views": 100,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -517,6 +517,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 4.4
+    },
+    {
+      "id": "der-kreuzheben-fehler",
+      "title": "Der Kreuzheben Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/qGkGBLAA7xs",
+      "remote_id": "qGkGBLAA7xs",
+      "posted_at": "2026-12-20T09:31:37.766443+01:00",
+      "views": 88,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.3
     },
     {
       "id": "mehr-saft-aus-zitrusfruchten",
@@ -1000,6 +1013,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-kreuzheben-fehler",
+      "title": "Der Kreuzheben Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7721300743432523041",
+      "remote_id": "7721300743432523041",
+      "posted_at": "2026-12-19T08:01:38.720268+01:00",
+      "views": 49,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.1
+    },
+    {
       "id": "der-schulterdrucken-fehler",
       "title": "Der Schulterdrücken Fehler",
       "platform": "youtube",
@@ -1098,10 +1124,10 @@
       "remote_id": "KCSo6jVzP2Q",
       "posted_at": "2026-12-19T18:31:34.711734+01:00",
       "views": 28,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.0
+      "engagement": 3.6
     },
     {
       "id": "der-geheime-koffer-pack-trick",
@@ -1182,25 +1208,25 @@
       "engagement": 4.5
     },
     {
-      "id": "der-geheime-reiverschluss-trick",
-      "title": "Der geheime Reißverschluss-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/0DcuiArvgyU",
-      "remote_id": "0DcuiArvgyU",
-      "posted_at": "2026-12-17T18:31:39.635658+01:00",
-      "views": 17,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-fensterputz-trick",
       "title": "Der geheime Fensterputz-Trick",
       "platform": "youtube",
       "url": "https://youtu.be/HRhZY9__9Mo",
       "remote_id": "HRhZY9__9Mo",
       "posted_at": "2026-12-19T15:31:38.774568+01:00",
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-reiverschluss-trick",
+      "title": "Der geheime Reißverschluss-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/0DcuiArvgyU",
+      "remote_id": "0DcuiArvgyU",
+      "posted_at": "2026-12-17T18:31:39.635658+01:00",
       "views": 17,
       "likes": 0,
       "comments": 0,
@@ -1520,19 +1546,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-kreuzheben-fehler",
-      "title": "Der Kreuzheben Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-19T08:01:38.720268+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-wasser-vakuum-trick",
       "title": "Der Wasser-Vakuum-Trick",
       "platform": "tiktok",
@@ -1624,19 +1637,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-kreuzheben-fehler",
-      "title": "Der Kreuzheben Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/qGkGBLAA7xs",
-      "remote_id": "qGkGBLAA7xs",
-      "posted_at": "2026-12-20T09:31:37.766443+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-kabel-trick",
       "title": "Der geheime Kabel-Trick",
       "platform": "tiktok",
@@ -1663,12 +1663,12 @@
     },
     {
       "hour": 8,
-      "avg_views": 40,
+      "avg_views": 45,
       "posts": 10
     },
     {
       "hour": 9,
-      "avg_views": 129,
+      "avg_views": 134,
       "posts": 16
     },
     {
@@ -1708,7 +1708,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 154,
+      "avg_views": 156,
       "posts": 16
     },
     {
@@ -1722,7 +1722,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-20T06:01+01:00",
+    "updated": "2026-12-20T11:36+01:00",
     "platforms": {
       "youtube": {
         "rated": 50,
@@ -1765,7 +1765,7 @@
         "best_hashtags": [
           {
             "key": "#haushalt",
-            "score": 30.78,
+            "score": 30.8,
             "n": 2
           },
           {
@@ -2205,10 +2205,10 @@
               "#alltagstipps"
             ],
             "title_len": 27,
-            "views": 1032,
+            "views": 1033,
             "niche": "lifehack",
             "style": "pictogram",
-            "score": 30.81
+            "score": 30.84
           }
         ],
         "flops": [
@@ -2755,13 +2755,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 5769,
-      "reachDelta": "−28 % zur Vorwoche",
-      "eng": 171,
-      "engDelta": "+86 % zur Vorwoche",
-      "followers": 15,
-      "followersDelta": "+6 diese Woche",
-      "planned": 7
+      "reach": 5936,
+      "reachDelta": "−26 % zur Vorwoche",
+      "eng": 176,
+      "engDelta": "+91 % zur Vorwoche",
+      "followers": 16,
+      "followersDelta": "+7 diese Woche",
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2783,7 +2783,7 @@
             111,
             936,
             563,
-            1098
+            1215
           ]
         },
         {
@@ -2795,7 +2795,7 @@
             211,
             396,
             356,
-            379
+            429
           ]
         }
       ]
@@ -2818,7 +2818,7 @@
       },
       {
         "title": "Der geheime Etiketten-Trick (YouTube)",
-        "value": 1032
+        "value": 1033
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
@@ -2923,6 +2923,16 @@
         "body": "Mit diesem einfachen Kugelschreiber-Trick bricht dein Ladekabel nie wieder ab! Hast du das schon gewusst?\n#lifehack #handy #trick #alltag #geldsparen",
         "status": "freigegeben",
         "at": "2026-12-21T15:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "eingelaufene-kleidung-retten",
+        "title": "Eingelaufene Kleidung retten",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 21.12. 18:30",
+        "body": "Eingelaufene Kleidung retten: Mit diesem einfachen Trick wird dein geschrumpfter Pullover wieder wie neu. Ist dir schon mal ein Lieblingskleidungsstück in der Wäsche eingegangen?\n#lifehack #haushaltstipps #kleidung #tippsundtricks #alltagstrick",
+        "status": "freigegeben",
+        "at": "2026-12-21T18:30:00+01:00",
         "video": null
       }
     ],
@@ -3038,19 +3048,19 @@
         "label": "YouTube",
         "last": {
           "title": "Der Kreuzheben Fehler",
-          "views": 0,
-          "likes": 0,
+          "views": 88,
+          "likes": 2,
           "comments": 0,
           "shares": 0,
           "url": "https://youtu.be/qGkGBLAA7xs",
           "posted_at": "2026-12-20T09:31:37.766443+01:00"
         },
-        "followers": 10,
-        "followersDelta": "+4 diese Woche",
-        "views7": 3755,
-        "views7Delta": "−49 % zur Vorwoche",
-        "eng7": 21,
-        "eng7Delta": "−62 % zur Vorwoche",
+        "followers": 11,
+        "followersDelta": "+5 diese Woche",
+        "views7": 3872,
+        "views7Delta": "−47 % zur Vorwoche",
+        "eng7": 24,
+        "eng7Delta": "−57 % zur Vorwoche",
         "trend": {
           "labels": [
             "Mo",
@@ -3071,7 +3081,7 @@
                 111,
                 936,
                 563,
-                1098
+                1215
               ]
             }
           ]
@@ -3083,7 +3093,7 @@
           },
           {
             "title": "Der geheime Etiketten-Trick",
-            "value": 1032
+            "value": 1033
           },
           {
             "title": "Der Latzug Fehler",
@@ -3102,20 +3112,20 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der geheime Backofen-Trick",
-          "views": 99,
-          "likes": 4,
+          "title": "Der Kreuzheben Fehler",
+          "views": 49,
+          "likes": 2,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7721115357406088487",
-          "posted_at": "2026-12-18T15:31:42.960207+01:00"
+          "url": "https://www.tiktok.com/video/7721300743432523041",
+          "posted_at": "2026-12-19T08:01:38.720268+01:00"
         },
         "followers": 5,
         "followersDelta": "+2 diese Woche",
-        "views7": 2014,
-        "views7Delta": "+210 % zur Vorwoche",
-        "eng7": 150,
-        "eng7Delta": "+317 % zur Vorwoche",
+        "views7": 2064,
+        "views7Delta": "+218 % zur Vorwoche",
+        "eng7": 152,
+        "eng7Delta": "+322 % zur Vorwoche",
         "trend": {
           "labels": [
             "Mo",
@@ -3136,7 +3146,7 @@
                 211,
                 396,
                 356,
-                379
+                429
               ]
             }
           ]
@@ -3144,7 +3154,7 @@
         "top": [
           {
             "title": "Der geheime Backofen-Trick",
-            "value": 99
+            "value": 100
           },
           {
             "title": "Der geheime Etiketten-Trick",
@@ -3166,7 +3176,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-20T11:01+01:00"
+    "updated": "2026-12-20T11:36+01:00"
   },
   "errors": [
     {

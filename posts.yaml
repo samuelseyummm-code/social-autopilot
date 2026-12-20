@@ -771,3 +771,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-20 21:30"
   approved: true
+
+- id: der-griff-fehler-beim-kreuzheben
+  drive_id: 1_0tzLQWWNqZ0z-8IoaB8UXxT77Oh1hH8
+  niche: gym
+  style: story
+  title: "Der Griff-Fehler beim Kreuzheben"
+  description: "Kreuzheben Griff verbessern für mehr Gewicht. Wie greifst du beim Kreuzheben an? Schreib es in die Kommentare."
+  hashtags: ["#gym", "#fitness", "#kreuzheben", "#krafttraining", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-21 09:30"
+  approved: true

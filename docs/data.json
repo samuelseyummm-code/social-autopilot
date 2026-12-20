@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:01+01:00",
+  "generated_at": "2026-12-20T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 10,
@@ -13,7 +13,7 @@
       "followers_7d": 2,
       "views_7d": 2014,
       "views_prev_7d": 650,
-      "posts": 47
+      "posts": 49
     },
     "instagram": {
       "followers": null,
@@ -1596,6 +1596,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-griff-fehler-beim-kreuzheben",
+      "title": "Der Griff-Fehler beim Kreuzheben",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-20T08:01:37.334300+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
+      "title": "Vergleiche dich nicht mit dem Erfolg anderer",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-20T08:01:37.334300+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1611,8 +1637,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 50,
-      "posts": 8
+      "avg_views": 40,
+      "posts": 10
     },
     {
       "hour": 9,
@@ -2709,7 +2735,7 @@
       "engDelta": "+86 % zur Vorwoche",
       "followers": 15,
       "followersDelta": "+6 diese Woche",
-      "planned": 7
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -2871,6 +2897,16 @@
         "body": "Vergleiche dich nicht ständig mit anderen, das raubt dir nur deine eigene Kraft. Welcher Bereich fällt dir dabei am schwersten?\n#glaube #hoffnung #stärke #alltag #motivation",
         "status": "freigegeben",
         "at": "2026-12-21T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-kabel-trick",
+        "title": "Der geheime Kabel-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 21.12. 15:30",
+        "body": "Mit diesem einfachen Kugelschreiber-Trick bricht dein Ladekabel nie wieder ab! Hast du das schon gewusst?\n#lifehack #handy #trick #alltag #geldsparen",
+        "status": "freigegeben",
+        "at": "2026-12-21T15:30:00+01:00",
         "video": null
       }
     ],
@@ -3114,7 +3150,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-20T06:01+01:00"
+    "updated": "2026-12-20T08:01+01:00"
   },
   "errors": [
     {

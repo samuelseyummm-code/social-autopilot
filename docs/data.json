@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T14:11+01:00",
+  "generated_at": "2026-12-20T15:40+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3872,
       "views_prev_7d": 7348,
-      "posts": 62
+      "posts": 63
     },
     "tiktok": {
       "followers": 5,
       "followers_7d": 2,
       "views_7d": 2064,
       "views_prev_7d": 650,
-      "posts": 51
+      "posts": 52
     },
     "instagram": {
       "followers": null,
@@ -1674,6 +1674,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wenn-menschen-dich-enttauschen",
+      "title": "Wenn Menschen dich enttäuschen",
+      "platform": "youtube",
+      "url": "https://youtu.be/S1Bqx9x47e8",
+      "remote_id": "S1Bqx9x47e8",
+      "posted_at": "2026-12-20T15:40:27.350954+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-trizeps-fehler-beim-bankdrucken",
+      "title": "Der Trizeps-Fehler beim Bankdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-20T15:40:27.350954+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1714,8 +1740,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 79,
-      "posts": 16
+      "avg_views": 70,
+      "posts": 18
     },
     {
       "hour": 18,
@@ -2787,7 +2813,7 @@
       "engDelta": "+91 % zur Vorwoche",
       "followers": 16,
       "followersDelta": "+7 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -2881,16 +2907,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "wenn-menschen-dich-enttauschen",
-        "title": "Wenn Menschen dich enttäuschen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 20.12. 15:30",
-        "body": "Enttäuschung überwinden fällt schwer, wenn andere dein Vertrauen verletzen. Doch dein innerer Frieden muss nicht zerbrechen, wenn dein Fundament auf Gott steht. Hast du das schon einmal erlebt?\n#enttäuschung #glaube #innererfrieden #vertrauen #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-20T15:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-mikrowellen-trick",
         "title": "Der geheime Mikrowellen-Trick",
@@ -3073,13 +3089,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Wasser-Vakuum-Trick",
+          "title": "Wenn Menschen dich enttäuschen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/0RifUiaW6kI",
-          "posted_at": "2026-12-20T12:31:42.892793+01:00"
+          "url": "https://youtu.be/S1Bqx9x47e8",
+          "posted_at": "2026-12-20T15:40:27.350954+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3202,7 +3218,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-20T14:11+01:00"
+    "updated": "2026-12-20T15:40+01:00"
   },
   "errors": [
     {

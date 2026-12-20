@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T17:16+01:00",
+  "generated_at": "2026-12-20T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3872,
       "views_prev_7d": 7348,
-      "posts": 63
+      "posts": 64
     },
     "tiktok": {
       "followers": 5,
@@ -1700,6 +1700,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-mikrowellen-trick",
+      "title": "Der geheime Mikrowellen-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/g06MOueGRZY",
+      "remote_id": "g06MOueGRZY",
+      "posted_at": "2026-12-20T18:31:39.899259+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1745,8 +1758,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 264,
-      "posts": 13
+      "avg_views": 245,
+      "posts": 14
     },
     {
       "hour": 19,
@@ -2813,7 +2826,7 @@
       "engDelta": "+91 % zur Vorwoche",
       "followers": 16,
       "followersDelta": "+7 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -2907,16 +2920,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-mikrowellen-trick",
-        "title": "Der geheime Mikrowellen-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 20.12. 18:30",
-        "body": "Mikrowelle richtig benutzen: Mit diesen 3 einfachen Tricks wird dein Essen nie wieder außen kochend heiß und innen gefroren! Kanntest du den Donut-Trick schon?\n#mikrowelle #lifehacks #kuechentricks #haushaltstipps #essenaufwaermen",
-        "status": "freigegeben",
-        "at": "2026-12-20T18:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-glasdeckel-trick",
         "title": "Der geheime Glasdeckel-Trick",
@@ -3089,13 +3092,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Wenn Menschen dich enttäuschen",
+          "title": "Der geheime Mikrowellen-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/S1Bqx9x47e8",
-          "posted_at": "2026-12-20T15:40:27.350954+01:00"
+          "url": "https://youtu.be/g06MOueGRZY",
+          "posted_at": "2026-12-20T18:31:39.899259+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3218,7 +3221,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-20T17:16+01:00"
+    "updated": "2026-12-20T18:31+01:00"
   },
   "errors": [
     {

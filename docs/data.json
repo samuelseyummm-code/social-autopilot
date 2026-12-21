@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:01+01:00",
+  "generated_at": "2026-12-21T08:02+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 2363,
       "views_prev_7d": 728,
-      "posts": 52
+      "posts": 54
     },
     "instagram": {
       "followers": null,
@@ -1726,6 +1726,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-wahre-grund-fur-deine-unruhe",
+      "title": "Der wahre Grund für deine Unruhe",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T08:01:46.081306+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T08:01:46.081306+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1741,8 +1767,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 57,
-      "posts": 10
+      "avg_views": 47,
+      "posts": 12
     },
     {
       "hour": 9,
@@ -2915,7 +2941,7 @@
       "engDelta": "+75 % zur Vorwoche",
       "followers": 17,
       "followersDelta": "+8 diese Woche",
-      "planned": 7
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -3078,6 +3104,16 @@
         "status": "freigegeben",
         "at": "2026-12-22T12:30:00+01:00",
         "video": "videos/der-geheime-schrank-trick.mp4"
+      },
+      {
+        "id": "der-dip-fehler-im-gym",
+        "title": "Der Dip Fehler im Gym",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 22.12. 15:30",
+        "body": "Der richtige Dip im Gym schützt deine Gelenke und baut effektiv Muskeln auf. Achtest du auf diese Details bei deinem Training?\n#fitness #muskelaufbau #krafttraining #gymtipps #gesundheit",
+        "status": "freigegeben",
+        "at": "2026-12-22T15:30:00+01:00",
+        "video": "videos/der-dip-fehler-im-gym.mp4"
       }
     ],
     "tiktok_drafts": [
@@ -3320,7 +3356,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T06:01+01:00"
+    "updated": "2026-12-21T08:02+01:00"
   },
   "errors": [
     {

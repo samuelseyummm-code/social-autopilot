@@ -870,3 +870,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 18:30"
   approved: true
+
+- id: der-geheime-pfannen-pflege-trick
+  drive_id: 1R6gDFrH0y_7HSZhfjg6zzpb8kqg5JdJE
+  niche: lifehack
+  style: story
+  title: "Der geheime Pfannen-Pflege-Trick"
+  description: "Pfanne richtig pflegen und nie wieder anbrennen lassen. Welches Öl nutzt du zum Kochen?"
+  hashtags: ["#haushalt", "#küche", "#lifehack", "#kochen", "#tipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-22 21:30"
+  approved: true

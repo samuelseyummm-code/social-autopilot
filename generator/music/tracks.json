@@ -4,7 +4,12 @@
       "key": "episch",
       "file": "eigen-gym-episch-161bpm.mp3",
       "default": true,
-      "wann": "episch, aufbauend, 161 BPM: alle Gym-Videos"
+      "wann": "episch, aufbauend: Technikfehler, Verletzung, Comeback, Durchhalten, Erklärvideos"
+    },
+    {
+      "key": "oldschool",
+      "file": "eigen-gym-oldschool-90bpm.mp3",
+      "wann": "Oldschool-Hip-Hop, lässig und cool: Motivation, Disziplin, Mindset, harte Wahrheiten"
     }
   ],
   "lifehack": [

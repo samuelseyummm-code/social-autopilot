@@ -8,6 +8,7 @@ Die Pixabay-Tracks wurden entfernt, weil sie Sperren ausgelöst haben.
 | Bereich | Datei | Stil |
 |---|---|---|
 | gym | eigen-gym-episch-161bpm.mp3 | episch, fis-Moll, 161 BPM |
+| gym | eigen-gym-oldschool-90bpm.mp3 | Oldschool-Hip-Hop (Boom-Bap), 90 BPM |
 | lifehack | eigen-lifehack-dark-123bpm.mp3 | dunkler Trap/R&B-Beat, f-Moll, 123 BPM |
 | lifehack | eigen-lifehack-locker-108bpm.mp3 | locker, Zupfgitarre, F-Dur, 108 BPM |
 | glaube | eigen-glaube-nocturne-62bpm.mp3 | Nocturne-Stil (Klavier), b-Moll |

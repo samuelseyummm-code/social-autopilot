@@ -1360,5 +1360,26 @@
     "scheduled": true,
     "scheduled_for": "2026-12-22T11:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-griff-fehler-beim-kreuzheben",
+    "platform": "youtube",
+    "title": "Der Griff-Fehler beim Kreuzheben",
+    "at": "2026-12-21T09:31:40.983940+01:00",
+    "status": "ok",
+    "remote_id": "S-sHJA3Igug",
+    "url": "https://youtu.be/S-sHJA3Igug"
+  },
+  {
+    "id": "der-dip-fehler-im-gym",
+    "platform": "tiktok",
+    "title": "Der Dip Fehler im Gym",
+    "at": "2026-12-21T09:31:40.983940+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "buffer_post_id": "6b28e3f482eed0c95ffbce2c",
+    "scheduled": true,
+    "scheduled_for": "2026-12-22T14:30:00.000Z",
+    "url": null
   }
 ]

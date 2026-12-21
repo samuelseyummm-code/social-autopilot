@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T08:02+01:00",
+  "generated_at": "2026-12-21T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3957,
       "views_prev_7d": 8037,
-      "posts": 65
+      "posts": 66
     },
     "tiktok": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 2363,
       "views_prev_7d": 728,
-      "posts": 54
+      "posts": 55
     },
     "instagram": {
       "followers": null,
@@ -1752,6 +1752,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-griff-fehler-beim-kreuzheben",
+      "title": "Der Griff-Fehler beim Kreuzheben",
+      "platform": "youtube",
+      "url": "https://youtu.be/S-sHJA3Igug",
+      "remote_id": "S-sHJA3Igug",
+      "posted_at": "2026-12-21T09:31:40.983940+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-dip-fehler-im-gym",
+      "title": "Der Dip Fehler im Gym",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T09:31:40.983940+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1772,8 +1798,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 155,
-      "posts": 16
+      "avg_views": 138,
+      "posts": 18
     },
     {
       "hour": 11,
@@ -2941,7 +2967,7 @@
       "engDelta": "+75 % zur Vorwoche",
       "followers": 17,
       "followersDelta": "+8 diese Woche",
-      "planned": 8
+      "planned": 7
     },
     "trend": {
       "labels": [
@@ -3035,16 +3061,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-griff-fehler-beim-kreuzheben",
-        "title": "Der Griff-Fehler beim Kreuzheben",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 21.12. 09:30",
-        "body": "Kreuzheben Griff verbessern für mehr Gewicht. Wie greifst du beim Kreuzheben an? Schreib es in die Kommentare.\n#gym #fitness #kreuzheben #krafttraining #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-21T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
         "title": "Vergleiche dich nicht mit dem Erfolg anderer",
@@ -3227,13 +3243,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Glasdeckel-Trick",
-          "views": 310,
-          "likes": 3,
+          "title": "Der Griff-Fehler beim Kreuzheben",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/OBx_ZNqj92M",
-          "posted_at": "2026-12-20T21:31:36.904858+01:00"
+          "url": "https://youtu.be/S-sHJA3Igug",
+          "posted_at": "2026-12-21T09:31:40.983940+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3356,7 +3372,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T08:02+01:00"
+    "updated": "2026-12-21T09:31+01:00"
   },
   "errors": [
     {

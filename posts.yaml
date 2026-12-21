@@ -848,3 +848,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 12:30"
   approved: true
+
+- id: der-dip-fehler-im-gym
+  video: videos/der-dip-fehler-im-gym.mp4
+  niche: gym
+  style: story
+  title: "Der Dip Fehler im Gym"
+  description: "Der richtige Dip im Gym schützt deine Gelenke und baut effektiv Muskeln auf. Achtest du auf diese Details bei deinem Training?"
+  hashtags: ["#fitness", "#muskelaufbau", "#krafttraining", "#gymtipps", "#gesundheit", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-22 15:30"
+  approved: true

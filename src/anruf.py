@@ -9,13 +9,34 @@ from __future__ import annotations
 import os
 import re
 import sys
+import time
 
 import requests
 
 API = "https://api.callmebot.com/start.php"
 
 
-def anrufen(meldung: str) -> bool:
+def _versuch(user: str, text: str, stimme: str) -> tuple[bool, str]:
+    r = None
+    for lang in (stimme, None):  # zweiter Versuch ohne Stimmwahl
+        params = {"user": user, "text": text, "rpt": 2}
+        if lang:
+            params["lang"] = lang
+        try:
+            r = requests.get(API, params=params, timeout=90)
+        except requests.RequestException as e:
+            return False, type(e).__name__
+        if r.status_code < 300:
+            break
+    if r is None or r.status_code >= 300:
+        return False, f"HTTP {r.status_code if r is not None else '?'}"
+    antwort = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", r.text)).strip()
+    if re.search(r"ERROR|not authorized|not received|FLOOD|skipped", antwort, re.I) or "Starting Telegram" not in antwort:
+        return False, antwort[-200:]
+    return True, antwort[-120:]
+
+
+def anrufen(meldung: str, versuche: int = 5) -> bool:
     user = os.environ.get("ANRUF_TELEGRAM", "").strip()
     if not user:
         print("[anruf] ANRUF_TELEGRAM fehlt – kein Anruf")
@@ -25,29 +46,18 @@ def anrufen(meldung: str) -> bool:
     name = os.environ.get("ANRUF_NAME", "").strip() or "dein Autopilot"
     stimme = os.environ.get("ANRUF_STIMME", "").strip() or "de-DE-Standard-B"
     text = f"Hallo, hier ist {name}. Notfall beim Social Autopilot. {meldung}"
-    r = None
-    for lang in (stimme, None):  # zweiter Versuch ohne Stimmwahl
-        params = {"user": user, "text": text, "rpt": 2}
-        if lang:
-            params["lang"] = lang
-        try:
-            r = requests.get(API, params=params, timeout=60)
-        except requests.RequestException as e:
-            print(f"[anruf] fehlgeschlagen: {type(e).__name__}")
-            return False
-        if r.status_code < 300:
-            break
-    if r is None or r.status_code >= 300:
-        print(f"[anruf] CallMeBot-Fehler HTTP {r.status_code if r is not None else '?'}")
-        return False
-    antwort = re.sub(r"<[^>]+>", " ", r.text)
-    antwort = re.sub(r"\s+", " ", antwort).strip()
-    print("[anruf] Antwort:", antwort[-300:])
-    if re.search(r"ERROR|not authorized|not received", antwort, re.I) or "Starting Telegram" not in antwort:
-        print("[anruf] CallMeBot hat den Anruf NICHT gestartet")
-        return False
-    print("[anruf] Anruf gestartet")
-    return True
+    for n in range(1, versuche + 1):
+        ok, info = _versuch(user, text, stimme)
+        print(f"[anruf] Versuch {n}/{versuche}: {'OK' if ok else 'fehlgeschlagen'} – {info}")
+        if ok:
+            print("[anruf] Anruf gestartet")
+            return True
+        if "not authorized" in info.lower():
+            break  # Wiederholen hilft nicht
+        if n < versuche:
+            time.sleep(70)  # CallMeBot sperrt Wiederholungen unter 65 s
+    print("[anruf] CallMeBot hat den Anruf NICHT gestartet")
+    return False
 
 
 if __name__ == "__main__":

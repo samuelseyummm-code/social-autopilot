@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:31+01:00",
+  "generated_at": "2026-12-21T13:19+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 2363,
       "views_prev_7d": 728,
-      "posts": 55
+      "posts": 51
     },
     "instagram": {
       "followers": null,
@@ -1676,77 +1676,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-kabel-trick",
-      "title": "Der geheime Kabel-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-20T09:31:37.766443+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "eingelaufene-kleidung-retten",
-      "title": "Eingelaufene Kleidung retten",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-20T12:31:42.892793+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "wenn-menschen-dich-enttauschen",
       "title": "Wenn Menschen dich enttäuschen",
       "platform": "youtube",
       "url": "https://youtu.be/S1Bqx9x47e8",
       "remote_id": "S1Bqx9x47e8",
       "posted_at": "2026-12-20T15:40:27.350954+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-trizeps-fehler-beim-bankdrucken",
-      "title": "Der Trizeps-Fehler beim Bankdrücken",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-20T15:40:27.350954+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-wahre-grund-fur-deine-unruhe",
-      "title": "Der wahre Grund für deine Unruhe",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-21T08:01:46.081306+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-schrank-trick",
-      "title": "Der geheime Schrank-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-21T08:01:46.081306+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1767,12 +1702,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-dip-fehler-im-gym",
-      "title": "Der Dip Fehler im Gym",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-21T09:31:40.983940+01:00",
+      "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
+      "title": "Vergleiche dich nicht mit dem Erfolg anderer",
+      "platform": "youtube",
+      "url": "https://youtu.be/0AVJckqU4y4",
+      "remote_id": "0AVJckqU4y4",
+      "posted_at": "2026-12-21T12:31:41.628541+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1780,12 +1715,25 @@
       "engagement": 0.0
     },
     {
-      "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
-      "title": "Vergleiche dich nicht mit dem Erfolg anderer",
-      "platform": "youtube",
-      "url": "https://youtu.be/0AVJckqU4y4",
-      "remote_id": "0AVJckqU4y4",
-      "posted_at": "2026-12-21T12:31:41.628541+01:00",
+      "id": "der-geheime-kabel-trick",
+      "title": "Der geheime Kabel-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T13:18:50.269934+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "eingelaufene-kleidung-retten",
+      "title": "Eingelaufene Kleidung retten",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T13:18:50.269934+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1806,13 +1754,13 @@
     },
     {
       "hour": 8,
-      "avg_views": 47,
-      "posts": 12
+      "avg_views": 57,
+      "posts": 10
     },
     {
       "hour": 9,
-      "avg_views": 138,
-      "posts": 18
+      "avg_views": 155,
+      "posts": 16
     },
     {
       "hour": 11,
@@ -1821,8 +1769,13 @@
     },
     {
       "hour": 12,
-      "avg_views": 180,
-      "posts": 19
+      "avg_views": 190,
+      "posts": 18
+    },
+    {
+      "hour": 13,
+      "avg_views": 0,
+      "posts": 2
     },
     {
       "hour": 14,
@@ -1831,8 +1784,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 76,
-      "posts": 18
+      "avg_views": 80,
+      "posts": 17
     },
     {
       "hour": 18,
@@ -3375,7 +3328,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T12:31+01:00"
+    "updated": "2026-12-21T13:19+01:00"
   },
   "errors": [
     {

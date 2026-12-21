@@ -881,3 +881,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 21:30"
   approved: true
+
+- id: der-negativ-wiederholungsfehler
+  drive_id: 1h0g2I7USQXNQHEIuIeYUAtO71usXp9al
+  niche: gym
+  style: story
+  title: "Der Negativ-Wiederholungsfehler"
+  description: "Trainingsfehler im Gym vermeiden und endlich Muskeln aufbauen durch kontrollierte negative Wiederholungen. Achtest du beim Training auf das langsame Ablassen der Gewichte oder lässt du sie fallen?"
+  hashtags: ["#fitness", "#krafttraining", "#muskelaufbau", "#gym", "#training", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-22 17:30"
+  approved: true

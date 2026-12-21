@@ -125,27 +125,39 @@ def dark(name,D=100):
                 else:T.put('hat',t0+k*b/4,hat(),.55 if k%2==0 else .3)
     mix(T,{'pad':(.45,(2.2,.4)),'plk':(.45,(1.6,.3)),'808':(.95,None),'drm':(.7,(0.8,.1)),'hat':(.22,None)},name)
 
-# ---------- 3) LIFEHACK B: locker, 108 BPM, F-Dur, Zupfgitarre, Shaker, warmer Bass, Pfeif-Melodie
+# ---------- 3) LIFEHACK B: locker, 108 BPM, F-Dur, saubere Nylon-Gitarre, Shaker, runder Bass, Marimba-Melodie
+def nylon(m,dur,v=1.0):  # sauberer Gitarren-Ton (additiv, keine Rausch-Anregung)
+    n=int(dur*SR);t=np.arange(n)/SR;f=mt(m);x=np.zeros(n)
+    for k,a in enumerate([1,.45,.25,.14,.08,.04],1):
+        if f*k>SR/2.5:break
+        x+=a*np.sin(2*np.pi*f*k*t)*np.exp(-t*(1.8+k*1.1))
+    return x*np.minimum(1,t/0.004)*v
+def softbass(m,dur):
+    n=int(dur*SR);t=np.arange(n)/SR;f=mt(m)
+    x=np.sin(2*np.pi*f*t)+.18*np.sin(4*np.pi*f*t)
+    return x*np.minimum(1,t/0.01)*np.exp(-t*1.4)*np.minimum(1,(dur-t)/0.05)
+def marimba(m,dur):
+    n=int(dur*SR);t=np.arange(n)/SR;f=mt(m)
+    return (np.sin(2*np.pi*f*t)+.25*np.sin(2*np.pi*f*4*t)*np.exp(-t*12))*np.exp(-t*3.2)*np.minimum(1,t/0.003)
 def light(name,D=100):
     T=Track(D);bpm=108;b=60/bpm;bar=4*b
     prog=[(53,'M'),(57,'m'),(58,'M'),(48,'M')]  # F Am Bb C
     nb=int(D/bar)+1
     for i in range(nb):
         t0=i*bar;r,q=prog[i%4];sec=i//8;ch=chord(r,q)
-        strum=[0,.5,1.0,1.5,2,2.5,3,3.5];acc=[1,.4,.7,.5,.9,.4,.7,.5]
-        for k,s in enumerate(strum):
-            for j,m in enumerate(ch+[ch[0]+12]):T.put('gtr',t0+s*b+j*.012,pluck(m,.9,.3),acc[k]*.55)
-        T.put('bas',t0,pluck(r-24,b*1.8,.1),1);T.put('bas',t0+2*b,pluck(ch[2]-24,b*1.8,.1),.8)
+        voic=sorted([c if c>=55 else c+12 for c in ch])
+        for s,acc,up in [(0,1,0),(1,.55,1),(1.5,.6,0),(2.5,.55,1),(3,.7,0)]:  # Schlagmuster
+            notes=voic[::-1] if up else voic
+            for j,m in enumerate(notes):T.put('gtr',t0+s*b+j*.018,nylon(m,1.4),acc*.6)
+        T.put('bas',t0,softbass(r-24 if r-24>=36 else r-12,b*1.9),1);T.put('bas',t0+2*b,softbass((ch[2]-24) if ch[2]-24>=36 else ch[2]-12,b*1.9),.85)
         for k in range(8):T.put('shk',t0+k*b/2,shaker(),.8 if k%2 else .5)
         if sec>=1 or i%8>=4:
-            for k in(0,2):T.put('drm',t0+k*b,kick(.6),.7)
-            for k in(1,3):T.put('drm',t0+k*b,snare(220,.5,20),.6)
+            for k in(0,2):T.put('drm',t0+k*b,kick(.55),.7)
+            for k in(1,3):T.put('drm',t0+k*b,snare(220,.45,22),.55)
         if sec>=1 and i%2==0:
             mel=[[72,74,76,77,76,74],[74,72,69,72,74,77]][(i//2)%2];rh=[0,.5,1,2,3,3.5]
-            for k,m in enumerate(mel):
-                n=int(b*.9*SR);t=np.arange(n)/SR;w=np.sin(2*np.pi*np.cumsum(mt(m)*(1+.006*np.sin(2*np.pi*5*t)))/SR)*np.minimum(1,t/.04)*np.exp(-t*1.2)
-                T.put('mel',t0+rh[k]*b,w,1)
-    mix(T,{'gtr':(.55,(1.4,.2)),'bas':(.45,None),'shk':(.15,None),'drm':(.45,(0.8,.1)),'mel':(.35,(2.0,.35))},name)
+            for k,m in enumerate(mel):T.put('mel',t0+rh[k]*b,marimba(m,1.2),1)
+    mix(T,{'gtr':(.6,(1.4,.2)),'bas':(.45,None),'shk':(.13,None),'drm':(.45,(0.8,.1)),'mel':(.4,(1.8,.3))},name)
 
 # ---------- 4) GLAUBE: Nocturne im Chopin-Stil (eigene Melodie), b-Moll, Klavier mit Arpeggien + sanftem Beat
 def nocturne(name,D=100):

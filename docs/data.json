@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T13:19+01:00",
+  "generated_at": "2026-12-21T21:10+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3957,
       "views_prev_7d": 8037,
-      "posts": 67
+      "posts": 69
     },
     "tiktok": {
       "followers": 6,
@@ -1739,6 +1739,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-kabel-trick",
+      "title": "Der geheime Kabel-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/mNy1p5G-sGc",
+      "remote_id": "mNy1p5G-sGc",
+      "posted_at": "2026-12-21T21:10:14.732884+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "eingelaufene-kleidung-retten",
+      "title": "Eingelaufene Kleidung retten",
+      "platform": "youtube",
+      "url": "https://youtu.be/9Um6IvyR-lA",
+      "remote_id": "9Um6IvyR-lA",
+      "posted_at": "2026-12-21T21:10:14.732884+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1804,8 +1830,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 165,
-      "posts": 17
+      "avg_views": 148,
+      "posts": 19
     },
     {
       "hour": 22,
@@ -3028,26 +3054,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "der-geheime-kabel-trick",
-        "title": "Der geheime Kabel-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 21.12. 15:30",
-        "body": "Mit diesem einfachen Kugelschreiber-Trick bricht dein Ladekabel nie wieder ab! Hast du das schon gewusst?\n#lifehack #handy #trick #alltag #geldsparen",
-        "status": "freigegeben",
-        "at": "2026-12-21T15:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "eingelaufene-kleidung-retten",
-        "title": "Eingelaufene Kleidung retten",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 21.12. 18:30",
-        "body": "Eingelaufene Kleidung retten: Mit diesem einfachen Trick wird dein geschrumpfter Pullover wieder wie neu. Ist dir schon mal ein Lieblingskleidungsstück in der Wäsche eingegangen?\n#lifehack #haushaltstipps #kleidung #tippsundtricks #alltagstrick",
-        "status": "freigegeben",
-        "at": "2026-12-21T18:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "der-trizeps-fehler-beim-bankdrucken",
         "title": "Der Trizeps-Fehler beim Bankdrücken",
         "type": "Post · YouTube + TikTok",
@@ -3086,6 +3092,26 @@
         "status": "freigegeben",
         "at": "2026-12-22T15:30:00+01:00",
         "video": "videos/der-dip-fehler-im-gym.mp4"
+      },
+      {
+        "id": "groll-endlich-loslassen-12211320",
+        "title": "Groll endlich loslassen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 22.12. 18:30",
+        "body": "Vergebung schenkt dir inneren Frieden, wenn Groll und Wut dich festhalten. Fällt es dir schwer, alten Groll loszulassen?\n#vergebung #glaube #frieden #hoffnung #stärke",
+        "status": "freigegeben",
+        "at": "2026-12-22T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-pfannen-pflege-trick",
+        "title": "Der geheime Pfannen-Pflege-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 22.12. 21:30",
+        "body": "Pfanne richtig pflegen und nie wieder anbrennen lassen. Welches Öl nutzt du zum Kochen?\n#haushalt #küche #lifehack #kochen #tipps",
+        "status": "freigegeben",
+        "at": "2026-12-22T21:30:00+01:00",
+        "video": null
       }
     ],
     "tiktok_drafts": [
@@ -3199,13 +3225,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Vergleiche dich nicht mit dem Erfolg anderer",
+          "title": "Der geheime Kabel-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/0AVJckqU4y4",
-          "posted_at": "2026-12-21T12:31:41.628541+01:00"
+          "url": "https://youtu.be/mNy1p5G-sGc",
+          "posted_at": "2026-12-21T21:10:14.732884+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3328,7 +3354,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T13:19+01:00"
+    "updated": "2026-12-21T21:10+01:00"
   },
   "errors": [
     {

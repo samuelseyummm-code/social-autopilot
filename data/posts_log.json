@@ -1342,5 +1342,23 @@
     "scheduled": true,
     "scheduled_for": "2026-12-21T17:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-geheime-kabel-trick",
+    "platform": "youtube",
+    "title": "Der geheime Kabel-Trick",
+    "at": "2026-12-21T21:10:14.732884+01:00",
+    "status": "ok",
+    "remote_id": "mNy1p5G-sGc",
+    "url": "https://youtu.be/mNy1p5G-sGc"
+  },
+  {
+    "id": "eingelaufene-kleidung-retten",
+    "platform": "youtube",
+    "title": "Eingelaufene Kleidung retten",
+    "at": "2026-12-21T21:10:14.732884+01:00",
+    "status": "ok",
+    "remote_id": "9Um6IvyR-lA",
+    "url": "https://youtu.be/9Um6IvyR-lA"
   }
 ]

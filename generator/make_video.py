@@ -153,6 +153,15 @@ def story_clean(script, niche=None):
             v['overlay'] = None
         if v.get('trans') not in ('cut', 'whip'):
             v['trans'] = 'cut'
+    # Code-Regeln, die nie danebenliegen
+    for sc in script['scenes']:
+        v = sc['visual']
+        has_target = len(v['chars']) > 1 or (v['overlay'] or {}).get('kind') in ('item', 'doc', 'phone', 'number')
+        for c in v['chars']:
+            if c['pose'] == 'point' and not has_target:
+                c['pose'] = 'stand'  # zeigender Arm ins Leere
+        if (v['overlay'] or {}).get('kind') in ('doc', 'phone', 'verse') and v['shot'] == 'close':
+            v['shot'] = 'medium'  # Einblendung soll kein Gesicht verdecken
     # Abwechslung erzwingen: max. 2 Nahaufnahmen in Folge, keine identischen Bilder hintereinander
     run, prev = 0, None
     for sc in script['scenes']:
@@ -495,43 +504,70 @@ Leere Liste, wenn alles passt."""
     return fixes
 
 
+STORY_CHECKLIST = """FEHLER-CHECKLISTE (jeden Punkt einzeln prüfen, nichts durchwinken):
+1. Gegenstand fehlt: Der Satz nennt einen Gegenstand/ein Hilfsmittel/eine Zahl, aber es ist nicht im Bild.
+2. Falsche Handlung: Pose passt nicht zum Satz (z. B. Satz sagt "drücken", Figur steht nur da).
+3. Falsche Mimik: Gefühl im Satz (Schreck, Schmerz, Freude, Zweifel) passt nicht zum Gesicht.
+4. Falscher Ort: Ort passt nicht zur Geschichte oder wechselt ohne Grund.
+5. Zeigender Arm ins Leere: Figur zeigt, aber da ist nichts, worauf sie zeigt.
+6. Verdeckt/abgeschnitten: Einblendung verdeckt das Gesicht, Figur oder Text ist abgeschnitten.
+7. Text-Probleme: Text überlappt, ist unleserlich, zu lang, falsch geschrieben oder passt nicht zum Satz.
+8. Langweilig: Bild sieht fast aus wie die Szene davor (gleiche Einstellung, gleiche Pose, nichts Neues).
+9. Unlogisch: Requisit schwebt, Hantel steckt in einer anderen Figur, zwei Figuren überlappen sich."""
+
+
+def frame_jpg_big(video, t):
+    return subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1',
+                           '-vf', 'scale=540:-1', '-q:v', '4', '-f', 'image2', '-'], capture_output=True).stdout
+
+
 def visual_check_story(video, scenes, script):
-    """Zeichentrick-Stil: Bot schaut jedes Szenenbild an – passen Ort, Figuren, Pose, Mimik, Einblendung zum Satz?"""
-    idx, imgs, info = [], [], []
-    for i, sc in enumerate(scenes[:-1]):
-        t = sc['start'] + min(1.2, max(0.3, (sc['end'] - sc['start']) * 0.6))
-        jpg = frame_jpg(video, t)
-        if not jpg:
+    """Regie-Kontrolle: Pakete zu 6 Szenen, je 2 große Bilder (früh + Mitte), feste Fehler-Checkliste,
+    Punktzahl je Szene. Alles unter 8/10 bekommt ein verbessertes "visual"."""
+    fixes, all_scores = {}, []
+    idx = list(range(len(scenes) - 1))  # letzte Szene = Loop-Kopie der ersten
+    for start in range(0, len(idx), 6):
+        part = idx[start:start + 6]
+        imgs, info = [], []
+        for i in part:
+            sc = scenes[i]; d = sc['end'] - sc['start']
+            for k, t in enumerate((sc['start'] + min(0.5, d * 0.25), sc['start'] + d * 0.7)):
+                jpg = frame_jpg_big(video, t)
+                if jpg:
+                    imgs.append(jpg)
+            prev = scenes[i - 1]['visual'] if i > 0 else None
+            info.append({'szene': i, 'bilder': [len(imgs) - 1, len(imgs)], 'gesagt': script['scenes'][i]['say'],
+                         'visual': sc['visual'], 'vorherige_szene': prev})
+        if not imgs:
             continue
-        idx.append(i); imgs.append(jpg)
-        info.append({'bild': len(imgs), 'szene': i, 'gesagt': script['scenes'][i]['say'], 'visual': sc['visual']})
-    if not imgs:
-        return {}
-    prompt = f"""Du bist Regie-Kontrolle für einen Zeichentrick-Kurzfilm (Comicfiguren, Orte, Einblendungen).
-Du bekommst {len(imgs)} Bilder in dieser Reihenfolge, je eins pro Szene: {json.dumps(info, ensure_ascii=False)}
-Prüfe jedes Bild streng: Zeigt es, was im Satz passiert? Passen Ort, Figur(en), Pose und Gesichtsausdruck zur Aussage
-(z. B. Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone)? Ist die Einblendung (Zahl, Dokument, Nachricht,
-Sprechblase) richtig, lesbar und passend? Verdeckt etwas das Gesicht, überlappt Text, fehlt etwas Wichtiges?
-SEI STRENG: Nennt der Satz einen Gegenstand/ein Hilfsmittel, das NICHT im Bild zu sehen ist → Fehler (füge "item" hinzu).
-Sieht ein Bild fast genauso aus wie das vorherige (gleiche Einstellung, gleiche Pose, keine Einblendung) → Fehler (andere Einstellung/Pose/Einblendung).
-Ein Arm, der ins Leere zeigt, ohne dass auf etwas gezeigt wird → Fehler.
+        prompt = f"""Du bist eine STRENGE Regie-Kontrolle für einen Zeichentrick-Kurzfilm (Comicfiguren, Orte, Einblendungen).
+Ziel: nahezu fehlerfrei. Im Zweifel ist es ein Fehler. Du bekommst {len(imgs)} Bilder, je 2 pro Szene (früh und Mitte),
+in dieser Reihenfolge: {json.dumps(info, ensure_ascii=False)}
+{STORY_CHECKLIST}
 Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
 overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß als farbiges Emoji) oder null.
-Für jedes Bild, das NICHT passt: das komplette verbesserte "visual" der Szene im selben Format.
-Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual": {{...}}}}]}}  Leere Liste, wenn alles passt."""
-    try:
-        res = gemini_json(prompt, temperature=0.2, images=imgs)
-    except (Exception, SystemExit) as e:
-        print('Regie-Kontrolle übersprungen:', e, file=sys.stderr)
-        return {}
-    fixes = {}
-    for f in res.get('fixes', []) if isinstance(res, dict) else []:
+Gib JEDER Szene eine Punktzahl 1–10 (10 = man versteht den Satz sofort am Bild, nichts stört).
+Für jede Szene unter 8: nenne die Fehler-Nummern und gib das komplette verbesserte "visual" im selben Format.
+Antworte NUR mit JSON: {{"szenen": [{{"szene": <nr>, "punkte": <1-10>, "fehler": [<nr>, …], "problem": "<kurz>", "visual": {{...}} oder null}}]}}"""
         try:
-            i = int(f['szene'])
-        except (KeyError, TypeError, ValueError):
+            res = gemini_json(prompt, temperature=0.1, images=imgs)
+        except (Exception, SystemExit) as e:
+            print('  Regie-Kontrolle (Paket) übersprungen:', e, file=sys.stderr)
             continue
-        if i in idx and isinstance(f.get('visual'), dict):
-            fixes[i] = f
+        for f in res.get('szenen', []) if isinstance(res, dict) else []:
+            try:
+                i, pts = int(f['szene']), float(f.get('punkte', 10))
+            except (KeyError, TypeError, ValueError):
+                continue
+            if i not in part:
+                continue
+            all_scores.append(pts)
+            if pts < 8 and isinstance(f.get('visual'), dict):
+                f['problem'] = f"{pts:.0f}/10 {f.get('fehler', '')} {f.get('problem', '')}"
+                fixes[i] = f
+    if all_scores:
+        print(f'  Regie-Kontrolle: Ø {sum(all_scores) / len(all_scores):.1f}/10, '
+              f'{sum(1 for x in all_scores if x < 8)} von {len(all_scores)} Szenen unter 8', file=sys.stderr)
     return fixes
 
 

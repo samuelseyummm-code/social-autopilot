@@ -536,6 +536,7 @@ Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual
 
 
 CANDIDATES = int(os.environ.get('SCRIPT_CANDIDATES', '3'))
+SCRIPT_BUDGET = int(os.environ.get('SCRIPT_BUDGET_S', '900'))  # max. 15 Minuten fürs Kandidaten-Sammeln
 
 
 JURY_RUBRIC = """BEWERTUNGSRASTER (je 1–10, mit festen Ankern):
@@ -665,8 +666,12 @@ def main():
 
     feedback = None
     candidates = []  # Qualität vor Menge: bis zu 3 geprüfte Skripte, das beste gewinnt
+    t_start = time.time()
     for attempt in range(8):
         if len(candidates) >= CANDIDATES or (candidates and attempt >= 6):
+            break
+        if candidates and time.time() - t_start > SCRIPT_BUDGET:  # Zeitbudget: nicht ewig auf langsames Gemini warten
+            print(f'  Zeitbudget erreicht – nehme die besten von {len(candidates)} Kandidaten', file=sys.stderr)
             break
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
         raw = write_script(a.niche, a.topic, feedback, a.hints, style)

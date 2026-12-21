@@ -4,8 +4,10 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'generator'))
 import make_video as m
 niche, topic = os.environ['NICHE'], os.environ['TOPIC']
 cands, feedback = [], None
+import time
+t0 = time.time()
 for attempt in range(8):
-    if len(cands) >= 3:
+    if len(cands) >= 3 or (cands and time.time() - t0 > m.SCRIPT_BUDGET):
         break
     raw = m.write_script(niche, topic, feedback, None, 'story')
     if isinstance(raw, list):

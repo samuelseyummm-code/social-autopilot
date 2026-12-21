@@ -516,6 +516,18 @@ STORY_CHECKLIST = """FEHLER-CHECKLISTE (jeden Punkt einzeln prüfen, nichts durc
 9. Unlogisch: Requisit schwebt, Hantel steckt in einer anderen Figur, zwei Figuren überlappen sich."""
 
 
+def regie_lehren():
+    """Gelernte Lektionen: Fehler, die die Kontrolle früher übersehen hat (data/regie_lehren.json)."""
+    try:
+        L = json.load(open(os.path.join(os.path.dirname(DIR), 'data', 'regie_lehren.json'), encoding='utf8')).get('lehren', [])
+    except (OSError, ValueError):
+        return ''
+    if not L:
+        return ''
+    return 'GELERNTE LEKTIONEN – diese Fehler wurden früher übersehen, achte BESONDERS darauf:\n' + \
+        '\n'.join(f"- {x['fehler']} → Regel: {x['regel']}" for x in L[-25:])
+
+
 def frame_jpg_big(video, t):
     return subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1',
                            '-vf', 'scale=540:-1', '-q:v', '4', '-f', 'image2', '-'], capture_output=True).stdout
@@ -544,6 +556,7 @@ def visual_check_story(video, scenes, script):
 Ziel: nahezu fehlerfrei. Im Zweifel ist es ein Fehler. Du bekommst {len(imgs)} Bilder, je 2 pro Szene (früh und Mitte),
 in dieser Reihenfolge: {json.dumps(info, ensure_ascii=False)}
 {STORY_CHECKLIST}
+{regie_lehren()}
 Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
 overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß als farbiges Emoji) oder null.
 Gib JEDER Szene eine Punktzahl 1–10 (10 = man versteht den Satz sofort am Bild, nichts stört).

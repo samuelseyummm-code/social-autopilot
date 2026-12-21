@@ -837,3 +837,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 09:30"
   approved: true
+
+- id: der-geheime-schrank-trick
+  video: videos/der-geheime-schrank-trick.mp4
+  niche: lifehack
+  style: story
+  title: "Der geheime Schrank-Trick"
+  description: "Schrank ordnen leicht gemacht. Mit diesem simplen Trick bleibt dein Kleiderschrank für immer aufgeräumt. Probierst du das heute noch aus?"
+  hashtags: ["#lifehack", "#ordnung", "#haushalt", "#alltag", "#tipps", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-22 12:30"
+  approved: true

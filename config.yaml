@@ -10,7 +10,7 @@ handle: bess.erjedentag
 require_approval: false  # vom Nutzer am 08.12. so gewünscht: Bot postet ohne Freigabe
 
 # Feste Post-Zeiten pro Tag (der Video-Bot füllt jede davon mit einem neuen Video)
-slots: ["09:30", "12:30", "15:30", "18:30", "21:30"]
+slots: ["12:30", "17:30", "20:30"]
 
 # Uhrzeit, wenn bei publish_at nur ein Datum steht und noch nichts gelernt wurde
 default_hour: 18
@@ -29,8 +29,8 @@ platforms:
     buffer_org_id: "6b20dce35f73abc8d213dfb6"
     buffer_channel_id: "6b20df83b77058c040cc44aa"
     buffer_lookahead_hours: 30   # so weit im Voraus wird bei Buffer eingeplant
-    # 15.12.: wie YouTube 5 Videos pro Tag (Buffer postet selbst)
-    slots: ["09:30", "12:30", "15:30", "18:30", "21:30"]
+    # 21.12.: 3 Videos pro Tag (Qualität vor Menge, Actions-Minuten)
+    slots: ["12:30", "17:30", "20:30"]
     # Bis das TikTok-Audit durch ist, ist nur SELF_ONLY (privat) erlaubt.
     privacy: SELF_ONLY       # PUBLIC_TO_EVERYONE | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR | SELF_ONLY
   instagram:

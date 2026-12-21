@@ -70,6 +70,7 @@ def analyse(videos: list[dict]) -> dict:
         for v in vs:
             v["score"] = round(v["views"] / median, 2)
         hours, days, tags, length, niches, styles = (defaultdict(list) for _ in range(6))
+        ntags = defaultdict(lambda: defaultdict(list))  # Hashtags je Thema
         for v in vs:
             if v.get("niche"):
                 niches[v["niche"]].append(v["score"])
@@ -79,12 +80,15 @@ def analyse(videos: list[dict]) -> dict:
             days[WEEKDAYS[v["weekday"]]].append(v["score"])
             for t in v["hashtags"]:
                 tags[t].append(v["score"])
+                if v.get("niche"):
+                    ntags[v["niche"]][t].append(v["score"])
             length["kurz (≤40 Zeichen)" if v["title_len"] <= 40 else "lang (>40 Zeichen)"].append(v["score"])
         result[p] = {
             "rated": len(vs), "ready": True, "median_views": median,
             "best_hours": _rank(hours)[:3],
             "best_weekdays": _rank(days)[:3],
             "best_hashtags": _rank(tags)[:5],
+            "best_hashtags_by_niche": {k: _rank(d)[:5] for k, d in ntags.items()},
             "worst_hashtags": _rank(tags)[-3:][::-1] if len(_rank(tags)) > 5 else [],
             "title_length": _rank(length, 1),
             "best_niches": _rank(niches, 1),
@@ -130,11 +134,14 @@ def best_hour(platforms: list[str], default: int = 18) -> int:
     return default
 
 
-def best_hashtags(platforms: list[str], n: int = 3) -> list[str]:
+def best_hashtags(platforms: list[str], n: int = 3, niche: str | None = None) -> list[str]:
+    """Stärkste Hashtags – nur aus Videos desselben Themas (sonst landet #haushalt unter Glaubens-Videos)."""
+    if not niche:
+        return []
     ins = load_json(INSIGHTS_FILE, {}).get("platforms", {})
     out: list[str] = []
     for p in platforms:
-        for t in ins.get(p, {}).get("best_hashtags") or []:
+        for t in (ins.get(p, {}).get("best_hashtags_by_niche") or {}).get(niche) or []:
             if t["score"] > 1.0 and t["key"] not in out:
                 out.append(t["key"])
     return out[:n]

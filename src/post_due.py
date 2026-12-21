@@ -46,7 +46,7 @@ def with_learned_hashtags(item: dict) -> dict:
     if "auto" not in tags:
         return item
     tags = [t for t in tags if t != "auto"]
-    tags += [t for t in learn.best_hashtags(item.get("platforms", [])) if t not in tags]
+    tags += [t for t in learn.best_hashtags(item.get("platforms", []), niche=item.get("niche")) if t not in tags]
     return {**item, "hashtags": tags}
 
 

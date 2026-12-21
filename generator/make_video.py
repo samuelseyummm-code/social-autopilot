@@ -632,7 +632,7 @@ def main():
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
     tl_path = os.path.join(job, 'timeline.json')
-    for runde in range(2):  # Kontrollrunde: Video anschauen, falsche Bilder verbessern, neu rendern (max. 2 Runden)
+    for runde in range(3):  # Kontrollrunde: Video anschauen, falsche Bilder verbessern, neu rendern (max. 3 Runden)
         if style == 'story':
             fixes = visual_check_story(os.path.join(job, 'video.mp4'), scenes, script)
             if not fixes:

@@ -1,16 +1,15 @@
 # Musik – Quellen und Lizenzen
 
-Alle Tracks von Pixabay Music (pixabay.com/music), Pixabay Content License:
-kostenlos, auch kommerziell, keine Namensnennung nötig. Hinweis: einzelne
-Pixabay-Tracks stehen in der YouTube-Content-ID → bei einem Claim Einspruch
-mit Verweis auf die Pixabay-Lizenz (Track-Link unten).
+Alle Tracks sind selbst erzeugt (Skript tools/musik_erzeugen.py, 2026-12-21).
+Eigene Melodien und Akkordfolgen; nur Tempo, Tonart und Stimmung sind an Vorbildern orientiert.
+Sie stehen in keiner Content-ID-Datenbank, also keine Urheberrechts-Sperren.
+Die Pixabay-Tracks wurden entfernt, weil sie Sperren ausgelöst haben.
 
-| Bereich | Datei | Künstler | Pixabay-ID |
-|---|---|---|---|
-| gym | leberch-up-from-ash-sped-up-616140.mp3 | leberch | 616140 |
-| lifehack | echobeats-timeless-type-beat-315481.mp3 | echobeats | 315481 |
-| lifehack | emand_edroff-forre-del-rio-grande-483499.mp3 | emand_edroff | 483499 |
-| glaube | nesrality-chopin-nocturne-op9-1-remix-7613.mp3 | nesrality (Chopin) | 7613 |
+| Bereich | Datei | Stil |
+|---|---|---|
+| gym | eigen-gym-episch-161bpm.mp3 | episch, fis-Moll, 161 BPM |
+| lifehack | eigen-lifehack-dark-123bpm.mp3 | dunkler Trap/R&B-Beat, f-Moll, 123 BPM |
+| lifehack | eigen-lifehack-locker-108bpm.mp3 | locker, Zupfgitarre, F-Dur, 108 BPM |
+| glaube | eigen-glaube-nocturne-62bpm.mp3 | Nocturne-Stil (Klavier), b-Moll |
 
-Neue Tracks: MP3 in den passenden Ordner legen, hier eintragen und in tracks.json mit Stimmung ("wann") anlegen.
-Der Skript-Schreiber wählt je Video den Track, dessen Stimmung passt (tracks.json); sonst der Standard-Track. Nie zufällig.
+Neu erzeugen: python3 tools/musik_erzeugen.py gym|dark|light|nocturne

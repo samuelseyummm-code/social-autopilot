@@ -1,29 +1,29 @@
 {
   "gym": [
     {
-      "key": "aufstieg",
-      "file": "leberch-up-from-ash-sped-up-616140.mp3",
-      "wann": "episch, aufbauend: alle Gym-Videos",
-      "default": true
+      "key": "episch",
+      "file": "eigen-gym-episch-161bpm.mp3",
+      "default": true,
+      "wann": "episch, aufbauend, 161 BPM: alle Gym-Videos"
     }
   ],
   "lifehack": [
     {
-      "key": "timeless",
-      "file": "echobeats-timeless-type-beat-315481.mp3",
+      "key": "dark",
+      "file": "eigen-lifehack-dark-123bpm.mp3",
       "default": true,
       "wann": "cool, dunkel, treibend: Geheimtricks, Geld, Produktivität, Technik, 'das weiß fast keiner'"
     },
     {
-      "key": "rio",
-      "file": "emand_edroff-forre-del-rio-grande-483499.mp3",
+      "key": "locker",
+      "file": "eigen-lifehack-locker-108bpm.mp3",
       "wann": "leicht, locker, freundlich: Haushalt, Küche, Alltag, entspannte Tipps"
     }
   ],
   "glaube": [
     {
       "key": "nocturne",
-      "file": "nesrality-chopin-nocturne-op9-1-remix-7613.mp3",
+      "file": "eigen-glaube-nocturne-62bpm.mp3",
       "default": true,
       "wann": "ruhig, emotional, Klavier: alle Glaubens-Videos"
     }

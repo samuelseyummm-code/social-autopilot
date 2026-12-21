@@ -535,6 +535,33 @@ Antworte NUR mit JSON: {{"fixes": [{{"szene": <nr>, "problem": "<kurz>", "visual
     return fixes
 
 
+CANDIDATES = int(os.environ.get('SCRIPT_CANDIDATES', '3'))
+
+
+def pick_best(cands, niche):
+    """Jury: bewertet die Kandidaten wie ein strenger Kurzvideo-Redakteur und nimmt den stärksten."""
+    if len(cands) == 1:
+        return cands[0]
+    brief = [{'nr': i, 'titel': c.get('title'), 'erste_saetze': ' '.join(s['say'] for s in c['scenes'][:3]),
+              'ganzer_text': ' '.join(s['say'] for s in c['scenes'])[:2500]} for i, c in enumerate(cands)]
+    prompt = f"""Du bist ein strenger Redakteur für virale Kurzvideos (TikTok/YouTube Shorts, Thema: {niche}, Zielgruppe junge Deutsche).
+Bewerte jeden Kandidaten von 1–10 nach: HOOK (würde man in den ersten 2 Sekunden stehen bleiben?), SPANNUNG (offene Frage bis zur
+Auflösung), NUTZEN (lernt man etwas Konkretes, sofort Anwendbares?), GEFÜHL/GESCHICHTE, und ob das Ende in den Anfang zurückführt (Loop).
+Kandidaten: {json.dumps(brief, ensure_ascii=False)}
+Antworte NUR mit JSON: {{"scores": [{{"nr": <nr>, "punkte": <1-10>, "grund": "<kurz>"}}], "beste": <nr>}}"""
+    try:
+        res = gemini_json(prompt, temperature=0.2)
+        for x in res.get('scores', []):
+            print(f"  Jury Kandidat {x.get('nr')}: {x.get('punkte')}/10 – {x.get('grund')}", file=sys.stderr)
+        best = int(res.get('beste'))
+        if 0 <= best < len(cands):
+            print(f'  Gewählt: Kandidat {best} ({cands[best].get("title")})', file=sys.stderr)
+            return cands[best]
+    except (Exception, SystemExit) as e:
+        print('Jury übersprungen:', e, file=sys.stderr)
+    return cands[0]
+
+
 def qa_check(video):
     """Director-Check (wie scripts/direct.mjs check): zu dunkel, ausgebrannt, Standbild-Strecken, Stille."""
     problems = []
@@ -571,7 +598,10 @@ def main():
     style = a.style if a.style != 'auto' else STYLE_DEFAULT
 
     feedback = None
-    for attempt in range(5):
+    candidates = []  # Qualität vor Menge: bis zu 3 geprüfte Skripte, das beste gewinnt
+    for attempt in range(8):
+        if len(candidates) >= CANDIDATES or (candidates and attempt >= 6):
+            break
         print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
         raw = write_script(a.niche, a.topic, feedback, a.hints, style)
         if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
@@ -594,11 +624,15 @@ def main():
             continue
         rv = review(a.niche, script)
         if rv.get('ok'):
-            break
+            candidates.append(script)
+            print(f'  Kandidat {len(candidates)}: {script.get("title")}', file=sys.stderr)
+            feedback = 'Schreib eine ANDERE Variante: anderer Einstieg, andere Geschichte, gleiche Fakten.'
+            continue
         feedback = '; '.join(rv.get('problems', []))
         print(f'  Prüfung: {feedback}', file=sys.stderr)
-    else:
-        raise SystemExit('Skript hat die Prüfung 5x nicht bestanden')
+    if not candidates:
+        raise SystemExit('Kein Skript hat die Prüfung bestanden')
+    script = pick_best(candidates, a.niche)
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     if style == 'story':

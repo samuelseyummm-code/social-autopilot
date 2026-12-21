@@ -1,13 +1,55 @@
 {
   "info": "Fehler, die die Regie-Kontrolle früher übersehen hat. Werden bei jeder Prüfung mitgeschickt. Neue Lektionen unten anhängen.",
   "lehren": [
-    {"datum": "2026-12-19", "fehler": "Der Satz nannte Schlüssel, Türschloss und Sägeblatt, aber im Bild war nur die Figur zu sehen – kein Gegenstand.", "regel": "Jeder genannte Gegenstand muss als item, doc oder Requisit sichtbar sein."},
-    {"datum": "2026-12-19", "fehler": "Für 'Sägeblatt' wurde eine Lupe gezeigt.", "regel": "Das Emoji muss GENAU den genannten Gegenstand zeigen, kein Ersatzsymbol."},
-    {"datum": "2026-12-19", "fehler": "Lifehack-Video spielte in einer Kirche.", "regel": "Der Ort muss zum Thema und zur Handlung passen."},
-    {"datum": "2026-12-19", "fehler": "Fast nur Nahaufnahmen derselben Figur hintereinander – wirkte wie ein Standbild.", "regel": "Gleiche Einstellung + gleiche Pose wie die Szene davor ist ein Fehler."},
-    {"datum": "2026-12-19", "fehler": "Figur zeigte mit ausgestrecktem Arm aus dem Bild, ohne dass dort etwas war.", "regel": "Zeigen nur, wenn das Ziel (Figur, Gegenstand, Einblendung) sichtbar ist."},
-    {"datum": "2026-12-19", "fehler": "Der Zeige-Arm des Trainers ragte in die andere Figur hinein.", "regel": "Figuren, Arme und Requisiten dürfen sich nicht überschneiden."},
-    {"datum": "2026-12-19", "fehler": "Die einfliegende Rechnung verdeckte genau die Schreck-Reaktion im Gesicht.", "regel": "Einblendungen dürfen nie das Gesicht bei einer Reaktion verdecken."},
-    {"datum": "2026-12-19", "fehler": "Die Kontrolle meldete 'alles passt', obwohl mehrere der obigen Fehler im Video waren.", "regel": "Nicht durchwinken: im Zweifel ist es ein Fehler."}
+    {
+      "datum": "2026-12-19",
+      "fehler": "Der Satz nannte Schlüssel, Türschloss und Sägeblatt, aber im Bild war nur die Figur zu sehen – kein Gegenstand.",
+      "regel": "Jeder genannte Gegenstand muss als item, doc oder Requisit sichtbar sein."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Für 'Sägeblatt' wurde eine Lupe gezeigt.",
+      "regel": "Das Emoji muss GENAU den genannten Gegenstand zeigen, kein Ersatzsymbol."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Lifehack-Video spielte in einer Kirche.",
+      "regel": "Der Ort muss zum Thema und zur Handlung passen."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Fast nur Nahaufnahmen derselben Figur hintereinander – wirkte wie ein Standbild.",
+      "regel": "Gleiche Einstellung + gleiche Pose wie die Szene davor ist ein Fehler."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Figur zeigte mit ausgestrecktem Arm aus dem Bild, ohne dass dort etwas war.",
+      "regel": "Zeigen nur, wenn das Ziel (Figur, Gegenstand, Einblendung) sichtbar ist."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Der Zeige-Arm des Trainers ragte in die andere Figur hinein.",
+      "regel": "Figuren, Arme und Requisiten dürfen sich nicht überschneiden."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Die einfliegende Rechnung verdeckte genau die Schreck-Reaktion im Gesicht.",
+      "regel": "Einblendungen dürfen nie das Gesicht bei einer Reaktion verdecken."
+    },
+    {
+      "datum": "2026-12-19",
+      "fehler": "Die Kontrolle meldete 'alles passt', obwohl mehrere der obigen Fehler im Video waren.",
+      "regel": "Nicht durchwinken: im Zweifel ist es ein Fehler."
+    },
+    {
+      "datum": "2026-12-21",
+      "fehler": "Handy-/Dokument-Einblendung verdeckte den Kopf; die Korrektur der Kontrolle änderte nur Pose/Einstellung und der Fehler blieb in Runde 2.",
+      "regel": "Wenn eine Einblendung das Gesicht verdeckt: Einblendung in eine EIGENE Szene ohne Nahaufnahme verlegen oder shot 'wide' wählen – nicht nur die Pose ändern."
+    },
+    {
+      "datum": "2026-12-21",
+      "fehler": "Mehrere Szenen hintereinander zeigten dieselbe stehende Figur in gleicher Einstellung (Monotonie in 8 Szenen).",
+      "regel": "Jede Szene braucht etwas Neues: andere Einstellung, andere Pose, eine Einblendung oder eine zweite Figur."
+    }
   ]
 }

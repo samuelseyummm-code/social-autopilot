@@ -170,7 +170,8 @@ def story_clean(script, niche=None):
         if run > 2:
             v['shot'] = 'medium' if len(v['chars']) > 1 else 'wide'; run = 0
         sig = (v['loc'], v['shot'], tuple((c['who'], c['pose']) for c in v['chars']), (v['overlay'] or {}).get('kind'))
-        if sig == prev:
+        same_frame = prev and prev[1] == v['shot'] and prev[2] == sig[2] and not v['overlay']
+        if sig == prev or same_frame:
             v['shot'] = {'close': 'medium', 'medium': 'wide', 'wide': 'close'}[v['shot']]
         prev = (v['loc'], v['shot'], tuple((c['who'], c['pose']) for c in v['chars']), (v['overlay'] or {}).get('kind'))
     return script
@@ -183,14 +184,20 @@ def api_key():
 TEXT_FALLBACKS = ['gemini-2.5-flash', 'gemini-flash-lite-latest']
 
 
+_OVERLOAD = {}
+
+
 def gemini_json(prompt, temperature=0.9, images=None):
     """Fragt Gemini; ist ein Modell überlastet (503/429/500), wird das nächste versucht."""
     last = None
-    for model in [TEXT_MODEL] + TEXT_FALLBACKS:
+    models = [TEXT_MODEL] + TEXT_FALLBACKS
+    models = sorted(models, key=lambda m: _OVERLOAD.get(m, 0) >= 2)  # mehrfach überlastete Modelle nach hinten
+    for model in models:
         try:
             return _gemini_json(prompt, temperature, model, images)
         except _Busy as e:
             last = e
+            _OVERLOAD[model] = _OVERLOAD.get(model, 0) + 1
             print(f'  {model} überlastet, nehme nächstes Modell', file=sys.stderr)
     raise SystemExit(f'Gemini-Fehler: alle Modelle überlastet ({last})')
 

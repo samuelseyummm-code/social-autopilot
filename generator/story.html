@@ -274,7 +274,7 @@ function stampCanvas(txt) { const key = 'S' + txt; if (OVC[key]) return OVC[key]
   const c = mk(w, 160), g = c.getContext('2d'); g.strokeStyle = '#d9232e'; g.fillStyle = '#d9232e'; g.lineWidth = 10; rr(g, 10, 10, w - 20, 140, 18); g.stroke(); g.font = '700 70px Fred'; g.textAlign = 'center'; g.fillText(txt, w / 2, 106);
   g.globalCompositeOperation = 'destination-out'; seed = 42; for (let i = 0; i < 240; i++) { g.beginPath(); g.arc(rnd() * w, rnd() * 160, 1 + rnd() * 4, 0, 7); g.fill(); } return (OVC[key] = c); }
 function flyIn(l, dur, draw) { const p = prog(l, .25, .8); if (p <= 0) return; const out = 1 - prog(l, dur - .25, dur), a = antic(p);
-  ctx.save(); ctx.globalAlpha = sm(Math.min(p * 2, out * 3)); ctx.translate(lerp(1350, 540, a), lerp(1650, 600, a)); ctx.scale(.88, .88); ctx.rotate(lerp(.5, -.05, eio(p)) + .05 * settle(l, .8, 9, 4)); draw(); ctx.restore(); }
+  ctx.save(); ctx.globalAlpha = sm(Math.min(p * 2, out * 3)); ctx.translate(lerp(1350, 540, a), lerp(1650, 500, a)); ctx.scale(.74, .74); ctx.rotate(lerp(.5, -.05, eio(p)) + .05 * settle(l, .8, 9, 4)); draw(); ctx.restore(); }
 function overlay(ov, l, dur, sc) {
   if (!ov) return; const k = ov.kind;
   if (k === 'doc') flyIn(l, dur, () => { const c = docCanvas(ov); ctx.drawImage(c, -330, -c.height / 2);

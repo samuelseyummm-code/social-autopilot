@@ -1384,5 +1384,26 @@
     "scheduled": true,
     "scheduled_for": "2026-12-22T08:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-trizeps-fehler-beim-bankdrucken",
+    "platform": "youtube",
+    "title": "Der Trizeps-Fehler beim Bankdrücken",
+    "at": "2026-12-21T21:31:30.472856+01:00",
+    "status": "ok",
+    "remote_id": "MUijxGpPpOY",
+    "url": "https://youtu.be/MUijxGpPpOY"
+  },
+  {
+    "id": "der-geheime-schrank-trick",
+    "platform": "tiktok",
+    "title": "Der geheime Schrank-Trick",
+    "at": "2026-12-21T21:31:30.472856+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "buffer_post_id": "6b298ca9b3e9514a6a5b4e83",
+    "scheduled": true,
+    "scheduled_for": "2026-12-22T11:30:00.000Z",
+    "url": null
   }
 ]

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T21:11+01:00",
+  "generated_at": "2026-12-21T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3957,
       "views_prev_7d": 8037,
-      "posts": 69
+      "posts": 70
     },
     "tiktok": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 2363,
       "views_prev_7d": 728,
-      "posts": 53
+      "posts": 54
     },
     "instagram": {
       "followers": null,
@@ -1791,6 +1791,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-trizeps-fehler-beim-bankdrucken",
+      "title": "Der Trizeps-Fehler beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/MUijxGpPpOY",
+      "remote_id": "MUijxGpPpOY",
+      "posted_at": "2026-12-21T21:31:30.472856+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-21T21:31:30.472856+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1856,8 +1882,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 134,
-      "posts": 21
+      "avg_views": 122,
+      "posts": 23
     },
     {
       "hour": 22,
@@ -2985,7 +3011,7 @@
       "engDelta": "+75 % zur Vorwoche",
       "followers": 17,
       "followersDelta": "+8 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -3079,16 +3105,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-trizeps-fehler-beim-bankdrucken",
-        "title": "Der Trizeps-Fehler beim Bankdrücken",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 21.12. 21:30",
-        "body": "Trizeps im Gym richtig trainieren. Machst du diesen einen Fehler beim Drücken auch? Schreib es in die Kommentare!\n#trizeps #bankdrücken #muskelaufbau #fitness #gymfakten",
-        "status": "freigegeben",
-        "at": "2026-12-21T21:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-wahre-grund-fur-deine-unruhe",
         "title": "Der wahre Grund für deine Unruhe",
@@ -3251,13 +3267,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Kabel-Trick",
+          "title": "Der Trizeps-Fehler beim Bankdrücken",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/mNy1p5G-sGc",
-          "posted_at": "2026-12-21T21:10:14.732884+01:00"
+          "url": "https://youtu.be/MUijxGpPpOY",
+          "posted_at": "2026-12-21T21:31:30.472856+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3380,7 +3396,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T21:11+01:00"
+    "updated": "2026-12-21T21:31+01:00"
   },
   "errors": [
     {

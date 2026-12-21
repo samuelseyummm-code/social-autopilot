@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T11:01+01:00",
+  "generated_at": "2026-12-21T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
       "views_7d": 3957,
       "views_prev_7d": 8037,
-      "posts": 66
+      "posts": 67
     },
     "tiktok": {
       "followers": 6,
@@ -1778,6 +1778,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
+      "title": "Vergleiche dich nicht mit dem Erfolg anderer",
+      "platform": "youtube",
+      "url": "https://youtu.be/0AVJckqU4y4",
+      "remote_id": "0AVJckqU4y4",
+      "posted_at": "2026-12-21T12:31:41.628541+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1808,8 +1821,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 190,
-      "posts": 18
+      "avg_views": 180,
+      "posts": 19
     },
     {
       "hour": 14,
@@ -2967,7 +2980,7 @@
       "engDelta": "+75 % zur Vorwoche",
       "followers": 17,
       "followersDelta": "+8 diese Woche",
-      "planned": 7
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -3061,16 +3074,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "vergleiche-dich-nicht-mit-dem-erfolg-and",
-        "title": "Vergleiche dich nicht mit dem Erfolg anderer",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 21.12. 12:30",
-        "body": "Vergleiche dich nicht ständig mit anderen, das raubt dir nur deine eigene Kraft. Welcher Bereich fällt dir dabei am schwersten?\n#glaube #hoffnung #stärke #alltag #motivation",
-        "status": "freigegeben",
-        "at": "2026-12-21T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-kabel-trick",
         "title": "Der geheime Kabel-Trick",
@@ -3243,13 +3246,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Griff-Fehler beim Kreuzheben",
+          "title": "Vergleiche dich nicht mit dem Erfolg anderer",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/S-sHJA3Igug",
-          "posted_at": "2026-12-21T09:31:40.983940+01:00"
+          "url": "https://youtu.be/0AVJckqU4y4",
+          "posted_at": "2026-12-21T12:31:41.628541+01:00"
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
@@ -3372,7 +3375,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T11:01+01:00"
+    "updated": "2026-12-21T12:31+01:00"
   },
   "errors": [
     {

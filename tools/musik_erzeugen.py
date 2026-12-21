@@ -181,5 +181,52 @@ def nocturne(name,D=100):
             T.put('pad',t0,pad([c+12 for c in ch],bar+.3,1200,1.0),1)
     mix(T,{'lh':(.55,(2.8,.35)),'rh':(.75,(2.8,.35)),'drm':(.3,(1.0,.15)),'hat':(.08,None),'pad':(.2,(2.5,.4))},name)
 
+# ---------- 5) OLDSCHOOL HIP-HOP (Boom-Bap): 90 BPM, geswingte 16tel, harte Kick/Snare, Vinyl-Knistern,
+#              jazzige Rhodes-Akkorde (Moll-7), Kontrabass-artiger Bass, kurze Bläser-Stabs. Eigene Akkorde/Melodien.
+def rhodes(ms,dur,v=1.0):
+    n=int(dur*SR);t=np.arange(n)/SR;x=np.zeros(n)
+    for m in ms:
+        f=mt(m);x+=(np.sin(2*np.pi*f*t+1.1*np.exp(-t*5)*np.sin(2*np.pi*f*t))+.12*np.sin(2*np.pi*f*3*t)*np.exp(-t*6))*np.exp(-t*1.1)
+    trem=1+.08*np.sin(2*np.pi*4.5*t); return x/len(ms)*trem*np.minimum(1,t/0.005)*np.minimum(1,(dur-t)/0.06)*v
+def upright(m,dur):
+    n=int(dur*SR);t=np.arange(n)/SR;f=mt(m)
+    x=np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t)*np.exp(-t*6)+.15*np.sin(6*np.pi*f*t)*np.exp(-t*9)
+    return np.tanh(x*1.2)*np.exp(-t*2.2)*np.minimum(1,t/0.006)*np.minimum(1,(dur-t)/0.04)
+def stab(ms,dur=.28):
+    n=int(dur*SR);t=np.arange(n)/SR;x=np.zeros(n)
+    for m in ms:
+        for d in(-.003,.003):ph=(mt(m)*(1+d)*t)%1;x+=2*ph-1
+    return lp(x,2500)/len(ms)/2*np.exp(-t*7)*np.minimum(1,t/0.01)
+def bkick():
+    n=int(.4*SR);t=np.arange(n)/SR;f=50+90*np.exp(-t*35)
+    return np.tanh(np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*9)*2.2)+lp(rng.standard_normal(n),3000)*np.exp(-t*120)*.35
+def bsnare():
+    n=int(.3*SR);t=np.arange(n)/SR
+    return np.tanh((np.sin(2*np.pi*185*t)*np.exp(-t*30)*.7+lp(hp(rng.standard_normal(n),700),6500)*np.exp(-t*16))*1.6)
+def boombap(name,D=100):
+    T=Track(D);bpm=90;b=60/bpm;bar=4*b;sw=0.16  # Swing
+    prog=[(50,'m7'),(55,'m7'),(48,'M7'),(53,'M7')]  # Dm7 Gm7 Cmaj7 Fmaj7 (eigene Folge, jazzig)
+    q=lambda k:(k//2)*b/2+((k%2)*b/4*(1+sw))  # 16tel mit Swing
+    kick_pat=[0,7,10];snare_pat=[4,12];ghost=[14]
+    nb=int(D/bar)+1
+    for i in range(nb):
+        t0=i*bar;r,qq=prog[i%4];sec=i//4;ch=chord(r+12,qq)
+        T.put('keys',t0,rhodes(ch,b*1.5),1);T.put('keys',t0+q(6),rhodes(ch,b*1.2),.7);T.put('keys',t0+q(11),rhodes([c+12 for c in ch[:3]],b*.9),.5)
+        line=[r-12,r-12,r-5,r-10] if i%2==0 else [r-12,r-9,r-7,r-5]
+        for k,(st,m) in enumerate(zip([0,6,8,13],line)):T.put('bas',t0+q(st),upright(m,b*.9),1 if k==0 else .8)
+        if sec>=1 or i>=2:
+            kp=kick_pat+([15] if i%2 else [])
+            for k in kp:T.put('drm',t0+q(k),bkick(),1)
+            for k in snare_pat:T.put('drm',t0+q(k),bsnare(),.95)
+            for k in ghost:T.put('drm',t0+q(k),bsnare(),.25)
+            for k in range(16):
+                if k%2==0 or k in(3,11):T.put('hat',t0+q(k),hat(k in (6,)),.55 if k%4==0 else .35)
+        if sec>=2 and i%4==3:  # Bläser-Stab als Antwort am Phrasenende
+            for k,o in enumerate([12,13.5,14]):T.put('horn',t0+q(int(o)),stab([62,65,69]),.9 if k==0 else .7)
+        if sec>=3 and i%2==0:  # kurze Melodie (eigene), Rhodes oben
+            for st,m in zip([0,3,6,8,11],[77,76,74,72,74] if i%4==0 else [72,74,76,79,77]):T.put('mel',t0+q(st),rhodes([m],b*.6),1)
+    n=T.N;crk=np.zeros(n);idx=rng.integers(0,n,int(D*35));crk[idx]=rng.uniform(-1,1,len(idx));T.bus['vin']=lp(hp(crk,800),9000)+lp(rng.standard_normal(n),400)*.05
+    mix(T,{'keys':(.5,(1.6,.25)),'bas':(.55,None),'drm':(.85,(0.6,.08)),'hat':(.18,None),'horn':(.3,(1.4,.3)),'mel':(.35,(1.8,.3)),'vin':(.06,None)},name)
+
 w=sys.argv[1]
-{'gym':gym,'dark':dark,'light':light,'nocturne':nocturne}[w](f'/tmp/mg/{w}.mp3')
+{'gym':gym,'dark':dark,'light':light,'nocturne':nocturne,'boombap':boombap}[w](f'/tmp/mg/{w}.mp3')

@@ -152,7 +152,7 @@ def apply_hero(script, hero):
 
 def story_clean(script, niche=None):
     """Story-Stil: nur bekannte Orte/Figuren/Posen; fehlende Werte sinnvoll ergänzen."""
-    last_loc, eigene = 'street_night', posen.names()
+    last_loc, eigene = 'street_night', posen.specs()
     for k, sc in enumerate(script['scenes']):
         v = sc['visual']
         allowed = STORY_NICHE_LOCS.get(niche, STORY_LOCS)
@@ -164,7 +164,7 @@ def story_clean(script, niche=None):
         for c in chars:
             c['who'] = c.get('who') if c.get('who') in STORY_WHO else 'du'
             c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES or c.get('pose') in eigene or posen.is_new(c.get('pose')) else 'stand'
-            if c['pose'] in ('lift', 'curl') and loc not in ('gym', 'park'):
+            if (c['pose'] in ('lift', 'curl') or posen.nur_gym(eigene.get(c['pose']))) and loc not in ('gym', 'park'):
                 c['pose'] = 'stand'  # keine Hanteln in Küche, Büro oder Kirche
             c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
         v['chars'] = chars
@@ -399,6 +399,23 @@ def fill_verses(script, niche):
             s['visual']['text'] = text
             s['visual']['ref'] = ref
     return script
+
+
+def woerter(script):
+    return sum(len(s['say'].split()) for s in script['scenes'])
+
+
+def verlaengern(niche, script, n_words):
+    """Zu kurzes Skript ausbauen statt neu schreiben – neue Versuche werden sonst oft wieder zu kurz."""
+    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 230 bis 250.
+Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (240 - n_words) // 10)} neue Szenen ein
+(konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
+Jede neue Szene hat "say" (8–12 Wörter) und "visual" im selben Format wie die vorhandenen. "payoff" zählt danach neu.
+Skript: {json.dumps(script, ensure_ascii=False)}
+Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.6)
+    ok = isinstance(r, dict) and isinstance(r.get('scenes'), list) and all(
+        isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip() for x in r['scenes'])
+    return {**script, **r} if ok and len(r['scenes']) >= len(script['scenes']) else script
 
 
 def review(niche, script):
@@ -862,7 +879,13 @@ def main():
             continue
         raw['scenes'] = good
         script = fill_verses(raw, a.niche)
-        n_words = sum(len(s['say'].split()) for s in script['scenes'])
+        n_words = woerter(script)
+        for _ in range(2):
+            if not 100 <= n_words < 200:
+                break
+            print(f'  {n_words} Wörter, wird ausgebaut', file=sys.stderr)
+            script = verlaengern(a.niche, script, n_words)
+            n_words = woerter(script)
         if n_words < 200:  # unter ca. 75 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
             feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 225 sein (Video über 85 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
             print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)

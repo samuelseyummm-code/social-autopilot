@@ -210,6 +210,7 @@ TEXT_FALLBACKS = ['gemini-2.5-flash', 'gemini-flash-lite-latest']
 
 
 _OVERLOAD = {}
+_LEER = set()  # Modelle, deren Tageskontingent heute aufgebraucht ist
 
 
 def gemini_json(prompt, temperature=0.9, images=None):
@@ -217,7 +218,11 @@ def gemini_json(prompt, temperature=0.9, images=None):
     last = None
     models = [TEXT_MODEL] + TEXT_FALLBACKS
     models = sorted(models, key=lambda m: _OVERLOAD.get(m, 0) >= 2)  # mehrfach überlastete Modelle nach hinten
+    if all(m in _LEER for m in models):
+        raise SystemExit('Gemini-Tageskontingent bei allen Modellen aufgebraucht (wird gegen 9 Uhr zurückgesetzt)')
     for model in models:
+        if model in _LEER:
+            continue
         try:
             return _gemini_json(prompt, temperature, model, images)
         except _Busy as e:
@@ -249,6 +254,9 @@ def _gemini_json(prompt, temperature, model, images=None):
         except urllib.error.HTTPError as e:
             roh = e.read().decode()
             msg = roh[:300]
+            if e.code == 429 and 'PerDay' in roh:  # Warten hilft heute nicht mehr, jeder Versuch kostet nur Zeit
+                _LEER.add(model)
+                raise _Busy('429 Tageskontingent leer')
             if e.code in (429, 500, 503):
                 if attempt < 3:
                     time.sleep(15 * (attempt + 1)); continue

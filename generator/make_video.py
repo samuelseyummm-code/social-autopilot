@@ -610,6 +610,11 @@ Antworte NUR mit JSON: {{"szenen": [{{"szene": <nr>, "punkte": <1-10>, "fehler":
 
 
 CANDIDATES = int(os.environ.get('SCRIPT_CANDIDATES', '3'))
+# Jeder Kandidat bekommt eine ANDERE Hook-Art, damit die Jury wirklich verschiedene Ansätze vergleicht
+HOOK_STYLES = [
+    'Schreib eine KOMPLETT ANDERE Variante zum gleichen Thema. Hook-Art: SCHOCK-ZAHL oder überraschender Fakt im ersten Satz (z. B. "9 von 10 machen …", "Nach 3 Wochen …"). Andere Geschichte als vorher.',
+    'Schreib eine KOMPLETT ANDERE Variante zum gleichen Thema. Hook-Art: PROVOKANTE BEHAUPTUNG, die man nicht glauben will (z. B. "Hör auf, X zu machen."). Andere Geschichte als vorher.',
+    'Schreib eine KOMPLETT ANDERE Variante zum gleichen Thema. Hook-Art: MITTEN IN DER SZENE starten, mit Konflikt (z. B. "Es knackt in deiner Schulter – mitten im Satz."). Andere Geschichte als vorher.']
 SCRIPT_BUDGET = int(os.environ.get('SCRIPT_BUDGET_S', '900'))  # max. 15 Minuten fürs Kandidaten-Sammeln
 
 
@@ -771,7 +776,7 @@ def main():
         if rv.get('ok'):
             candidates.append(script)
             print(f'  Kandidat {len(candidates)}: {script.get("title")}', file=sys.stderr)
-            feedback = 'Schreib eine ANDERE Variante: anderer Einstieg, andere Geschichte, gleiche Fakten.'
+            feedback = HOOK_STYLES[len(candidates) % len(HOOK_STYLES)]
             continue
         feedback = '; '.join(rv.get('problems', []))
         print(f'  Prüfung: {feedback}', file=sys.stderr)

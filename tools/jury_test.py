@@ -18,7 +18,7 @@ for attempt in range(8):
     sc = m.fill_verses(raw, niche)
     rv = m.review(niche, sc)
     if rv.get('ok'):
-        cands.append(sc); feedback = 'Schreib eine ANDERE Variante: anderer Einstieg, andere Geschichte, gleiche Fakten.'
+        cands.append(sc); feedback = m.HOOK_STYLES[(len(cands) - 1) % len(m.HOOK_STYLES)]
         print(f'Kandidat {len(cands) - 1}: {sc["title"]}\n  Einstieg: ' + ' '.join(s['say'] for s in sc['scenes'][:2]), file=sys.stderr)
     else:
         feedback = '; '.join(rv.get('problems', []))

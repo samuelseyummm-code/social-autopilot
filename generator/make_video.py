@@ -223,7 +223,7 @@ def gemini_json(prompt, temperature=0.9, images=None):
         except _Busy as e:
             last = e
             _OVERLOAD[model] = _OVERLOAD.get(model, 0) + 1
-            print(f'  {model} überlastet, nehme nächstes Modell', file=sys.stderr)
+            print(f'  {model} überlastet ({e}), nehme nächstes Modell', file=sys.stderr)
     raise SystemExit(f'Gemini-Fehler: alle Modelle überlastet ({last})')
 
 
@@ -247,11 +247,13 @@ def _gemini_json(prompt, temperature, model, images=None):
             txt = ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
             return json.loads(txt)
         except urllib.error.HTTPError as e:
-            msg = e.read().decode()[:300]
+            roh = e.read().decode()
+            msg = roh[:300]
             if e.code in (429, 500, 503):
                 if attempt < 3:
                     time.sleep(15 * (attempt + 1)); continue
-                raise _Busy(f'{e.code}')
+                grund = ', '.join(sorted(set(re.findall(r'"quotaId": *"([^"]+)"', roh)))) or msg[:120].replace('\n', ' ')
+                raise _Busy(f'{e.code} {grund}')
             if e.code == 404:
                 raise _Busy('404 Modell unbekannt')
             raise SystemExit(f'Gemini-Fehler {e.code}: {msg}')

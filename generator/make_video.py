@@ -13,6 +13,7 @@ DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, DIR)
 from timing import align, norm, whisper_words  # noqa: E402
 import gemini_tts  # noqa: E402
+import posen  # noqa: E402
 
 TEXT_MODEL = 'gemini-flash-latest'
 WHISPER_MODEL = os.environ.get('WHISPER_MODEL') or os.path.expanduser('~/Downloads/friday-tony-stark-demo-main/whisper_models/ggml-small.bin')
@@ -50,7 +51,7 @@ STORY_TYPES = """STIL: Zeichentrick-Geschichte. Erzähle das Thema als kleine Ge
 wie ein animierter Kurzfilm. Der Erzähler spricht dich direkt an ("Du stehst im Gym …"). Fakten und Tipps stecken IN der Geschichte.
 "visual" jeder Szene (alle Felder kurz!):
 {"loc":"<street_night|gym|kitchen|bedroom|office|church|park>","shot":"<wide|medium|close>","trans":"<cut|whip>",
- "chars":[{"who":"<du|freund|opa|frau|trainer>","pose":"<stand|point|facepalm|shrug|think|lift|curl|pray|phone|cheer|walk|sit|pockets>","expr":"<neutral|happy|sad|shock|angry|worried|think>"}],
+ "chars":[{"who":"<du|freund|opa|frau|trainer>","pose":"<Name aus POSEN oder neu:Handlung>","expr":"<neutral|happy|sad|shock|angry|worried|think>"}],
  "focus":<0 oder 1>, "overlay": null ODER eins von:
    {"kind":"bubble","text":"<max 6 Wörter direkte Rede>","from":<0|1>}
    {"kind":"doc","head":"<Absender, max 4 Wörter>","title":"<1–2 Wörter>","rows":[["<Feld>","<Wert>"],… max 3],"highlight":<Zeile 0-2>,"stamp":"<1–2 Wörter>"}
@@ -62,6 +63,8 @@ wie ein animierter Kurzfilm. Der Erzähler spricht dich direkt an ("Du stehst im
 REGIE-REGELN: 1–2 Figuren pro Szene. Der Ort bleibt mehrere Szenen gleich und wechselt nur, wenn die Geschichte den Ort wechselt.
 Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Reaktion) → medium (zwei Figuren reden). "trans":"whip" bei Ortswechsel oder Überraschung, sonst "cut".
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
+POSEN: stand, point, facepalm, shrug, think, lift (Hantel über Kopf, nur gym/park), curl (Kurzhanteln, nur gym/park), pray, phone, cheer, walk, sit, pockets; {POSEN}.
+NEUE POSE: Tut die Figur im Satz etwas, das KEINE dieser Posen zeigt, schreib "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", z. B. "neu:ölt eine Pfanne mit Papier ein" – sie wird dann gezeichnet. Höchstens 4 verschiedene pro Video, nur für die wichtigsten Handlungen. Keine feinen Fingerbewegungen, kein Berühren anderer Figuren.
 GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er als "item" zu sehen sein. Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
 KÖRPER & TECHNIK: Geht es um einen Körperteil oder eine Technik (Ellenbogen, Hohlkreuz, Bauch anspannen, Winkel), zeige es: passende Pose (lift/curl/point auf die Stelle) PLUS item (💪 🦴 🫁 📐) oder number (z. B. "45 Grad"). Nur eine stehende Figur reicht NICHT.
 NEUE FIGUREN nur mit Einführung: Eine Figur, die neu auftaucht, muss im Satz vorgestellt werden ("Dein Trainer sagt …"); keine Figur taucht ohne Grund auf.
@@ -149,7 +152,7 @@ def apply_hero(script, hero):
 
 def story_clean(script, niche=None):
     """Story-Stil: nur bekannte Orte/Figuren/Posen; fehlende Werte sinnvoll ergänzen."""
-    last_loc = 'street_night'
+    last_loc, eigene = 'street_night', posen.names()
     for k, sc in enumerate(script['scenes']):
         v = sc['visual']
         allowed = STORY_NICHE_LOCS.get(niche, STORY_LOCS)
@@ -160,7 +163,9 @@ def story_clean(script, niche=None):
         chars = [c for c in (v.get('chars') or []) if isinstance(c, dict)][:2] or [{'who': 'du'}]
         for c in chars:
             c['who'] = c.get('who') if c.get('who') in STORY_WHO else 'du'
-            c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES else 'stand'
+            c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES or c.get('pose') in eigene or posen.is_new(c.get('pose')) else 'stand'
+            if c['pose'] in ('lift', 'curl') and loc not in ('gym', 'park'):
+                c['pose'] = 'stand'  # keine Hanteln in Küche, Büro oder Kirche
             c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
         v['chars'] = chars
         ov = v.get('overlay')
@@ -294,6 +299,7 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
     if style == 'story':
         scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l)
+    scene_types = scene_types.replace('{POSEN}', posen.liste())
     tracks = music_tracks(niche)
     music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
                   '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
@@ -583,17 +589,19 @@ def frame_jpg_big(video, t):
                            '-vf', 'scale=540:-1', '-q:v', '4', '-f', 'image2', '-'], capture_output=True).stdout
 
 
-def visual_check_story(video, scenes, script):
+def visual_check_story(video, scenes, script, only=None):
     """Regie-Kontrolle: Pakete zu 6 Szenen, je 2 große Bilder (früh + Mitte), feste Fehler-Checkliste,
-    Punktzahl je Szene. Alles unter 8/10 bekommt ein verbessertes "visual"."""
-    fixes, all_scores = {}, []
-    idx = list(range(len(scenes) - 1))  # letzte Szene = Loop-Kopie der ersten
+    Punktzahl je Szene. Alles unter 8/10 bekommt ein verbessertes "visual". only = nur diese Szenen prüfen.
+    Gibt (Verbesserungen, Punkte je Szene) zurück."""
+    fixes, all_scores = {}, {}
+    idx = [i for i in range(len(scenes) - 1) if only is None or i in only]  # letzte Szene = Loop-Kopie der ersten
     for start in range(0, len(idx), 6):
         part = idx[start:start + 6]
         imgs, info = [], []
         for i in part:
             sc = scenes[i]; d = sc['end'] - sc['start']
-            early = 1.3 if (sc['visual'].get('overlay') or {}).get('kind') == 'number' else min(0.5, d * 0.25)  # Zahl zählt hoch
+            kind = (sc['visual'].get('overlay') or {}).get('kind')  # Zahl zählt hoch, Einblendung fliegt erst herein
+            early = 1.3 if kind == 'number' else 0.9 if kind else min(0.5, d * 0.25)
             for k, t in enumerate((sc['start'] + min(early, d * 0.6), sc['start'] + d * 0.7)):
                 jpg = frame_jpg_big(video, t)
                 if jpg:
@@ -608,7 +616,7 @@ Ziel: nahezu fehlerfrei. Im Zweifel ist es ein Fehler. Du bekommst {len(imgs)} B
 in dieser Reihenfolge: {json.dumps(info, ensure_ascii=False)}
 {STORY_CHECKLIST}
 {regie_lehren()}
-Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES}, expr {STORY_EXPR}, shot wide|medium|close,
+Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES} oder eigene Posen ({posen.liste()}) oder "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", wenn keine passt (wird dann gezeichnet), expr {STORY_EXPR}, shot wide|medium|close,
 overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß als farbiges Emoji) oder null.
 Gib JEDER Szene eine Punktzahl 1–10 (10 = man versteht den Satz sofort am Bild, nichts stört).
 Für jede Szene unter 8: nenne die Fehler-Nummern und gib das komplette verbesserte "visual" im selben Format.
@@ -625,14 +633,75 @@ Antworte NUR mit JSON: {{"szenen": [{{"szene": <nr>, "punkte": <1-10>, "fehler":
                 continue
             if i not in part:
                 continue
-            all_scores.append(pts)
+            all_scores[i] = pts
             if pts < 8 and isinstance(f.get('visual'), dict):
                 f['problem'] = f"{pts:.0f}/10 {f.get('fehler', '')} {f.get('problem', '')}"
                 fixes[i] = f
     if all_scores:
-        print(f'  Regie-Kontrolle: Ø {sum(all_scores) / len(all_scores):.1f}/10, '
-              f'{sum(1 for x in all_scores if x < 8)} von {len(all_scores)} Szenen unter 8', file=sys.stderr)
-    return fixes
+        print(f'  Regie-Kontrolle: Ø {sum(all_scores.values()) / len(all_scores):.1f}/10, '
+              f'{sum(1 for x in all_scores.values() if x < 8)} von {len(all_scores)} Szenen unter 8', file=sys.stderr)
+    return fixes, all_scores
+
+
+def zu_schwach(scores, n_scenes):
+    """Endkontrolle: Grund, warum das Video nicht raus darf, sonst ''."""
+    if len(scores) < n_scenes / 2:
+        return f'nur {len(scores)} von {n_scenes} Szenen geprüft'
+    avg, bad = sum(scores.values()) / len(scores), sum(1 for x in scores.values() if x < 7)
+    if avg < 7.5 or bad > len(scores) / 3:
+        return f'Ø {avg:.1f}/10, {bad} von {len(scores)} Szenen unter 7'
+    return ''
+
+
+def regie(cmd, job, scenes, script, niche, hero, werkstatt):
+    """Kontrollrunden für den Story-Stil: jede Szene behält ihre BESTE geprüfte Version, am Ende wird das fertige
+    Video noch einmal komplett geprüft. Gibt '' zurück oder den Grund, warum es zu schwach ist."""
+    copy = lambda v: json.loads(json.dumps(v))
+    video, tl_path = os.path.join(job, 'video.mp4'), os.path.join(job, 'timeline.json')
+
+    def rendern():
+        scenes[-1]['visual'] = copy(scenes[0]['visual'])  # Loop: Schlussbild = Hook-Bild
+        tl = json.load(open(tl_path, encoding='utf8'))
+        tl['scenes'], tl['poses'] = scenes, posen.specs()
+        json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
+        subprocess.run(cmd, check=True)
+
+    best, only = {}, None  # best: Szene -> (Punkte, visual)
+    for runde in range(3):
+        fixes, scores = visual_check_story(video, scenes, script, only)
+        for i, pts in scores.items():
+            if i not in best or pts > best[i][0]:
+                best[i] = (pts, copy(scenes[i]['visual']))
+            else:
+                print(f'Szene {i}: Korrektur nicht besser ({pts:.0f} statt {best[i][0]:.0f}), alte Version bleibt', file=sys.stderr)
+                scenes[i]['visual'] = copy(best[i][1])
+        for i in (only or set()) - set(scores):  # Prüfung ausgefallen -> keine ungeprüfte Korrektur behalten
+            scenes[i]['visual'] = copy(best[i][1])
+        if runde == 2:
+            break
+        only = set()
+        for i, f in fixes.items():
+            print(f"Regie-Kontrolle Szene {i}: {f.get('problem', '')}", file=sys.stderr)
+            old_ov, new = best[i][1].get('overlay'), f['visual']
+            if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
+                new['overlay'] = old_ov  # Verstext nie ändern
+            if i == 0 and not hook_ok(new):
+                new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
+            new = apply_hero(story_clean({'scenes': [{'visual': new}]}, niche), hero)['scenes'][0]['visual']
+            new = werkstatt.resolve(new)
+            if new != best[i][1]:
+                scenes[i]['visual'] = new
+                only.add(i)
+        if not only:
+            break
+        rendern()
+    rendern()  # Endfassung aus den besten Versionen
+    _, final = visual_check_story(video, scenes, script)
+    # Beide Prüfungen derselben Version mitteln: eine einzelne strenge oder milde Antwort entscheidet nicht allein
+    werte = {i: (final[i] + best[i][0]) / 2 if i in final and i in best else final.get(i, best.get(i, (0,))[0]) for i in set(final) | set(best)}
+    grund = zu_schwach(werte, len(scenes) - 1)
+    print(f"Endkontrolle: {grund or 'bestanden'}" + (f' (Ø {sum(werte.values()) / len(werte):.1f}/10)' if werte else ''), file=sys.stderr)
+    return grund
 
 
 CANDIDATES = int(os.environ.get('SCRIPT_CANDIDATES', '3'))
@@ -818,6 +887,9 @@ def main():
         script = story_clean(script, a.niche)
         hero = pick_hero()
         script = apply_hero(script, hero)
+        werkstatt = posen.Werkstatt(gemini_json, STORY_POSES)
+        for sc in script['scenes']:
+            werkstatt.resolve(sc['visual'])
         print(f'Hauptfigur: {hero}', file=sys.stderr)
     else:
         script = enforce_icons(script)
@@ -842,32 +914,14 @@ def main():
         payoff = -1
     if not 2 <= payoff < len(scenes) - 1:
         payoff = round(len(scenes) * 0.66)
-    json.dump({'theme': n['theme'], 'music': track, 'payoff': payoff, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur},
+    json.dump({'theme': n['theme'], 'music': track, 'payoff': payoff, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur, 'poses': posen.specs() if style == 'story' else {}},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])
     subprocess.run(cmd, check=True)
     tl_path = os.path.join(job, 'timeline.json')
-    for runde in range(3):  # Kontrollrunde: Video anschauen, falsche Bilder verbessern, neu rendern (max. 3 Runden)
-        if style == 'story':
-            fixes = visual_check_story(os.path.join(job, 'video.mp4'), scenes, script)
-            if not fixes:
-                print('Regie-Kontrolle: alle Bilder passen', file=sys.stderr)
-                break
-            for i, f in fixes.items():
-                print(f"Regie-Kontrolle Szene {i}: {f.get('problem', '')}", file=sys.stderr)
-                old_ov, new = scenes[i]['visual'].get('overlay'), f['visual']
-                if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
-                    new['overlay'] = old_ov  # Verstext nie ändern
-                if i == 0 and not hook_ok(new):
-                    new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
-                scenes[i]['visual'] = apply_hero(story_clean({'scenes': [{'visual': new}]}, a.niche), hero)['scenes'][0]['visual']
-            if 0 in fixes:  # Loop: Schlussbild bleibt gleich dem Hook-Bild
-                scenes[-1]['visual'] = json.loads(json.dumps(scenes[0]['visual']))
-            tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
-            json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
-            subprocess.run(cmd, check=True)
-            continue
+    grund = regie(cmd, job, scenes, script, a.niche, hero, werkstatt) if style == 'story' else ''
+    for runde in range(3 if style != 'story' else 0):  # Kontrollrunde Piktogramm-Stil
         fixes = visual_check(os.path.join(job, 'video.mp4'), scenes, script)
         if not fixes:
             print('Bildkontrolle: alle Bilder passen', file=sys.stderr)
@@ -883,7 +937,7 @@ def main():
         tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
         json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
         subprocess.run(cmd, check=True)
-    problems = qa_check(os.path.join(job, 'video.mp4'))
+    problems = qa_check(os.path.join(job, 'video.mp4')) + ([f'Regie: {grund}'] if grund else [])
     if problems:
         print('QUALITÄTS-CHECK: ' + '; '.join(problems), file=sys.stderr)
         if os.environ.get('QA_RETRY'):

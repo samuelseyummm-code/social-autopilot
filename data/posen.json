@@ -1,6 +1,9 @@
 {
   "info": "Posen-Sammlung. Fehlt eine Handlung, entwirft die KI eine neue Pose, prüft sie am Testbild und hängt sie hier an (generator/posen.py).",
   "posen": {
+    "erklaeren": {"text": "erklärt etwas mit beiden Händen", "c": {"hand_r": [31, 52], "hand_r2": [35, 60], "hand_l": [-27, 56], "hand_l2": [-31, 49], "ellbogen": "unten", "tempo": 0.55}},
+    "seitheben": {"text": "macht Seitheben mit Kurzhanteln", "c": {"hand_r": [22, 31], "hand_r2": [51, 66], "hand_l": [-22, 31], "hand_l2": [-51, 66], "ellbogen": "unten", "dinge": [{"emoji": "kurzhantel", "wo": "rechts"}, {"emoji": "kurzhantel", "wo": "links"}], "tempo": 0.45}},
+    "schulterdruecken": {"text": "drückt Kurzhanteln über den Kopf", "c": {"hand_r": [29, 74], "hand_r2": [23, 101], "hand_l": [-29, 74], "hand_l2": [-23, 101], "dinge": [{"emoji": "kurzhantel", "wo": "rechts"}, {"emoji": "kurzhantel", "wo": "links"}], "tempo": 0.45}},
     "dip": {"text": "macht Dips am Barren", "c": {"hand_r": [27, 42], "hand_l": [-27, 42], "fest": true, "tief": -3, "tief2": 13, "beine": "haengen", "geraet": "barren", "tempo": 0.45}},
     "kniebeuge": {"text": "macht Kniebeugen mit der Langhantel", "c": {"hand_r": [27, 66], "hand_l": [-27, 66], "ellbogen": "unten", "tief": 0, "tief2": 16, "geraet": "hantelstange", "tempo": 0.4}},
     "klimmzug": {"text": "macht Klimmzüge an der Stange", "c": {"hand_r": [25, 112], "hand_l": [-25, 112], "fest": true, "tief": 1, "tief2": -20, "beine": "haengen", "geraet": "stange", "tempo": 0.4}},

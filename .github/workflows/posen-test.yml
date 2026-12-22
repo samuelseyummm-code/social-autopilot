@@ -9,7 +9,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 170
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       WUENSCHE: ${{ inputs.wuensche }}
@@ -27,7 +27,8 @@ jobs:
           npm ci --prefix generator
       - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: whisper-small-v1 }
-      - run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python tools/posen_test.py
+      - if: ${{ inputs.wuensche != '-' }}
+        run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python tools/posen_test.py
       - if: ${{ inputs.video != '' }}
         run: GEN_OUT="$PWD/test/video" CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "$VIDEO"
       - if: always()
@@ -38,6 +39,6 @@ jobs:
       - name: Ergebnis auf Zweig test-ausgabe legen
         if: always()
         run: |
-          cd test && find . -name '*.wav' -delete && git init -q -b test-ausgabe && git add -A
+          cd test && find . -name '*.wav' -delete && git init -q -b "test-ausgabe-$VIDEO" && git add -A
           git -c user.name=social-autopilot -c user.email=actions@users.noreply.github.com commit -qm "Testausgabe"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" test-ausgabe
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "test-ausgabe-$VIDEO"

@@ -4,13 +4,13 @@ import json, os, re, subprocess, sys, tempfile, time, unicodedata
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 FILE = os.environ.get('POSEN_FILE') or os.path.join(os.path.dirname(DIR), 'data', 'posen.json')
-MAX_NEU = int(os.environ.get('POSEN_MAX_NEU', '4'))          # neue Posen pro Video
+MAX_NEU = int(os.environ.get('POSEN_MAX_NEU', '2'))          # neue Posen pro Video
 BUDGET = int(os.environ.get('POSEN_BUDGET_S', '600'))        # Sekunden pro Video
 MIN_PUNKTE = 7
 BEINE = ('stehen', 'gehen', 'sitzen', 'knien', 'haengen')
-GERAETE = ('barren', 'stange', 'hantelstange', 'tisch')
-DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel')  # gezeichnet in story.html (DING)
-ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌'}
+GERAETE = ('barren', 'stange', 'hantelstange', 'tisch')  # die KI-Entwürfe; 'spuele' und 'kleiderstange' nur in BEWEGUNG
+DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel', 'brett', 'holzbrett', 'streichholz', 'handy')  # gezeichnet in story.html (DING)
+ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌', 'brett': '🪵', 'holzbrett': '🪵', 'streichholz': '🔥', 'handy': '📱'}
 WO = ('rechts', 'links', 'beide', 'tisch', 'boden')
 
 SCHEMA = """KOORDINATEN: x 0 = Körpermitte, + = rechts im Bild, - = links. y 0 = Boden, 37 = Hüfte, 50 = Bauch, 66 = Schulter, 85 = Gesicht, 100 = Haare.
@@ -28,6 +28,69 @@ FELDER:
  "tempo": Bewegungen pro Sekunde, 0 = still, normal 0.4 bis 1.2"""
 
 
+# Geprüfte Bewegungen, in die jeder Gegenstand passt: "mach:<bewegung>:<ding>" oder "mach:<bewegung>:<ding>><ziel>".
+# Die KI wählt nur Bewegung + Gegenstand; Arme und Körper stimmen dadurch immer.
+def _t(d, g=1.2, **k):
+    return {'emoji': d, 'groesse': g, **k}
+
+
+L_TISCH = [-26, 41]
+BEWEGUNG = {
+    'zeigen': ('hält den Gegenstand hoch', lambda d, z: {'hand_r': [33, 69], 'hand_r2': [35, 73], 'hand_l': [-21, 34], 'dinge': [_t(d, 1.7, wo='rechts')], 'tempo': .5}),
+    'ansehen': ('hält ihn mit beiden Händen vor sich', lambda d, z: {'hand_r': [15, 51], 'hand_l': [-15, 51], 'hand_r2': [15, 54], 'hand_l2': [-15, 54], 'ellbogen': 'unten', 'dinge': [_t(d, 1.6, wo='beide')], 'tempo': .4}),
+    'riechen': ('riecht daran (Geruch sichtbar)', lambda d, z: {'hand_r': [13, 58], 'hand_l': [-13, 58], 'hand_r2': [13, 61], 'hand_l2': [-13, 61], 'ellbogen': 'unten', 'effekt': 'duft', 'dinge': [_t(d, 1.2, wo='beide')], 'tempo': .5}),
+    'streuen': ('streut es auf das Ziel', lambda d, z: {'hand_r': [16, 65], 'hand_r2': [10, 65], 'hand_l': L_TISCH, 'geraet': 'tisch', 'effekt': 'korn', 'dinge': [_t(d, 1.2, wo='rechts', dreh=-155), _t(z or 'brett', 1.8, wo='tisch', x=6)], 'tempo': 1.6}),
+    'giessen': ('gießt es in/auf das Ziel', lambda d, z: {'hand_r': [22, 63], 'hand_r2': [21, 65], 'hand_l': L_TISCH, 'geraet': 'tisch', 'effekt': 'strahl', 'dinge': [_t(d, 1.4, wo='rechts', dreh=-115), _t(z or 'glas', 1.3, wo='tisch', x=8, vorne=True)], 'tempo': .5}),
+    'reiben': ('reibt damit über das Ziel', lambda d, z: {'hand_r': [-4, 45], 'hand_r2': [20, 45], 'hand_l': L_TISCH, 'neigung': -2, 'neigung2': 5, 'geraet': 'tisch', 'dinge': [_t(d, 1.0, wo='rechts'), _t(z or 'brett', 2, wo='tisch', x=8)], 'tempo': 1.1}),
+    'schrubben': ('schrubbt kräftig mit Schaum', lambda d, z: {'hand_r': [-4, 45], 'hand_r2': [20, 45], 'hand_l': L_TISCH, 'neigung': -4, 'neigung2': 8, 'geraet': 'tisch', 'effekt': 'schaum', 'dinge': [_t(d, 1.0, wo='rechts'), _t(z or 'brett', 2, wo='tisch', x=8)], 'tempo': 1.6}),
+    'abspuelen': ('spült es unter dem Wasserhahn ab', lambda d, z: {'hand_r': [13, 47], 'hand_l': [-13, 47], 'hand_r2': [15, 49], 'hand_l2': [-11, 49], 'geraet': 'spuele', 'dinge': [_t(d, 1.2, wo='beide')], 'tempo': .8}),
+    'ruehren': ('rührt damit im Ziel', lambda d, z: {'hand_r': [14, 66], 'hand_r2': [4, 66], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.3, wo='rechts', dreh=-135, haengt=True), _t(z or 'topf', 1.9, wo='tisch', x=8, vorne=True)], 'tempo': 1}),
+    'schneiden': ('schneidet das Ziel', lambda d, z: {'hand_r': [25, 63], 'hand_r2': [22, 54], 'hand_l': [-16, 43], 'geraet': 'tisch', 'dinge': [_t(d, 1.7, wo='rechts', dreh=90, dx=-.3, dy=.3), _t(z or 'brett', 1.6, wo='tisch', x=2)], 'tempo': 1.4}),
+    'hinstellen': ('stellt es auf den Tisch', lambda d, z: {'hand_r': [22, 60], 'hand_r2': [16, 44], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.5, wo='rechts')], 'tempo': .5}),
+    'hineinlegen': ('legt es in das Ziel', lambda d, z: {'hand_r': [10, 66], 'hand_r2': [7, 52], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.1, wo='rechts', haengt=True), _t(z or '📦', 1.7, wo='tisch', x=6, vorne=True)], 'tempo': .6}),
+    'wegwerfen': ('wirft es in den Mülleimer', lambda d, z: {'hand_r': [38, 62], 'hand_r2': [39, 48], 'hand_l': [-20, 34], 'neigung': 2, 'neigung2': 8, 'dinge': [_t(d, 1.2, wo='rechts', haengt=True), _t('🗑️', 1.6, wo='boden', x=42)], 'tempo': .6}),
+    'verbinden': ('steckt/hält es an das Ziel in der anderen Hand', lambda d, z: {'hand_r': [31, 56], 'hand_r2': [9, 56], 'hand_l': [-12, 54], 'ellbogen': 'unten', 'dinge': [_t(z or 'handy', 1.4, wo='links'), _t(d, 1.1, wo='rechts')], 'tempo': .6}),
+    'vergleichen': ('vergleicht zwei Dinge, je eins pro Hand', lambda d, z: {'hand_r': [33, 72], 'hand_r2': [33, 60], 'hand_l': [-33, 60], 'hand_l2': [-33, 72], 'dinge': [_t(d, 1.5, wo='rechts'), _t(z or '❓', 1.5, wo='links')], 'tempo': .5}),
+    'oeffnen': ('dreht/öffnet es', lambda d, z: {'hand_l': [-6, 45], 'hand_r': [-3, 63], 'hand_r2': [9, 63], 'ellbogen': 'unten', 'dinge': [_t(d, 1.4, wo='beide')], 'tempo': .9}),
+    'spruehen': ('sprüht es auf das Ziel', lambda d, z: {'hand_r': [22, 60], 'hand_r2': [22, 62], 'hand_l': L_TISCH, 'geraet': 'tisch', 'effekt': 'nebel', 'dinge': [_t(d, 1.3, wo='rechts'), _t(z or 'brett', 1.5, wo='tisch', x=-12)], 'tempo': 1}),
+    'aufhaengen': ('hängt es an die Kleiderstange', lambda d, z: {'hand_r': [30, 66], 'hand_r2': [38, 88], 'hand_l': [-21, 34], 'geraet': 'kleiderstange', 'dinge': [_t(d, 2, wo='rechts', haengt=True)], 'tempo': .45}),
+}
+# "mach:spueren:<körperteil>" – Hand an die Stelle, roter Punkt pulsiert
+KOERPER = {'schulter': ([13, 63], [16, 64]), 'brust': ([5, 56], [2, 57]), 'bauch': ([6, 46], [0, 46]), 'nacken': ([12, 72], [9, 70]),
+           'ruecken': ([10, 42], [14, 41]), 'ellbogen': ([14, 52], [21, 50]), 'handgelenk': ([10, 48], [17, 47]), 'huefte': ([10, 40], [14, 39]), 'knie': ([13, 31], [7, 20])}
+
+
+def baustein(pose):
+    """'mach:streuen:🧂>brett' -> (name, spec) oder None."""
+    m = re.match(r'\s*mach:([a-zäöüß]+):([^>]+?)(?:\s*>\s*(.+?))?\s*$', pose, re.I) if isinstance(pose, str) else None
+    if not m:
+        return None
+    b = m[1].lower().translate(str.maketrans({'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss'}))
+    d, z = m[2].strip(), (m[3] or '').strip() or None
+    if b == 'spueren':
+        k = d.lower().translate(str.maketrans({'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss'}))
+        if k not in KOERPER:
+            return None
+        h, p = KOERPER[k]
+        c = {'hand_l': h, 'hand_l2': [h[0] - 2, h[1] + 1], 'hand_r': [24, 36] if k not in ('ellbogen', 'handgelenk') else [18, 46], 'effekt': 'puls', 'punkt': p, 'tempo': .7}
+        if k == 'knie':
+            c.update(tief=6, neigung=8)
+        return f'mach:spueren:{k}', c
+    d, z = (x.lower() if x and x.lower() in DINGE else x for x in (d, z))
+    if b not in BEWEGUNG or not (d in DINGE or ist_emoji(d)):
+        return None
+    if z and not (z in DINGE or ist_emoji(z)):
+        z = None
+    return f'mach:{b}:{d}' + (f'>{z}' if z else ''), BEWEGUNG[b][1](d, z)
+
+
+def bau_liste():
+    return '; '.join(f'{k} = {v[0]}' for k, v in BEWEGUNG.items()) + '; spueren = Hand an schmerzende/arbeitende Stelle, statt Ding eins von: ' + ', '.join(KOERPER)
+
+
+FERTIG = {}  # in diesem Video benutzte Bausteine: name -> spec
+
+
 def load():
     try:
         return json.load(open(FILE, encoding='utf8'))
@@ -40,7 +103,7 @@ def names():
 
 
 def specs():
-    return {k: v['c'] for k, v in load()['posen'].items()}
+    return {**{k: v['c'] for k, v in load()['posen'].items()}, **FERTIG}
 
 
 def nur_gym(c):
@@ -211,6 +274,12 @@ class Werkstatt:
 
     def resolve(self, visual):
         for ch in visual.get('chars') or []:
+            b = baustein(ch.get('pose'))
+            if b:
+                FERTIG[b[0]] = b[1]
+                ch['pose'] = b[0]
+                self._ohne_doppel(visual)
+                continue
             if not is_new(ch.get('pose')):
                 continue
             text = re.sub(r'\s+', ' ', ch['pose'][4:]).strip()[:80]
@@ -225,6 +294,15 @@ class Werkstatt:
                     self.used += time.time() - t0
             name, emoji = self.done[key]
             ch['pose'] = name or 'stand'
-            if not name and emoji and not visual.get('overlay'):  # lieber den Gegenstand groß als eine falsche Pose
-                visual['overlay'] = {'kind': 'item', 'emoji': emoji, 'text': ''}
+            if not name and emoji:  # Entwurf gescheitert: Gegenstand wenigstens in der Hand zeigen
+                b = baustein(f'mach:ansehen:{emoji}')
+                FERTIG[b[0]] = b[1]
+                ch['pose'] = b[0]
+                self._ohne_doppel(visual)
         return visual
+
+    @staticmethod
+    def _ohne_doppel(visual):
+        """Gegenstand ist schon in der Hand: kleines Symbol weg, dafür rückt die Kamera näher (Hook behält sein Symbol)."""
+        if (visual.get('overlay') or {}).get('kind') == 'item' and not visual.get('hook') and len(visual.get('chars') or []) == 1:
+            visual['overlay'] = None

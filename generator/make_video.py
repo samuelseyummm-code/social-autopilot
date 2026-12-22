@@ -122,7 +122,8 @@ Antworte NUR mit JSON: {{"icons": ["<Emoji für nr 0>", "..."]}}"""
 
 STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'story')  # 'story' = Zeichentrick-Geschichte
 STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
-STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer']
+STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer', 'athlet', 'mentor', 'charmeur']
+HEROES = ['athlet', 'mentor', 'charmeur']  # Hauptfigur im Wechsel – nie dieselbe zweimal hintereinander
 STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', 'pray', 'phone', 'cheer', 'walk', 'sit', 'pockets']
 STORY_EXPR = ['neutral', 'happy', 'sad', 'shock', 'angry', 'worried', 'think']
 
@@ -130,6 +131,20 @@ STORY_EXPR = ['neutral', 'happy', 'sad', 'shock', 'angry', 'worried', 'think']
 STORY_NICHE_LOCS = {'gym': ['gym', 'park', 'street_night', 'kitchen', 'bedroom'],
                     'lifehack': ['kitchen', 'bedroom', 'office', 'street_night', 'park', 'gym'],
                     'glaube': STORY_LOCS}
+
+
+def pick_hero():
+    last = next((h.get('hero') for h in reversed(history()) if h.get('hero')), None)
+    return HEROES[(HEROES.index(last) + 1) % len(HEROES)] if last in HEROES else HEROES[0]
+
+
+def apply_hero(script, hero):
+    """'du' (die Hauptfigur der Geschichte) wird in diesem Video von der gewählten Hauptfigur gespielt."""
+    for sc in script['scenes']:
+        for c in sc['visual'].get('chars') or []:
+            if c.get('who') == 'du':
+                c['who'] = hero
+    return script
 
 
 def story_clean(script, niche=None):
@@ -765,8 +780,12 @@ def main():
     script = pick_best(candidates, a.niche)
 
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
+    hero = None
     if style == 'story':
         script = story_clean(script, a.niche)
+        hero = pick_hero()
+        script = apply_hero(script, hero)
+        print(f'Hauptfigur: {hero}', file=sys.stderr)
     else:
         script = enforce_icons(script)
         script = assign_poses(script)
@@ -807,7 +826,7 @@ def main():
                 old_ov, new = scenes[i]['visual'].get('overlay'), f['visual']
                 if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
                     new['overlay'] = old_ov  # Verstext nie ändern
-                scenes[i]['visual'] = story_clean({'scenes': [{'visual': new}]}, a.niche)['scenes'][0]['visual']
+                scenes[i]['visual'] = apply_hero(story_clean({'scenes': [{'visual': new}]}, a.niche), hero)['scenes'][0]['visual']
             tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
             json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
             subprocess.run(cmd, check=True)
@@ -841,7 +860,7 @@ def main():
 
     caption = script['caption'].strip() + '\n\n' + ' '.join(script.get('hashtags', [])[:8])
     open(os.path.join(job, 'caption.txt'), 'w', encoding='utf8').write(caption)
-    h = history(); h.append({'niche': a.niche, 'title': script['title'], 'job': os.path.basename(job), 'created': stamp, 'style': style})
+    h = history(); h.append({'niche': a.niche, 'title': script['title'], 'job': os.path.basename(job), 'created': stamp, 'style': style, 'hero': hero})
     json.dump(h, open(HISTORY, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(os.path.join(job, 'video.mp4'))
 

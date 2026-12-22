@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T12:31+01:00",
+  "generated_at": "2026-12-22T13:26+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
-      "views_7d": 4079,
+      "views_7d": 4113,
       "views_prev_7d": 8102,
       "posts": 72
     },
     "tiktok": {
-      "followers": 6,
-      "followers_7d": 3,
-      "views_7d": 2772,
+      "followers": 7,
+      "followers_7d": 4,
+      "views_7d": 2878,
       "views_prev_7d": 730,
       "posts": 61
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-22",
-      "youtube": 187,
-      "tiktok": 411,
+      "youtube": 221,
+      "tiktok": 517,
       "instagram": 0
     }
   ],
@@ -369,7 +369,7 @@
       "url": "https://youtu.be/qGkGBLAA7xs",
       "remote_id": "qGkGBLAA7xs",
       "posted_at": "2026-12-20T09:31:37.766443+01:00",
-      "views": 350,
+      "views": 354,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -792,6 +792,19 @@
       "engagement": 1.3
     },
     {
+      "id": "der-wasser-vakuum-trick",
+      "title": "Der Wasser-Vakuum-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/0RifUiaW6kI",
+      "remote_id": "0RifUiaW6kI",
+      "posted_at": "2026-12-20T12:31:42.892793+01:00",
+      "views": 78,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.6
+    },
+    {
       "id": "der-geheime-kabel-trick",
       "title": "Der geheime Kabel-Trick",
       "platform": "tiktok",
@@ -818,19 +831,6 @@
       "engagement": 2.6
     },
     {
-      "id": "der-wasser-vakuum-trick",
-      "title": "Der Wasser-Vakuum-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/0RifUiaW6kI",
-      "remote_id": "0RifUiaW6kI",
-      "posted_at": "2026-12-20T12:31:42.892793+01:00",
-      "views": 76,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.6
-    },
-    {
       "id": "der-geheime-fensterputz-trick",
       "title": "Der geheime Fensterputz-Trick",
       "platform": "tiktok",
@@ -844,12 +844,38 @@
       "engagement": 13.3
     },
     {
+      "id": "der-griff-fehler-beim-kreuzheben",
+      "title": "Der Griff-Fehler beim Kreuzheben",
+      "platform": "youtube",
+      "url": "https://youtu.be/S-sHJA3Igug",
+      "remote_id": "S-sHJA3Igug",
+      "posted_at": "2026-12-21T09:31:40.983940+01:00",
+      "views": 75,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.7
+    },
+    {
       "id": "groll-endlich-loslassen",
       "title": "Groll endlich loslassen",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7720929673743437089",
       "remote_id": "7720929673743437089",
       "posted_at": "2026-12-18T12:31:47.361662+01:00",
+      "views": 74,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.4
+    },
+    {
+      "id": "der-trizeps-fehler-beim-bankdrucken",
+      "title": "Der Trizeps-Fehler beim Bankdrücken",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7721857426433019169",
+      "remote_id": "7721857426433019169",
+      "posted_at": "2026-12-21T21:11:25.208304+01:00",
       "views": 74,
       "likes": 1,
       "comments": 0,
@@ -922,30 +948,17 @@
       "engagement": 12.3
     },
     {
-      "id": "der-griff-fehler-beim-kreuzheben",
-      "title": "Der Griff-Fehler beim Kreuzheben",
-      "platform": "youtube",
-      "url": "https://youtu.be/S-sHJA3Igug",
-      "remote_id": "S-sHJA3Igug",
-      "posted_at": "2026-12-21T09:31:40.983940+01:00",
-      "views": 73,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.7
-    },
-    {
-      "id": "der-trizeps-fehler-beim-bankdrucken",
-      "title": "Der Trizeps-Fehler beim Bankdrücken",
+      "id": "der-wahre-grund-fur-deine-unruhe",
+      "title": "Der wahre Grund für deine Unruhe",
       "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7721857426433019169",
-      "remote_id": "7721857426433019169",
+      "url": "https://www.tiktok.com/video/7722042878389800231",
+      "remote_id": "7722042878389800231",
       "posted_at": "2026-12-21T21:11:25.208304+01:00",
-      "views": 73,
-      "likes": 1,
+      "views": 71,
+      "likes": 5,
       "comments": 0,
       "shares": 0,
-      "engagement": 1.4
+      "engagement": 7.0
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -1227,11 +1240,11 @@
       "url": "https://youtu.be/MUijxGpPpOY",
       "remote_id": "MUijxGpPpOY",
       "posted_at": "2026-12-21T21:31:30.472856+01:00",
-      "views": 42,
+      "views": 47,
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "engagement": 4.8
+      "engagement": 4.3
     },
     {
       "id": "der-geheime-router-trick",
@@ -1312,6 +1325,19 @@
       "engagement": 2.9
     },
     {
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7722089425328409889",
+      "remote_id": "7722089425328409889",
+      "posted_at": "2026-12-21T21:31:30.472856+01:00",
+      "views": 34,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 17.6
+    },
+    {
       "id": "der-geheime-pfannen-trick",
       "title": "Der geheime Pfannen-Trick",
       "platform": "youtube",
@@ -1370,7 +1396,7 @@
       "url": "https://youtu.be/XF8DW1yeg_U",
       "remote_id": "XF8DW1yeg_U",
       "posted_at": "2026-12-09T20:41:21.345815+01:00",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1416,26 +1442,26 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-staubsauger-trick",
-      "title": "Der geheime Staubsauger-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/QmmASUj390I",
-      "remote_id": "QmmASUj390I",
-      "posted_at": "2026-12-17T15:31:40.625881+01:00",
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "eingelaufene-kleidung-retten",
       "title": "Eingelaufene Kleidung retten",
       "platform": "youtube",
       "url": "https://youtu.be/9Um6IvyR-lA",
       "remote_id": "9Um6IvyR-lA",
       "posted_at": "2026-12-21T21:10:14.732884+01:00",
-      "views": 10,
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-staubsauger-trick",
+      "title": "Der geheime Staubsauger-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/QmmASUj390I",
+      "remote_id": "QmmASUj390I",
+      "posted_at": "2026-12-17T15:31:40.625881+01:00",
+      "views": 15,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1453,6 +1479,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 22.2
+    },
+    {
+      "id": "angst-vor-der-zukunft",
+      "title": "Angst vor der Zukunft",
+      "platform": "youtube",
+      "url": "https://youtu.be/--6GIVPY4cM",
+      "remote_id": "--6GIVPY4cM",
+      "posted_at": "2026-12-15T12:31:31.836132+01:00",
+      "views": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     },
     {
       "id": "test-001",
@@ -1474,19 +1513,6 @@
       "url": "https://youtu.be/ZRMyEIunbGQ",
       "remote_id": "ZRMyEIunbGQ",
       "posted_at": "2026-12-09T21:12:00+01:00",
-      "views": 8,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "angst-vor-der-zukunft",
-      "title": "Angst vor der Zukunft",
-      "platform": "youtube",
-      "url": "https://youtu.be/--6GIVPY4cM",
-      "remote_id": "--6GIVPY4cM",
-      "posted_at": "2026-12-15T12:31:31.836132+01:00",
       "views": 8,
       "likes": 0,
       "comments": 0,
@@ -1520,6 +1546,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-kabel-trick",
+      "title": "Der geheime Kabel-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/mNy1p5G-sGc",
+      "remote_id": "mNy1p5G-sGc",
+      "posted_at": "2026-12-21T21:10:14.732884+01:00",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "brot-richtig-einfrieren",
       "title": "brot-richtig-einfrieren",
       "platform": "youtube",
@@ -1533,25 +1572,25 @@
       "engagement": 0.0
     },
     {
-      "id": "wenn-die-eigenen-fehler-dich-festhalten",
-      "title": "Wenn die eigenen Fehler dich festhalten",
+      "id": "der-wahre-grund-fur-deine-unruhe",
+      "title": "Der wahre Grund für deine Unruhe",
       "platform": "youtube",
-      "url": "https://youtu.be/BtO6hykiO1U",
-      "remote_id": "BtO6hykiO1U",
-      "posted_at": "2026-12-16T21:31:35.453320+01:00",
-      "views": 4,
+      "url": "https://youtu.be/jeSEnjkUaDw",
+      "remote_id": "jeSEnjkUaDw",
+      "posted_at": "2026-12-22T09:31:36.688492+01:00",
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-kabel-trick",
-      "title": "Der geheime Kabel-Trick",
+      "id": "wenn-die-eigenen-fehler-dich-festhalten",
+      "title": "Wenn die eigenen Fehler dich festhalten",
       "platform": "youtube",
-      "url": "https://youtu.be/mNy1p5G-sGc",
-      "remote_id": "mNy1p5G-sGc",
-      "posted_at": "2026-12-21T21:10:14.732884+01:00",
+      "url": "https://youtu.be/BtO6hykiO1U",
+      "remote_id": "BtO6hykiO1U",
+      "posted_at": "2026-12-16T21:31:35.453320+01:00",
       "views": 4,
       "likes": 0,
       "comments": 0,
@@ -1591,6 +1630,19 @@
       "url": "https://youtu.be/JubfqSobnnA",
       "remote_id": "JubfqSobnnA",
       "posted_at": "2026-12-09T05:05:03.991766+01:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "bananen-langer-frisch-halten",
+      "title": "Bananen länger frisch halten",
+      "platform": "youtube",
+      "url": "https://youtu.be/DdTpWqsqd8Y",
+      "remote_id": "DdTpWqsqd8Y",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -1689,25 +1741,25 @@
       "engagement": 0.0
     },
     {
-      "id": "test-001",
-      "title": "Social Autopilot – Testvideo",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717400965489462550",
-      "remote_id": "7717400965489462550",
-      "posted_at": "2026-12-06T22:11:33.478271+01:00",
-      "views": 0,
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/aTnNe5sh4kM",
+      "remote_id": "aTnNe5sh4kM",
+      "posted_at": "2026-12-22T12:31:36.314856+01:00",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
     },
     {
-      "id": "bananen-langer-frisch-halten",
-      "title": "Bananen länger frisch halten",
-      "platform": "youtube",
-      "url": "https://youtu.be/DdTpWqsqd8Y",
-      "remote_id": "DdTpWqsqd8Y",
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "id": "test-001",
+      "title": "Social Autopilot – Testvideo",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717400965489462550",
+      "remote_id": "7717400965489462550",
+      "posted_at": "2026-12-06T22:11:33.478271+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1793,32 +1845,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-wahre-grund-fur-deine-unruhe",
-      "title": "Der wahre Grund für deine Unruhe",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-21T21:11:25.208304+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-schrank-trick",
-      "title": "Der geheime Schrank-Trick",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-21T21:31:30.472856+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-dip-fehler-im-gym",
       "title": "Der Dip Fehler im Gym",
       "platform": "tiktok",
@@ -1897,32 +1923,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-wahre-grund-fur-deine-unruhe",
-      "title": "Der wahre Grund für deine Unruhe",
-      "platform": "youtube",
-      "url": "https://youtu.be/jeSEnjkUaDw",
-      "remote_id": "jeSEnjkUaDw",
-      "posted_at": "2026-12-22T09:31:36.688492+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-schrank-trick",
-      "title": "Der geheime Schrank-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/aTnNe5sh4kM",
-      "remote_id": "aTnNe5sh4kM",
-      "posted_at": "2026-12-22T12:31:36.314856+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-kassenbon-pruf-trick",
       "title": "Der geheime Kassenbon-Prüf-Trick",
       "platform": "tiktok",
@@ -1969,7 +1969,7 @@
     },
     {
       "hour": 12,
-      "avg_views": 172,
+      "avg_views": 173,
       "posts": 20
     },
     {
@@ -2004,7 +2004,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 128,
+      "avg_views": 133,
       "posts": 23
     },
     {
@@ -2018,7 +2018,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-22T06:01+01:00",
+    "updated": "2026-12-22T13:26+01:00",
     "platforms": {
       "youtube": {
         "rated": 60,
@@ -3350,13 +3350,13 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 6851,
-      "reachDelta": "−22 % zur Vorwoche",
-      "eng": 218,
-      "engDelta": "+106 % zur Vorwoche",
-      "followers": 18,
-      "followersDelta": "+9 diese Woche",
-      "planned": 8
+      "reach": 6991,
+      "reachDelta": "−21 % zur Vorwoche",
+      "eng": 229,
+      "engDelta": "+116 % zur Vorwoche",
+      "followers": 19,
+      "followersDelta": "+10 diese Woche",
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -3378,7 +3378,7 @@
             563,
             1215,
             774,
-            187
+            221
           ]
         },
         {
@@ -3390,7 +3390,7 @@
             356,
             429,
             377,
-            411
+            517
           ]
         }
       ]
@@ -3459,46 +3459,6 @@
         "status": "freigegeben",
         "at": "2026-12-22T15:30:00+01:00",
         "video": "videos/der-dip-fehler-im-gym.mp4"
-      },
-      {
-        "id": "der-negativ-wiederholungsfehler",
-        "title": "Der Negativ-Wiederholungsfehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 17:30",
-        "body": "Trainingsfehler im Gym vermeiden und endlich Muskeln aufbauen durch kontrollierte negative Wiederholungen. Achtest du beim Training auf das langsame Ablassen der Gewichte oder lässt du sie fallen?\n#fitness #krafttraining #muskelaufbau #gym #training",
-        "status": "freigegeben",
-        "at": "2026-12-22T17:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "groll-endlich-loslassen-12211320",
-        "title": "Groll endlich loslassen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 18:30",
-        "body": "Vergebung schenkt dir inneren Frieden, wenn Groll und Wut dich festhalten. Fällt es dir schwer, alten Groll loszulassen?\n#vergebung #glaube #frieden #hoffnung #stärke",
-        "status": "freigegeben",
-        "at": "2026-12-22T18:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "der-geheime-pfannen-pflege-trick-12220011",
-        "title": "Der geheime Pfannen-Pflege-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 20:30",
-        "body": "Pfannen richtig reinigen und pflegen. Mit diesem einfachen Trick hält jede beschichtete Pfanne jahrelang. Welcher Haushalts-Trick hat dir am meisten geholfen?\n#haushalt #küche #lifehack #spartrip #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-22T20:30:00+01:00",
-        "video": null
-      },
-      {
-        "id": "der-geheime-pfannen-pflege-trick",
-        "title": "Der geheime Pfannen-Pflege-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 21:30",
-        "body": "Pfanne richtig pflegen und nie wieder anbrennen lassen. Welches Öl nutzt du zum Kochen?\n#haushalt #küche #lifehack #kochen #tipps",
-        "status": "freigegeben",
-        "at": "2026-12-22T21:30:00+01:00",
-        "video": null
       },
       {
         "id": "der-geheime-post-it-trick",
@@ -3643,7 +3603,7 @@
         "label": "YouTube",
         "last": {
           "title": "Der geheime Schrank-Trick",
-          "views": 0,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -3652,8 +3612,8 @@
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
-        "views7": 4079,
-        "views7Delta": "−50 % zur Vorwoche",
+        "views7": 4113,
+        "views7Delta": "−49 % zur Vorwoche",
         "eng7": 32,
         "eng7Delta": "−48 % zur Vorwoche",
         "trend": {
@@ -3676,7 +3636,7 @@
                 563,
                 1215,
                 774,
-                187
+                221
               ]
             }
           ]
@@ -3707,20 +3667,20 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Trizeps-Fehler beim Bankdrücken",
-          "views": 73,
-          "likes": 1,
+          "title": "Der geheime Schrank-Trick",
+          "views": 34,
+          "likes": 6,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7721857426433019169",
-          "posted_at": "2026-12-21T21:11:25.208304+01:00"
+          "url": "https://www.tiktok.com/video/7722089425328409889",
+          "posted_at": "2026-12-21T21:31:30.472856+01:00"
         },
-        "followers": 6,
-        "followersDelta": "+3 diese Woche",
-        "views7": 2772,
-        "views7Delta": "+280 % zur Vorwoche",
-        "eng7": 186,
-        "eng7Delta": "+323 % zur Vorwoche",
+        "followers": 7,
+        "followersDelta": "+4 diese Woche",
+        "views7": 2878,
+        "views7Delta": "+294 % zur Vorwoche",
+        "eng7": 197,
+        "eng7Delta": "+348 % zur Vorwoche",
         "trend": {
           "labels": [
             "Mi",
@@ -3741,7 +3701,7 @@
                 356,
                 429,
                 377,
-                411
+                517
               ]
             }
           ]
@@ -3771,7 +3731,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-22T12:31+01:00"
+    "updated": "2026-12-22T13:26+01:00"
   },
   "errors": [
     {

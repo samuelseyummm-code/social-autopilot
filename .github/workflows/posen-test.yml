@@ -20,7 +20,9 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
-      - run: |
+      - run: python tools/kontingent.py
+      - if: ${{ inputs.video != 'quota' }}
+        run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji fonts-liberation2 fonts-dejavu-core
           pip install -q -r requirements.txt faster-whisper
@@ -29,7 +31,7 @@ jobs:
         with: { path: ~/.cache/huggingface, key: whisper-small-v1 }
       - if: ${{ inputs.wuensche != '-' }}
         run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python tools/posen_test.py
-      - if: ${{ inputs.video != '' }}
+      - if: ${{ inputs.video != '' && inputs.video != 'quota' }}
         run: GEN_OUT="$PWD/test/video" CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "$VIDEO"
       - if: always()
         run: mkdir -p test && cp data/posen.json test/

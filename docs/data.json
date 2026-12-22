@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T21:31+01:00",
+  "generated_at": "2026-12-22T02:19+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
       "followers_7d": 5,
-      "views_7d": 3957,
-      "views_prev_7d": 8037,
+      "views_7d": 3892,
+      "views_prev_7d": 8102,
       "posts": 70
     },
     "tiktok": {
       "followers": 6,
       "followers_7d": 3,
-      "views_7d": 2363,
-      "views_prev_7d": 728,
-      "posts": 54
+      "views_7d": 2361,
+      "views_prev_7d": 730,
+      "posts": 56
     },
     "instagram": {
       "followers": null,
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-22",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-23",
       "youtube": 0,
@@ -202,6 +196,12 @@
       "date": "2026-12-21",
       "youtube": 774,
       "tiktok": 377,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-22",
+      "youtube": 0,
+      "tiktok": 0,
       "instagram": 0
     }
   ],
@@ -1817,9 +1817,40 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-dip-fehler-im-gym",
+      "title": "Der Dip Fehler im Gym",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T02:19:43.666621+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-negativ-wiederholungsfehler",
+      "title": "Der Negativ-Wiederholungsfehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T02:19:43.666621+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
+    {
+      "hour": 2,
+      "avg_views": 0,
+      "posts": 2
+    },
     {
       "hour": 3,
       "avg_views": 38,
@@ -3005,47 +3036,47 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 6320,
-      "reachDelta": "−28 % zur Vorwoche",
-      "eng": 182,
-      "engDelta": "+75 % zur Vorwoche",
+      "reach": 6253,
+      "reachDelta": "−29 % zur Vorwoche",
+      "eng": 180,
+      "engDelta": "+70 % zur Vorwoche",
       "followers": 17,
       "followersDelta": "+8 diese Woche",
-      "planned": 5
+      "planned": 7
     },
     "trend": {
       "labels": [
-        "Di",
         "Mi",
         "Do",
         "Fr",
         "Sa",
         "So",
-        "Mo"
+        "Mo",
+        "Di"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
-            65,
             293,
             111,
             936,
             563,
             1215,
-            774
+            774,
+            0
           ]
         },
         {
           "name": "TikTok",
           "values": [
-            2,
             592,
             211,
             396,
             356,
             429,
-            377
+            377,
+            0
           ]
         }
       ]
@@ -3136,6 +3167,16 @@
         "video": "videos/der-dip-fehler-im-gym.mp4"
       },
       {
+        "id": "der-negativ-wiederholungsfehler",
+        "title": "Der Negativ-Wiederholungsfehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 22.12. 17:30",
+        "body": "Trainingsfehler im Gym vermeiden und endlich Muskeln aufbauen durch kontrollierte negative Wiederholungen. Achtest du beim Training auf das langsame Ablassen der Gewichte oder lässt du sie fallen?\n#fitness #krafttraining #muskelaufbau #gym #training",
+        "status": "freigegeben",
+        "at": "2026-12-22T17:30:00+01:00",
+        "video": null
+      },
+      {
         "id": "groll-endlich-loslassen-12211320",
         "title": "Groll endlich loslassen",
         "type": "Post · YouTube + TikTok",
@@ -3143,6 +3184,16 @@
         "body": "Vergebung schenkt dir inneren Frieden, wenn Groll und Wut dich festhalten. Fällt es dir schwer, alten Groll loszulassen?\n#vergebung #glaube #frieden #hoffnung #stärke",
         "status": "freigegeben",
         "at": "2026-12-22T18:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-geheime-pfannen-pflege-trick-12220011",
+        "title": "Der geheime Pfannen-Pflege-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 22.12. 20:30",
+        "body": "Pfannen richtig reinigen und pflegen. Mit diesem einfachen Trick hält jede beschichtete Pfanne jahrelang. Welcher Haushalts-Trick hat dir am meisten geholfen?\n#haushalt #küche #lifehack #spartrip #alltag",
+        "status": "freigegeben",
+        "at": "2026-12-22T20:30:00+01:00",
         "video": null
       },
       {
@@ -3277,31 +3328,31 @@
         },
         "followers": 11,
         "followersDelta": "+5 diese Woche",
-        "views7": 3957,
-        "views7Delta": "−51 % zur Vorwoche",
-        "eng7": 28,
-        "eng7Delta": "−53 % zur Vorwoche",
+        "views7": 3892,
+        "views7Delta": "−52 % zur Vorwoche",
+        "eng7": 26,
+        "eng7Delta": "−58 % zur Vorwoche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
-                65,
                 293,
                 111,
                 936,
                 563,
                 1215,
-                774
+                774,
+                0
               ]
             }
           ]
@@ -3342,31 +3393,31 @@
         },
         "followers": 6,
         "followersDelta": "+3 diese Woche",
-        "views7": 2363,
-        "views7Delta": "+225 % zur Vorwoche",
+        "views7": 2361,
+        "views7Delta": "+223 % zur Vorwoche",
         "eng7": 154,
         "eng7Delta": "+250 % zur Vorwoche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
               "name": "TikTok",
               "values": [
-                2,
                 592,
                 211,
                 396,
                 356,
                 429,
-                377
+                377,
+                0
               ]
             }
           ]
@@ -3396,7 +3447,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-21T21:31+01:00"
+    "updated": "2026-12-22T02:19+01:00"
   },
   "errors": [
     {

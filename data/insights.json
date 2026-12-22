@@ -1,71 +1,154 @@
 {
-  "updated": "2026-12-21T06:01+01:00",
+  "updated": "2026-12-22T06:01+01:00",
   "platforms": {
     "youtube": {
-      "rated": 55,
+      "rated": 60,
       "ready": true,
-      "median_views": 39,
+      "median_views": 38.0,
       "best_hours": [
         {
           "key": 18,
-          "score": 9.05,
-          "n": 9
+          "score": 8.45,
+          "n": 10
         },
         {
           "key": 12,
-          "score": 7.93,
-          "n": 8
+          "score": 8.34,
+          "n": 9
         },
         {
           "key": 9,
-          "score": 5.82,
-          "n": 8
+          "score": 5.31,
+          "n": 9
         }
       ],
       "best_weekdays": [
         {
           "key": "Sa",
-          "score": 16.18,
-          "n": 5
+          "score": 10.82,
+          "n": 10
         },
         {
           "key": "Fr",
-          "score": 6.62,
+          "score": 6.8,
           "n": 10
         },
         {
           "key": "Do",
-          "score": 5.13,
+          "score": 5.26,
           "n": 7
         }
       ],
       "best_hashtags": [
         {
           "key": "#fitnesswissen",
-          "score": 17.52,
+          "score": 17.98,
           "n": 2
         },
         {
           "key": "#clever",
-          "score": 16.73,
+          "score": 17.18,
           "n": 2
         },
         {
-          "key": "#haushalt",
-          "score": 13.89,
-          "n": 4
+          "key": "#christlichertiktok",
+          "score": 14.13,
+          "n": 2
         },
         {
-          "key": "#christlichertiktok",
-          "score": 13.77,
+          "key": "#putzen",
+          "score": 14.07,
           "n": 2
         },
         {
           "key": "#gymtips",
-          "score": 13.06,
+          "score": 13.4,
           "n": 3
         }
       ],
+      "best_hashtags_by_niche": {
+        "glaube": [
+          {
+            "key": "#christlichertiktok",
+            "score": 14.13,
+            "n": 2
+          },
+          {
+            "key": "#bibelvers",
+            "score": 6.2,
+            "n": 7
+          },
+          {
+            "key": "#hoffnung",
+            "score": 4.1,
+            "n": 12
+          },
+          {
+            "key": "#vergebung",
+            "score": 3.51,
+            "n": 3
+          },
+          {
+            "key": "#glaube",
+            "score": 3.32,
+            "n": 16
+          }
+        ],
+        "lifehack": [
+          {
+            "key": "#clever",
+            "score": 17.18,
+            "n": 2
+          },
+          {
+            "key": "#putzen",
+            "score": 14.07,
+            "n": 2
+          },
+          {
+            "key": "#haushalt",
+            "score": 11.59,
+            "n": 5
+          },
+          {
+            "key": "#putzhacks",
+            "score": 10.54,
+            "n": 2
+          },
+          {
+            "key": "#alltagstricks",
+            "score": 9.94,
+            "n": 4
+          }
+        ],
+        "gym": [
+          {
+            "key": "#fitnesswissen",
+            "score": 17.98,
+            "n": 2
+          },
+          {
+            "key": "#gymtips",
+            "score": 13.4,
+            "n": 3
+          },
+          {
+            "key": "#gymbasics",
+            "score": 12.86,
+            "n": 2
+          },
+          {
+            "key": "#fitnessfehler",
+            "score": 12.86,
+            "n": 2
+          },
+          {
+            "key": "#krafttraining",
+            "score": 6.75,
+            "n": 10
+          }
+        ]
+      },
       "worst_hashtags": [
         {
           "key": "#fitnesstipps",
@@ -86,42 +169,42 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 4.81,
-          "n": 54
+          "score": 4.95,
+          "n": 59
         },
         {
           "key": "lang (>40 Zeichen)",
-          "score": 0.56,
+          "score": 0.58,
           "n": 1
         }
       ],
       "best_niches": [
         {
-          "key": "lifehack",
-          "score": 5.82,
-          "n": 22
+          "key": "gym",
+          "score": 5.99,
+          "n": 15
         },
         {
-          "key": "gym",
-          "score": 5.56,
-          "n": 14
+          "key": "lifehack",
+          "score": 5.86,
+          "n": 25
         },
         {
           "key": "glaube",
-          "score": 3.04,
-          "n": 18
+          "score": 2.95,
+          "n": 19
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 6.9,
+          "score": 7.08,
           "n": 15
         },
         {
           "key": "pictogram",
-          "score": 3.49,
-          "n": 35
+          "score": 3.76,
+          "n": 40
         }
       ],
       "hits": [
@@ -143,7 +226,7 @@
           "views": 915,
           "niche": "glaube",
           "style": null,
-          "score": 23.46
+          "score": 24.08
         },
         {
           "id": "der-geheime-tastatur-trick",
@@ -162,7 +245,7 @@
           "views": 280,
           "niche": "lifehack",
           "style": null,
-          "score": 7.18
+          "score": 7.37
         },
         {
           "id": "geduld-bei-ruckschlagen",
@@ -181,7 +264,7 @@
           "views": 256,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 6.56
+          "score": 6.74
         },
         {
           "id": "kassenbon-trick",
@@ -200,7 +283,7 @@
           "views": 275,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 7.05
+          "score": 7.24
         },
         {
           "id": "wenn-dir-alles-zu-viel-wird",
@@ -219,7 +302,7 @@
           "views": 159,
           "niche": "glaube",
           "style": null,
-          "score": 4.08
+          "score": 4.18
         },
         {
           "id": "schuld-und-vergebung",
@@ -238,7 +321,7 @@
           "views": 395,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 10.13
+          "score": 10.39
         },
         {
           "id": "der-latzug-fehler",
@@ -256,7 +339,7 @@
           "views": 1015,
           "niche": "gym",
           "style": "cartoon",
-          "score": 26.03
+          "score": 26.71
         },
         {
           "id": "stark-bei-kritik",
@@ -275,7 +358,7 @@
           "views": 169,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 4.33
+          "score": 4.45
         },
         {
           "id": "der-geheime-folien-trick",
@@ -294,7 +377,7 @@
           "views": 951,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 24.38
+          "score": 25.03
         },
         {
           "id": "fettige-dosen-sekundenschnell-sauber",
@@ -313,7 +396,7 @@
           "views": 295,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 7.56
+          "score": 7.76
         },
         {
           "id": "der-kadenz-fehler",
@@ -332,7 +415,7 @@
           "views": 831,
           "niche": "gym",
           "style": "pictogram",
-          "score": 21.31
+          "score": 21.87
         },
         {
           "id": "klamotten-ohne-bugeleisen-glatten",
@@ -351,7 +434,7 @@
           "views": 1030,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 26.41
+          "score": 27.11
         },
         {
           "id": "der-kniebeugen-fehler",
@@ -370,7 +453,7 @@
           "views": 474,
           "niche": "gym",
           "style": "pictogram",
-          "score": 12.15
+          "score": 12.47
         },
         {
           "id": "mehr-saft-aus-zitrusfruchten",
@@ -389,7 +472,7 @@
           "views": 88,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 2.26
+          "score": 2.32
         },
         {
           "id": "der-kreatin-fehler",
@@ -408,7 +491,7 @@
           "views": 146,
           "niche": "gym",
           "style": "cartoon",
-          "score": 3.74
+          "score": 3.84
         },
         {
           "id": "matratze-milbenfrei-machen",
@@ -427,7 +510,7 @@
           "views": 316,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 8.1
+          "score": 8.32
         },
         {
           "id": "das-geheimnis-fur-eine-massive-brust",
@@ -446,7 +529,7 @@
           "views": 351,
           "niche": "gym",
           "style": "cartoon",
-          "score": 9.0
+          "score": 9.24
         },
         {
           "id": "der-ruder-fehler",
@@ -466,7 +549,7 @@
           "views": 80,
           "niche": "gym",
           "style": "pictogram",
-          "score": 2.05
+          "score": 2.11
         },
         {
           "id": "der-geheime-etiketten-trick",
@@ -485,7 +568,7 @@
           "views": 1033,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 26.49
+          "score": 27.18
         },
         {
           "id": "der-geheime-backpapier-trick",
@@ -504,7 +587,45 @@
           "views": 460,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 11.79
+          "score": 12.11
+        },
+        {
+          "id": "der-bauchpressen-fehler",
+          "platform": "youtube",
+          "title": "Der Bauchpressen Fehler",
+          "hour": 12,
+          "weekday": 5,
+          "hashtags": [
+            "#bauchtraining",
+            "#sixpack",
+            "#fitness",
+            "#abnehmen",
+            "#muskelaufbau"
+          ],
+          "title_len": 23,
+          "views": 378,
+          "niche": "gym",
+          "style": "pictogram",
+          "score": 9.95
+        },
+        {
+          "id": "der-geheime-backofen-trick",
+          "platform": "youtube",
+          "title": "Der geheime Backofen-Trick",
+          "hour": 21,
+          "weekday": 5,
+          "hashtags": [
+            "#haushaltstipps",
+            "#lifehacks",
+            "#kuechentricks",
+            "#putzhacks",
+            "#alltagstricks"
+          ],
+          "title_len": 26,
+          "views": 506,
+          "niche": "lifehack",
+          "style": "pictogram",
+          "score": 13.32
         }
       ],
       "flops": [
@@ -824,7 +945,7 @@
           "views": 13,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.33
+          "score": 0.34
         },
         {
           "id": "der-geheime-reiverschluss-trick",
@@ -843,7 +964,7 @@
           "views": 17,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.44
+          "score": 0.45
         },
         {
           "id": "dokumente-ohne-schatten-scannen",
@@ -882,88 +1003,190 @@
           "niche": "glaube",
           "style": "pictogram",
           "score": 0.0
+        },
+        {
+          "id": "groll-endlich-loslassen",
+          "platform": "youtube",
+          "title": "Groll endlich loslassen",
+          "hour": 9,
+          "weekday": 5,
+          "hashtags": [
+            "#vergebung",
+            "#glaube",
+            "#innererfrieden",
+            "#bibelvers",
+            "#hoffnung"
+          ],
+          "title_len": 23,
+          "views": 0,
+          "niche": "glaube",
+          "style": "pictogram",
+          "score": 0.0
         }
       ]
     },
     "tiktok": {
-      "rated": 41,
+      "rated": 46,
       "ready": true,
-      "median_views": 70,
+      "median_views": 73.0,
       "best_hours": [
         {
           "key": 15,
-          "score": 1.17,
-          "n": 6
+          "score": 1.14,
+          "n": 7
         },
         {
           "key": 9,
-          "score": 1.14,
-          "n": 3
+          "score": 1.11,
+          "n": 4
         },
         {
-          "key": 11,
-          "score": 1.04,
-          "n": 2
+          "key": 8,
+          "score": 1.0,
+          "n": 7
         }
       ],
       "best_weekdays": [
         {
+          "key": "Sa",
+          "score": 1.09,
+          "n": 7
+        },
+        {
           "key": "Fr",
-          "score": 1.06,
+          "score": 1.02,
           "n": 8
         },
         {
           "key": "Di",
-          "score": 0.99,
+          "score": 0.95,
           "n": 12
-        },
-        {
-          "key": "Mo",
-          "score": 0.97,
-          "n": 2
         }
       ],
       "best_hashtags": [
         {
+          "key": "#kuechentricks",
+          "score": 1.25,
+          "n": 2
+        },
+        {
           "key": "#alltagstricks",
-          "score": 1.26,
+          "score": 1.21,
           "n": 3
         },
         {
           "key": "#putzen",
-          "score": 1.21,
+          "score": 1.16,
+          "n": 2
+        },
+        {
+          "key": "#geldsparen",
+          "score": 1.16,
           "n": 2
         },
         {
           "key": "#haushaltstipps",
-          "score": 1.18,
-          "n": 8
-        },
-        {
-          "key": "#lifehacks",
-          "score": 1.16,
-          "n": 9
-        },
-        {
-          "key": "#putzhacks",
-          "score": 1.11,
-          "n": 2
+          "score": 1.13,
+          "n": 11
         }
       ],
+      "best_hashtags_by_niche": {
+        "glaube": [
+          {
+            "key": "#innererfrieden",
+            "score": 1.09,
+            "n": 2
+          },
+          {
+            "key": "#stärke",
+            "score": 1.0,
+            "n": 3
+          },
+          {
+            "key": "#vergebung",
+            "score": 1.0,
+            "n": 2
+          },
+          {
+            "key": "#alltag",
+            "score": 0.99,
+            "n": 5
+          },
+          {
+            "key": "#ruhe",
+            "score": 0.97,
+            "n": 2
+          }
+        ],
+        "lifehack": [
+          {
+            "key": "#kuechentricks",
+            "score": 1.25,
+            "n": 2
+          },
+          {
+            "key": "#alltagstricks",
+            "score": 1.21,
+            "n": 3
+          },
+          {
+            "key": "#putzen",
+            "score": 1.16,
+            "n": 2
+          },
+          {
+            "key": "#geldsparen",
+            "score": 1.16,
+            "n": 2
+          },
+          {
+            "key": "#haushaltstipps",
+            "score": 1.13,
+            "n": 11
+          }
+        ],
+        "gym": [
+          {
+            "key": "#rückentraining",
+            "score": 1.08,
+            "n": 2
+          },
+          {
+            "key": "#krafttraining",
+            "score": 1.01,
+            "n": 6
+          },
+          {
+            "key": "#fitness",
+            "score": 1.01,
+            "n": 3
+          },
+          {
+            "key": "#fitnesswissen",
+            "score": 0.98,
+            "n": 3
+          },
+          {
+            "key": "#fitnessdeutschland",
+            "score": 0.93,
+            "n": 2
+          }
+        ]
+      },
       "worst_hashtags": [
         {
           "key": "#beintraining",
-          "score": 0.52,
+          "score": 0.5,
           "n": 2
         },
         {
           "key": "#ermutigung",
-          "score": 0.53,
+          "score": 0.51,
           "n": 2
         },
         {
           "key": "#gymtipps",
-          "score": 0.62,
+          "score": 0.6,
           "n": 3
         }
       ],
@@ -971,35 +1194,35 @@
         {
           "key": "kurz (≤40 Zeichen)",
           "score": 0.92,
-          "n": 41
+          "n": 46
         }
       ],
       "best_niches": [
         {
           "key": "lifehack",
-          "score": 1.08,
-          "n": 16
+          "score": 1.05,
+          "n": 19
         },
         {
           "key": "gym",
-          "score": 0.91,
-          "n": 10
+          "score": 0.9,
+          "n": 11
         },
         {
           "key": "glaube",
-          "score": 0.83,
-          "n": 14
+          "score": 0.82,
+          "n": 15
         }
       ],
       "best_styles": [
         {
           "key": "pictogram",
-          "score": 1.05,
-          "n": 29
+          "score": 1.03,
+          "n": 34
         },
         {
           "key": "cartoon",
-          "score": 0.56,
+          "score": 0.54,
           "n": 8
         }
       ],
@@ -1094,7 +1317,7 @@
           "views": 34,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.49
+          "score": 0.47
         }
       ]
     },

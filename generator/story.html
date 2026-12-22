@@ -296,18 +296,18 @@ function stampCanvas(txt) { const key = 'S' + txt; if (OVC[key]) return OVC[key]
 function flyIn(l, dur, draw) { const p = prog(l, .25, .8); if (p <= 0) return; const out = 1 - prog(l, dur - .25, dur), a = antic(p);
   ctx.save(); ctx.globalAlpha = sm(Math.min(p * 2, out * 3)); ctx.translate(lerp(1350, 540, a), lerp(1650, 500, a)); ctx.scale(.74, .74); ctx.rotate(lerp(.5, -.05, eio(p)) + .05 * settle(l, .8, 9, 4)); draw(); ctx.restore(); }
 function overlay(ov, l, dur, sc) {
-  if (!ov) return; const k = ov.kind;
+  if (!ov) return; const k = ov.kind, first = sc === DATA.scenes[0], last = sc === DATA.scenes[DATA.scenes.length - 1]; // Hook: ab Bild 0 groß da, Schlussbild geht nahtlos hinein
   if (k === 'doc') flyIn(l, dur, () => { const c = docCanvas(ov); ctx.drawImage(c, -330, -c.height / 2);
     if (ov.stamp && l > dur * .5) { const q = prog(l, dur * .5, dur * .5 + .16), s = lerp(2.4, 1, eio(q)), st = stampCanvas(String(ov.stamp).toUpperCase().slice(0, 16)); ctx.save(); ctx.translate(40, c.height / 2 - 120); ctx.rotate(-.12); ctx.scale(s, s); ctx.globalAlpha *= sm(q * 2) * .95; ctx.drawImage(st, -st.width / 2, -80); ctx.restore(); } });
   if (k === 'phone') flyIn(l, dur, () => { ctx.fillStyle = '#1d2030'; ctx.strokeStyle = OL; ctx.lineWidth = 8; rr(ctx, -230, -380, 460, 760, 50); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#eef1f8'; rr(ctx, -205, -340, 410, 680, 30); ctx.fill();
     ctx.fillStyle = '#2c3e6b'; ctx.font = '700 34px Fred'; ctx.fillText(String(ov.from || 'Nachricht').slice(0, 18), -180, -280); ctx.font = '600 36px Fred';
     const lines = wrapText(ctx, ov.text || '', 300).slice(0, 6); ctx.fillStyle = '#fff'; rr(ctx, -185, -240, 360, 40 + lines.length * 48, 24); ctx.fill(); ctx.fillStyle = '#1b1b2b'; lines.forEach((ln, i) => ctx.fillText(ln, -160, -190 + i * 48)); });
-  if (k === 'number') { const p = prog(l, .2, .6); if (p <= 0) return; ctx.save(); ctx.translate(540, 560); const s = .5 + .5 * eio(p) + .06 * settle(l, .6); ctx.scale(s, s); ctx.globalAlpha = sm(p * 2) * (1 - prog(l, dur - .2, dur));
-    ctx.font = '700 230px Fred'; ctx.textAlign = 'center'; ctx.lineWidth = 22; ctx.strokeStyle = OL; const v = String(ov.value ?? ''); const shown = /^\d+$/.test(v) ? String(Math.round(Number(v) * eout(prog(l, .2, 1.1)))) : v;
+  if (k === 'number') { const p = first ? 1 : prog(l, .2, .6); if (p <= 0) return; ctx.save(); ctx.translate(540, 560); const s = .5 + .5 * eio(p) + .06 * settle(l, first ? 0 : .6); ctx.scale(s, s); ctx.globalAlpha = sm(p * 2) * (last ? 1 : 1 - prog(l, dur - .2, dur));
+    ctx.font = '700 230px Fred'; ctx.textAlign = 'center'; ctx.lineWidth = 22; ctx.strokeStyle = OL; const v = String(ov.value ?? ''); const shown = /^\d+$/.test(v) ? String(Math.round(Number(v) * (first ? 1 : eout(prog(l, .2, 1.1))))) : v;
     ctx.strokeText(shown + (ov.unit ? ' ' + ov.unit : ''), 0, 0); ctx.fillStyle = '#ffd84a'; ctx.fillText(shown + (ov.unit ? ' ' + ov.unit : ''), 0, 0);
     if (ov.text) { ctx.font = '700 64px Fred'; ctx.lineWidth = 14; ctx.strokeText(String(ov.text).toUpperCase().slice(0, 22), 0, 110); ctx.fillStyle = '#fff'; ctx.fillText(String(ov.text).toUpperCase().slice(0, 22), 0, 110); } ctx.restore(); }
-  if (k === 'item') { const p = prog(l, .2, .65); if (p <= 0) return; const out = 1 - prog(l, dur - .2, dur), a = antic(p);
-    ctx.save(); ctx.translate(540, 560 + (1 - a) * 260 + Math.sin(l * 2.2) * 8 * sm(prog(l, .65, 1.2))); ctx.rotate(.08 * settle(l, .65, 9, 4)); const sc = .55 + .45 * eio(p); ctx.scale(sc, sc); ctx.globalAlpha = sm(Math.min(p * 2, out * 3));
+  if (k === 'item') { const p = first ? 1 : prog(l, .2, .65); if (p <= 0) return; const out = last ? 1 : 1 - prog(l, dur - .2, dur), a = antic(p), big = first || last ? 1.25 : 1;
+    ctx.save(); ctx.translate(540, (big > 1 ? 465 : 560) + (1 - a) * 260 + Math.sin(l * 2.2) * 8 * sm(prog(l, .65, 1.2))); ctx.rotate(.08 * settle(l, first ? 0 : .65, 9, 4)); const z = (.55 + .45 * eio(p)) * big; ctx.scale(z, z); ctx.globalAlpha = sm(Math.min(p * 2, out * 3));
     ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = '#fffaf0'; ctx.beginPath(); ctx.arc(0, 0, 210, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent';
     ctx.strokeStyle = OL; ctx.lineWidth = 10; ctx.stroke(); ctx.strokeStyle = '#ffd84a'; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(0, 0, 186, 0, 7); ctx.stroke();
     ctx.font = '220px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ov.emoji || '❓', 0, 14);

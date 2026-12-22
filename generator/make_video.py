@@ -254,6 +254,31 @@ def _gemini_json(prompt, temperature, model, images=None):
             raise _Busy(type(e).__name__)
 
 
+def hook_ok(v):
+    return (v.get('overlay') or {}).get('kind') in ('item', 'number')
+
+
+def ensure_hook(script):
+    """Erstes Bild zeigt immer groß das Problem/Ergebnis – nie nur eine stehende Figur (Zuschauer gehen nach 1 s)."""
+    v = script['scenes'][0]['visual']
+    if hook_ok(v):
+        return script
+    ov = {}
+    try:
+        ov = gemini_json(f"""Erstes Bild eines Kurzvideos. Titel: {script.get('title')}
+Anfang: {' '.join(s['say'] for s in script['scenes'][:3])}
+Welcher GEGENSTAND zeigt das Problem oder Ergebnis auf den ersten Blick? Antworte NUR mit JSON:
+{{"emoji":"<1 gängiges Emoji>","text":"<1–2 Wörter, max. 14 Zeichen>"}}""", temperature=0.2)
+    except (Exception, SystemExit) as e:
+        print('  Hook-Bild: Ersatz-Symbol, weil', e, file=sys.stderr)
+    ov = ov if isinstance(ov, dict) else {}
+    emoji = ov.get('emoji')
+    v['overlay'] = {'kind': 'item', 'emoji': emoji if isinstance(emoji, str) and 0 < len(emoji) <= 8 else '⚠️',
+                    'text': str(ov.get('text') or '')[:14]}
+    print(f"Hook-Bild ergänzt: {v['overlay']}", file=sys.stderr)
+    return script
+
+
 def history():
     try:
         return json.load(open(HISTORY, encoding='utf8'))
@@ -279,11 +304,12 @@ Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 
 Regeln:
 - Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
-- Szene 1 = Hook (max. 12 Wörter): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Danach sofort Spannung halten.
+- Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
+- ERSTES BILD (die meisten wischen nach 1 Sekunde weg!): Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
 - 24–32 Szenen (alle 2,5–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
 - Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
 - Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
-- LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Das ist der Grund, warum du nicht wächst." – letzter Satz endet mit "… und genau deshalb" bzw. mit einer Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
+- LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Dein Pulli ist nicht kaputt." – letzter Satz "Also wirf ihn nicht weg, denn:" bzw. eine Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Nie Drama erfinden, das nicht stimmt.
 - Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in \"say\".
 - Alles muss sachlich stimmen. Nichts erfinden.
@@ -620,7 +646,7 @@ SCRIPT_BUDGET = int(os.environ.get('SCRIPT_BUDGET_S', '900'))  # max. 15 Minuten
 
 JURY_RUBRIC = """BEWERTUNGSRASTER (je 1–10, mit festen Ankern):
 HOOK – erste 2 Sekunden:
-  3 = allgemeiner Einstieg ("Heute zeige ich dir …", "Viele Leute …")
+  3 = allgemeiner Einstieg ("Heute zeige ich dir …", "Viele Leute …", "Das ist der Grund, warum …") oder das Problem kommt erst am Satzende
   6 = klares Thema + Frage, aber austauschbar ("Machst du diesen Fehler?")
   9 = konkreter, überraschender Widerspruch oder Einsatz, den man sofort fühlt ("Dein Bankdrücken macht deine Schulter kaputt – und du merkst es erst in 3 Jahren.")
 SPANNUNG – offene Frage bis zur Auflösung:
@@ -784,6 +810,8 @@ def main():
         raise SystemExit('Kein Skript hat die Prüfung bestanden')
     script = pick_best(candidates, a.niche)
 
+    if style == 'story':
+        script = ensure_hook(script)
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     hero = None
     if style == 'story':
@@ -831,7 +859,11 @@ def main():
                 old_ov, new = scenes[i]['visual'].get('overlay'), f['visual']
                 if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
                     new['overlay'] = old_ov  # Verstext nie ändern
+                if i == 0 and not hook_ok(new):
+                    new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
                 scenes[i]['visual'] = apply_hero(story_clean({'scenes': [{'visual': new}]}, a.niche), hero)['scenes'][0]['visual']
+            if 0 in fixes:  # Loop: Schlussbild bleibt gleich dem Hook-Bild
+                scenes[-1]['visual'] = json.loads(json.dumps(scenes[0]['visual']))
             tl = json.load(open(tl_path, encoding='utf8')); tl['scenes'] = scenes
             json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
             subprocess.run(cmd, check=True)

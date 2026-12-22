@@ -870,6 +870,7 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 18:30"
   approved: true
+  skip: true
 
 - id: der-geheime-pfannen-pflege-trick
   drive_id: 1R6gDFrH0y_7HSZhfjg6zzpb8kqg5JdJE
@@ -881,6 +882,7 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 21:30"
   approved: true
+  skip: true
 
 - id: der-negativ-wiederholungsfehler
   drive_id: 1h0g2I7USQXNQHEIuIeYUAtO71usXp9al
@@ -892,6 +894,7 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 17:30"
   approved: true
+  skip: true
 
 - id: der-geheime-pfannen-pflege-trick-12220011
   drive_id: 1tTcCI3VR8fujdj8pLgnag3CAg78pO91k
@@ -903,6 +906,7 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 20:30"
   approved: true
+  skip: true
 
 - id: der-geheime-post-it-trick
   drive_id: 11g9NArGzUFWirtBSnCJrfSzgWeW2Xoz2

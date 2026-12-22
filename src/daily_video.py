@@ -13,6 +13,7 @@ import random
 import shutil
 import subprocess
 import sys
+from collections import Counter
 from datetime import timedelta
 
 import learn
@@ -40,14 +41,20 @@ def free_slots(posts: list) -> list[str]:
     """Alle freien Post-Zeiten ab jetzt bis morgen Abend, z. B. "2026-12-09 12:00"."""
     import post_due
     taken = {post_due.due_time(p).strftime("%Y-%m-%d %H:%M") for p in posts if not p.get("skip")}
+    slots = config().get("slots", ["18:00"])
+    limit = int(config().get("max_per_day") or len(slots))
+    # Alle Videos des Tages zählen, nicht nur gleiche Uhrzeiten: nach der Umstellung von 5 auf 3 Zeiten
+    # kamen am 22.12. sonst 7 Videos zusammen (5 alte + 2 neue Uhrzeiten).
+    per_day = Counter(w[:10] for w in taken)
     current = now()
     out = []
     for i in range(DAYS_AHEAD + 1):
         d = (current.date() + timedelta(days=i)).isoformat()
-        for t in config().get("slots", ["18:00"]):
+        for t in slots:
             when = f"{d} {t}"
-            if when not in taken and when > current.strftime("%Y-%m-%d %H:%M"):
+            if per_day[d] < limit and when not in taken and when > current.strftime("%Y-%m-%d %H:%M"):
                 out.append(when)
+                per_day[d] += 1
     return out
 
 

@@ -59,10 +59,10 @@ const LOC = {
       g.fillStyle = '#2b3263'; g.fillRect(0, 1290, WW, 22); g.filter = 'blur(14px)'; seed = 5;
       for (let i = 0; i < 22; i++) { const x = rnd() * WW, c = rnd() < .6 ? 'rgba(255,190,90,' : 'rgba(120,150,255,'; const r = g.createLinearGradient(0, 1310, 0, 1800); r.addColorStop(0, c + '.42)'); r.addColorStop(1, c + '0)'); g.fillStyle = r; g.fillRect(x, 1310, 28 + rnd() * 30, 420); }
       g.filter = 'none'; } },
-  gym: { tint: 'rgba(255,120,40,.05)', vig: 'rgba(5,5,10,.55)', weather: 'dust', amb: 'room',
-    far(g) { g.fillStyle = '#2b2f38'; g.fillRect(0, 0, WW, H); g.fillStyle = '#343946'; for (let x = 0; x < WW; x += 250) g.fillRect(x, 0, 8, 1300);
+  gym: { tint: 'rgba(255,120,40,.05)', vig: 'rgba(5,5,20,.32)', weather: 'dust', amb: 'room',
+    far(g) { g.fillStyle = '#56607a'; g.fillRect(0, 0, WW, H); g.fillStyle = '#657089'; for (let x = 0; x < WW; x += 250) g.fillRect(x, 0, 8, 1300);
       for (let x = 60; x < WW; x += 470) { win(g, x, 220, 330, 420, false, '#1d2028', true); }
-      g.fillStyle = '#c8ff3d'; g.font = '700 150px Fred'; g.globalAlpha = .12; g.fillText('POWER', 420, 900); g.globalAlpha = 1;
+      g.fillStyle = '#c8ff3d'; g.font = '700 150px Fred'; g.globalAlpha = .3; g.fillText('POWER', 420, 900); g.globalAlpha = 1;
       for (let x = 120; x < WW; x += 330) { g.fillStyle = '#fff6d8'; rr(g, x, 60, 200, 26, 12); g.fill(); glow(g, x + 100, 80, 300, 'rgba(255,240,200,', .35); } },
     mid(g) { // Hantelablage + Rack + Spiegel
       g.fillStyle = 'rgba(180,210,255,.10)'; g.fillRect(0, 760, WW, 520); g.fillStyle = 'rgba(255,255,255,.08)'; for (let x = 0; x < WW; x += 300) { g.save(); g.translate(x, 760); g.transform(1, 0, -.4, 1, 0, 0); g.fillRect(0, 0, 40, 520); g.restore(); }
@@ -72,7 +72,7 @@ const LOC = {
       g.fillStyle = '#5b606e'; for (const x of [980, 1300]) { g.fillRect(x, 640, 26, 650); g.strokeRect(x, 640, 26, 650); }
       g.fillStyle = '#9aa0ad'; g.fillRect(940, 900, 420, 16); g.strokeRect(940, 900, 420, 16);
       for (const x of [955, 1320]) { g.fillStyle = '#d33a3a'; rr(g, x - 18, 830, 36, 156, 10); g.fill(); g.stroke(); } },
-    gnd(g) { floor(g, 1290, '#25282f', '#121418', 'rgba(255,255,255,.035)'); g.fillStyle = 'rgba(200,255,61,.10)'; g.fillRect(0, 1290, WW, 8); } },
+    gnd(g) { floor(g, 1290, '#6d7690', '#4a5168', 'rgba(255,255,255,.07)'); g.fillStyle = 'rgba(200,255,61,.10)'; g.fillRect(0, 1290, WW, 8); } },
   kitchen: { tint: 'rgba(255,170,80,.06)', vig: 'rgba(30,12,0,.5)', weather: 'dust', amb: 'room',
     far(g) { g.fillStyle = '#f0d2a6'; g.fillRect(0, 0, WW, H); win(g, 980, 300, 300, 380, false, '#fff7ea', true);
       g.fillStyle = '#e6c38f'; for (let y = 760; y < 1100; y += 60) for (let x = (y / 60 % 2) * 30; x < WW; x += 60) { g.fillRect(x + 2, y + 2, 56, 56); } },
@@ -224,6 +224,7 @@ function emo(g, e, x, y, size, rot) {
   g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); g.font = `${Math.round(size)}px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#000'; g.fillText(e, 0, 0); g.restore(); }
 function gear(g, K) { const c = K.c, R = K.hand[1], L = K.hand[-1], steel = '#9aa0ad';
   if (c.geraet === 'barren') for (const h of [L, R]) { g.fillStyle = steel; rr(g, h.x - 13, h.y, 26, -h.y + 10, 8); g.fill(); g.stroke(); rr(g, h.x - 50, h.y - 4, 100, 30, 12); g.fill(); g.stroke(); }
+  if (c.geraet === 'latzug') { g.fillStyle = steel; rr(g, -18, -190, 36, 180, 8); g.fill(); g.stroke(); g.fillStyle = '#b3262e'; rr(g, -190, -222, 380, 52, 20); g.fill(); g.stroke(); }
   if (c.geraet === 'stange') { const y = (L.y + R.y) / 2; g.fillStyle = steel; for (const x of [-345, 320]) { rr(g, x, y, 25, -y + 10, 8); g.fill(); g.stroke(); } rr(g, -360, y - 12, 720, 26, 12); g.fill(); g.stroke(); }
   if (c.geraet === 'tisch' || c.geraet === 'spuele') { const y = -36 * U; g.fillStyle = '#8b6343'; for (const x of [-300, 270]) { rr(g, x, y + 20, 30, -y, 6); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -340, y, 680, 44, 12); g.fill(); g.stroke();
     (c.dinge || []).filter(d => d.wo === 'tisch' && !d.vorne).forEach((d, i) => aufTisch(g, d, i)); }
@@ -234,6 +235,8 @@ function armsK(g, C, K, bw) { const ends = {}; // Hände: 'fest' = am Gerät ver
   for (const sd of [1, -1]) { const T = K.c.fest || (K.c.geraet === 'tisch' || K.c.geraet === 'spuele') ? toBody(K.hand[sd]) : K.hand[sd], sx = sd * 140 * bw, down = K.c.ellbogen === 'unten';
     const r = joint(sx, -590, T.x, T.y, 175, 165, (A, B) => down ? A.y > B.y : sd * A.x > sd * B.x); limb(g, sx, -590, r.j.x, r.j.y, 76 * bw, C.coat); limb(g, r.j.x, r.j.y, r.e.x, r.e.y, 68 * bw, C.coat, 0); ends[sd] = r.e; }
   const hand = e => { g.fillStyle = C.skin; g.beginPath(); g.arc(e.x, e.y, 34, 0, 7); g.fill(); g.stroke(); };
+  if (K.c.geraet === 'latzug') { const y = (ends[1].y + ends[-1].y) / 2; g.strokeStyle = OL; g.lineWidth = 12; g.beginPath(); g.moveTo(0, y - 60); g.lineTo(0, -1800); g.stroke(); g.lineWidth = 8; g.fillStyle = '#c3cad6'; g.beginPath(); g.moveTo(-34, y); g.lineTo(0, y - 66); g.lineTo(34, y); g.closePath(); g.stroke();
+    g.beginPath(); g.moveTo(-390, y + 46); g.lineTo(-300, y); g.lineTo(300, y); g.lineTo(390, y + 46); g.lineWidth = 34; g.stroke(); g.strokeStyle = '#c3cad6'; g.lineWidth = 18; g.stroke(); g.strokeStyle = OL; g.lineWidth = 8; }
   if (K.c.geraet === 'hantelstange') { const x = (ends[1].x + ends[-1].x) / 2, y = (ends[1].y + ends[-1].y) / 2; g.fillStyle = '#9aa0ad'; rr(g, x - 330, y - 12, 660, 24, 10); g.fill(); g.stroke(); for (const sx of [-1, 1]) { g.fillStyle = '#d33a3a'; rr(g, x + sx * 300 - 24, y - 80, 48, 160, 12); g.fill(); g.stroke(); } }
   for (const d of K.c.dinge || []) { const z = 150 * (d.groesse || 1); if (d.wo === 'beide') emo(g, d.emoji, (ends[1].x + ends[-1].x) / 2, (ends[1].y + ends[-1].y) / 2, z * 1.15, d.dreh); else if (d.wo === 'rechts' || d.wo === 'links') { const e = ends[d.wo === 'rechts' ? 1 : -1]; emo(g, d.emoji, e.x + (d.dx || 0) * z, e.y + (d.dy != null ? d.dy : d.haengt ? .42 : -hochstand(d.emoji)) * z, z, d.dreh); } }
   hand(ends[1]); hand(ends[-1]);
@@ -281,7 +284,7 @@ function person(id, x, y, s, t, o) {
     g.fillStyle = 'rgba(255,255,255,.12)'; g.fillRect(-150, -600, 30, 260); }
   if (C.jacket === 'bomber') { g.fillStyle = C.coatDk; rr(g, -185 * bw, -340, 370 * bw, 50, 14); g.fill(); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.25)'; g.lineWidth = 3; for (let x = -170; x < 180; x += 22) { g.beginPath(); g.moveTo(x * bw, -336); g.lineTo(x * bw, -294); g.stroke(); } g.strokeStyle = OL; g.lineWidth = lw;
     g.beginPath(); g.moveTo(0, -640); g.lineTo(0, -340); g.stroke(); g.fillStyle = '#e8862e'; g.fillRect(-14, -640, 28, 40); }
-  if (id === 'trainer') { g.fillStyle = '#fff'; g.font = '700 70px Fred'; g.textAlign = 'center'; g.fillText('COACH', 0, -420); }
+  if (id === 'trainer') { g.fillStyle = '#fff'; g.font = '700 58px Fred'; g.textAlign = 'center'; g.fillText('COACH', 0, -510); }
   g.fillStyle = C.coatDk; g.beginPath(); g.moveTo(-95, -640); g.lineTo(0, -590); g.lineTo(95, -640); g.lineTo(60, -672); g.lineTo(-60, -672); g.closePath(); g.fill(); g.stroke();
   const upper = K && Object.entries(K.hand).some(([, h]) => h.y < -70 * U && Math.abs(h.x) < 17 * U); // Hand am Gesicht -> vor dem Kopf zeichnen
   if (K) { if (TISCH(K)) { const m = g.getTransform(); g.setTransform(root); gear(g, K); g.setTransform(m); } if (!upper) armsK(g, C, K, bw); }

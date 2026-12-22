@@ -341,7 +341,7 @@ Regeln:
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Dein Pulli ist nicht kaputt." – letzter Satz "Also wirf ihn nicht weg, denn:" bzw. eine Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Nie Drama erfinden, das nicht stimmt.
 - Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in \"say\".
-- Alles muss sachlich stimmen. Nichts erfinden.
+- Alles muss sachlich stimmen. Nichts erfinden: KEINE Studien, Institute, Experten oder Prozentwerte nennen, außer sie sind allgemein bekannt und sicher belegt. Keine Versprechen wie "wächst sofort" oder "nie wieder Schmerzen".
 {scene_types}
 {f'Das hat bei unseren Zuschauern bisher funktioniert bzw. nicht funktioniert (beachten!): {hints}' if hints else ''}
 {f'WICHTIG, behebe diese Probleme aus dem letzten Entwurf: {feedback}' if feedback else ''}
@@ -432,7 +432,7 @@ def verlaengern(niche, script, n_words):
     """Zu kurzes Skript ausbauen statt neu schreiben – neue Versuche werden sonst oft wieder zu kurz."""
     r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 230 bis 250.
 Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (240 - n_words) // 10)} neue Szenen ein
-(konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
+(konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres, keine erfundenen Studien oder Zahlen{'' if niche == 'glaube' else ', keine Bibelverse'}. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
 Jede neue Szene hat "say" (8–12 Wörter) und "visual" im selben Format wie die vorhandenen. "payoff" zählt danach neu.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.6)
@@ -443,12 +443,33 @@ Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperatur
 
 def review(niche, script):
     prompt = f"""Prüfe dieses Kurzvideo-Skript ({NICHES[niche]['label']}) streng auf:
-1) sachliche Fehler, Mythen oder übertriebene/irreführende Behauptungen (auch im Titel und Hook – Clickbait ja, aber es muss stimmen), 2) gefährliche oder gesundheitlich riskante Tipps,
+1) sachliche Fehler, Mythen oder übertriebene/irreführende Behauptungen (auch im Titel und Hook – Clickbait ja, aber es muss stimmen),
+2) gefährliche oder gesundheitlich riskante Tipps,
 3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
-4) ob der Hook in Szene 1 wirklich neugierig macht, 6) ob der letzte Satz nahtlos in den Hook übergeht (Loop) und KEIN Abschied/Speichern/Folgen enthält (sonst ok=false), 5) ob jedes "visual" zur gesprochenen Szene passt.
+4) erfundene Belege: Studien, Umfragen, Experten, Institute, Prozentwerte oder genaue Messwerte, die nicht allgemein bekannt und sicher belegt sind – auch in den Einblendungen (doc, number),
+5) einen schwachen Hook in Szene 1 (macht nicht neugierig),
+6) den letzten Satz: Er soll in den Hook übergehen (Loop) und darf KEIN Abschied/Speichern/Folgen enthalten. Ein nur thematischer Übergang ist in Ordnung.
+Nenne nur echte Fehler, keine Geschmacksfragen. Ob ein Bild zum Satz passt, prüft später jemand anderes – das ist hier KEIN Grund.
 Skript: {json.dumps(script, ensure_ascii=False)}
-Antworte NUR mit JSON: {{"ok": true/false, "problems": ["..."]}}  (ok=false nur bei Punkt 1–3 oder einem schwachen Hook)"""
-    return gemini_json(prompt, temperature=0.2)
+Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
+    r = gemini_json(prompt, temperature=0.2)
+    return r if isinstance(r, dict) else {'ok': False, 'problems': ['Prüfung unlesbar']}
+
+
+def korrigieren(niche, script, problems):
+    """Beanstandetes Skript gezielt verbessern statt wegwerfen; danach wird es neu geprüft."""
+    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) wurde geprüft. Behebe GENAU diese Fehler, lass alles andere wörtlich stehen:
+{json.dumps(problems, ensure_ascii=False)}
+Falsche oder unbelegte Aussagen durch wahre, allgemein bekannte ersetzen – nichts erfinden, keine Studien, keine Prozentwerte. Lässt sich eine Szene nicht retten, ersetze sie durch eine neue mit einem wahren, sicheren Detail zum Thema.
+Mindestens 225 gesprochene Wörter, gleiches Format ("say" + "visual" je Szene, "visual" passt zum Satz).{'' if niche == 'glaube' else ' Keine Bibelverse, keine Kirche.'} Der letzte Satz leitet direkt in Szene 1 über.
+Skript: {json.dumps(script, ensure_ascii=False)}
+Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.3)
+    return {**script, **r} if _szenen_ok(r) and len(r['scenes']) >= 15 else None
+
+
+def _szenen_ok(r):
+    return isinstance(r, dict) and isinstance(r.get('scenes'), list) and all(
+        isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip() for x in r['scenes'])
 
 
 def slugify(s):
@@ -918,12 +939,26 @@ def main():
             print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
             continue
         rv = review(a.niche, script)
+        for _ in range(2):  # erst korrigieren, nur im Notfall neu schreiben
+            if rv.get('ok'):
+                break
+            print(f"  Prüfung: {'; '.join(map(str, rv.get('problems', [])))} → wird korrigiert", file=sys.stderr)
+            neu = korrigieren(a.niche, script, rv.get('problems', []))
+            if not neu:
+                break
+            neu = fill_verses(neu, a.niche)
+            if woerter(neu) < 200:
+                neu = verlaengern(a.niche, neu, woerter(neu))
+            if woerter(neu) < 200:
+                break
+            script = neu
+            rv = review(a.niche, script)
         if rv.get('ok'):
             candidates.append(script)
             print(f'  Kandidat {len(candidates)}: {script.get("title")}', file=sys.stderr)
             feedback = HOOK_STYLES[len(candidates) % len(HOOK_STYLES)]
             continue
-        feedback = '; '.join(rv.get('problems', []))
+        feedback = '; '.join(map(str, rv.get('problems', [])))
         print(f'  Prüfung: {feedback}', file=sys.stderr)
     if not candidates:
         raise SystemExit('Kein Skript hat die Prüfung bestanden')

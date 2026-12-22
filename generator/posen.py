@@ -8,7 +8,7 @@ MAX_NEU = int(os.environ.get('POSEN_MAX_NEU', '2'))          # neue Posen pro Vi
 BUDGET = int(os.environ.get('POSEN_BUDGET_S', '600'))        # Sekunden pro Video
 MIN_PUNKTE = 7
 BEINE = ('stehen', 'gehen', 'sitzen', 'knien', 'haengen')
-GERAETE = ('barren', 'stange', 'hantelstange', 'tisch')  # die KI-Entwürfe; 'spuele' und 'kleiderstange' nur in BEWEGUNG
+GERAETE = ('barren', 'stange', 'hantelstange', 'tisch', 'latzug')  # die KI-Entwürfe; 'spuele' und 'kleiderstange' nur in BEWEGUNG
 DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel', 'brett', 'holzbrett', 'streichholz', 'handy')  # gezeichnet in story.html (DING)
 ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌', 'brett': '🪵', 'holzbrett': '🪵', 'streichholz': '🔥', 'handy': '📱'}
 WO = ('rechts', 'links', 'beide', 'tisch', 'boden')
@@ -23,7 +23,7 @@ FELDER:
  "tief" / "tief2": 0 = aufrecht, 16 = tiefe Hocke; minus = Körper höher (nur bei "haengen")
  "neigung" / "neigung2": Oberkörper seitlich geneigt in Grad, -40 bis 40
  "beine": "stehen" | "gehen" | "sitzen" | "knien" | "haengen" (Füße in der Luft)
- "geraet": null | "barren" (Dips) | "stange" (Klimmzug) | "hantelstange" (in beiden Händen) | "tisch" (Tischplatte bei y 37, Hände darauf bei y 41)
+ "geraet": null | "barren" (Dips) | "stange" (Klimmzug) | "hantelstange" (in beiden Händen) | "latzug" (Stange am Kabel von oben, in beiden Händen) | "tisch" (Tischplatte bei y 37, Hände darauf bei y 41)
  "dinge": höchstens 2 Gegenstände [{"emoji": "<1 gängiges Emoji ODER ein Name aus: kurzhantel, pfanne (leer), tuch (auch Küchenpapier/Lappen), papier, klebezettel, zettelblock, pullover, waesche (gefalteter Stapel), flasche (Wasser), glas, topf, ladekabel>", "wo": "rechts" | "links" (in dieser Hand) | "beide" (zwischen den Händen) | "tisch" | "boden", "groesse": 0.6 bis 2.2, "dreh": Grad, "x": nur bei tisch/boden}]
  "tempo": Bewegungen pro Sekunde, 0 = still, normal 0.4 bis 1.2"""
 
@@ -107,7 +107,7 @@ def specs():
 
 
 def nur_gym(c):
-    return bool(c) and (c.get('geraet') in ('barren', 'stange', 'hantelstange') or any(d['emoji'] in ('kurzhantel', '🏋️') for d in c.get('dinge', [])))
+    return bool(c) and (c.get('geraet') in ('barren', 'stange', 'hantelstange', 'latzug') or any(d['emoji'] in ('kurzhantel', '🏋️') for d in c.get('dinge', [])))
 
 
 def liste():

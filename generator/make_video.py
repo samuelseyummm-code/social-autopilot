@@ -321,11 +321,14 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
     scene_types = SCENE_TYPES if niche == 'glaube' else '\n'.join(
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
     if style == 'story':
-        scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l)
+        scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l and '{VERS}' not in l)
     scene_types = scene_types.replace('{POSEN}', posen.liste()).replace('{BEWEGUNGEN}', posen.bau_liste()).replace('{DINGE}', ', '.join(posen.DINGE))
     tracks = music_tracks(niche)
     music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
                   '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
+    verse_rule = ('- Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).\n'
+                  '- Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{VERS}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.')
+    verse_rule = verse_rule if niche == 'glaube' else '- KEINE Bibelverse, KEINE Kirche, nichts Religiöses.'
     prompt = f"""Du schreibst virale deutsche Kurzvideos (TikTok/Reels, 9:16) für den Kanal "Jeden Tag ein bisschen stärker".
 Bereich: {n['label']}. {n['brief']}
 {f'PFLICHT-THEMA: {topic} – bleib GENAU bei diesem Thema, auch wenn unten ein ähnlicher Titel steht (dann einen neuen Blickwinkel wählen, NICHT das Thema wechseln).' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
@@ -335,9 +338,8 @@ Regeln:
 - Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
 - ERSTES BILD (die meisten wischen nach 1 Sekunde weg!): Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
-- 24–32 Szenen (alle 2,5–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (1–2 Sätze), "visual" = was man sieht.
-- Wähle Bibelverse, die als ganzer Satz für sich verständlich sind (nicht mitten im Satz beginnen).
-- Bei "verse"-Szenen ist "say" GENAU der Platzhalter "{{VERS}}" (der echte Text wird automatisch eingesetzt). Danach in einer eigenen Szene kurz erklären, was der Vers im Alltag bedeutet.
+- 24–32 Szenen (alle 2,5–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 14 Wörter), "visual" = was man sieht.
+{verse_rule}
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Dein Pulli ist nicht kaputt." – letzter Satz "Also wirf ihn nicht weg, denn:" bzw. eine Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Nie Drama erfinden, das nicht stimmt.
 - Zahlen als Ziffern schreiben. Keine Hashtags oder Emojis in \"say\".
@@ -405,6 +407,9 @@ def fetch_verse(v):
 
 
 def fill_verses(script, niche):
+    if niche != 'glaube':  # Bibelvers-Szenen haben hier nichts zu suchen – ganze Szene raus, nie den Platzhalter sprechen
+        script['scenes'] = [s for s in script['scenes'] if '{' not in str(s['say']) and s['visual'].get('type') != 'verse'
+                            and (s['visual'].get('overlay') or {}).get('kind') != 'verse']
     for s in script['scenes']:  # Story-Stil: Vers als Einblendung
         ov = s['visual'].get('overlay')
         if isinstance(ov, dict) and ov.get('kind') == 'verse':
@@ -421,6 +426,34 @@ def fill_verses(script, niche):
             s['say'] = text
             s['visual']['text'] = text
             s['visual']['ref'] = ref
+    return script
+
+
+def teilen(script):
+    """Lange Sätze auf zwei Bilder verteilen: höchstens ca. 5 Sekunden dieselbe Szene."""
+    neu, wechsel = [], {'wide': 'medium', 'medium': 'close', 'close': 'medium'}
+    payoff = script.get('payoff')
+    for k, sc in enumerate(script['scenes']):
+        w = sc['say'].split()
+        if len(w) > 14 and (sc['visual'].get('overlay') or {}).get('kind') != 'verse':
+            cuts = [i for i in range(4, len(w) - 3) if w[i - 1][-1] in '.,:;!?'] or \
+                   [i for i in range(4, len(w) - 3) if w[i].lower() in ('und', 'oder', 'weil', 'dass', 'aber', 'wenn', 'als', 'ob')] or [len(w) // 2]
+            c = min(cuts, key=lambda i: abs(i - len(w) / 2))
+            a, b = json.loads(json.dumps(sc)), json.loads(json.dumps(sc))
+            a['say'], b['say'] = ' '.join(w[:c]), ' '.join(w[c:])
+            if k == len(script['scenes']) - 1 and neu:  # Schlussbild (= Hook) nur für den letzten Teil
+                a['visual'] = json.loads(json.dumps(neu[-1]['visual']))
+                a['visual']['overlay'] = None
+            else:
+                b['visual']['overlay'] = None
+                b['visual']['shot'] = wechsel.get(sc['visual'].get('shot'), 'medium')
+                b['visual']['trans'] = 'cut'
+            if isinstance(payoff, int) and k + 1 < payoff:
+                script['payoff'] += 1
+            neu += [a, b]
+        else:
+            neu.append(sc)
+    script['scenes'] = neu
     return script
 
 
@@ -448,7 +481,7 @@ def review(niche, script):
 3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
 4) erfundene Belege: Studien, Umfragen, Experten, Institute, Prozentwerte oder genaue Messwerte, die nicht allgemein bekannt und sicher belegt sind – auch in den Einblendungen (doc, number),
 5) einen schwachen Hook in Szene 1 (macht nicht neugierig),
-6) den letzten Satz: Er soll in den Hook übergehen (Loop) und darf KEIN Abschied/Speichern/Folgen enthalten. Ein nur thematischer Übergang ist in Ordnung.
+6) den letzten Satz: Er soll in den Hook übergehen (Loop) und darf KEIN Abschied/Speichern/Folgen enthalten. Ein nur thematischer Übergang ist in Ordnung. Ein offener Schluss ("…, denn:", "…, weil") ist ABSICHT und KEIN Fehler – er wird durch den Hook vollendet.
 Nenne nur echte Fehler, keine Geschmacksfragen. Ob ein Bild zum Satz passt, prüft später jemand anderes – das ist hier KEIN Grund.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
@@ -964,8 +997,10 @@ def main():
         raise SystemExit('Kein Skript hat die Prüfung bestanden')
     script = pick_best(candidates, a.niche)
 
+    if any('{' in str(s['say']) for s in script['scenes']):
+        raise SystemExit('Platzhalter im Sprechertext – Video wird nicht gebaut')
     if style == 'story':
-        script = ensure_hook(script)
+        script = teilen(ensure_hook(script))
     script['scenes'][-1]['visual'] = json.loads(json.dumps(script['scenes'][0]['visual']))  # Loop: Schlussbild = Hook-Bild
     hero = None
     if style == 'story':

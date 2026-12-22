@@ -45,7 +45,7 @@ BEWEGUNG = {
     'schrubben': ('schrubbt kräftig mit Schaum', lambda d, z: {'hand_r': [-4, 45], 'hand_r2': [20, 45], 'hand_l': L_TISCH, 'neigung': -4, 'neigung2': 8, 'geraet': 'tisch', 'effekt': 'schaum', 'dinge': [_t(d, 1.0, wo='rechts'), _t(z or 'brett', 2, wo='tisch', x=8)], 'tempo': 1.6}),
     'abspuelen': ('spült es unter dem Wasserhahn ab', lambda d, z: {'hand_r': [13, 47], 'hand_l': [-13, 47], 'hand_r2': [15, 49], 'hand_l2': [-11, 49], 'geraet': 'spuele', 'dinge': [_t(d, 1.2, wo='beide')], 'tempo': .8}),
     'ruehren': ('rührt damit im Ziel', lambda d, z: {'hand_r': [14, 66], 'hand_r2': [4, 66], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.3, wo='rechts', dreh=-135, haengt=True), _t(z or 'topf', 1.9, wo='tisch', x=8, vorne=True)], 'tempo': 1}),
-    'schneiden': ('schneidet das Ziel', lambda d, z: {'hand_r': [25, 63], 'hand_r2': [22, 54], 'hand_l': [-16, 43], 'geraet': 'tisch', 'dinge': [_t(d, 1.7, wo='rechts', dreh=90, dx=-.3, dy=.3), _t(z or 'brett', 1.6, wo='tisch', x=2)], 'tempo': 1.4}),
+    'schneiden': ('schneidet das Ziel, z. B. schneiden:🔪>🧅', lambda d, z: {'hand_r': [25, 63], 'hand_r2': [22, 54], 'hand_l': [-16, 43], 'geraet': 'tisch', 'dinge': [_t(d, 1.7, wo='rechts', dreh=90, dx=-.3, dy=.3), _t(z or 'brett', 1.6, wo='tisch', x=2)], 'tempo': 1.4}),
     'hinstellen': ('stellt es auf den Tisch', lambda d, z: {'hand_r': [22, 60], 'hand_r2': [16, 44], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.5, wo='rechts')], 'tempo': .5}),
     'hineinlegen': ('legt es in das Ziel', lambda d, z: {'hand_r': [10, 66], 'hand_r2': [7, 52], 'hand_l': L_TISCH, 'geraet': 'tisch', 'dinge': [_t(d, 1.1, wo='rechts', haengt=True), _t(z or '📦', 1.7, wo='tisch', x=6, vorne=True)], 'tempo': .6}),
     'wegwerfen': ('wirft es in den Mülleimer', lambda d, z: {'hand_r': [38, 62], 'hand_r2': [39, 48], 'hand_l': [-20, 34], 'neigung': 2, 'neigung2': 8, 'dinge': [_t(d, 1.2, wo='rechts', haengt=True), _t('🗑️', 1.6, wo='boden', x=42)], 'tempo': .6}),
@@ -57,7 +57,8 @@ BEWEGUNG = {
 }
 # "mach:spueren:<körperteil>" – Hand an die Stelle, roter Punkt pulsiert
 KOERPER = {'schulter': ([13, 63], [16, 64]), 'brust': ([5, 56], [2, 57]), 'bauch': ([6, 46], [0, 46]), 'nacken': ([12, 72], [9, 70]),
-           'ruecken': ([10, 42], [14, 41]), 'ellbogen': ([14, 52], [21, 50]), 'handgelenk': ([10, 48], [17, 47]), 'huefte': ([10, 40], [14, 39]), 'knie': ([13, 31], [7, 20])}
+           'ruecken': ([10, 42], [14, 41]), 'ellbogen': ([14, 52], [21, 50]), 'handgelenk': ([10, 48], [17, 47]), 'huefte': ([10, 40], [14, 39]), 'knie': ([13, 31], [7, 20]),
+           'augen': ([22, 83], [7, 91]), 'kopf': ([20, 93], [12, 97]), 'ohr': ([22, 85], [17, 90])}
 
 
 def baustein(pose):
@@ -73,6 +74,9 @@ def baustein(pose):
             return None
         h, p = KOERPER[k]
         c = {'hand_l': h, 'hand_l2': [h[0] - 2, h[1] + 1], 'hand_r': [24, 36] if k not in ('ellbogen', 'handgelenk') else [18, 46], 'effekt': 'puls', 'punkt': p, 'tempo': .7}
+        if k in ('augen', 'kopf', 'ohr'):  # Hand von außen, Gesicht bleibt frei
+            c.update(hand_r=h, hand_r2=[h[0] - 1, h[1] + 2], hand_l=[-21, 34], ellbogen='unten')
+            del c['hand_l2']
         if k == 'knie':
             c.update(tief=6, neigung=8)
         return f'mach:spueren:{k}', c
@@ -81,6 +85,8 @@ def baustein(pose):
         return None
     if z and not (z in DINGE or ist_emoji(z)):
         z = None
+    if b == 'schneiden' and d not in ('🔪', '✂️', '✂', '🪚', '🪓'):  # "schneiden:🧅" -> Messer in die Hand, Zwiebel aufs Brett
+        d, z = '🔪', d if d not in ('brett', 'holzbrett') else z
     return f'mach:{b}:{d}' + (f'>{z}' if z else ''), BEWEGUNG[b][1](d, z)
 
 
@@ -107,7 +113,7 @@ def specs():
 
 
 def nur_gym(c):
-    return bool(c) and (c.get('geraet') in ('barren', 'stange', 'hantelstange', 'latzug') or any(d['emoji'] in ('kurzhantel', '🏋️') for d in c.get('dinge', [])))
+    return bool(c) and (c.get('geraet') in ('barren', 'stange', 'hantelstange', 'latzug', 'bank') or any(d['emoji'] in ('kurzhantel', '🏋️') for d in c.get('dinge', [])))
 
 
 def liste():

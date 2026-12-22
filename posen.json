@@ -1,0 +1,476 @@
+{
+ "info": "Posen-Sammlung. Fehlt eine Handlung, entwirft die KI eine neue Pose, prüft sie am Testbild und hängt sie hier an (generator/posen.py).",
+ "posen": {
+  "dip": {
+   "text": "macht Dips am Barren",
+   "c": {
+    "hand_r": [
+     27,
+     42
+    ],
+    "hand_l": [
+     -27,
+     42
+    ],
+    "fest": true,
+    "tief": -3,
+    "tief2": 13,
+    "beine": "haengen",
+    "geraet": "barren",
+    "tempo": 0.45
+   }
+  },
+  "kniebeuge": {
+   "text": "macht Kniebeugen mit der Langhantel",
+   "c": {
+    "hand_r": [
+     27,
+     66
+    ],
+    "hand_l": [
+     -27,
+     66
+    ],
+    "ellbogen": "unten",
+    "tief": 0,
+    "tief2": 16,
+    "geraet": "hantelstange",
+    "tempo": 0.4
+   }
+  },
+  "klimmzug": {
+   "text": "macht Klimmzüge an der Stange",
+   "c": {
+    "hand_r": [
+     25,
+     112
+    ],
+    "hand_l": [
+     -25,
+     112
+    ],
+    "fest": true,
+    "tief": 1,
+    "tief2": -20,
+    "beine": "haengen",
+    "geraet": "stange",
+    "tempo": 0.4
+   }
+  },
+  "kreuzheben": {
+   "text": "macht Kreuzheben mit der Langhantel",
+   "c": {
+    "hand_r": [
+     21,
+     31
+    ],
+    "hand_l": [
+     -21,
+     31
+    ],
+    "tief": 0,
+    "tief2": 15,
+    "geraet": "hantelstange",
+    "tempo": 0.35
+   }
+  },
+  "wischen": {
+   "text": "wischt mit einem Schwamm über den Tisch",
+   "c": {
+    "hand_r": [
+     2,
+     42
+    ],
+    "hand_r2": [
+     32,
+     42
+    ],
+    "hand_l": [
+     -26,
+     41
+    ],
+    "neigung": 3,
+    "neigung2": 9,
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "🧽",
+      "wo": "rechts"
+     }
+    ],
+    "tempo": 0.8
+   }
+  },
+  "braten": {
+   "text": "kocht mit der Pfanne",
+   "c": {
+    "hand_r": [
+     20,
+     47
+    ],
+    "hand_r2": [
+     23,
+     52
+    ],
+    "hand_l": [
+     -26,
+     41
+    ],
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "🍳",
+      "wo": "rechts",
+      "groesse": 1.5
+     }
+    ],
+    "tempo": 0.9
+   }
+  },
+  "schreiben": {
+   "text": "schreibt am Tisch mit einem Stift auf Papier",
+   "c": {
+    "hand_r": [
+     6,
+     43
+    ],
+    "hand_r2": [
+     13,
+     42
+    ],
+    "hand_l": [
+     -22,
+     41
+    ],
+    "neigung": 4,
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "✏️",
+      "wo": "rechts",
+      "groesse": 0.8
+     },
+     {
+      "emoji": "papier",
+      "wo": "tisch",
+      "x": -8
+     }
+    ],
+    "tempo": 1.2
+   }
+  },
+  "tragen": {
+   "text": "trägt ein schweres Paket",
+   "c": {
+    "hand_r": [
+     15,
+     48
+    ],
+    "hand_l": [
+     -15,
+     48
+    ],
+    "tief": 1,
+    "tief2": 3,
+    "dinge": [
+     {
+      "emoji": "📦",
+      "wo": "beide",
+      "groesse": 1.8
+     }
+    ],
+    "tempo": 0.6
+   }
+  },
+  "trinken": {
+   "text": "trinkt aus einem Becher",
+   "c": {
+    "hand_r": [
+     10,
+     78
+    ],
+    "hand_r2": [
+     7,
+     81
+    ],
+    "hand_l": [
+     -20,
+     33
+    ],
+    "dinge": [
+     {
+      "emoji": "🥤",
+      "wo": "rechts"
+     }
+    ],
+    "tempo": 0.4
+   }
+  },
+  "aufheben": {
+   "text": "geht in die Hocke und hebt etwas vom Boden auf",
+   "c": {
+    "hand_r": [
+     24,
+     32
+    ],
+    "hand_l": [
+     -22,
+     40
+    ],
+    "tief": 13,
+    "tief2": 17,
+    "neigung": 12,
+    "dinge": [
+     {
+      "emoji": "🔑",
+      "wo": "rechts"
+     }
+    ],
+    "tempo": 0.4
+   }
+  },
+  "knien": {
+   "text": "kniet und betet",
+   "c": {
+    "hand_r": [
+     4,
+     54
+    ],
+    "hand_l": [
+     -4,
+     54
+    ],
+    "beine": "knien"
+   }
+  },
+  "ziehen": {
+   "text": "zieht mit beiden Händen kräftig an einem Kleidungsstück",
+   "c": {
+    "hand_r": [
+     14,
+     52
+    ],
+    "hand_r2": [
+     25,
+     54
+    ],
+    "hand_l": [
+     -14,
+     52
+    ],
+    "hand_l2": [
+     -25,
+     54
+    ],
+    "dinge": [
+     {
+      "emoji": "pullover",
+      "wo": "beide",
+      "groesse": 1.6
+     }
+    ],
+    "tempo": 0.7
+   }
+  },
+  "bizepscurl": {
+   "text": "macht Bizepscurls mit Kurzhanteln",
+   "c": {
+    "hand_r": [
+     21,
+     33
+    ],
+    "hand_r2": [
+     20,
+     63
+    ],
+    "hand_l": [
+     -21,
+     33
+    ],
+    "hand_l2": [
+     -20,
+     63
+    ],
+    "ellbogen": "unten",
+    "dinge": [
+     {
+      "emoji": "kurzhantel",
+      "wo": "rechts",
+      "groesse": 1.1
+     },
+     {
+      "emoji": "kurzhantel",
+      "wo": "links",
+      "groesse": 1.1
+     }
+    ],
+    "tempo": 0.5
+   }
+  },
+  "pfanne_einoelen": {
+   "text": "ölt eine leere Pfanne mit Küchenpapier ein",
+   "c": {
+    "hand_r": [
+     2,
+     47
+    ],
+    "hand_r2": [
+     -10,
+     46
+    ],
+    "hand_l": [
+     -30,
+     41
+    ],
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "pfanne",
+      "wo": "tisch",
+      "x": -4,
+      "groesse": 1.8
+     },
+     {
+      "emoji": "tuch",
+      "wo": "rechts",
+      "groesse": 0.8
+     }
+    ],
+    "tempo": 1
+   }
+  },
+  "waesche_falten": {
+   "text": "faltet Wäsche auf dem Tisch",
+   "c": {
+    "hand_r": [
+     22,
+     41
+    ],
+    "hand_r2": [
+     4,
+     48
+    ],
+    "hand_l": [
+     -20,
+     42
+    ],
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "pullover",
+      "wo": "tisch",
+      "x": 0,
+      "groesse": 1.5
+     },
+     {
+      "emoji": "waesche",
+      "wo": "tisch",
+      "x": 27,
+      "groesse": 1
+     }
+    ],
+    "tempo": 0.5
+   }
+  },
+  "zettel_abreissen": {
+   "text": "zieht einen Klebezettel vom Block ab",
+   "c": {
+    "hand_r": [
+     4,
+     45
+    ],
+    "hand_r2": [
+     22,
+     62
+    ],
+    "hand_l": [
+     -16,
+     41
+    ],
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "zettelblock",
+      "wo": "tisch",
+      "x": 0,
+      "groesse": 1.1
+     },
+     {
+      "emoji": "klebezettel",
+      "wo": "rechts",
+      "groesse": 0.8
+     }
+    ],
+    "tempo": 0.5
+   }
+  },
+  "ruhrt_mit_einem_loffel_im_topf": {
+   "text": "rührt mit einem Löffel im Topf",
+   "c": {
+    "hand_r": [
+     8.0,
+     52.0
+    ],
+    "hand_l": [
+     -20.0,
+     42.0
+    ],
+    "hand_r2": [
+     18.0,
+     52.0
+    ],
+    "beine": "stehen",
+    "tief": 0,
+    "neigung": -3.0,
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "topf",
+      "wo": "tisch",
+      "groesse": 1.5,
+      "x": 10.0
+     },
+     {
+      "emoji": "🥄",
+      "wo": "rechts",
+      "groesse": 1.2
+     }
+    ],
+    "tempo": 0.8
+   },
+   "punkte": 7.0,
+   "neu": "2026-12-22"
+  },
+  "stellt_eine_spulmittelflasche_au": {
+   "text": "stellt eine Spülmittelflasche auf den Tisch",
+   "c": {
+    "hand_r": [
+     10.0,
+     56.0
+    ],
+    "hand_l": [
+     -20.0,
+     41.0
+    ],
+    "hand_r2": [
+     12.0,
+     42.0
+    ],
+    "beine": "stehen",
+    "geraet": "tisch",
+    "dinge": [
+     {
+      "emoji": "flasche",
+      "wo": "rechts",
+      "groesse": 1.0,
+      "dreh": -5.0,
+      "x": 12.0
+     }
+    ],
+    "tempo": 0.8
+   },
+   "punkte": 7.0,
+   "neu": "2026-12-22"
+  }
+ }
+}

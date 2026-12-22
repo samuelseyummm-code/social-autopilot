@@ -1,0 +1,526 @@
+{
+ "title": "Der geheime Schneidebrett-Trick",
+ "music": "locker",
+ "payoff": 25,
+ "scenes": [
+  {
+   "say": "Dein Schneidebrett riecht nach Zwiebel.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🧅",
+     "text": "STINKT"
+    }
+   }
+  },
+  {
+   "say": "Du hast es nach dem Kochen direkt mit Spüli gewaschen.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "wischen",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Aber der Geruch geht einfach nicht weg.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "shrug",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Warum zieht der Gestank so tief in das Holz ein?",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dein Kumpel Jonas kommt vorbei und lacht.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "point",
+      "expr": "happy"
+     },
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Er sagt, mit Wasser allein machst du es nur schlimmer.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "shrug",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Denn Holz ist wie ein Schwamm voller winziger Poren.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🪵",
+     "text": "POREN"
+    }
+   }
+  },
+  {
+   "say": "Darin setzen sich die Schwefelverbindungen der Zwiebel fest.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Normale Seife reinigt nur die Oberfläche.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stellt_eine_spulmittelflasche_au",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🧼",
+     "text": "SEIFE"
+    }
+   }
+  },
+  {
+   "say": "Sie kommt nicht an den Geruch tief im Inneren heran.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "shrug",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Häufiger Fehler: Du schrubbst zu fest mit heissem Wasser.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🔥",
+     "text": "FALSCH"
+    }
+   }
+  },
+  {
+   "say": "Dadurch öffnen sich die Holzfasern noch viel weiter.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Kennst du das unangenehme Gefühl von stinkenden Fingern?",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Genau das Gleiche passiert tagtäglich mit deinem Schneidebrett.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Doch bevor du jetzt zum teuren Spezialreiniger greifst,",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "schau dir diesen einfachen Haushalts-Trick genauer an.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Es funktioniert absolut immer und kostet fast gar nichts.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "number",
+     "value": "0",
+     "unit": "Euro",
+     "text": "GÜNSTIG"
+    }
+   }
+  },
+  {
+   "say": "Viele denken jetzt, du musst das Brett wegwerfen.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "number",
+     "value": "0",
+     "unit": "Euro",
+     "text": "WEGWERFEN?"
+    }
+   }
+  },
+  {
+   "say": "Aber das stimmt überhaupt nicht.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jonas holt eine Zitrone und Salz aus dem Schrank.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🍋",
+     "text": "SALZ & ZITRONE"
+    }
+   }
+  },
+  {
+   "say": "Streue einfach grobes Salz großzügig auf das Brett.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🧂",
+     "text": "GROBES SALZ"
+    }
+   }
+  },
+  {
+   "say": "Nimm eine halbe Zitrone und reibe das Salz kräftig ein.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Das Salz wirkt wie ein sanftes Peeling für das Holz.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Es zieht die Feuchtigkeit und die Geruchsmoleküle heraus.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Die Säure neutralisiert den Schwefel komplett.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "✨",
+     "text": "NEUTRALISIERT"
+    }
+   }
+  },
+  {
+   "say": "Nach 5 Minuten Einwirkzeit spülst du es mit kaltem Wasser ab.",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "cheer",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "number",
+     "value": "5",
+     "unit": "Min",
+     "text": "EINWIRKEN"
+    }
+   }
+  },
+  {
+   "say": "Das Brett riecht sofort wieder wie neu",
+   "visual": {
+    "loc": "kitchen",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🧅",
+     "text": "STINKT"
+    }
+   }
+  }
+ ],
+ "caption": "Schneidebrett stinkt nach Zwiebel? Mit diesem einfachen Trick riecht es sofort wieder wie neu. Welchen Haushalts-Trick nutzt du immer?",
+ "hashtags": [
+  "#Lifehack",
+  "#Haushalt",
+  "#Küche",
+  "#Tricks",
+  "#Alltag"
+ ]
+}

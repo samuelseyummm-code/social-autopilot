@@ -914,3 +914,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-23 12:30"
   approved: true
+
+- id: der-geheime-kassenbon-pruf-trick
+  drive_id: 150jOd4PcvxjZ78-7DeX-yUbSQt8yJNtf
+  niche: lifehack
+  style: story
+  title: "Der geheime Kassenbon-Prüf-Trick"
+  description: "Kontrolliere deinen Kassenbon und spare bares Geld im Alltag. Welcher Trick hat dir heute am meisten geholfen?"
+  hashtags: ["#lifehack", "#geld", "#spartipp", "#einkaufen", "#alltag", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-23 17:30"
+  approved: true

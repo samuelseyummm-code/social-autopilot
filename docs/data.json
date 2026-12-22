@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T11:01+01:00",
+  "generated_at": "2026-12-22T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 4079,
       "views_prev_7d": 8102,
-      "posts": 71
+      "posts": 72
     },
     "tiktok": {
       "followers": 6,
       "followers_7d": 3,
       "views_7d": 2772,
       "views_prev_7d": 730,
-      "posts": 60
+      "posts": 61
     },
     "instagram": {
       "followers": null,
@@ -1908,6 +1908,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/aTnNe5sh4kM",
+      "remote_id": "aTnNe5sh4kM",
+      "posted_at": "2026-12-22T12:31:36.314856+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-kassenbon-pruf-trick",
+      "title": "Der geheime Kassenbon-Prüf-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T12:31:36.314856+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1943,8 +1969,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 192,
-      "posts": 18
+      "avg_views": 172,
+      "posts": 20
     },
     {
       "hour": 13,
@@ -3330,7 +3356,7 @@
       "engDelta": "+106 % zur Vorwoche",
       "followers": 18,
       "followersDelta": "+9 diese Woche",
-      "planned": 9
+      "planned": 8
     },
     "trend": {
       "labels": [
@@ -3424,16 +3450,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-schrank-trick",
-        "title": "Der geheime Schrank-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 12:30",
-        "body": "Schrank ordnen leicht gemacht. Mit diesem simplen Trick bleibt dein Kleiderschrank für immer aufgeräumt. Probierst du das heute noch aus?\n#lifehack #ordnung #haushalt #alltag #tipps",
-        "status": "freigegeben",
-        "at": "2026-12-22T12:30:00+01:00",
-        "video": "videos/der-geheime-schrank-trick.mp4"
-      },
       {
         "id": "der-dip-fehler-im-gym",
         "title": "Der Dip Fehler im Gym",
@@ -3626,13 +3642,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der wahre Grund für deine Unruhe",
+          "title": "Der geheime Schrank-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/jeSEnjkUaDw",
-          "posted_at": "2026-12-22T09:31:36.688492+01:00"
+          "url": "https://youtu.be/aTnNe5sh4kM",
+          "posted_at": "2026-12-22T12:31:36.314856+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3755,7 +3771,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-22T11:01+01:00"
+    "updated": "2026-12-22T12:31+01:00"
   },
   "errors": [
     {

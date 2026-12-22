@@ -50,6 +50,26 @@
       "datum": "2026-12-21",
       "fehler": "Mehrere Szenen hintereinander zeigten dieselbe stehende Figur in gleicher Einstellung (Monotonie in 8 Szenen).",
       "regel": "Jede Szene braucht etwas Neues: andere Einstellung, andere Pose, eine Einblendung oder eine zweite Figur."
+    },
+    {
+      "datum": "2026-12-22",
+      "fehler": "Die Kontrolle meldete '59 kg statt 80 kg' als Fehler – die Zahl zählt aber absichtlich hoch (Animation), das Bild war nur mitten im Hochzählen.",
+      "regel": "Zahlen-Einblendungen zählen von 0 hoch. Ein Zwischenwert im frühen Bild ist KEIN Fehler; nur der Endwert zählt."
+    },
+    {
+      "datum": "2026-12-22",
+      "fehler": "Sätze über Körperteile/Technik ('Ellenbogen müssen zeigen', 'Hohlkreuz', 'Spanne deinen Bauch') zeigten nur eine stehende Figur – die Kontrolle hat das durchgewinkt.",
+      "regel": "Körperteil oder Technik im Satz → muss im Bild sichtbar sein (Pose + item/number). Nur eine stehende Figur ist Fehler 1."
+    },
+    {
+      "datum": "2026-12-22",
+      "fehler": "Ein Opa tauchte mitten im Gym-Video ohne Einführung auf ('Weisheit wächst') – die Kontrolle hat das nicht bemerkt.",
+      "regel": "Eine Figur, die neu ins Bild kommt, muss zur Geschichte passen und im Satz eingeführt sein (Fehler 9: unlogisch)."
+    },
+    {
+      "datum": "2026-12-22",
+      "fehler": "Fünf Szenen mit dem Coach in fast gleicher Halbnah-Einstellung kurz nacheinander; nur einzelne wurden bemängelt.",
+      "regel": "Auch nicht direkt aufeinanderfolgende, aber häufig wiederholte gleiche Bilder (gleiche Figur + Einstellung + Pose 3x in 6 Szenen) sind Fehler 8."
     }
   ]
 }

@@ -63,6 +63,8 @@ REGIE-REGELN: 1–2 Figuren pro Szene. Der Ort bleibt mehrere Szenen gleich und 
 Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Reaktion) → medium (zwei Figuren reden). "trans":"whip" bei Ortswechsel oder Überraschung, sonst "cut".
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
 GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er als "item" zu sehen sein. Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
+KÖRPER & TECHNIK: Geht es um einen Körperteil oder eine Technik (Ellenbogen, Hohlkreuz, Bauch anspannen, Winkel), zeige es: passende Pose (lift/curl/point auf die Stelle) PLUS item (💪 🦴 🫁 📐) oder number (z. B. "45 Grad"). Nur eine stehende Figur reicht NICHT.
+NEUE FIGUREN nur mit Einführung: Eine Figur, die neu auftaucht, muss im Satz vorgestellt werden ("Dein Trainer sagt …"); keine Figur taucht ohne Grund auf.
 ABWECHSLUNG: höchstens 2 "close" hintereinander; nie zweimal hintereinander dieselbe Einstellung mit derselben Pose. "point" nur, wenn die Figur wirklich auf etwas zeigt.
 Für "item" jedes gängige, farbige Emoji, das den Gegenstand GENAU zeigt (z. B. 🪚 Säge, 🔑 Schlüssel, 🥤 Shake).
 Einblendungen nur, wenn sie eine Info sichtbar machen (Zahl, Rechnung/Vertrag/Studie als doc, Nachricht als phone) – etwa jede 3.–4. Szene. Sprechblasen nur für kurze direkte Rede einer Figur.
@@ -257,7 +259,7 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
                   '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
     prompt = f"""Du schreibst virale deutsche Kurzvideos (TikTok/Reels, 9:16) für den Kanal "Jeden Tag ein bisschen stärker".
 Bereich: {n['label']}. {n['brief']}
-{f'Thema-Idee: {topic}' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
+{f'PFLICHT-THEMA: {topic} – bleib GENAU bei diesem Thema, auch wenn unten ein ähnlicher Titel steht (dann einen neuen Blickwinkel wählen, NICHT das Thema wechseln).' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
 Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
 
 Regeln:
@@ -550,7 +552,8 @@ def visual_check_story(video, scenes, script):
         imgs, info = [], []
         for i in part:
             sc = scenes[i]; d = sc['end'] - sc['start']
-            for k, t in enumerate((sc['start'] + min(0.5, d * 0.25), sc['start'] + d * 0.7)):
+            early = 1.3 if (sc['visual'].get('overlay') or {}).get('kind') == 'number' else min(0.5, d * 0.25)  # Zahl zählt hoch
+            for k, t in enumerate((sc['start'] + min(early, d * 0.6), sc['start'] + d * 0.7)):
                 jpg = frame_jpg_big(video, t)
                 if jpg:
                     imgs.append(jpg)

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T14:01+01:00",
+  "generated_at": "2026-12-22T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 4113,
       "views_prev_7d": 8102,
-      "posts": 72
+      "posts": 73
     },
     "tiktok": {
       "followers": 7,
       "followers_7d": 4,
       "views_7d": 2878,
       "views_prev_7d": 730,
-      "posts": 61
+      "posts": 62
     },
     "instagram": {
       "followers": null,
@@ -1934,6 +1934,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-dip-fehler-im-gym",
+      "title": "Der Dip Fehler im Gym",
+      "platform": "youtube",
+      "url": "https://youtu.be/mdGs37nTM64",
+      "remote_id": "mdGs37nTM64",
+      "posted_at": "2026-12-22T15:31:39.489637+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-schuld",
+      "title": "Die Last der Schuld",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T15:31:39.489637+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1984,8 +2010,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 81,
-      "posts": 17
+      "avg_views": 72,
+      "posts": 19
     },
     {
       "hour": 18,
@@ -3356,7 +3382,7 @@
       "engDelta": "+116 % zur Vorwoche",
       "followers": 19,
       "followersDelta": "+10 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -3450,16 +3476,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-dip-fehler-im-gym",
-        "title": "Der Dip Fehler im Gym",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 15:30",
-        "body": "Der richtige Dip im Gym schützt deine Gelenke und baut effektiv Muskeln auf. Achtest du auf diese Details bei deinem Training?\n#fitness #muskelaufbau #krafttraining #gymtipps #gesundheit",
-        "status": "freigegeben",
-        "at": "2026-12-22T15:30:00+01:00",
-        "video": "videos/der-dip-fehler-im-gym.mp4"
-      },
       {
         "id": "der-geheime-post-it-trick",
         "title": "Der geheime Post-it Trick",
@@ -3602,13 +3618,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Schrank-Trick",
-          "views": 1,
+          "title": "Der Dip Fehler im Gym",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/aTnNe5sh4kM",
-          "posted_at": "2026-12-22T12:31:36.314856+01:00"
+          "url": "https://youtu.be/mdGs37nTM64",
+          "posted_at": "2026-12-22T15:31:39.489637+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3731,7 +3747,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-22T14:01+01:00"
+    "updated": "2026-12-22T15:31+01:00"
   },
   "errors": [
     {

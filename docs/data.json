@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:19+01:00",
+  "generated_at": "2026-12-22T03:22+01:00",
   "platforms": {
     "youtube": {
       "followers": 11,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 2361,
       "views_prev_7d": 730,
-      "posts": 56
+      "posts": 58
     },
     "instagram": {
       "followers": null,
@@ -1843,6 +1843,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "groll-endlich-loslassen-12211320",
+      "title": "Groll endlich loslassen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T03:22:20.229666+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-pfannen-pflege-trick-12220011",
+      "title": "Der geheime Pfannen-Pflege-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-22T03:22:20.229666+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1853,8 +1879,8 @@
     },
     {
       "hour": 3,
-      "avg_views": 38,
-      "posts": 1
+      "avg_views": 13,
+      "posts": 3
     },
     {
       "hour": 5,
@@ -3447,7 +3473,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-22T02:19+01:00"
+    "updated": "2026-12-22T03:22+01:00"
   },
   "errors": [
     {

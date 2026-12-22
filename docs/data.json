@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T08:01+01:00",
+  "generated_at": "2026-12-22T09:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 4079,
       "views_prev_7d": 8102,
-      "posts": 70
+      "posts": 71
     },
     "tiktok": {
       "followers": 6,
@@ -1895,6 +1895,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-wahre-grund-fur-deine-unruhe",
+      "title": "Der wahre Grund für deine Unruhe",
+      "platform": "youtube",
+      "url": "https://youtu.be/jeSEnjkUaDw",
+      "remote_id": "jeSEnjkUaDw",
+      "posted_at": "2026-12-22T09:31:36.688492+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1920,8 +1933,8 @@
     },
     {
       "hour": 9,
-      "avg_views": 161,
-      "posts": 16
+      "avg_views": 152,
+      "posts": 17
     },
     {
       "hour": 11,
@@ -3317,7 +3330,7 @@
       "engDelta": "+106 % zur Vorwoche",
       "followers": 18,
       "followersDelta": "+9 diese Woche",
-      "planned": 10
+      "planned": 9
     },
     "trend": {
       "labels": [
@@ -3411,16 +3424,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-wahre-grund-fur-deine-unruhe",
-        "title": "Der wahre Grund für deine Unruhe",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 22.12. 09:30",
-        "body": "Innerer Frieden finden im Alltagsstress: Warum bist du abends oft so unruhig? Welcher Gedanke hilft dir am meisten beim Loslassen?\n#innererfrieden #glaube #hoffnung #bibelvers #vertrauen",
-        "status": "freigegeben",
-        "at": "2026-12-22T09:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-schrank-trick",
         "title": "Der geheime Schrank-Trick",
@@ -3623,13 +3626,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Trizeps-Fehler beim Bankdrücken",
-          "views": 42,
-          "likes": 2,
+          "title": "Der wahre Grund für deine Unruhe",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/MUijxGpPpOY",
-          "posted_at": "2026-12-21T21:31:30.472856+01:00"
+          "url": "https://youtu.be/jeSEnjkUaDw",
+          "posted_at": "2026-12-22T09:31:36.688492+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3752,7 +3755,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-22T08:01+01:00"
+    "updated": "2026-12-22T09:31+01:00"
   },
   "errors": [
     {

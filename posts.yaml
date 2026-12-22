@@ -903,3 +903,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-22 20:30"
   approved: true
+
+- id: der-geheime-post-it-trick
+  drive_id: 11g9NArGzUFWirtBSnCJrfSzgWeW2Xoz2
+  niche: lifehack
+  style: story
+  title: "Der geheime Post-it Trick"
+  description: "Kennst du diesen genialen Trick für Post-its? So bleiben deine Zettel endlich flach an der Wand. Welchen Lifehack nutzt du jeden Tag?"
+  hashtags: ["#lifehack", "#büro", "#alltag", "#tricks", "#produktivität", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-23 12:30"
+  approved: true

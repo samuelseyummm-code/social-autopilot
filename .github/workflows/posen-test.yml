@@ -1,0 +1,37 @@
+name: Posen-Test (echte KI, postet nichts)
+on:
+  workflow_dispatch:
+    inputs:
+      wuensche: { description: "ort:Handlung; ort:Handlung", default: "kitchen:ölt eine Pfanne mit Papier ein; bedroom:faltet einen Pullover; gym:macht Bizepscurls mit einer Kurzhantel; office:reißt einen Klebezettel vom Block ab; kitchen:gießt Wasser in ein Glas" }
+      video: { description: "Danach ein ganzes Testvideo bauen: glaube, lifehack, gym (leer = nein)", default: "lifehack" }
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      WUENSCHE: ${{ inputs.wuensche }}
+      VIDEO: ${{ inputs.video }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji fonts-liberation2 fonts-dejavu-core
+          pip install -q -r requirements.txt faster-whisper
+          npm ci --prefix generator
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-small-v1 }
+      - run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python tools/posen_test.py
+      - if: ${{ inputs.video != '' }}
+        run: GEN_OUT="$PWD/test/video" CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "$VIDEO"
+      - if: always()
+        run: mkdir -p test && cp data/posen.json test/
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: posen-test, path: test, retention-days: 7 }

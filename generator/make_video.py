@@ -51,7 +51,7 @@ STORY_TYPES = """STIL: Zeichentrick-Geschichte. Erzähle das Thema als kleine Ge
 wie ein animierter Kurzfilm. Der Erzähler spricht dich direkt an ("Du stehst im Gym …"). Fakten und Tipps stecken IN der Geschichte.
 "visual" jeder Szene (alle Felder kurz!):
 {"loc":"<street_night|gym|kitchen|bedroom|office|church|park>","shot":"<wide|medium|close>","trans":"<cut|whip>",
- "chars":[{"who":"<du|freund|opa|frau|trainer>","pose":"<Name aus POSEN oder neu:Handlung>","expr":"<neutral|happy|sad|shock|angry|worried|think>"}],
+ "chars":[{"who":"<du|freund|opa|frau|trainer>","pose":"<Name aus POSEN oder mach:Bewegung:Ding>","expr":"<neutral|happy|sad|shock|angry|worried|think>"}],
  "focus":<0 oder 1>, "overlay": null ODER eins von:
    {"kind":"bubble","text":"<max 6 Wörter direkte Rede>","from":<0|1>}
    {"kind":"doc","head":"<Absender, max 4 Wörter>","title":"<1–2 Wörter>","rows":[["<Feld>","<Wert>"],… max 3],"highlight":<Zeile 0-2>,"stamp":"<1–2 Wörter>"}
@@ -64,9 +64,12 @@ REGIE-REGELN: 1–2 Figuren pro Szene. Der Ort bleibt mehrere Szenen gleich und 
 Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Reaktion) → medium (zwei Figuren reden). "trans":"whip" bei Ortswechsel oder Überraschung, sonst "cut".
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
 POSEN: stand, point, facepalm, shrug, think, lift (Hantel über Kopf, nur gym/park), curl (Kurzhanteln, nur gym/park), pray, phone, cheer, walk, sit, pockets; {POSEN}.
-NEUE POSE: Tut die Figur im Satz etwas, das KEINE dieser Posen zeigt, schreib "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", z. B. "neu:ölt eine Pfanne mit Papier ein" – sie wird dann gezeichnet. Höchstens 4 verschiedene pro Video, nur für die wichtigsten Handlungen. Keine feinen Fingerbewegungen, kein Berühren anderer Figuren.
-GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er als "item" zu sehen sein. Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
-KÖRPER & TECHNIK: Geht es um einen Körperteil oder eine Technik (Ellenbogen, Hohlkreuz, Bauch anspannen, Winkel), zeige es: passende Pose (lift/curl/point auf die Stelle) PLUS item (💪 🦴 🫁 📐) oder number (z. B. "45 Grad"). Nur eine stehende Figur reicht NICHT.
+HANDLUNG MIT GEGENSTAND (bevorzugt! mindestens 8 Szenen): "mach:<bewegung>:<ding>" oder "mach:<bewegung>:<ding>><ziel>", z. B. "mach:streuen:🧂>brett", "mach:reiben:🍋>brett", "mach:giessen:flasche>glas", "mach:verbinden:ladekabel>handy", "mach:zeigen:🔑", "mach:spueren:schulter".
+Bewegungen: {BEWEGUNGEN}. Ding und Ziel: 1 gängiges Emoji oder ein gezeichnetes Ding aus: {DINGE}. Die Figur TUT, was der Satz sagt; dann kein "item"-overlay in derselben Szene.
+"stand" höchstens 3-mal im ganzen Video, nie zweimal hintereinander; dieselbe Bewegung mit demselben Ding höchstens 2-mal.
+Nur wenn weder POSEN noch "mach:" passt: "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", höchstens 2 pro Video. Keine feinen Fingerbewegungen, kein Berühren anderer Figuren.
+GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er zu sehen sein: in der Hand ("mach:…") oder als "item". Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
+KÖRPER & TECHNIK: Geht es um einen Körperteil oder eine Technik (Ellenbogen, Hohlkreuz, Bauch anspannen, Winkel), zeige es: "mach:spueren:<körperteil>" oder passende Pose (lift/curl) PLUS item (💪 🦴 🫁 📐) oder number (z. B. "45 Grad"). Nur eine stehende Figur reicht NICHT.
 NEUE FIGUREN nur mit Einführung: Eine Figur, die neu auftaucht, muss im Satz vorgestellt werden ("Dein Trainer sagt …"); keine Figur taucht ohne Grund auf.
 ABWECHSLUNG: höchstens 2 "close" hintereinander; nie zweimal hintereinander dieselbe Einstellung mit derselben Pose. "point" nur, wenn die Figur wirklich auf etwas zeigt.
 Für "item" jedes gängige, farbige Emoji, das den Gegenstand GENAU zeigt (z. B. 🪚 Säge, 🔑 Schlüssel, 🥤 Shake).
@@ -163,7 +166,7 @@ def story_clean(script, niche=None):
         chars = [c for c in (v.get('chars') or []) if isinstance(c, dict)][:2] or [{'who': 'du'}]
         for c in chars:
             c['who'] = c.get('who') if c.get('who') in STORY_WHO else 'du'
-            c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES or c.get('pose') in eigene or posen.is_new(c.get('pose')) else 'stand'
+            c['pose'] = c.get('pose') if c.get('pose') in STORY_POSES or c.get('pose') in eigene or posen.is_new(c.get('pose')) or posen.baustein(c.get('pose')) else 'stand'
             if (c['pose'] in ('lift', 'curl') or posen.nur_gym(eigene.get(c['pose']))) and loc not in ('gym', 'park'):
                 c['pose'] = 'stand'  # keine Hanteln in Küche, Büro oder Kirche
             c['expr'] = c.get('expr') if c.get('expr') in STORY_EXPR else 'neutral'
@@ -259,6 +262,26 @@ def _gemini_json(prompt, temperature, model, images=None):
             raise _Busy(type(e).__name__)
 
 
+def beleben(script):
+    """Code-Regel gegen Herumstehen: steht die Figur nur da, hält sie den gezeigten Gegenstand oder erklärt mit den Händen."""
+    n, prev = 0, None
+    for k, sc in enumerate(script['scenes']):
+        v = sc['visual']
+        v.pop('hook', None)
+        if k == 0:
+            v['hook'] = True
+        ov = v.get('overlay') or {}
+        if k and len(v['chars']) == 1:
+            c = v['chars'][0]
+            if c['pose'] in ('stand', 'think', 'point') and ov.get('kind') == 'item' and posen.ist_emoji(ov.get('emoji')):
+                c['pose'] = f"mach:{('zeigen', 'ansehen')[n % 2]}:{ov['emoji']}"
+                n += 1
+            elif c['pose'] == 'stand' and ov.get('kind') != 'bubble':
+                c['pose'] = 'erklaeren' if prev != 'erklaeren' else 'think'
+        prev = v['chars'][0]['pose']
+    return script
+
+
 def hook_ok(v):
     return (v.get('overlay') or {}).get('kind') in ('item', 'number')
 
@@ -299,7 +322,7 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
     if style == 'story':
         scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l)
-    scene_types = scene_types.replace('{POSEN}', posen.liste())
+    scene_types = scene_types.replace('{POSEN}', posen.liste()).replace('{BEWEGUNGEN}', posen.bau_liste()).replace('{DINGE}', ', '.join(posen.DINGE))
     tracks = music_tracks(niche)
     music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
                   '\n'.join(f'  {t["key"]}: {t["wann"]}' for t in tracks)) if tracks else ''
@@ -633,7 +656,7 @@ Ziel: nahezu fehlerfrei. Im Zweifel ist es ein Fehler. Du bekommst {len(imgs)} B
 in dieser Reihenfolge: {json.dumps(info, ensure_ascii=False)}
 {STORY_CHECKLIST}
 {regie_lehren()}
-Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES} oder eigene Posen ({posen.liste()}) oder "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", wenn keine passt (wird dann gezeichnet), expr {STORY_EXPR}, shot wide|medium|close,
+Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES} oder eigene Posen ({posen.liste()}) oder am besten "mach:<bewegung>:<ding>" bzw. "mach:<bewegung>:<ding>><ziel>" (Figur tut es wirklich; Bewegungen: {posen.bau_liste()}; Ding/Ziel: 1 Emoji oder {', '.join(posen.DINGE)}; dann overlay null), expr {STORY_EXPR}, shot wide|medium|close,
 overlay kind bubble|doc|phone|number|choice|item (item = Gegenstand groß als farbiges Emoji) oder null.
 Gib JEDER Szene eine Punktzahl 1–10 (10 = man versteht den Satz sofort am Bild, nichts stört).
 Für jede Szene unter 8: nenne die Fehler-Nummern und gib das komplette verbesserte "visual" im selben Format.
@@ -705,6 +728,10 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
             if i == 0 and not hook_ok(new):
                 new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
             new = apply_hero(story_clean({'scenes': [{'visual': new}]}, niche), hero)['scenes'][0]['visual']
+            if i:
+                new = beleben({'scenes': [scenes[0], {'visual': new}]})['scenes'][1]['visual']
+            else:
+                new['hook'] = True
             new = werkstatt.resolve(new)
             if new != best[i][1]:
                 scenes[i]['visual'] = new
@@ -909,7 +936,7 @@ def main():
     if style == 'story':
         script = story_clean(script, a.niche)
         hero = pick_hero()
-        script = apply_hero(script, hero)
+        script = beleben(apply_hero(script, hero))
         werkstatt = posen.Werkstatt(gemini_json, STORY_POSES)
         for sc in script['scenes']:
             werkstatt.resolve(sc['visual'])

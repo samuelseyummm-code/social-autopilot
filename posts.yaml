@@ -925,3 +925,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-23 17:30"
   approved: true
+
+- id: die-last-der-schuld
+  drive_id: 1q3NPgqRebY_4060WzMuKTNw1rNpdqZ9_
+  niche: glaube
+  style: story
+  title: "Die Last der Schuld"
+  description: "Vergebung im Alltag: Wie du alte Fehler hinter dir lässt und neu anfängst. Welcher Fehler blockiert dich heute noch?"
+  hashtags: ["#glaube", "#vergebung", "#hoffnung", "#bibel", "#stark", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-23 20:30"
+  approved: true

@@ -290,7 +290,7 @@ function person(id, x, y, s, t, o) {
     g.beginPath(); g.moveTo(0, -640); g.lineTo(0, -340); g.stroke(); g.fillStyle = '#e8862e'; g.fillRect(-14, -640, 28, 40); }
   if (id === 'trainer') { g.fillStyle = '#fff'; g.font = '700 58px Fred'; g.textAlign = 'center'; g.fillText('COACH', 0, -510); }
   g.fillStyle = C.coatDk; g.beginPath(); g.moveTo(-95, -640); g.lineTo(0, -590); g.lineTo(95, -640); g.lineTo(60, -672); g.lineTo(-60, -672); g.closePath(); g.fill(); g.stroke();
-  const upper = K && Object.entries(K.hand).some(([, h]) => h.y < -70 * U && Math.abs(h.x) < 17 * U); // Hand am Gesicht -> vor dem Kopf zeichnen
+  const upper = K && (K.c.effekt === 'puls' && (K.c.punkt || [])[1] > 75) || K && Object.entries(K.hand).some(([, h]) => h.y < -70 * U && Math.abs(h.x) < 17 * U); // Hand am Gesicht -> vor dem Kopf zeichnen
   if (K) { if (TISCH(K)) { const m = g.getTransform(); g.setTransform(root); gear(g, K); g.setTransform(m); } if (!upper) armsK(g, C, K, bw); }
   else { if (P.down || P.front) arm(1); arm(-1); }
   // Requisiten in den Händen

@@ -5,7 +5,7 @@ on:
       wuensche: { description: "ort:Handlung; ort:Handlung", default: "kitchen:ölt eine Pfanne mit Papier ein; bedroom:faltet einen Pullover; gym:macht Bizepscurls mit einer Kurzhantel; office:reißt einen Klebezettel vom Block ab; kitchen:gießt Wasser in ein Glas" }
       video: { description: "Danach ein ganzes Testvideo bauen: glaube, lifehack, gym (leer = nein)", default: "lifehack" }
 permissions:
-  contents: read
+  contents: write  # nur für den Zweig test-ausgabe
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -35,3 +35,9 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: posen-test, path: test, retention-days: 7 }
+      - name: Ergebnis auf Zweig test-ausgabe legen
+        if: always()
+        run: |
+          cd test && find . -name '*.wav' -delete && git init -q -b test-ausgabe && git add -A
+          git -c user.name=social-autopilot -c user.email=actions@users.noreply.github.com commit -qm "Testausgabe"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" test-ausgabe

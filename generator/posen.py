@@ -9,6 +9,8 @@ BUDGET = int(os.environ.get('POSEN_BUDGET_S', '600'))        # Sekunden pro Vide
 MIN_PUNKTE = 7
 BEINE = ('stehen', 'gehen', 'sitzen', 'knien', 'haengen')
 GERAETE = ('barren', 'stange', 'hantelstange', 'tisch')
+DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel')  # gezeichnet in story.html (DING)
+ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌'}
 WO = ('rechts', 'links', 'beide', 'tisch', 'boden')
 
 SCHEMA = """KOORDINATEN: x 0 = Körpermitte, + = rechts im Bild, - = links. y 0 = Boden, 37 = Hüfte, 50 = Bauch, 66 = Schulter, 85 = Gesicht, 100 = Haare.
@@ -22,7 +24,7 @@ FELDER:
  "neigung" / "neigung2": Oberkörper seitlich geneigt in Grad, -40 bis 40
  "beine": "stehen" | "gehen" | "sitzen" | "knien" | "haengen" (Füße in der Luft)
  "geraet": null | "barren" (Dips) | "stange" (Klimmzug) | "hantelstange" (in beiden Händen) | "tisch" (Tischplatte bei y 37, Hände darauf bei y 41)
- "dinge": höchstens 2 Gegenstände [{"emoji": "<1 gängiges Emoji>", "wo": "rechts" | "links" (in dieser Hand) | "beide" (zwischen den Händen) | "tisch" | "boden", "groesse": 0.6 bis 2.2, "dreh": Grad, "x": nur bei tisch/boden}]
+ "dinge": höchstens 2 Gegenstände [{"emoji": "<1 gängiges Emoji ODER ein Name aus: kurzhantel, pfanne (leer), tuch (auch Küchenpapier/Lappen), papier, klebezettel, zettelblock, pullover, waesche (gefalteter Stapel), flasche (Wasser), glas, topf, ladekabel>", "wo": "rechts" | "links" (in dieser Hand) | "beide" (zwischen den Händen) | "tisch" | "boden", "groesse": 0.6 bis 2.2, "dreh": Grad, "x": nur bei tisch/boden}]
  "tempo": Bewegungen pro Sekunde, 0 = still, normal 0.4 bis 1.2"""
 
 
@@ -41,12 +43,20 @@ def specs():
     return {k: v['c'] for k, v in load()['posen'].items()}
 
 
+def nur_gym(c):
+    return bool(c) and (c.get('geraet') in ('barren', 'stange', 'hantelstange') or any(d['emoji'] in ('kurzhantel', '🏋️') for d in c.get('dinge', [])))
+
+
 def liste():
     return '; '.join(f"{k} = {v['text']}" for k, v in load()['posen'].items())
 
 
 def is_new(pose):
     return isinstance(pose, str) and pose.lower().startswith('neu:') and len(pose.strip()) > 7
+
+
+def ist_emoji(e):
+    return isinstance(e, str) and 0 < len(e) <= 8 and all(ord(x) >= 0x2190 and not 0x2E80 <= ord(x) <= 0xFAFF or x in '\u200d\ufe0f' for x in e)
 
 
 def _num(v, lo, hi, default=None):
@@ -100,7 +110,7 @@ def clean(raw):
         if not isinstance(d, dict) or d.get('wo') not in WO:
             continue
         e = d.get('emoji')
-        if not isinstance(e, str) or not 0 < len(e) <= 8 or re.search(r'[A-Za-z0-9<>{}]', e):
+        if e not in DINGE and not ist_emoji(e):
             continue
         if d['wo'] == 'tisch' and c.get('geraet') != 'tisch':
             continue
@@ -153,7 +163,7 @@ def slug(text, taken):
 
 def design(ask, text, loc, who, builtin, deadline):
     """Gibt (name, None) bei Erfolg, sonst (None, emoji für das Ersatz-Symbol)."""
-    lib, feedback, emoji = load(), '', None
+    lib, feedback, emoji, bilder = load(), '', None, None
     bsp = {k: v['c'] for k, v in list(lib['posen'].items())[:8]}
     for versuch in range(3):
         if time.time() > deadline:
@@ -164,8 +174,8 @@ def design(ask, text, loc, who, builtin, deadline):
 BEISPIELE, die gut funktionieren: {json.dumps(bsp, ensure_ascii=False)}
 Passt eine vorhandene Pose GENAU, antworte {{"vorhanden": "<name>"}}. Vorhanden: {liste()}
 Zeige den typischsten Moment der Handlung, den man in 1 Sekunde erkennt. Der wichtigste Gegenstand gehört in die Hand oder auf den Tisch.
-{f'DEIN LETZTER ENTWURF WAR ZU SCHWACH, verbessere ihn: {feedback}' if feedback else ''}
-Antworte NUR mit JSON: {{"hand_r":[x,y],"hand_l":[x,y], …}}""", temperature=0.4)
+{f'DEIN LETZTER ENTWURF WAR ZU SCHWACH (die 2 Bilder zeigen ihn: Anfang und Ende der Bewegung). Schau dir die Bilder an und verbessere ihn deutlich: {feedback}' if feedback else ''}
+Antworte NUR mit JSON: {{"hand_r":[x,y],"hand_l":[x,y], …}}""", temperature=0.4, images=bilder if feedback else None)
             if isinstance(raw, dict) and raw.get('vorhanden') in lib['posen']:
                 print(f'  Pose „{text}“: vorhandene genommen ({raw["vorhanden"]})', file=sys.stderr)
                 return raw['vorhanden'], None
@@ -173,8 +183,9 @@ Antworte NUR mit JSON: {{"hand_r":[x,y],"hand_l":[x,y], …}}""", temperature=0.
             if not c:
                 feedback = 'Format falsch: hand_r und hand_l müssen [x, y] mit Zahlen sein.'
                 continue
-            emoji = next((d['emoji'] for d in c.get('dinge', [])), emoji)
-            pts, problem = judge(ask, text, stills(c, loc, who))
+            emoji = next((ERSATZ.get(d['emoji'], d['emoji']) for d in c.get('dinge', [])), emoji)
+            bilder = stills(c, loc, who)
+            pts, problem = judge(ask, text, bilder)
         except (Exception, SystemExit) as e:
             print(f'  Pose „{text}“: Versuch {versuch + 1} abgebrochen ({str(e)[:120]})', file=sys.stderr)
             continue
@@ -184,8 +195,13 @@ Antworte NUR mit JSON: {{"hand_r":[x,y],"hand_l":[x,y], …}}""", temperature=0.
             lib['posen'][name] = {'text': text[:80], 'c': c, 'punkte': pts, 'neu': time.strftime('%Y-%m-%d')}
             json.dump(lib, open(FILE, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
             return name, None
+        print(f'    Entwurf: {json.dumps(c, ensure_ascii=False)}', file=sys.stderr)
+        ALLE.append((text, pts, c, bilder))
         feedback = f'{json.dumps(c, ensure_ascii=False)} – {pts:.0f}/10: {problem}'
     return None, emoji
+
+
+ALLE = []  # verworfene Entwürfe (nur für Tests)
 
 
 class Werkstatt:

@@ -185,7 +185,24 @@ function shoe(g, x, y) { g.fillStyle = '#3a2a2a'; rr(g, x - 64, y, 122, 46, 22);
 function legsK(g, C, K) { const hip = -330 + K.drop;
   if (K.legs === 'knien' || K.legs === 'haengen') { for (const sd of [-1, 1]) { shoe(g, sd * 62, hip + 150); limb(g, sd * 55, hip, sd * 62, hip + 160, 82, C.pants); } return; }
   for (const sd of [-1, 1]) { const fx = sd * (55 + Math.max(0, K.drop) * .3), r = joint(sd * 55, hip, fx, -10, 160.5, 160.5, (A, B) => sd * A.x > sd * B.x); shoe(g, fx, -30); limb(g, r.j.x, r.j.y, r.e.x, r.e.y, 76, C.pants, 5); limb(g, sd * 55, hip, r.j.x, r.j.y, 82, C.pants); } }
-function emo(g, e, x, y, size, rot) { g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); g.font = `${Math.round(size)}px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#000'; g.fillText(e, 0, 0); g.restore(); }
+// Gezeichnete Gegenstände, für die es kein gutes Emoji gibt. Maß: etwa 100 Einheiten groß, Griff/Mitte bei 0/0.
+const DING = {
+  kurzhantel(g) { g.fillStyle = '#5b606e'; rr(g, -45, -9, 90, 18, 6); g.fill(); g.stroke(); g.fillStyle = '#2b2f38'; for (const x of [-62, 36]) { rr(g, x, -32, 26, 64, 8); g.fill(); g.stroke(); } },
+  pfanne(g) { g.fillStyle = '#5a3a24'; rr(g, 40, -8, 62, 16, 7); g.fill(); g.stroke(); g.fillStyle = '#2b2f38'; g.beginPath(); g.ellipse(0, 0, 54, 34, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#4a4f5c'; g.beginPath(); g.ellipse(0, 0, 40, 23, 0, 0, 7); g.fill(); },
+  tuch(g) { g.fillStyle = '#fffdf4'; g.beginPath(); g.moveTo(-42, -22); g.quadraticCurveTo(-10, -42, 34, -26); g.quadraticCurveTo(54, 0, 38, 28); g.quadraticCurveTo(0, 14, -34, 32); g.quadraticCurveTo(-54, 4, -42, -22); g.fill(); g.stroke(); },
+  papier(g) { g.fillStyle = '#ffffff'; rr(g, -36, -48, 72, 96, 4); g.fill(); g.stroke(); g.fillStyle = '#9aa4b8'; for (const y of [-28, -12, 4, 20]) g.fillRect(-22, y, 44, 5); },
+  klebezettel(g) { g.fillStyle = '#ffe14a'; g.beginPath(); g.moveTo(-40, -40); g.lineTo(40, -40); g.lineTo(40, 22); g.lineTo(20, 40); g.lineTo(-40, 40); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#d9b41e'; g.beginPath(); g.moveTo(40, 22); g.lineTo(20, 22); g.lineTo(20, 40); g.closePath(); g.fill(); g.stroke(); },
+  zettelblock(g) { for (const d of [16, 8, 0]) { g.fillStyle = d ? '#d9b41e' : '#ffe14a'; rr(g, -48, -30 + d, 96, 44, 4); g.fill(); g.stroke(); } },
+  pullover(g) { g.fillStyle = '#d6503c'; g.beginPath(); for (const [i, [x, y]] of [[-22, -46], [22, -46], [64, -14], [48, 12], [32, 0], [32, 48], [-32, 48], [-32, 0], [-48, 12], [-64, -14]].entries()) i ? g.lineTo(x, y) : g.moveTo(x, y); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#a83628'; g.beginPath(); g.ellipse(0, -44, 18, 8, 0, 0, 7); g.fill(); g.stroke(); },
+  waesche(g) { ['#4a7ad6', '#f2ead8', '#d6503c'].forEach((c, i) => { g.fillStyle = c; rr(g, -54, 14 - i * 26, 108, 26, 11); g.fill(); g.stroke(); }); },
+  flasche(g) { g.fillStyle = '#7fc8ff'; rr(g, -20, -28, 40, 78, 11); g.fill(); g.stroke(); rr(g, -9, -48, 18, 24, 4); g.fill(); g.stroke(); g.fillStyle = '#2f6fd6'; rr(g, -12, -58, 24, 14, 4); g.fill(); g.stroke(); },
+  glas(g) { g.fillStyle = 'rgba(200,235,255,.75)'; g.beginPath(); g.moveTo(-28, -40); g.lineTo(28, -40); g.lineTo(20, 40); g.lineTo(-20, 40); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#5ab4f0'; g.beginPath(); g.moveTo(-23, -6); g.lineTo(23, -6); g.lineTo(18, 36); g.lineTo(-18, 36); g.closePath(); g.fill(); },
+  topf(g) { g.fillStyle = '#8d95a5'; rr(g, -66, -14, 132, 16, 7); g.fill(); g.stroke(); rr(g, -48, -26, 96, 62, 10); g.fill(); g.stroke(); },
+  ladekabel(g) { g.save(); g.lineWidth = 17; g.beginPath(); g.moveTo(-60, 30); g.bezierCurveTo(-30, -40, 10, 50, 40, 0); g.stroke(); g.strokeStyle = '#f4f4f8'; g.lineWidth = 8; g.stroke(); g.restore(); g.fillStyle = '#f4f4f8'; rr(g, 30, -22, 30, 30, 5); g.fill(); g.stroke(); rr(g, 38, -36, 14, 15, 2); g.fill(); g.stroke(); },
+};
+function emo(g, e, x, y, size, rot) {
+  if (DING[e]) { g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); const z = size / 110; g.scale(z, z); g.strokeStyle = OL; g.lineWidth = 7 / z; DING[e](g); g.restore(); return; }
+  g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); g.font = `${Math.round(size)}px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#000'; g.fillText(e, 0, 0); g.restore(); }
 function gear(g, K) { const c = K.c, R = K.hand[1], L = K.hand[-1], steel = '#9aa0ad';
   if (c.geraet === 'barren') for (const h of [L, R]) { g.fillStyle = steel; rr(g, h.x - 13, h.y, 26, -h.y + 10, 8); g.fill(); g.stroke(); rr(g, h.x - 50, h.y - 4, 100, 30, 12); g.fill(); g.stroke(); }
   if (c.geraet === 'stange') { const y = (L.y + R.y) / 2; g.fillStyle = steel; for (const x of [-345, 320]) { rr(g, x, y, 25, -y + 10, 8); g.fill(); g.stroke(); } rr(g, -360, y - 12, 720, 26, 12); g.fill(); g.stroke(); }
@@ -198,7 +215,7 @@ function armsK(g, C, K, bw) { const ends = {}; // Hände: 'fest' = am Gerät ver
     const r = joint(sx, -590, T.x, T.y, 175, 165, (A, B) => down ? A.y > B.y : sd * A.x > sd * B.x); limb(g, sx, -590, r.j.x, r.j.y, 76 * bw, C.coat); limb(g, r.j.x, r.j.y, r.e.x, r.e.y, 68 * bw, C.coat, 0); ends[sd] = r.e; }
   const hand = e => { g.fillStyle = C.skin; g.beginPath(); g.arc(e.x, e.y, 34, 0, 7); g.fill(); g.stroke(); };
   if (K.c.geraet === 'hantelstange') { const x = (ends[1].x + ends[-1].x) / 2, y = (ends[1].y + ends[-1].y) / 2; g.fillStyle = '#9aa0ad'; rr(g, x - 330, y - 12, 660, 24, 10); g.fill(); g.stroke(); for (const sx of [-1, 1]) { g.fillStyle = '#d33a3a'; rr(g, x + sx * 300 - 24, y - 80, 48, 160, 12); g.fill(); g.stroke(); } }
-  for (const d of K.c.dinge || []) { const z = 150 * (d.groesse || 1); if (d.wo === 'beide') emo(g, d.emoji, (ends[1].x + ends[-1].x) / 2, (ends[1].y + ends[-1].y) / 2, z * 1.15, d.dreh); else if (d.wo === 'rechts' || d.wo === 'links') { const e = ends[d.wo === 'rechts' ? 1 : -1]; emo(g, d.emoji, e.x, e.y - z * .28, z, d.dreh); } }
+  for (const d of K.c.dinge || []) { const z = 150 * (d.groesse || 1); if (d.wo === 'beide') emo(g, d.emoji, (ends[1].x + ends[-1].x) / 2, (ends[1].y + ends[-1].y) / 2, z * 1.15, d.dreh); else if (d.wo === 'rechts' || d.wo === 'links') { const e = ends[d.wo === 'rechts' ? 1 : -1]; emo(g, d.emoji, e.x, e.y - (['kurzhantel', 'tuch', 'klebezettel'].includes(d.emoji) ? 0 : z * .28), z, d.dreh); } }
   hand(ends[1]); hand(ends[-1]); }
 function person(id, x, y, s, t, o) {
   const C = CAST[id] || CAST.du, P = POSE[o.pose] || POSE.stand, g = ctx, K = P.c ? solvePose(P.c, t) : null; g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round';

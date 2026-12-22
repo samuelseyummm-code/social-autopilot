@@ -224,6 +224,7 @@ function emo(g, e, x, y, size, rot) {
   g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); g.font = `${Math.round(size)}px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#000'; g.fillText(e, 0, 0); g.restore(); }
 function gear(g, K) { const c = K.c, R = K.hand[1], L = K.hand[-1], steel = '#9aa0ad';
   if (c.geraet === 'barren') for (const h of [L, R]) { g.fillStyle = steel; rr(g, h.x - 13, h.y, 26, -h.y + 10, 8); g.fill(); g.stroke(); rr(g, h.x - 50, h.y - 4, 100, 30, 12); g.fill(); g.stroke(); }
+  if (c.geraet === 'bank') { g.fillStyle = steel; for (const x of [-330, 250]) { rr(g, x, -200, 30, 200, 8); g.fill(); g.stroke(); } g.fillStyle = '#b3262e'; rr(g, -480, -236, 900, 52, 20); g.fill(); g.stroke(); }
   if (c.geraet === 'latzug') { g.fillStyle = steel; rr(g, -18, -190, 36, 180, 8); g.fill(); g.stroke(); g.fillStyle = '#b3262e'; rr(g, -190, -222, 380, 52, 20); g.fill(); g.stroke(); }
   if (c.geraet === 'stange') { const y = (L.y + R.y) / 2; g.fillStyle = steel; for (const x of [-345, 320]) { rr(g, x, y, 25, -y + 10, 8); g.fill(); g.stroke(); } rr(g, -360, y - 12, 720, 26, 12); g.fill(); g.stroke(); }
   if (c.geraet === 'tisch' || c.geraet === 'spuele') { const y = -36 * U; g.fillStyle = '#8b6343'; for (const x of [-300, 270]) { rr(g, x, y + 20, 30, -y, 6); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -340, y, 680, 44, 12); g.fill(); g.stroke();
@@ -240,6 +241,7 @@ function armsK(g, C, K, bw) { const ends = {}; // Hände: 'fest' = am Gerät ver
   if (K.c.geraet === 'hantelstange') { const x = (ends[1].x + ends[-1].x) / 2, y = (ends[1].y + ends[-1].y) / 2; g.fillStyle = '#9aa0ad'; rr(g, x - 330, y - 12, 660, 24, 10); g.fill(); g.stroke(); for (const sx of [-1, 1]) { g.fillStyle = '#d33a3a'; rr(g, x + sx * 300 - 24, y - 80, 48, 160, 12); g.fill(); g.stroke(); } }
   for (const d of K.c.dinge || []) { const z = 150 * (d.groesse || 1); if (d.wo === 'beide') emo(g, d.emoji, (ends[1].x + ends[-1].x) / 2, (ends[1].y + ends[-1].y) / 2, z * 1.15, d.dreh); else if (d.wo === 'rechts' || d.wo === 'links') { const e = ends[d.wo === 'rechts' ? 1 : -1]; emo(g, d.emoji, e.x + (d.dx || 0) * z, e.y + (d.dy != null ? d.dy : d.haengt ? .42 : -hochstand(d.emoji)) * z, z, d.dreh); } }
   hand(ends[1]); hand(ends[-1]);
+  if (K.c.geraet === 'bank') { const e = ends[1]; for (const [q, c] of [[105, '#d33a3a'], [46, '#2b2f38'], [16, '#c3cad6']]) { g.fillStyle = c; g.beginPath(); g.arc(e.x + 20, e.y, q, 0, 7); g.fill(); g.stroke(); } }
   (K.c.dinge || []).filter(d => d.wo === 'tisch' && d.vorne).forEach((d, i) => aufTisch(g, d, i));
   if (K.c.geraet === 'spuele') { g.save(); g.lineCap = 'round'; const w = (l, c) => { g.strokeStyle = c; g.lineWidth = l; g.stroke(); }; const x = (ends[1].x + ends[-1].x) / 2;
     g.beginPath(); g.moveTo(x, -585); g.lineTo(x, -330); w(44, OL); w(28, '#6cc4ff'); g.setLineDash([26, 34]); g.lineDashOffset = -K.t * 320; w(6, 'rgba(255,255,255,.85)'); g.setLineDash([]);
@@ -252,7 +254,9 @@ function person(id, x, y, s, t, o) {
   const ws = P.walk ? Math.sin(t * 7) : 0;
   // Beine
   if (K && !TISCH(K)) gear(g, K);
+  if (K && K.c.geraet === 'bank') { g.translate(500, -405); g.rotate(-Math.PI / 2); } // liegt seitlich auf der Bank
   const root = g.getTransform();
+  if (P.sit) { g.fillStyle = '#8b6343'; for (const x of [-120, 70]) { rr(g, x, -230, 28, 230, 8); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -150, -262, 280, 40, 14); g.fill(); g.stroke(); } // Hocker
   if (K && K.legs !== 'sitzen') legsK(g, C, K);
   else if (P.sit || K) { g.fillStyle = C.pants; rr(g, -95, -330, 240, 80, 34); g.fill(); g.stroke(); rr(g, 70, -330, 80, 300, 34); g.fill(); g.stroke(); rr(g, -95, -330, 80, 120, 30); g.fill(); g.stroke(); g.fillStyle = '#3a2a2a'; rr(g, 60, -40, 140, 46, 22); g.fill(); g.stroke(); }
   else { for (const [sx, k] of [[-95, ws], [15, -ws]]) { g.save(); g.translate(sx + 40, -330); g.rotate(k * .28); g.fillStyle = C.pants; rr(g, -40, 0, 80, 320, 30); g.fill(); g.stroke(); g.fillStyle = '#3a2a2a'; rr(g, -64, 300, 122, 46, 22); g.fill(); g.stroke(); g.restore(); } }
@@ -424,10 +428,11 @@ function subs(t) { const C = DATA.captions || []; let g = null, w = null; for (c
 function stage(v) { const chars = (v.chars || []).slice(0, 2); const xs = chars.length === 2 ? [330, 760] : [chars[0]?.x === 'right' ? 720 : 520]; return chars.map((c, i) => ({ ...c, x: xs[i] })); }
 function camOf(v, l, dur, i) {
   const st = stage(v), f = st[Math.min(v.focus || 0, st.length - 1)] || { x: 540 }, headY = FEET - 830 * GS, dir = i % 2 ? 1 : -1, k = eio(prog(l, 0, dur));
-  const shot = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind) ? 'wide' : v.shot;
+  const shot = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind) ? 'wide' : v.shot === 'close' && st.some(x => ['latzug', 'hantelstange', 'stange', 'barren'].includes(POSE[x.pose]?.c?.geraet) || ['lift', 'sit', 'cheer'].includes(x.pose)) ? 'medium' : v.shot;
   let c; if (shot === 'close') c = { x: f.x, y: headY + 95, z: 2.05 }; else if (shot === 'medium') c = { x: st.length ? st.reduce((a, b) => a + b.x, 0) / st.length : 540, y: FEET - 520 * GS, z: 1.4 }; else c = { x: 540, y: 960, z: 1.0 };
-  const K = st.map(x => POSE[x.pose] && POSE[x.pose].c).find(x => x && (['tisch', 'spuele', 'kleiderstange'].includes(x.geraet) || (!x.geraet && ((x.dinge || []).length || x.effekt))));
-  if (K && st.length === 1 && shot === v.shot) { const weit = Math.max(...[K.hand_r, K.hand_l, K.hand_r2, K.hand_l2].filter(Boolean).map(h => Math.abs(h[0]))) > 28; const z = K.geraet === 'kleiderstange' ? 1.12 : Math.min(weit ? 1.38 : 9, { wide: 1.3, medium: 1.5, close: 1.72 }[shot] || 1.4); c = { x: f.x + (K.geraet === 'kleiderstange' ? 130 : 0), y: 1400 - 240 / z, z }; } // Handlung groß, Hände über dem Untertitel
+  const K = st.map(x => POSE[x.pose] && POSE[x.pose].c).find(x => x && (['tisch', 'spuele', 'kleiderstange', 'bank'].includes(x.geraet) || (!x.geraet && ((x.dinge || []).length || x.effekt))));
+  if (K && st.length === 1 && shot === v.shot) { const weit = Math.max(...[K.hand_r, K.hand_l, K.hand_r2, K.hand_l2].filter(Boolean).map(h => Math.abs(h[0]))) > 28; const z = K.geraet === 'bank' ? 1.18 : K.geraet === 'kleiderstange' ? 1.12 : Math.min(weit ? 1.38 : 9, { wide: 1.3, medium: 1.5, close: 1.72 }[shot] || 1.4); c = { x: f.x + (K.geraet === 'kleiderstange' ? 130 : 0), y: 1400 - 240 / z, z }; } // Handlung groß, Hände über dem Untertitel
+  if (st.length === 2 && shot === 'medium') { c.z = 1.18; c.y = 1130; } // zwei Figuren: nichts abschneiden
   c.z *= 1 + .05 * k; c.y = Math.min(c.y, H - 960 / c.z); /* nie unter den Boden schauen (schwarzer Balken) */ c.x += dir * 30 * (k - .5); if (v.shot !== 'close') c.y += 0; return c; }
 const BUF = mk(W, H);
 function scene(sc, l, i, t) {

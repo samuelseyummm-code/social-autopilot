@@ -3,6 +3,7 @@
   "posen": {
     "erklaeren": {"text": "erklärt etwas mit beiden Händen", "c": {"hand_r": [31, 52], "hand_r2": [35, 60], "hand_l": [-27, 56], "hand_l2": [-31, 49], "ellbogen": "unten", "tempo": 0.55}},
     "latzug": {"text": "zieht im Sitzen die Latzug-Stange zur Brust", "c": {"hand_r": [31, 97], "hand_r2": [30, 69], "hand_l": [-31, 97], "hand_l2": [-30, 69], "tief": 13, "geraet": "latzug", "tempo": 0.4}},
+    "bankdruecken": {"text": "liegt auf der Bank und macht Bankdrücken mit der Langhantel", "c": {"hand_r": [24, 58], "hand_r2": [52, 63], "hand_l": [-14, 44], "ellbogen": "unten", "fest": true, "geraet": "bank", "tempo": 0.4}},
     "seitheben": {"text": "macht Seitheben mit Kurzhanteln", "c": {"hand_r": [22, 31], "hand_r2": [51, 66], "hand_l": [-22, 31], "hand_l2": [-51, 66], "ellbogen": "unten", "dinge": [{"emoji": "kurzhantel", "wo": "rechts"}, {"emoji": "kurzhantel", "wo": "links"}], "tempo": 0.45}},
     "schulterdruecken": {"text": "drückt Kurzhanteln über den Kopf", "c": {"hand_r": [29, 74], "hand_r2": [23, 101], "hand_l": [-29, 74], "hand_l2": [-23, 101], "dinge": [{"emoji": "kurzhantel", "wo": "rechts"}, {"emoji": "kurzhantel", "wo": "links"}], "tempo": 0.45}},
     "dip": {"text": "macht Dips am Barren", "c": {"hand_r": [27, 42], "hand_l": [-27, 42], "fest": true, "tief": -3, "tief2": 13, "beine": "haengen", "geraet": "barren", "tempo": 0.45}},

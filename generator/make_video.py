@@ -17,6 +17,7 @@ import posen  # noqa: E402
 
 TEXT_MODEL = 'gemini-flash-latest'
 WHISPER_MODEL = os.environ.get('WHISPER_MODEL') or os.path.expanduser('~/Downloads/friday-tony-stark-demo-main/whisper_models/ggml-small.bin')
+from collections import Counter
 HISTORY = os.environ.get('GEN_HISTORY') or os.path.join(DIR, 'history.json')
 OUT = os.environ.get('GEN_OUT') or os.path.join(DIR, 'out')
 
@@ -274,7 +275,9 @@ def _gemini_json(prompt, temperature, model, images=None):
 
 def beleben(script):
     """Code-Regel gegen Herumstehen: steht die Figur nur da, hält sie den gezeigten Gegenstand oder erklärt mit den Händen."""
-    n, prev = 0, None
+    n, prev, gesten = 0, None, 0
+    dinge = Counter(m[1] for sc in script['scenes'] for c in sc['visual']['chars'] for m in [re.match(r'mach:(?!spueren)\w+:([^>]+)', str(c['pose']))] if m)
+    haupt = [d for d, _ in dinge.most_common(2) if d in posen.DINGE or posen.ist_emoji(d) and d not in '👉👈👆👇✅❌✨❓❗']
     for k, sc in enumerate(script['scenes']):
         v = sc['visual']
         v.pop('hook', None)
@@ -288,6 +291,13 @@ def beleben(script):
                 n += 1
             elif c['pose'] == 'stand' and ov.get('kind') != 'bubble':
                 c['pose'] = 'erklaeren' if prev != 'erklaeren' else 'think'
+            if c['pose'] in ('erklaeren', 'think', 'shrug') and not ov:
+                gesten += 1
+                if haupt and gesten % 2 == 0:  # jede zweite leere Geste: Hauptgegenstand des Videos in die Hand
+                    kand = [f'mach:{b}:{d}' for d in haupt for b in ('ansehen', 'zeigen', 'hinstellen')]
+                    kand = [x for x in kand[n % len(kand):] + kand[:n % len(kand)] if x != prev]
+                    c['pose'] = kand[0]
+                    n += 1
         prev = v['chars'][0]['pose']
     return script
 
@@ -324,6 +334,25 @@ def history():
         return []
 
 
+_FUELL = set('der die das den dem des ein eine einen dein deine deinen dich dir du im in am an auf bei beim mit ohne von vom zu zum zur und oder für nicht wenn wie was warum '
+             'geheime geheimer trick tricks fehler fehlern hack gym immer wieder endlich richtig falsch so ist sind'.split())
+
+
+def _kern(titel):
+    return {w for w in re.findall(r'[a-zäöüß]+', str(titel).lower()) if w not in _FUELL and len(w) > 2}
+
+
+def schon_gemacht(titel, niche, letzte=None):
+    """Gibt den früheren Titel zurück, wenn das Thema schon dran war (gleiche Kernwörter), sonst None."""
+    letzte = letzte or {'gym': 20}.get(niche, 40)  # im Gym gibt es nur begrenzt viele Übungen
+    neu = _kern(titel)
+    for h in reversed([h for h in history() if h['niche'] == niche][-letzte:]):
+        alt = _kern(h['title'])
+        if neu and alt and len(neu & alt) / min(len(neu), len(alt)) >= .67:
+            return h['title']
+    return None
+
+
 def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
     n = NICHES[niche]
     used = [h['title'] for h in history() if h['niche'] == niche][-60:]
@@ -342,7 +371,8 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
     prompt = f"""Du schreibst virale deutsche Kurzvideos (TikTok/Reels, 9:16) für den Kanal "Jeden Tag ein bisschen stärker".
 Bereich: {n['label']}. {n['brief']}
 {f'PFLICHT-THEMA: {topic} – bleib GENAU bei diesem Thema, auch wenn unten ein ähnlicher Titel steht (dann einen neuen Blickwinkel wählen, NICHT das Thema wechseln).' if topic else 'Wähle selbst ein starkes, konkretes Thema.'}
-Schon gemacht (NICHT wiederholen): {json.dumps(used, ensure_ascii=False)}
+Schon gemacht (NICHT wiederholen, auch nicht dasselbe Ding/dieselbe Übung unter anderem Titel): {json.dumps(used, ensure_ascii=False)}
+Titel konkret und abwechslungsreich formulieren, NICHT nach dem Schema "Der geheime …-Trick" oder "Der … Fehler".
 
 Regeln:
 - Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
@@ -969,6 +999,14 @@ def main():
             feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt). Halte das JSON-Format exakt ein.'
             continue
         raw['scenes'] = good
+        alt = None if a.topic or attempt >= 5 else schon_gemacht(raw.get('title', ''), a.niche)
+        if alt:
+            print(f"  Thema schon gemacht: {raw.get('title')} (wie „{alt}“), neues Thema", file=sys.stderr)
+            feedback = f'Das Thema „{alt}“ gab es schon. Nimm ein GANZ anderes Thema mit einem anderen Gegenstand bzw. einer anderen Übung.'
+            continue
+        if any(_kern(raw.get('title', '')) == _kern(c[1]['title'] if isinstance(c, tuple) else c['title']) for c in candidates):
+            feedback = f"Das Thema „{raw.get('title')}“ hast du gerade schon geschrieben. Nimm ein ganz anderes."
+            continue
         script = fill_verses(raw, a.niche)
         n_words = woerter(script)
         for _ in range(2):

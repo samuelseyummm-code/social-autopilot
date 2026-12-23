@@ -962,3 +962,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-24 17:30"
   approved: true
+
+- id: wenn-das-warten-zermurbt
+  video: videos/wenn-das-warten-zermurbt.mp4
+  niche: glaube
+  style: story
+  title: "Wenn das Warten zermürbt"
+  description: "Geduld im Warten fällt oft schwer, besonders wenn du das Gefühl hast, auf der Stelle zu treten. Der Glaube schenkt neue Kraft für diese Phasen. Kennst du dieses Gefühl, auf Antworten zu warten?"
+  hashtags: ["#glaube", "#hoffnung", "#geduld", "#vertrauen", "#bibel", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-24 20:30"
+  approved: true

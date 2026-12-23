@@ -1,0 +1,423 @@
+{
+ "title": "Wenn die Angst dich lähmt",
+ "music": "nocturne",
+ "payoff": 22,
+ "scenes": [
+  {
+   "say": "Es schnürt dir die Kehle zu – mitten in der Nacht.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🌙",
+     "text": "Nacht"
+    },
+    "hook": true
+   }
+  },
+  {
+   "say": "Du liegst im Bett und starrst an die Decke.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dein Herz klopft wie wild in deiner Brust.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:brust",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Wieder diese eine Sorge, die einfach nicht verschwindet.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du fragst dich: Wie soll ich das morgen schaffen?",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dein Verstand malt die schlimmsten Szenarien an die Wand.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "wide",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jeder Gedanke zieht dich tiefer in das dunkle Loch.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:kopf",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du versuchst, stark zu sein, aber die Kraft fehlt.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:schulter",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Plötzlich fällt dein Blick auf dein Handy auf dem Nachttisch.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:ansehen:📱",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du entsperrst den Bildschirm und suchst nach Hilfe.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "phone",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du denkst, du musst da ganz alleine durch.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "pockets",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Doch genau an diesem Punkt setzt eine uralte Wahrheit an.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:📖",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ein Vers, der genau für diese dunklen Stunden geschrieben wurde.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "In Gott werde ich rühmen sein Wort; auf Gott vertraue ich, ich werde mich nicht fürchten; was sollte das Fleisch mir tun?",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "pray",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "verse",
+     "book_nr": 19,
+     "chapter": 56,
+     "verse": 4,
+     "verse_end": 4,
+     "text": "In Gott werde ich rühmen sein Wort; auf Gott vertraue ich, ich werde mich nicht fürchten; was sollte das Fleisch mir tun?",
+     "ref": "Psalm 56,4"
+    }
+   }
+  },
+  {
+   "say": "Gott sagt dir damit nicht, dass deine Angst lächerlich ist.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Er nimmt deine Furcht ernst und streckt dir seine Hand entgegen.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:handgelenk",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Wenn die Welt um dich herum wankt, bleibt er stabil.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "wide",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:ansehen:⛰️",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du darfst deine Last einfach bei ihm abladen.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:wegwerfen:📦",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Nicht durch eigene Muskelkraft, sondern durch sein Vertrauen.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "pray",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Die Sorgen verschwinden vielleicht nicht in einer Sekunde.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Aber du bist in diesem Sturm plötzlich nicht mehr allein.",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:ansehen:🕯️",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Das ändert alles für deinen nächsten Schritt morgen früh:",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "wide",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Was machst du, wenn die Angst",
+   "visual": {
+    "loc": "bedroom",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "sit",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🌙",
+     "text": "Nacht"
+    }
+   }
+  }
+ ],
+ "caption": "Was tun, wenn die Angst nachts hochkommt? Hier ist ein echter Impuls für deinen Alltag. Welcher Vers hilft dir in schweren Momenten?",
+ "hashtags": [
+  "Angst",
+  "Glaube",
+  "Hoffnung",
+  "Bibel",
+  "Zweifel"
+ ]
+}

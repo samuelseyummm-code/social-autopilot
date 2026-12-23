@@ -224,7 +224,7 @@ function emo(g, e, x, y, size, rot) {
   g.save(); g.translate(x, y); g.rotate((rot || 0) * Math.PI / 180); g.font = `${Math.round(size)}px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#000'; g.fillText(e, 0, 0); g.restore(); }
 function gear(g, K) { const c = K.c, R = K.hand[1], L = K.hand[-1], steel = '#9aa0ad';
   if (c.geraet === 'barren') for (const h of [L, R]) { g.fillStyle = steel; rr(g, h.x - 13, h.y, 26, -h.y + 10, 8); g.fill(); g.stroke(); rr(g, h.x - 50, h.y - 4, 100, 30, 12); g.fill(); g.stroke(); }
-  if (c.geraet === 'bank') { g.fillStyle = steel; for (const x of [-330, 250]) { rr(g, x, -200, 30, 200, 8); g.fill(); g.stroke(); } g.fillStyle = '#b3262e'; rr(g, -480, -236, 900, 52, 20); g.fill(); g.stroke(); }
+  if (c.geraet === 'bank') { g.fillStyle = steel; for (const x of [-330, 250]) { rr(g, x, -345, 30, 345, 8); g.fill(); g.stroke(); } g.fillStyle = '#b3262e'; rr(g, -480, -381, 900, 52, 20); g.fill(); g.stroke(); }
   if (c.geraet === 'latzug') { g.fillStyle = steel; rr(g, -18, -190, 36, 180, 8); g.fill(); g.stroke(); g.fillStyle = '#b3262e'; rr(g, -190, -222, 380, 52, 20); g.fill(); g.stroke(); }
   if (c.geraet === 'stange') { const y = (L.y + R.y) / 2; g.fillStyle = steel; for (const x of [-345, 320]) { rr(g, x, y, 25, -y + 10, 8); g.fill(); g.stroke(); } rr(g, -360, y - 12, 720, 26, 12); g.fill(); g.stroke(); }
   if (c.geraet === 'tisch' || c.geraet === 'spuele') { const y = -36 * U; g.fillStyle = '#8b6343'; for (const x of [-300, 270]) { rr(g, x, y + 20, 30, -y, 6); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -340, y, 680, 44, 12); g.fill(); g.stroke();
@@ -254,7 +254,7 @@ function person(id, x, y, s, t, o) {
   const ws = P.walk ? Math.sin(t * 7) : 0;
   // Beine
   if (K && !TISCH(K)) gear(g, K);
-  if (K && K.c.geraet === 'bank') { g.translate(500, -405); g.rotate(-Math.PI / 2); } // liegt seitlich auf der Bank
+  if (K && K.c.geraet === 'bank') { g.translate(500, -550); g.rotate(-Math.PI / 2); } // liegt seitlich auf der Bank
   const root = g.getTransform();
   if (P.sit) { g.fillStyle = '#8b6343'; for (const x of [-120, 70]) { rr(g, x, -230, 28, 230, 8); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -150, -262, 280, 40, 14); g.fill(); g.stroke(); } // Hocker
   if (K && K.legs !== 'sitzen') legsK(g, C, K);

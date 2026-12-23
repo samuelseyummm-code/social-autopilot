@@ -273,13 +273,20 @@ def _gemini_json(prompt, temperature, model, images=None):
             raise _Busy(type(e).__name__)
 
 
-def beleben(script):
+def beleben(script, niche=None):
     """Code-Regel gegen Herumstehen: steht die Figur nur da, hält sie den gezeigten Gegenstand oder erklärt mit den Händen."""
     n, prev, gesten = 0, None, 0
     dinge = Counter(m[1] for sc in script['scenes'] for c in sc['visual']['chars'] for m in [re.match(r'mach:(?!spueren)\w+:([^>]+)', str(c['pose']))] if m)
     haupt = [d for d, _ in dinge.most_common(2) if d in posen.DINGE or posen.ist_emoji(d) and d not in '👉👈👆👇✅❌✨❓❗']
+    haupt = [d for d in haupt if dinge[d] >= 2]  # nur, wenn das Ding wirklich Thema des Videos ist
+    if niche == 'glaube':
+        haupt = []
     for k, sc in enumerate(script['scenes']):
         v = sc['visual']
+        if niche == 'glaube' and v.get('loc') == 'church':  # kein Handy/Ladekabel in der Kirche: Bibel in die Hand
+            for c in v['chars']:
+                if re.search(r'handy|ladekabel|📱|🔌|💻', str(c['pose'])):
+                    c['pose'] = 'mach:ansehen:📖'
         v.pop('hook', None)
         if k == 0:
             v['hook'] = True
@@ -361,6 +368,9 @@ def write_script(niche, topic, feedback=None, hints=None, style='pictogram'):
         l for l in SCENE_TYPES.splitlines() if '"verse"' not in l) + '\nKEINE Bibelverse in diesem Bereich.'
     if style == 'story':
         scene_types = STORY_TYPES if niche == 'glaube' else '\n'.join(l for l in STORY_TYPES.splitlines() if '"verse"' not in l and '{VERS}' not in l)
+    if niche == 'glaube' and style == 'story':
+        scene_types = scene_types.replace('(bevorzugt! mindestens 8 Szenen)', '(nur wo es zum Satz passt)') + '''
+GLAUBE-BILDER: Biblische Geschichten mit "item"-overlay zeigen, was der Satz erzählt (Petrus auf dem See -> ⛵ oder 🌊, Sturm -> 🌬️, ausgestreckte Hand -> 🤝, Hirte -> 🐑, Weg -> 🛤️, Licht -> 🕯️), mindestens 6 solcher Szenen, jedes Symbol höchstens 2-mal. In der Hand passen 📖, 🕯️, 🌱, ✉️. KEIN Handy oder Ladekabel, außer der Satz spricht davon. "mach:spueren" nur bei echtem Schmerz im Satz. Mimik passt zum Satz (Schmerz/Angst = sad oder worried).'''
     scene_types = scene_types.replace('{POSEN}', posen.liste()).replace('{BEWEGUNGEN}', posen.bau_liste()).replace('{DINGE}', ', '.join(posen.DINGE))
     tracks = music_tracks(niche)
     music_rule = ('- MUSIK: Wähle für "music" genau den key, dessen Beschreibung am besten zur Stimmung DIESES Videos passt:\n' +
@@ -823,7 +833,7 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
                 new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
             new = apply_hero(story_clean({'scenes': [{'visual': new}]}, niche), hero)['scenes'][0]['visual']
             if i:
-                new = beleben({'scenes': [scenes[0], {'visual': new}]})['scenes'][1]['visual']
+                new = beleben({'scenes': [scenes[0], {'visual': new}]}, niche)['scenes'][1]['visual']
             else:
                 new['hook'] = True
             new = werkstatt.resolve(new)
@@ -1054,7 +1064,7 @@ def main():
     if style == 'story':
         script = story_clean(script, a.niche)
         hero = pick_hero()
-        script = beleben(apply_hero(script, hero))
+        script = beleben(apply_hero(script, hero), a.niche)
         werkstatt = posen.Werkstatt(gemini_json, STORY_POSES)
         for sc in script['scenes']:
             werkstatt.resolve(sc['visual'])

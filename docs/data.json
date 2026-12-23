@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:00+01:00",
+  "generated_at": "2026-12-23T14:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 4,
       "views_7d": 2449,
       "views_prev_7d": 1322,
-      "posts": 62
+      "posts": 64
     },
     "instagram": {
       "followers": null,
@@ -1973,6 +1973,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-dehnungs-irrtum-im-gym",
+      "title": "Der Dehnungs-Irrtum im Gym",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-23T14:01:36.955791+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-krawatten-trick",
+      "title": "Der geheime Krawatten-Trick",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-23T14:01:36.955791+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2018,8 +2044,8 @@
     },
     {
       "hour": 14,
-      "avg_views": 61,
-      "posts": 5
+      "avg_views": 44,
+      "posts": 7
     },
     {
       "hour": 15,
@@ -3480,7 +3506,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 20,
       "followersDelta": "+10 diese Woche",
-      "planned": 3
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -3603,6 +3629,26 @@
         "status": "freigegeben",
         "at": "2026-12-24T12:30:00+01:00",
         "video": null
+      },
+      {
+        "id": "der-geheime-krawatten-trick",
+        "title": "Der geheime Krawatten-Trick",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 24.12. 17:30",
+        "body": "Krawatte binden leicht gemacht: Dieser einfache Handgriff sorgt dafür, dass deine Krawatte nie wieder zu kurz ist. Welchen Trick wünschst du dir als Nächstes?\n#lifehack #stil #anzug #mode #alltag",
+        "status": "freigegeben",
+        "at": "2026-12-24T17:30:00+01:00",
+        "video": "videos/der-geheime-krawatten-trick.mp4"
+      },
+      {
+        "id": "wenn-das-warten-zermurbt",
+        "title": "Wenn das Warten zermürbt",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 24.12. 20:30",
+        "body": "Geduld im Warten fällt oft schwer, besonders wenn du das Gefühl hast, auf der Stelle zu treten. Der Glaube schenkt neue Kraft für diese Phasen. Kennst du dieses Gefühl, auf Antworten zu warten?\n#glaube #hoffnung #geduld #vertrauen #bibel",
+        "status": "freigegeben",
+        "at": "2026-12-24T20:30:00+01:00",
+        "video": "videos/wenn-das-warten-zermurbt.mp4"
       }
     ],
     "tiktok_drafts": [
@@ -3845,7 +3891,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-23T13:00+01:00"
+    "updated": "2026-12-23T14:01+01:00"
   },
   "errors": [
     {

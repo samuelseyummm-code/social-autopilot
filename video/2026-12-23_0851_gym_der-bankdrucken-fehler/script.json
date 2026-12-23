@@ -1,0 +1,598 @@
+{
+ "title": "Der Bankdrücken Fehler",
+ "music": "episch",
+ "payoff": 27,
+ "scenes": [
+  {
+   "say": "Dein Bankdrücken ist kompletter Müll.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🏋️",
+     "text": "FALSCH"
+    },
+    "hook": true
+   }
+  },
+  {
+   "say": "Du legst dich einfach flach auf die Bank.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jeder macht diesen einen schweren Fehler.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Deine Ellbogen zeigen direkt nach außen.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:schulter",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Das zerstört deine Schulter langsam aber sicher.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ein Anfänger in Köln wunderte sich.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "think",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Warum zwickt die Brust nach jedem Satz?",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "mach:spueren:brust",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Er dachte, schweres Gewicht sei schuld daran.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "lift",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Doch die Stange lag einfach falsch.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "mach:zeigen:📏",
+      "expr": "angry"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dein Trainer zeigt dir jetzt den Ausweg.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schritt 1: Dreh die Hände leicht ein.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:kurzhantel",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Stell dir vor, du brichst die Stange.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schritt 2: Die Ellbogen wandern zum Körper.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:ellbogen",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "number",
+     "value": "45",
+     "unit": "Grad",
+     "text": "Winkel"
+    }
+   }
+  },
+  {
+   "say": "Genau im 45-Grad-Winkel zur Hüfte.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schritt 3: Brust raus, Schulterblätter tief.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:ruecken",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "So liegt dein Körper stabil auf der Bank.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schritt 4: Die Stange berührt die untere Brust.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🎯",
+     "text": "TREFFER"
+    }
+   }
+  },
+  {
+   "say": "Achte darauf, dass die Handgelenke gerade bleiben.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:kurzhantel",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Niemals das Gewicht ungesichert ohne Partner bewegen.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "erklaeren",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Kontrolliere die Abwärtsbewegung über zwei volle Sekunden.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "lift",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Atme tief ein bevor du nach oben drückst.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Spürst du sofort die Spannung im Muskel?",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:brust",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Lass niemals die Beine unkontrolliert in der Luft.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "angry"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Fester Stand am Boden bringt maximale Kraft.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Vermeide unbedingt das ungesunde Abfedern am Brustkorb.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:brust",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jede Wiederholung braucht einen sauberen, klaren Umkehrpunkt.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Plötzlich drückst du kontrolliert und sauber.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "✅",
+     "text": "SAUBER"
+    }
+   }
+  },
+  {
+   "say": "Kein Ziehen mehr in der vorderen Schulter.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:schulter",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Deine Brust brennt nach jedem Satz.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:spueren:brust",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Das Geheimnis liegt nur im richtigen Winkel.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ein sauberer Bewegungsablauf bestimmt den Trainingserfolg.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du wirst den Unterschied sofort merken.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "lift",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Weil dein Bankdrücken ab heute perfekt sitzt,",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "bankdruecken",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🏋️",
+     "text": "FALSCH"
+    }
+   }
+  }
+ ],
+ "caption": "Richtig Bankdrücken ohne Schulterschmerzen. Mit diesem einfachen Technik-Tipp triffst du endlich deine Brust perfekt. Welches Gewicht drückst du aktuell?",
+ "hashtags": [
+  "Bankdrücken",
+  "Brusttraining",
+  "GymTipps",
+  "Fitness",
+  "Muskelaufbau"
+ ]
+}

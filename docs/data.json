@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T20:01+01:00",
+  "generated_at": "2026-12-23T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3954,
       "views_prev_7d": 8395,
-      "posts": 75
+      "posts": 76
     },
     "tiktok": {
       "followers": 8,
@@ -2025,6 +2025,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-schuld",
+      "title": "Die Last der Schuld",
+      "platform": "youtube",
+      "url": "https://youtu.be/PQc7A_KUKsM",
+      "remote_id": "PQc7A_KUKsM",
+      "posted_at": "2026-12-23T21:31:36.281561+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2095,8 +2108,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 138,
-      "posts": 23
+      "avg_views": 132,
+      "posts": 24
     },
     {
       "hour": 22,
@@ -3532,7 +3545,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 20,
       "followersDelta": "+10 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -3626,16 +3639,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "die-last-der-schuld",
-        "title": "Die Last der Schuld",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 23.12. 20:30",
-        "body": "Vergebung im Alltag: Wie du alte Fehler hinter dir lässt und neu anfängst. Welcher Fehler blockiert dich heute noch?\n#glaube #vergebung #hoffnung #bibel #stark",
-        "status": "freigegeben",
-        "at": "2026-12-23T20:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-dehnungs-irrtum-im-gym",
         "title": "Der Dehnungs-Irrtum im Gym",
@@ -3778,13 +3781,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Kassenbon-Prüf-Trick",
+          "title": "Die Last der Schuld",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/VTKBeZZAoeg",
-          "posted_at": "2026-12-23T18:32:00.304487+01:00"
+          "url": "https://youtu.be/PQc7A_KUKsM",
+          "posted_at": "2026-12-23T21:31:36.281561+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3907,7 +3910,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-23T20:01+01:00"
+    "updated": "2026-12-23T21:31+01:00"
   },
   "errors": [
     {

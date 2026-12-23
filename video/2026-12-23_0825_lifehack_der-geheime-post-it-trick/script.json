@@ -1,0 +1,559 @@
+{
+ "title": "Der geheime Post-it Trick",
+ "music": "dark",
+ "payoff": 24,
+ "scenes": [
+  {
+   "say": "Post-its kleben immer am falschen Ende.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "stand",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "📝",
+     "text": "FALSCH"
+    },
+    "hook": true
+   }
+  },
+  {
+   "say": "Du ziehst den Zettel nach oben ab.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "worried"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Und sofort rollt er sich hässlich ein.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "🌀",
+     "text": "ROLLE"
+    }
+   }
+  },
+  {
+   "say": "Jedes Mal hängt die Notiz schief am Monitor.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du denkst, das muss eben so sein.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "shrug",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Aber dein Kollege in der IT lacht dich aus.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "bubble",
+     "text": "Falsche Technik!",
+     "from": 1
+    }
+   }
+  },
+  {
+   "say": "Er sagt, du machst den Kleber kaputt.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Weil die Physik von Papier unterschätzt wird.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schau genau auf die untere Klebekante.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "mach:zeigen:klebezettel",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Zieht man den Zettel nämlich von unten nach oben,",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "entsteht sofort dieser nervige Bogen.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "facepalm",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Die Fasern im Papier knicken dauerhaft um.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Warum macht diesen simplen Fehler eigentlich jeder?",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "shrug",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Weil es jahrelang falsch beigebracht wurde.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "freund",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ein einziger falscher Handgriff zerstört die Haftung.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "sad"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dabei lässt sich das Problem sofort lösen.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Achte beim nächsten Zettel auf den Winkel.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:klebezettel",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Der Unterschied wird dich absolut überraschen.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "cheer",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Nimm stattdessen einen frischen Block zur Hand.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:ansehen:zettelblock",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jetzt kommt der entscheidende Handgriff.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ziehe das Papier nicht nach oben weg.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Sondern ziehe es seitlich über den Klebestreifen.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:👉",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Genau waagerecht von links nach rechts.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Siehst du, wie absolut gerade der Zettel bleibt?",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:klebezettel",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Kein Einrollen mehr an den Ecken.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "cheer",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "item",
+     "emoji": "✨",
+     "text": "GLATT"
+    }
+   }
+  },
+  {
+   "say": "Der Kleber verteilt sich gleichmäßig auf der Fläche.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dadurch bleibt das Papier flach am Rand.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:ansehen:✅",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dein ganzer Schreibtisch sieht sofort aufgeräumter aus.",
+   "visual": {
+    "loc": "office",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "cheer",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Selbst nach Tagen fällt kein Zettel mehr ab.",
+   "visual": {
+    "loc": "office",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Probier es heute noch an deinem Bildschirm aus.",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "think",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Post-its kleben immer am falschen",
+   "visual": {
+    "loc": "office",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "athlet",
+      "pose": "mach:zeigen:📝",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  }
+ ],
+ "caption": "Post-its richtig abziehen und nie wieder eingerollte Ecken haben! Wie machst du das bisher im Büro?",
+ "hashtags": [
+  "#Lifehack",
+  "#Büro",
+  "#Alltagstipp",
+  "#Produktivität",
+  "#Ordnung"
+ ]
+}

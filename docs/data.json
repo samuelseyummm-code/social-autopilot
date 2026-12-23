@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T11:01+01:00",
+  "generated_at": "2026-12-23T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3936,
       "views_prev_7d": 8395,
-      "posts": 73
+      "posts": 74
     },
     "tiktok": {
       "followers": 8,
@@ -1960,6 +1960,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-post-it-trick",
+      "title": "Der geheime Post-it Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/m09wTrrY6DU",
+      "remote_id": "m09wTrrY6DU",
+      "posted_at": "2026-12-23T12:31:40.576419+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -1995,8 +2008,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 174,
-      "posts": 20
+      "avg_views": 165,
+      "posts": 21
     },
     {
       "hour": 13,
@@ -3467,7 +3480,7 @@
       "engDelta": "+13 % zur Vorwoche",
       "followers": 20,
       "followersDelta": "+10 diese Woche",
-      "planned": 3
+      "planned": 2
     },
     "trend": {
       "labels": [
@@ -3561,16 +3574,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-post-it-trick",
-        "title": "Der geheime Post-it Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 23.12. 12:30",
-        "body": "Kennst du diesen genialen Trick für Post-its? So bleiben deine Zettel endlich flach an der Wand. Welchen Lifehack nutzt du jeden Tag?\n#lifehack #büro #alltag #tricks #produktivität",
-        "status": "freigegeben",
-        "at": "2026-12-23T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-kassenbon-pruf-trick",
         "title": "Der geheime Kassenbon-Prüf-Trick",
@@ -3703,13 +3706,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Dip Fehler im Gym",
-          "views": 24,
+          "title": "Der geheime Post-it Trick",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/mdGs37nTM64",
-          "posted_at": "2026-12-22T15:31:39.489637+01:00"
+          "url": "https://youtu.be/m09wTrrY6DU",
+          "posted_at": "2026-12-23T12:31:40.576419+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3832,7 +3835,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-23T11:01+01:00"
+    "updated": "2026-12-23T12:31+01:00"
   },
   "errors": [
     {

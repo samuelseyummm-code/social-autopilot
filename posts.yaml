@@ -940,3 +940,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-23 20:30"
   approved: true
+
+- id: der-dehnungs-irrtum-im-gym
+  drive_id: 1Tsl31Uv_vHq7qmggA2V343qPDixGO6-e
+  niche: gym
+  style: story
+  title: "Der Dehnungs-Irrtum im Gym"
+  description: "Muskelaufbau im Gym scheitert oft am falschen Bewegungsumfang. Achte auf konstante Spannung im Muskel statt auf maximalen Weg im Gelenk! Welchen Fehler machst du im Training?"
+  hashtags: ["#muskelaufbau", "#fitness", "#krafttraining", "#gymtips", "#hypertrophie", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-24 12:30"
+  approved: true

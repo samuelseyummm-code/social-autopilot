@@ -951,3 +951,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-24 12:30"
   approved: true
+
+- id: der-geheime-krawatten-trick
+  video: videos/der-geheime-krawatten-trick.mp4
+  niche: lifehack
+  style: story
+  title: "Der geheime Krawatten-Trick"
+  description: "Krawatte binden leicht gemacht: Dieser einfache Handgriff sorgt dafür, dass deine Krawatte nie wieder zu kurz ist. Welchen Trick wünschst du dir als Nächstes?"
+  hashtags: ["#lifehack", "#stil", "#anzug", "#mode", "#alltag", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-24 17:30"
+  approved: true

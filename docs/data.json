@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:01+01:00",
+  "generated_at": "2026-12-23T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 4,
       "views_7d": 2449,
       "views_prev_7d": 1322,
-      "posts": 64
+      "posts": 65
     },
     "instagram": {
       "followers": null,
@@ -1999,6 +1999,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wenn-das-warten-zermurbt",
+      "title": "Wenn das Warten zermürbt",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-23T15:31:39.121314+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2049,8 +2062,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 74,
-      "posts": 19
+      "avg_views": 70,
+      "posts": 20
     },
     {
       "hour": 18,
@@ -3891,7 +3904,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-23T14:01+01:00"
+    "updated": "2026-12-23T15:31+01:00"
   },
   "errors": [
     {

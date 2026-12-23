@@ -1573,5 +1573,14 @@
     "scheduled": true,
     "scheduled_for": "2026-12-24T19:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-geheime-kassenbon-pruf-trick",
+    "platform": "youtube",
+    "title": "Der geheime Kassenbon-Prüf-Trick",
+    "at": "2026-12-23T18:32:00.304487+01:00",
+    "status": "ok",
+    "remote_id": "VTKBeZZAoeg",
+    "url": "https://youtu.be/VTKBeZZAoeg"
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T17:01+01:00",
+  "generated_at": "2026-12-23T18:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3954,
       "views_prev_7d": 8395,
-      "posts": 74
+      "posts": 75
     },
     "tiktok": {
       "followers": 8,
@@ -2012,6 +2012,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-kassenbon-pruf-trick",
+      "title": "Der geheime Kassenbon-Prüf-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/VTKBeZZAoeg",
+      "remote_id": "VTKBeZZAoeg",
+      "posted_at": "2026-12-23T18:32:00.304487+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2067,8 +2080,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 254,
-      "posts": 14
+      "avg_views": 238,
+      "posts": 15
     },
     {
       "hour": 19,
@@ -3519,7 +3532,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 20,
       "followersDelta": "+10 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -3613,16 +3626,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-kassenbon-pruf-trick",
-        "title": "Der geheime Kassenbon-Prüf-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 23.12. 17:30",
-        "body": "Kontrolliere deinen Kassenbon und spare bares Geld im Alltag. Welcher Trick hat dir heute am meisten geholfen?\n#lifehack #geld #spartipp #einkaufen #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-23T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "die-last-der-schuld",
         "title": "Die Last der Schuld",
@@ -3775,13 +3778,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Post-it Trick",
+          "title": "Der geheime Kassenbon-Prüf-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/m09wTrrY6DU",
-          "posted_at": "2026-12-23T12:31:40.576419+01:00"
+          "url": "https://youtu.be/VTKBeZZAoeg",
+          "posted_at": "2026-12-23T18:32:00.304487+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -3904,7 +3907,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-23T17:01+01:00"
+    "updated": "2026-12-23T18:32+01:00"
   },
   "errors": [
     {

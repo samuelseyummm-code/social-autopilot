@@ -9,8 +9,8 @@ BUDGET = int(os.environ.get('POSEN_BUDGET_S', '600'))        # Sekunden pro Vide
 MIN_PUNKTE = 7
 BEINE = ('stehen', 'gehen', 'sitzen', 'knien', 'haengen')
 GERAETE = ('barren', 'stange', 'hantelstange', 'tisch', 'latzug')  # die KI-Entwürfe; 'spuele' und 'kleiderstange' nur in BEWEGUNG
-DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel', 'brett', 'holzbrett', 'streichholz', 'handy')  # gezeichnet in story.html (DING)
-ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌', 'brett': '🪵', 'holzbrett': '🪵', 'streichholz': '🔥', 'handy': '📱'}
+DINGE = ('kurzhantel', 'pfanne', 'tuch', 'papier', 'klebezettel', 'zettelblock', 'pullover', 'waesche', 'flasche', 'glas', 'topf', 'ladekabel', 'brett', 'holzbrett', 'streichholz', 'handy', 'krawatte')  # gezeichnet in story.html (DING)
+ERSATZ = {'kurzhantel': '🏋️', 'pfanne': '🍳', 'tuch': '🧻', 'papier': '📄', 'klebezettel': '📝', 'zettelblock': '📝', 'pullover': '👕', 'waesche': '🧺', 'flasche': '🍼', 'glas': '🥛', 'topf': '🍲', 'ladekabel': '🔌', 'brett': '🪵', 'holzbrett': '🪵', 'streichholz': '🔥', 'handy': '📱', 'krawatte': '👔'}
 WO = ('rechts', 'links', 'beide', 'tisch', 'boden')
 
 SCHEMA = """KOORDINATEN: x 0 = Körpermitte, + = rechts im Bild, - = links. y 0 = Boden, 37 = Hüfte, 50 = Bauch, 66 = Schulter, 85 = Gesicht, 100 = Haare.
@@ -88,6 +88,16 @@ def baustein(pose):
     if b == 'schneiden' and d not in ('🔪', '✂️', '✂', '🪚', '🪓'):  # "schneiden:🧅" -> Messer in die Hand, Zwiebel aufs Brett
         d, z = '🔪', d if d not in ('brett', 'holzbrett') else z
     return f'mach:{b}:{d}' + (f'>{z}' if z else ''), BEWEGUNG[b][1](d, z)
+
+
+# Welche Wörter im Skript ein gezeichnetes Ding rechtfertigen (sonst ist es nur ein Lückenbüßer, z. B. Pullover statt Krawatte)
+WOERTER = {'pullover': 'pullover|pulli|shirt|hemd|kleid|wäsche|stoff|bluse|hoodie|oberteil|textil', 'waesche': 'wäsche|kleid|shirt|hemd|socke|stoff|textil|pullover',
+           'flasche': 'flasche|wasser|trink|öl|essig|reiniger|spül|shampoo|flüssig|getränk', 'pfanne': 'pfanne|brat|koch', 'topf': 'topf|töpf|koch|nudel|suppe|wasser',
+           'ladekabel': 'kabel|lade|akku|strom|handy', 'krawatte': 'krawatte|schlips|anzug|knoten'}
+
+
+def passt(ding, text):
+    return ding not in WOERTER or bool(re.search(WOERTER[ding], text, re.I))
 
 
 def bau_liste():

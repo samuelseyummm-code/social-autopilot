@@ -66,7 +66,7 @@ Die Einstellung ("shot") wechselt oft: wide (Überblick) → close (Gefühl, Rea
 Pose und Mimik zeigen genau das, was der Satz sagt (Schreck → shock, Gewicht heben → lift, beten → pray, Handy → phone).
 POSEN: stand, point, facepalm, shrug, think, lift (Hantel über Kopf, nur gym/park), curl (Kurzhanteln, nur gym/park), pray, phone, cheer, walk, sit, pockets; {POSEN}.
 HANDLUNG MIT GEGENSTAND (bevorzugt! mindestens 8 Szenen): "mach:<bewegung>:<ding>" oder "mach:<bewegung>:<ding>><ziel>", z. B. "mach:streuen:🧂>brett", "mach:reiben:🍋>brett", "mach:giessen:flasche>glas", "mach:verbinden:ladekabel>handy", "mach:zeigen:🔑", "mach:spueren:schulter".
-Bewegungen: {BEWEGUNGEN}. Ding und Ziel: 1 gängiges Emoji oder ein gezeichnetes Ding aus: {DINGE}. Die Figur TUT, was der Satz sagt; dann kein "item"-overlay in derselben Szene.
+Bewegungen: {BEWEGUNGEN}. Ding und Ziel: 1 gängiges Emoji oder ein gezeichnetes Ding aus: {DINGE}. Zeige immer das ECHTE Ding aus dem Satz, nie ein anderes als Ersatz (kein Pullover, wenn es um eine Krawatte geht) – gibt es kein passendes, lieber eine Pose ohne Ding. Die Figur TUT, was der Satz sagt; dann kein "item"-overlay in derselben Szene.
 "stand" höchstens 3-mal im ganzen Video, nie zweimal hintereinander; dieselbe Bewegung mit demselben Ding höchstens 2-mal.
 Nur wenn weder POSEN noch "mach:" passt: "neu:<Handlung in 3–8 Wörtern mit Gegenstand>", höchstens 2 pro Video. Keine feinen Fingerbewegungen, kein Berühren anderer Figuren.
 GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er zu sehen sein: in der Hand ("mach:…") oder als "item". Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
@@ -275,6 +275,15 @@ def _gemini_json(prompt, temperature, model, images=None):
 
 def beleben(script, niche=None):
     """Code-Regel gegen Herumstehen: steht die Figur nur da, hält sie den gezeigten Gegenstand oder erklärt mit den Händen."""
+    text = ' '.join(str(sc.get('say', '')) for sc in script['scenes']) + ' ' + str(script.get('title', ''))
+    if any(sc.get('say') for sc in script['scenes']):  # falsches Ersatz-Ding (Pullover statt Krawatte) gegen das echte Thema tauschen
+        o = script['scenes'][0]['visual'].get('overlay') or {}
+        ersatz = 'krawatte' if re.search('krawatte|schlips', text, re.I) else o.get('emoji') if o.get('kind') == 'item' and posen.ist_emoji(o.get('emoji')) else None
+        for sc in script['scenes']:
+            for c in sc['visual']['chars']:
+                m = re.match(r'mach:\w+:([^>]+)', str(c['pose']))
+                if m and not posen.passt(m[1].strip().lower(), text):
+                    c['pose'] = f'mach:ansehen:{ersatz}' if ersatz else 'erklaeren'
     n, prev, gesten = 0, None, 0
     dinge = Counter(m[1] for sc in script['scenes'] for c in sc['visual']['chars'] for m in [re.match(r'mach:(?!spueren)\w+:([^>]+)', str(c['pose']))] if m)
     haupt = [d for d, _ in dinge.most_common(2) if d in posen.DINGE or posen.ist_emoji(d) and d not in '👉👈👆👇✅❌✨❓❗']
@@ -833,7 +842,7 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
                 new['overlay'] = old_ov  # Hook-Bild behält das große Problem/Ergebnis
             new = apply_hero(story_clean({'scenes': [{'visual': new}]}, niche), hero)['scenes'][0]['visual']
             if i:
-                new = beleben({'scenes': [scenes[0], {'visual': new}]}, niche)['scenes'][1]['visual']
+                new = beleben({'title': ' '.join(str(x.get('say', '')) for x in script['scenes']), 'scenes': [{**scenes[0], 'say': 'x'}, {'visual': new}]}, niche)['scenes'][1]['visual']
             else:
                 new['hook'] = True
             new = werkstatt.resolve(new)

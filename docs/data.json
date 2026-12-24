@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T17:01+01:00",
+  "generated_at": "2026-12-24T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3969,
       "views_prev_7d": 7336,
-      "posts": 77
+      "posts": 78
     },
     "tiktok": {
       "followers": 10,
@@ -2090,6 +2090,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-geheime-krawatten-trick",
+      "title": "Der geheime Krawatten-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/EKiDAv1NYrM",
+      "remote_id": "EKiDAv1NYrM",
+      "posted_at": "2026-12-24T18:31:33.208699+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2145,8 +2158,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 238,
-      "posts": 15
+      "avg_views": 224,
+      "posts": 16
     },
     {
       "hour": 19,
@@ -3696,7 +3709,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+11 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -3790,16 +3803,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-geheime-krawatten-trick",
-        "title": "Der geheime Krawatten-Trick",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 24.12. 17:30",
-        "body": "Krawatte binden leicht gemacht: Dieser einfache Handgriff sorgt dafür, dass deine Krawatte nie wieder zu kurz ist. Welchen Trick wünschst du dir als Nächstes?\n#lifehack #stil #anzug #mode #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-24T17:30:00+01:00",
-        "video": "videos/der-geheime-krawatten-trick.mp4"
-      },
       {
         "id": "wenn-das-warten-zermurbt",
         "title": "Wenn das Warten zermürbt",
@@ -3952,13 +3955,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Dehnungs-Irrtum im Gym",
+          "title": "Der geheime Krawatten-Trick",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/pyLwxvIwmoc",
-          "posted_at": "2026-12-24T12:31:38.779314+01:00"
+          "url": "https://youtu.be/EKiDAv1NYrM",
+          "posted_at": "2026-12-24T18:31:33.208699+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -4081,7 +4084,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T17:01+01:00"
+    "updated": "2026-12-24T18:31+01:00"
   },
   "errors": [
     {

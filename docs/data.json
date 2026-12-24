@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:01+01:00",
+  "generated_at": "2026-12-24T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 2490,
       "views_prev_7d": 1533,
-      "posts": 67
+      "posts": 68
     },
     "instagram": {
       "followers": null,
@@ -2077,6 +2077,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wenn-die-kraft-fehlt",
+      "title": "Wenn die Kraft fehlt",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-24T15:31:39.373456+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2127,8 +2140,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 74,
-      "posts": 20
+      "avg_views": 71,
+      "posts": 21
     },
     {
       "hour": 18,
@@ -4068,7 +4081,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T14:01+01:00"
+    "updated": "2026-12-24T15:31+01:00"
   },
   "errors": [
     {

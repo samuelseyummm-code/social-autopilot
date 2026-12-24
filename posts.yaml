@@ -984,3 +984,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-25 12:30"
   approved: true
+
+- id: klamotten-im-koffer-knitterfrei
+  drive_id: 1isbYPHZA_Q9Y-rDERL8El4qmGrjUKZ85
+  niche: lifehack
+  style: story
+  title: "Klamotten im Koffer knitterfrei"
+  description: "Kleidung knitterfrei im Koffer transportieren ohne Bügeleisen. Welchen Lifehack nutzt du immer auf Reisen?"
+  hashtags: ["#reisen", "#packen", "#lifehack", "#haushalt", "#urlaub", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-25 17:30"
+  approved: true

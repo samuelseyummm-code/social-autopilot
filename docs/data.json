@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:01+01:00",
+  "generated_at": "2026-12-24T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 2457,
       "views_prev_7d": 1533,
-      "posts": 65
+      "posts": 66
     },
     "instagram": {
       "followers": null,
@@ -2038,6 +2038,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-handgelenk-fehler-beim-bankdrucken",
+      "title": "Der Handgelenk Fehler beim Bankdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-24T08:01:30.965477+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2058,8 +2071,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 69,
-      "posts": 12
+      "avg_views": 64,
+      "posts": 13
     },
     {
       "hour": 9,
@@ -4039,7 +4052,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T06:01+01:00"
+    "updated": "2026-12-24T08:01+01:00"
   },
   "errors": [
     {

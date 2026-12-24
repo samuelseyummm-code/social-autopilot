@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T11:01+01:00",
+  "generated_at": "2026-12-24T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3967,
       "views_prev_7d": 7336,
-      "posts": 76
+      "posts": 77
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
       "views_7d": 2457,
       "views_prev_7d": 1533,
-      "posts": 66
+      "posts": 67
     },
     "instagram": {
       "followers": null,
@@ -2051,6 +2051,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-dehnungs-irrtum-im-gym",
+      "title": "Der Dehnungs-Irrtum im Gym",
+      "platform": "youtube",
+      "url": "https://youtu.be/pyLwxvIwmoc",
+      "remote_id": "pyLwxvIwmoc",
+      "posted_at": "2026-12-24T12:31:38.779314+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "klamotten-im-koffer-knitterfrei",
+      "title": "Klamotten im Koffer knitterfrei",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-24T12:31:38.779314+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2086,8 +2112,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 172,
-      "posts": 21
+      "avg_views": 157,
+      "posts": 23
     },
     {
       "hour": 13,
@@ -3657,7 +3683,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+11 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -3751,16 +3777,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-dehnungs-irrtum-im-gym",
-        "title": "Der Dehnungs-Irrtum im Gym",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 24.12. 12:30",
-        "body": "Muskelaufbau im Gym scheitert oft am falschen Bewegungsumfang. Achte auf konstante Spannung im Muskel statt auf maximalen Weg im Gelenk! Welchen Fehler machst du im Training?\n#muskelaufbau #fitness #krafttraining #gymtips #hypertrophie",
-        "status": "freigegeben",
-        "at": "2026-12-24T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-geheime-krawatten-trick",
         "title": "Der geheime Krawatten-Trick",
@@ -3923,13 +3939,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Die Last der Schuld",
-          "views": 20,
+          "title": "Der Dehnungs-Irrtum im Gym",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/PQc7A_KUKsM",
-          "posted_at": "2026-12-23T21:31:36.281561+01:00"
+          "url": "https://youtu.be/pyLwxvIwmoc",
+          "posted_at": "2026-12-24T12:31:38.779314+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -4052,7 +4068,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T11:01+01:00"
+    "updated": "2026-12-24T12:31+01:00"
   },
   "errors": [
     {

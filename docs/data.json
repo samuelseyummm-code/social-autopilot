@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T20:01+01:00",
+  "generated_at": "2026-12-24T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3969,
       "views_prev_7d": 7336,
-      "posts": 78
+      "posts": 79
     },
     "tiktok": {
       "followers": 10,
@@ -2103,6 +2103,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "wenn-das-warten-zermurbt",
+      "title": "Wenn das Warten zermürbt",
+      "platform": "youtube",
+      "url": "https://youtu.be/OSYRMDbbV_4",
+      "remote_id": "OSYRMDbbV_4",
+      "posted_at": "2026-12-24T21:31:47.305363+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2173,8 +2186,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 134,
-      "posts": 24
+      "avg_views": 129,
+      "posts": 25
     },
     {
       "hour": 22,
@@ -3709,7 +3722,7 @@
       "engDelta": "+19 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+11 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -3803,16 +3816,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "wenn-das-warten-zermurbt",
-        "title": "Wenn das Warten zermürbt",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 24.12. 20:30",
-        "body": "Geduld im Warten fällt oft schwer, besonders wenn du das Gefühl hast, auf der Stelle zu treten. Der Glaube schenkt neue Kraft für diese Phasen. Kennst du dieses Gefühl, auf Antworten zu warten?\n#glaube #hoffnung #geduld #vertrauen #bibel",
-        "status": "freigegeben",
-        "at": "2026-12-24T20:30:00+01:00",
-        "video": "videos/wenn-das-warten-zermurbt.mp4"
-      },
       {
         "id": "der-handgelenk-fehler-beim-bankdrucken",
         "title": "Der Handgelenk Fehler beim Bankdrücken",
@@ -3955,13 +3958,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der geheime Krawatten-Trick",
+          "title": "Wenn das Warten zermürbt",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/EKiDAv1NYrM",
-          "posted_at": "2026-12-24T18:31:33.208699+01:00"
+          "url": "https://youtu.be/OSYRMDbbV_4",
+          "posted_at": "2026-12-24T21:31:47.305363+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -4084,7 +4087,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T20:01+01:00"
+    "updated": "2026-12-24T21:31+01:00"
   },
   "errors": [
     {

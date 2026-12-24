@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T12:31+01:00",
+  "generated_at": "2026-12-24T13:09+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
-      "views_7d": 3967,
+      "views_7d": 3969,
       "views_prev_7d": 7336,
       "posts": 77
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
-      "views_7d": 2457,
+      "views_7d": 2490,
       "views_prev_7d": 1533,
       "posts": 67
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-24",
-      "youtube": 124,
-      "tiktok": 219,
+      "youtube": 126,
+      "tiktok": 252,
       "instagram": 0
     }
   ],
@@ -512,7 +512,7 @@
       "url": "https://www.tiktok.com/video/7720327172312861991",
       "remote_id": "7720327172312861991",
       "posted_at": "2026-12-16T12:31:32.963025+01:00",
-      "views": 107,
+      "views": 108,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -525,11 +525,11 @@
       "url": "https://www.tiktok.com/video/7721115357406088487",
       "remote_id": "7721115357406088487",
       "posted_at": "2026-12-18T15:31:42.960207+01:00",
-      "views": 101,
+      "views": 102,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 4.0
+      "engagement": 3.9
     },
     {
       "id": "der-geheime-etiketten-trick",
@@ -1442,6 +1442,19 @@
       "engagement": 3.1
     },
     {
+      "id": "der-dehnungs-irrtum-im-gym",
+      "title": "Der Dehnungs-Irrtum im Gym",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7722831671560654119",
+      "remote_id": "7722831671560654119",
+      "posted_at": "2026-12-23T14:01:36.955791+01:00",
+      "views": 31,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 3.2
+    },
+    {
       "id": "der-geheime-koffer-pack-trick",
       "title": "Der geheime Koffer-Pack-Trick",
       "platform": "youtube",
@@ -1481,6 +1494,19 @@
       "engagement": 0.0
     },
     {
+      "id": "die-last-der-erwartungen",
+      "title": "Die Last der Erwartungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/Sn_sXcLS8ng",
+      "remote_id": "Sn_sXcLS8ng",
+      "posted_at": "2026-12-15T18:31:31.701462+01:00",
+      "views": 24,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 4.2
+    },
+    {
       "id": "das-geheimnis-fur-dickere-arme",
       "title": "Das Geheimnis für dickere Arme",
       "platform": "youtube",
@@ -1505,19 +1531,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
-    },
-    {
-      "id": "die-last-der-erwartungen",
-      "title": "Die Last der Erwartungen",
-      "platform": "youtube",
-      "url": "https://youtu.be/Sn_sXcLS8ng",
-      "remote_id": "Sn_sXcLS8ng",
-      "posted_at": "2026-12-15T18:31:31.701462+01:00",
-      "views": 23,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 4.3
     },
     {
       "id": "der-uberstretching-fehler-beim-schulterd",
@@ -1611,6 +1624,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-kassenbon-pruf-trick",
+      "title": "Der geheime Kassenbon-Prüf-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/VTKBeZZAoeg",
+      "remote_id": "VTKBeZZAoeg",
+      "posted_at": "2026-12-23T18:32:00.304487+01:00",
+      "views": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "test-001",
       "title": "Social Autopilot – Testvideo",
       "platform": "youtube",
@@ -1643,19 +1669,6 @@
       "url": "https://youtu.be/ABIc8hBjv4M",
       "remote_id": "ABIc8hBjv4M",
       "posted_at": "2026-12-09T21:12:00+01:00",
-      "views": 8,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-kassenbon-pruf-trick",
-      "title": "Der geheime Kassenbon-Prüf-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/VTKBeZZAoeg",
-      "remote_id": "VTKBeZZAoeg",
-      "posted_at": "2026-12-23T18:32:00.304487+01:00",
       "views": 8,
       "likes": 0,
       "comments": 0,
@@ -2001,19 +2014,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-dehnungs-irrtum-im-gym",
-      "title": "Der Dehnungs-Irrtum im Gym",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-23T14:01:36.955791+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-krawatten-trick",
       "title": "Der geheime Krawatten-Trick",
       "platform": "tiktok",
@@ -2122,7 +2122,7 @@
     },
     {
       "hour": 14,
-      "avg_views": 44,
+      "avg_views": 48,
       "posts": 7
     },
     {
@@ -2161,7 +2161,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-24T06:01+01:00",
+    "updated": "2026-12-24T13:09+01:00",
     "platforms": {
       "youtube": {
         "rated": 70,
@@ -3677,9 +3677,9 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 6424,
-      "reachDelta": "−28 % zur Vorwoche",
-      "eng": 202,
+      "reach": 6459,
+      "reachDelta": "−27 % zur Vorwoche",
+      "eng": 203,
       "engDelta": "+19 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+11 diese Woche",
@@ -3705,7 +3705,7 @@
             774,
             221,
             134,
-            124
+            126
           ]
         },
         {
@@ -3717,7 +3717,7 @@
             377,
             517,
             163,
-            219
+            252
           ]
         }
       ]
@@ -3949,7 +3949,7 @@
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
-        "views7": 3967,
+        "views7": 3969,
         "views7Delta": "−46 % zur Vorwoche",
         "eng7": 29,
         "eng7Delta": "−45 % zur Vorwoche",
@@ -3973,7 +3973,7 @@
                 774,
                 221,
                 134,
-                124
+                126
               ]
             }
           ]
@@ -4004,20 +4004,20 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Die Last der Schuld",
-          "views": 75,
-          "likes": 2,
+          "title": "Der Dehnungs-Irrtum im Gym",
+          "views": 31,
+          "likes": 1,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7722584441717034279",
-          "posted_at": "2026-12-22T15:31:39.489637+01:00"
+          "url": "https://www.tiktok.com/video/7722831671560654119",
+          "posted_at": "2026-12-23T14:01:36.955791+01:00"
         },
         "followers": 10,
         "followersDelta": "+5 diese Woche",
-        "views7": 2457,
-        "views7Delta": "+60 % zur Vorwoche",
-        "eng7": 173,
-        "eng7Delta": "+48 % zur Vorwoche",
+        "views7": 2490,
+        "views7Delta": "+62 % zur Vorwoche",
+        "eng7": 174,
+        "eng7Delta": "+49 % zur Vorwoche",
         "trend": {
           "labels": [
             "Fr",
@@ -4038,7 +4038,7 @@
                 377,
                 517,
                 163,
-                219
+                252
               ]
             }
           ]
@@ -4046,11 +4046,11 @@
         "top": [
           {
             "title": "Der geheime Reißverschluss-Trick",
-            "value": 107
+            "value": 108
           },
           {
             "title": "Der geheime Backofen-Trick",
-            "value": 101
+            "value": 102
           },
           {
             "title": "Der geheime Etiketten-Trick",
@@ -4068,7 +4068,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-24T12:31+01:00"
+    "updated": "2026-12-24T13:09+01:00"
   },
   "errors": [
     {

@@ -995,3 +995,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-25 17:30"
   approved: true
+
+- id: wenn-die-kraft-fehlt
+  drive_id: 1v-aKxFDPPmT4Q48vc9h3RZltr-ZQf9NM
+  niche: glaube
+  style: story
+  title: "Wenn die Kraft fehlt"
+  description: "Wenn deine eigene Kraft nicht mehr reicht und du einfach nicht mehr weiterweißt. Wann hast du das letzte Mal deine Last abgegeben?"
+  hashtags: ["#glaube", "#hoffnung", "#stärke", "#bibel", "#zuspruch", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-25 20:30"
+  approved: true

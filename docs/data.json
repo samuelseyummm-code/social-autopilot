@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-25T11:01+01:00",
+  "generated_at": "2026-12-25T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 3171,
       "views_prev_7d": 6687,
-      "posts": 79
+      "posts": 80
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
       "views_7d": 2296,
       "views_prev_7d": 1515,
-      "posts": 69
+      "posts": 70
     },
     "instagram": {
       "followers": null,
@@ -2129,6 +2129,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-handgelenk-fehler-beim-bankdrucken",
+      "title": "Der Handgelenk Fehler beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/bmBLrqyvUoI",
+      "remote_id": "bmBLrqyvUoI",
+      "posted_at": "2026-12-25T12:31:37.553520+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-nackenziehen-fehler",
+      "title": "Der Nackenziehen Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-25T12:31:37.553520+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2164,8 +2190,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 158,
-      "posts": 23
+      "avg_views": 146,
+      "posts": 25
     },
     {
       "hour": 13,
@@ -3756,7 +3782,7 @@
       "engDelta": "−2 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+11 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -3850,16 +3876,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-handgelenk-fehler-beim-bankdrucken",
-        "title": "Der Handgelenk Fehler beim Bankdrücken",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 25.12. 12:30",
-        "body": "Handgelenkschmerzen beim Bankdrücken? Mit dieser einfachen Griffkorrektur gehören Schmerzen der Vergangenheit an. Wie hältst du die Stange beim Drücken?\n#bankdrücken #krafttraining #fitness #muskelaufbau #gymtips",
-        "status": "freigegeben",
-        "at": "2026-12-25T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "klamotten-im-koffer-knitterfrei",
         "title": "Klamotten im Koffer knitterfrei",
@@ -4022,13 +4038,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Wenn das Warten zermürbt",
-          "views": 17,
-          "likes": 1,
+          "title": "Der Handgelenk Fehler beim Bankdrücken",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/OSYRMDbbV_4",
-          "posted_at": "2026-12-24T21:31:47.305363+01:00"
+          "url": "https://youtu.be/bmBLrqyvUoI",
+          "posted_at": "2026-12-25T12:31:37.553520+01:00"
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
@@ -4151,7 +4167,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-25T11:01+01:00"
+    "updated": "2026-12-25T12:31+01:00"
   },
   "errors": [
     {

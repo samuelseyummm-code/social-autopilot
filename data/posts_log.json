@@ -1666,5 +1666,26 @@
     "scheduled": true,
     "scheduled_for": "2026-12-26T11:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-handgelenk-fehler-beim-bankdrucken",
+    "platform": "youtube",
+    "title": "Der Handgelenk Fehler beim Bankdrücken",
+    "at": "2026-12-25T12:31:37.553520+01:00",
+    "status": "ok",
+    "remote_id": "bmBLrqyvUoI",
+    "url": "https://youtu.be/bmBLrqyvUoI"
+  },
+  {
+    "id": "der-nackenziehen-fehler",
+    "platform": "tiktok",
+    "title": "Der Nackenziehen Fehler",
+    "at": "2026-12-25T12:31:37.553520+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "buffer_post_id": "6b2e54251444d0e1aa43d8f6",
+    "scheduled": true,
+    "scheduled_for": "2026-12-26T16:30:00.000Z",
+    "url": null
   }
 ]

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T12:31+01:00",
+  "generated_at": "2026-12-25T12:58+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 6,
-      "views_7d": 3171,
+      "views_7d": 3178,
       "views_prev_7d": 6687,
       "posts": 80
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
-      "views_7d": 2296,
+      "views_7d": 2333,
       "views_prev_7d": 1515,
       "posts": 70
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-25",
-      "youtube": 138,
-      "tiktok": 202,
+      "youtube": 145,
+      "tiktok": 239,
       "instagram": 0
     }
   ],
@@ -395,7 +395,7 @@
       "url": "https://youtu.be/OBx_ZNqj92M",
       "remote_id": "OBx_ZNqj92M",
       "posted_at": "2026-12-20T21:31:36.904858+01:00",
-      "views": 308,
+      "views": 309,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -512,11 +512,11 @@
       "url": "https://www.tiktok.com/video/7720327172312861991",
       "remote_id": "7720327172312861991",
       "posted_at": "2026-12-16T12:31:32.963025+01:00",
-      "views": 109,
+      "views": 113,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 3.7
+      "engagement": 3.5
     },
     {
       "id": "der-geheime-backofen-trick",
@@ -584,6 +584,19 @@
       "engagement": 3.3
     },
     {
+      "id": "der-bauchpressen-fehler",
+      "title": "Der Bauchpressen Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720976226537540897",
+      "remote_id": "7720976226537540897",
+      "posted_at": "2026-12-18T08:01:40.042697+01:00",
+      "views": 88,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 5.7
+    },
+    {
       "id": "mehr-saft-aus-zitrusfruchten",
       "title": "Mehr Saft aus Zitrusfrüchten",
       "platform": "youtube",
@@ -595,19 +608,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 1.1
-    },
-    {
-      "id": "der-bauchpressen-fehler",
-      "title": "Der Bauchpressen Fehler",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720976226537540897",
-      "remote_id": "7720976226537540897",
-      "posted_at": "2026-12-18T08:01:40.042697+01:00",
-      "views": 87,
-      "likes": 5,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 5.7
     },
     {
       "id": "der-geheime-schuh-trick",
@@ -673,6 +673,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "eingelaufene-kleidung-retten",
+      "title": "Eingelaufene Kleidung retten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7721811213855903015",
+      "remote_id": "7721811213855903015",
+      "posted_at": "2026-12-21T13:18:50.269934+01:00",
+      "views": 83,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.4
     },
     {
       "id": "der-geheime-mikrowellen-trick",
@@ -764,19 +777,6 @@
       "comments": 0,
       "shares": 2,
       "engagement": 21.0
-    },
-    {
-      "id": "eingelaufene-kleidung-retten",
-      "title": "Eingelaufene Kleidung retten",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7721811213855903015",
-      "remote_id": "7721811213855903015",
-      "posted_at": "2026-12-21T13:18:50.269934+01:00",
-      "views": 81,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.5
     },
     {
       "id": "der-ruder-fehler",
@@ -909,6 +909,19 @@
       "engagement": 9.0
     },
     {
+      "id": "der-geheime-krawatten-trick",
+      "title": "Der geheime Krawatten-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/EKiDAv1NYrM",
+      "remote_id": "EKiDAv1NYrM",
+      "posted_at": "2026-12-24T18:31:33.208699+01:00",
+      "views": 77,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-fensterputz-trick",
       "title": "Der geheime Fensterputz-Trick",
       "platform": "tiktok",
@@ -946,19 +959,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 2.7
-    },
-    {
-      "id": "der-geheime-krawatten-trick",
-      "title": "Der geheime Krawatten-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/EKiDAv1NYrM",
-      "remote_id": "EKiDAv1NYrM",
-      "posted_at": "2026-12-24T18:31:33.208699+01:00",
-      "views": 75,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
     },
     {
       "id": "groll-endlich-loslassen",
@@ -1052,6 +1052,19 @@
       "engagement": 12.3
     },
     {
+      "id": "der-geheime-krawatten-trick",
+      "title": "Der geheime Krawatten-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7722909121049021735",
+      "remote_id": "7722909121049021735",
+      "posted_at": "2026-12-23T14:01:36.955791+01:00",
+      "views": 72,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.8
+    },
+    {
       "id": "der-geheime-kassenbon-pruf-trick",
       "title": "Der geheime Kassenbon-Prüf-Trick",
       "platform": "tiktok",
@@ -1063,19 +1076,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 19.7
-    },
-    {
-      "id": "der-geheime-krawatten-trick",
-      "title": "Der geheime Krawatten-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7722909121049021735",
-      "remote_id": "7722909121049021735",
-      "posted_at": "2026-12-23T14:01:36.955791+01:00",
-      "views": 71,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.8
     },
     {
       "id": "der-geheime-tastatur-trick",
@@ -1481,6 +1481,19 @@
       "engagement": 3.0
     },
     {
+      "id": "der-dehnungs-irrtum-im-gym",
+      "title": "Der Dehnungs-Irrtum im Gym",
+      "platform": "youtube",
+      "url": "https://youtu.be/pyLwxvIwmoc",
+      "remote_id": "pyLwxvIwmoc",
+      "posted_at": "2026-12-24T12:31:38.779314+01:00",
+      "views": 33,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-post-it-trick",
       "title": "Der geheime Post-it Trick",
       "platform": "youtube",
@@ -1494,12 +1507,12 @@
       "engagement": 0.0
     },
     {
-      "id": "der-dehnungs-irrtum-im-gym",
-      "title": "Der Dehnungs-Irrtum im Gym",
+      "id": "der-geheime-koffer-pack-trick",
+      "title": "Der geheime Koffer-Pack-Trick",
       "platform": "youtube",
-      "url": "https://youtu.be/pyLwxvIwmoc",
-      "remote_id": "pyLwxvIwmoc",
-      "posted_at": "2026-12-24T12:31:38.779314+01:00",
+      "url": "https://youtu.be/nntgINg_JoE",
+      "remote_id": "nntgINg_JoE",
+      "posted_at": "2026-12-15T21:31:31.388390+01:00",
       "views": 31,
       "likes": 0,
       "comments": 0,
@@ -1507,13 +1520,13 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-koffer-pack-trick",
-      "title": "Der geheime Koffer-Pack-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/nntgINg_JoE",
-      "remote_id": "nntgINg_JoE",
-      "posted_at": "2026-12-15T21:31:31.388390+01:00",
-      "views": 30,
+      "id": "der-handgelenk-fehler-beim-bankdrucken",
+      "title": "Der Handgelenk Fehler beim Bankdrücken",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7723202742453275937",
+      "remote_id": "7723202742453275937",
+      "posted_at": "2026-12-24T08:01:30.965477+01:00",
+      "views": 29,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1819,6 +1832,19 @@
       "engagement": 0.0
     },
     {
+      "id": "zweifel-im-alltag",
+      "title": "Zweifel im Alltag",
+      "platform": "youtube",
+      "url": "https://youtu.be/vMTB7krXYo0",
+      "remote_id": "vMTB7krXYo0",
+      "posted_at": "2026-12-09T20:41:21.345815+01:00",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "falsch-verstanden",
       "title": "Falsch verstanden",
       "platform": "youtube",
@@ -1838,19 +1864,6 @@
       "url": "https://youtu.be/DdTpWqsqd8Y",
       "remote_id": "DdTpWqsqd8Y",
       "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "zweifel-im-alltag",
-      "title": "Zweifel im Alltag",
-      "platform": "youtube",
-      "url": "https://youtu.be/vMTB7krXYo0",
-      "remote_id": "vMTB7krXYo0",
-      "posted_at": "2026-12-09T20:41:21.345815+01:00",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -2079,19 +2092,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-handgelenk-fehler-beim-bankdrucken",
-      "title": "Der Handgelenk Fehler beim Bankdrücken",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-24T08:01:30.965477+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "klamotten-im-koffer-knitterfrei",
       "title": "Klamotten im Koffer knitterfrei",
       "platform": "tiktok",
@@ -2175,7 +2175,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 59,
+      "avg_views": 61,
       "posts": 14
     },
     {
@@ -2195,7 +2195,7 @@
     },
     {
       "hour": 13,
-      "avg_views": 81,
+      "avg_views": 82,
       "posts": 2
     },
     {
@@ -2210,7 +2210,7 @@
     },
     {
       "hour": 18,
-      "avg_views": 228,
+      "avg_views": 229,
       "posts": 16
     },
     {
@@ -2239,7 +2239,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-25T06:01+01:00",
+    "updated": "2026-12-25T12:58+01:00",
     "platforms": {
       "youtube": {
         "rated": 73,
@@ -3776,7 +3776,7 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 5467,
+      "reach": 5511,
       "reachDelta": "−33 % zur Vorwoche",
       "eng": 170,
       "engDelta": "−2 % zur Vorwoche",
@@ -3804,7 +3804,7 @@
             221,
             134,
             126,
-            138
+            145
           ]
         },
         {
@@ -3816,7 +3816,7 @@
             517,
             163,
             252,
-            202
+            239
           ]
         }
       ]
@@ -4048,8 +4048,8 @@
         },
         "followers": 12,
         "followersDelta": "+6 diese Woche",
-        "views7": 3171,
-        "views7Delta": "−53 % zur Vorwoche",
+        "views7": 3178,
+        "views7Delta": "−52 % zur Vorwoche",
         "eng7": 28,
         "eng7Delta": "−28 % zur Vorwoche",
         "trend": {
@@ -4072,7 +4072,7 @@
                 221,
                 134,
                 126,
-                138
+                145
               ]
             }
           ]
@@ -4103,18 +4103,18 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Wenn das Warten zermürbt",
-          "views": 67,
-          "likes": 3,
+          "title": "Der Handgelenk Fehler beim Bankdrücken",
+          "views": 29,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7722955492791782695",
-          "posted_at": "2026-12-23T15:31:39.121314+01:00"
+          "url": "https://www.tiktok.com/video/7723202742453275937",
+          "posted_at": "2026-12-24T08:01:30.965477+01:00"
         },
         "followers": 10,
         "followersDelta": "+5 diese Woche",
-        "views7": 2296,
-        "views7Delta": "+52 % zur Vorwoche",
+        "views7": 2333,
+        "views7Delta": "+54 % zur Vorwoche",
         "eng7": 142,
         "eng7Delta": "+5 % zur Vorwoche",
         "trend": {
@@ -4137,7 +4137,7 @@
                 517,
                 163,
                 252,
-                202
+                239
               ]
             }
           ]
@@ -4145,7 +4145,7 @@
         "top": [
           {
             "title": "Der geheime Reißverschluss-Trick",
-            "value": 109
+            "value": 113
           },
           {
             "title": "Der geheime Backofen-Trick",
@@ -4167,7 +4167,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-25T12:31+01:00"
+    "updated": "2026-12-25T12:58+01:00"
   },
   "errors": [
     {

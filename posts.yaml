@@ -1006,3 +1006,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-25 20:30"
   approved: true
+
+- id: der-drop-set-fehler-im-gym
+  drive_id: 1sa_x7GMzU4b9oJrQOHkXF6CxKx3Q_vHB
+  niche: gym
+  style: story
+  title: "Der Drop-Set Fehler im Gym"
+  description: "So machst du Drop-Sets richtig für maximalen Muskelaufbau im Gym ohne unnötige Erschöpfung. Wie viele Drops machst du pro Übung?"
+  hashtags: ["#fitness", "#muskelaufbau", "#gymtipps", "#krafttraining", "#training", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-26 12:30"
+  approved: true

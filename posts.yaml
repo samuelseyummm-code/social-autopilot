@@ -1028,3 +1028,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-26 17:30"
   approved: true
+
+- id: der-klimmzug-fehler
+  video: videos/der-klimmzug-fehler.mp4
+  niche: gym
+  style: story
+  title: "Der Klimmzug Fehler"
+  description: "Klimmzug Technik richtig ausführen und den Rücken optimal treffen. Wie viele Wiederholungen schaffst du im sauberen Obergriff?"
+  hashtags: ["#klimmzug", "#rücken", "#gym", "#fitness", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-26 20:30"
+  approved: true

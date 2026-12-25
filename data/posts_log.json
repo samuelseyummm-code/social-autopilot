@@ -1699,5 +1699,14 @@
     "scheduled": true,
     "scheduled_for": "2026-12-26T19:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "klamotten-im-koffer-knitterfrei",
+    "platform": "youtube",
+    "title": "Klamotten im Koffer knitterfrei",
+    "at": "2026-12-25T18:31:35.715660+01:00",
+    "status": "ok",
+    "remote_id": "QiARYS3TqI4",
+    "url": "https://youtu.be/QiARYS3TqI4"
   }
 ]

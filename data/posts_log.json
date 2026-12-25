@@ -1687,5 +1687,17 @@
     "scheduled": true,
     "scheduled_for": "2026-12-26T16:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-klimmzug-fehler",
+    "platform": "tiktok",
+    "title": "Der Klimmzug Fehler",
+    "at": "2026-12-25T15:31:30.477924+01:00",
+    "status": "ok",
+    "remote_id": null,
+    "buffer_post_id": "6b2e7e453b7750b7ea94d35e",
+    "scheduled": true,
+    "scheduled_for": "2026-12-26T19:30:00.000Z",
+    "url": null
   }
 ]

@@ -1017,3 +1017,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-26 12:30"
   approved: true
+
+- id: der-nackenziehen-fehler
+  drive_id: 1VqRza5s1OD4gRLJyf43XafDDJKSZvCrK
+  niche: gym
+  style: story
+  title: "Der Nackenziehen Fehler"
+  description: "Latzug richtig ausführen für einen massiven Rücken. Ziehst du die Stange immer noch hinter den Nacken oder schon zur Brust?"
+  hashtags: ["#fitness", "#gym", "#muskelaufbau", "#training", "#rückentraining", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-26 17:30"
+  approved: true

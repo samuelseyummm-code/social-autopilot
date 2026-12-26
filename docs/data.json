@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T11:01+01:00",
+  "generated_at": "2026-12-26T12:28+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 4,
-      "views_7d": 2870,
+      "views_7d": 2874,
       "views_prev_7d": 5213,
       "posts": 82
     },
@@ -200,7 +200,7 @@
     },
     {
       "date": "2026-12-26",
-      "youtube": 255,
+      "youtube": 259,
       "tiktok": 220,
       "instagram": 0
     }
@@ -499,7 +499,7 @@
       "url": "https://youtu.be/9rxx6F5jVsY",
       "remote_id": "9rxx6F5jVsY",
       "posted_at": "2026-12-25T21:31:36.709997+01:00",
-      "views": 120,
+      "views": 122,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1552,11 +1552,11 @@
       "url": "https://youtu.be/3DDtX72ZFbw",
       "remote_id": "3DDtX72ZFbw",
       "posted_at": "2026-12-16T18:31:29.676267+01:00",
-      "views": 33,
+      "views": 34,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "engagement": 3.0
+      "engagement": 2.9
     },
     {
       "id": "der-geheime-post-it-trick",
@@ -1591,7 +1591,7 @@
       "url": "https://youtu.be/Z-pv6os4UQ0",
       "remote_id": "Z-pv6os4UQ0",
       "posted_at": "2026-12-17T21:30:15.680816+01:00",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2291,7 +2291,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-26T06:02+01:00",
+    "updated": "2026-12-26T12:28+01:00",
     "platforms": {
       "youtube": {
         "rated": 76,
@@ -3847,7 +3847,7 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 5067,
+      "reach": 5071,
       "reachDelta": "−26 % zur Vorwoche",
       "eng": 179,
       "engDelta": "+17 % zur Vorwoche",
@@ -3875,7 +3875,7 @@
             134,
             126,
             145,
-            255
+            259
           ]
         },
         {
@@ -4120,7 +4120,7 @@
         "label": "YouTube",
         "last": {
           "title": "Wenn die Kraft fehlt",
-          "views": 120,
+          "views": 122,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -4129,7 +4129,7 @@
         },
         "followers": 12,
         "followersDelta": "+4 diese Woche",
-        "views7": 2870,
+        "views7": 2874,
         "views7Delta": "−45 % zur Vorwoche",
         "eng7": 27,
         "eng7Delta": "+17 % zur Vorwoche",
@@ -4153,7 +4153,7 @@
                 134,
                 126,
                 145,
-                255
+                259
               ]
             }
           ]
@@ -4248,7 +4248,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T11:01+01:00"
+    "updated": "2026-12-26T12:28+01:00"
   },
   "errors": [
     {

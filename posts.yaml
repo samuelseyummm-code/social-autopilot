@@ -1050,3 +1050,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-27 12:30"
   approved: true
+
+- id: der-butterfly-maschine-fehler
+  drive_id: 1Tpw9CVNO7VL6ilWDSpFbyoU4C-LQrTX-
+  niche: gym
+  style: story
+  title: "Der Butterfly-Maschine Fehler"
+  description: "Schluss mit Schulterschmerzen am Butterfly! So triffst du deine Brust endlich zu 100 Prozent. Welchen Fehler machen die meisten deiner Gym-Buddy's an dieser Maschine?"
+  hashtags: ["#fitness", "#brusttraining", "#gymtipps", "#muskelaufbau", "#krafttraining", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-27 17:30"
+  approved: true

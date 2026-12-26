@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T17:01+01:00",
+  "generated_at": "2026-12-26T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 4,
       "views_7d": 2874,
       "views_prev_7d": 5213,
-      "posts": 83
+      "posts": 84
     },
     "tiktok": {
       "followers": 10,
@@ -2246,6 +2246,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-nackenziehen-fehler",
+      "title": "Der Nackenziehen Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/QkfCejVrQrA",
+      "remote_id": "QkfCejVrQrA",
+      "posted_at": "2026-12-26T18:31:45.792675+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2301,8 +2314,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 216,
-      "posts": 17
+      "avg_views": 204,
+      "posts": 18
     },
     {
       "hour": 19,
@@ -3892,7 +3905,7 @@
       "engDelta": "+17 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+9 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -3986,16 +3999,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-nackenziehen-fehler",
-        "title": "Der Nackenziehen Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 26.12. 17:30",
-        "body": "Latzug richtig ausführen für einen massiven Rücken. Ziehst du die Stange immer noch hinter den Nacken oder schon zur Brust?\n#fitness #gym #muskelaufbau #training #rückentraining",
-        "status": "freigegeben",
-        "at": "2026-12-26T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-klimmzug-fehler",
         "title": "Der Klimmzug Fehler",
@@ -4148,13 +4151,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Drop-Set Fehler im Gym",
+          "title": "Der Nackenziehen Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/wr8aDGmbZ4k",
-          "posted_at": "2026-12-26T12:31:33.223669+01:00"
+          "url": "https://youtu.be/QkfCejVrQrA",
+          "posted_at": "2026-12-26T18:31:45.792675+01:00"
         },
         "followers": 12,
         "followersDelta": "+4 diese Woche",
@@ -4277,7 +4280,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T17:01+01:00"
+    "updated": "2026-12-26T18:31+01:00"
   },
   "errors": [
     {

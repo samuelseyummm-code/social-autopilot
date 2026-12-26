@@ -1061,3 +1061,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-27 17:30"
   approved: true
+
+- id: der-wadenheben-fehler-im-gym
+  drive_id: 1ASHbmaD0xOYbJf8jrVBYbLpRJyzUFkhx
+  niche: gym
+  style: story
+  title: "Der Wadenheben Fehler im Gym"
+  description: "Wadenheben richtig ausführen ohne Knieschmerzen im Gym. Welcher Fehler passiert dir beim Beintraining am häufigsten?"
+  hashtags: ["#wadenheben", "#fitnesstipps", "#beintraining", "#gymwissen", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-27 20:30"
+  approved: true

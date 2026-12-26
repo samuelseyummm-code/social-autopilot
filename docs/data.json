@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:02+01:00",
+  "generated_at": "2026-12-26T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 2197,
       "views_prev_7d": 1641,
-      "posts": 71
+      "posts": 72
     },
     "instagram": {
       "followers": null,
@@ -2194,6 +2194,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "hor-auf-zu-kampfen",
+      "title": "Hör auf zu kämpfen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-26T08:01:33.964322+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2214,8 +2227,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 65,
-      "posts": 14
+      "avg_views": 61,
+      "posts": 15
     },
     {
       "hour": 9,
@@ -3840,7 +3853,7 @@
       "engDelta": "+17 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+9 diese Woche",
-      "planned": 4
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -3972,6 +3985,26 @@
         "body": "Kontrolle loslassen fällt oft unglaublich schwer. Welches Thema raubt dir aktuell den Schlaf und wie hilft dir dein Glaube dabei?\n#glaube #vertrauen #loslassen #bibelvers #hoffnung",
         "status": "freigegeben",
         "at": "2026-12-27T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-butterfly-maschine-fehler",
+        "title": "Der Butterfly-Maschine Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für So 27.12. 17:30",
+        "body": "Schluss mit Schulterschmerzen am Butterfly! So triffst du deine Brust endlich zu 100 Prozent. Welchen Fehler machen die meisten deiner Gym-Buddy's an dieser Maschine?\n#fitness #brusttraining #gymtipps #muskelaufbau #krafttraining",
+        "status": "freigegeben",
+        "at": "2026-12-27T17:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-wadenheben-fehler-im-gym",
+        "title": "Der Wadenheben Fehler im Gym",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für So 27.12. 20:30",
+        "body": "Wadenheben richtig ausführen ohne Knieschmerzen im Gym. Welcher Fehler passiert dir beim Beintraining am häufigsten?\n#wadenheben #fitnesstipps #beintraining #gymwissen #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-27T20:30:00+01:00",
         "video": null
       }
     ],
@@ -4215,7 +4248,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T06:02+01:00"
+    "updated": "2026-12-26T08:01+01:00"
   },
   "errors": [
     {

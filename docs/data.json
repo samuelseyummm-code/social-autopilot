@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T20:01+01:00",
+  "generated_at": "2026-12-26T21:04+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 4,
       "views_7d": 2874,
       "views_prev_7d": 5213,
-      "posts": 84
+      "posts": 85
     },
     "tiktok": {
       "followers": 10,
@@ -2259,6 +2259,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-klimmzug-fehler",
+      "title": "Der Klimmzug Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/bInEDCzPqm0",
+      "remote_id": "bInEDCzPqm0",
+      "posted_at": "2026-12-26T21:04:34.709918+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2329,8 +2342,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 130,
-      "posts": 26
+      "avg_views": 125,
+      "posts": 27
     },
     {
       "hour": 22,
@@ -3905,7 +3918,7 @@
       "engDelta": "+17 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+9 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -3999,16 +4012,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-klimmzug-fehler",
-        "title": "Der Klimmzug Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 26.12. 20:30",
-        "body": "Klimmzug Technik richtig ausführen und den Rücken optimal treffen. Wie viele Wiederholungen schaffst du im sauberen Obergriff?\n#klimmzug #rücken #gym #fitness #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-26T20:30:00+01:00",
-        "video": "videos/der-klimmzug-fehler.mp4"
-      },
       {
         "id": "hor-auf-zu-kampfen",
         "title": "Hör auf zu kämpfen",
@@ -4151,13 +4154,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Nackenziehen Fehler",
+          "title": "Der Klimmzug Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/QkfCejVrQrA",
-          "posted_at": "2026-12-26T18:31:45.792675+01:00"
+          "url": "https://youtu.be/bInEDCzPqm0",
+          "posted_at": "2026-12-26T21:04:34.709918+01:00"
         },
         "followers": 12,
         "followersDelta": "+4 diese Woche",
@@ -4280,7 +4283,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T20:01+01:00"
+    "updated": "2026-12-26T21:04+01:00"
   },
   "errors": [
     {

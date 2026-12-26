@@ -1771,5 +1771,14 @@
     "status": "ok",
     "remote_id": "QkfCejVrQrA",
     "url": "https://youtu.be/QkfCejVrQrA"
+  },
+  {
+    "id": "der-klimmzug-fehler",
+    "platform": "youtube",
+    "title": "Der Klimmzug Fehler",
+    "at": "2026-12-26T21:04:34.709918+01:00",
+    "status": "ok",
+    "remote_id": "bInEDCzPqm0",
+    "url": "https://youtu.be/bInEDCzPqm0"
   }
 ]

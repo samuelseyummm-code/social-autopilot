@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T12:28+01:00",
+  "generated_at": "2026-12-26T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
       "followers_7d": 4,
       "views_7d": 2874,
       "views_prev_7d": 5213,
-      "posts": 82
+      "posts": 83
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
       "views_7d": 2197,
       "views_prev_7d": 1641,
-      "posts": 72
+      "posts": 73
     },
     "instagram": {
       "followers": null,
@@ -2207,6 +2207,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-drop-set-fehler-im-gym",
+      "title": "Der Drop-Set Fehler im Gym",
+      "platform": "youtube",
+      "url": "https://youtu.be/wr8aDGmbZ4k",
+      "remote_id": "wr8aDGmbZ4k",
+      "posted_at": "2026-12-26T12:31:33.223669+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-butterfly-maschine-fehler",
+      "title": "Der Butterfly-Maschine Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-26T12:31:33.223669+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2242,8 +2268,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 153,
-      "posts": 25
+      "avg_views": 142,
+      "posts": 27
     },
     {
       "hour": 13,
@@ -3853,7 +3879,7 @@
       "engDelta": "+17 % zur Vorwoche",
       "followers": 22,
       "followersDelta": "+9 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -3947,16 +3973,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-drop-set-fehler-im-gym",
-        "title": "Der Drop-Set Fehler im Gym",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Sa 26.12. 12:30",
-        "body": "So machst du Drop-Sets richtig für maximalen Muskelaufbau im Gym ohne unnötige Erschöpfung. Wie viele Drops machst du pro Übung?\n#fitness #muskelaufbau #gymtipps #krafttraining #training",
-        "status": "freigegeben",
-        "at": "2026-12-26T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-nackenziehen-fehler",
         "title": "Der Nackenziehen Fehler",
@@ -4119,13 +4135,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Wenn die Kraft fehlt",
-          "views": 122,
+          "title": "Der Drop-Set Fehler im Gym",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/9rxx6F5jVsY",
-          "posted_at": "2026-12-25T21:31:36.709997+01:00"
+          "url": "https://youtu.be/wr8aDGmbZ4k",
+          "posted_at": "2026-12-26T12:31:33.223669+01:00"
         },
         "followers": 12,
         "followersDelta": "+4 diese Woche",
@@ -4248,7 +4264,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T12:28+01:00"
+    "updated": "2026-12-26T12:31+01:00"
   },
   "errors": [
     {

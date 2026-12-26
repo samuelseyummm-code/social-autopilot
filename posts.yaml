@@ -1039,3 +1039,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-26 20:30"
   approved: true
+
+- id: hor-auf-zu-kampfen
+  drive_id: 1ddXx-YJPCz8TAvUcOl_EsBiNtaivXMCa
+  niche: glaube
+  style: story
+  title: "Hör auf zu kämpfen"
+  description: "Kontrolle loslassen fällt oft unglaublich schwer. Welches Thema raubt dir aktuell den Schlaf und wie hilft dir dein Glaube dabei?"
+  hashtags: ["#glaube", "#vertrauen", "#loslassen", "#bibelvers", "#hoffnung", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-27 12:30"
+  approved: true

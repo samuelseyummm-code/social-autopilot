@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:01+01:00",
+  "generated_at": "2026-12-26T15:06+01:00",
   "platforms": {
     "youtube": {
       "followers": 12,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 2197,
       "views_prev_7d": 1641,
-      "posts": 73
+      "posts": 74
     },
     "instagram": {
       "followers": null,
@@ -2233,6 +2233,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-wadenheben-fehler-im-gym",
+      "title": "Der Wadenheben Fehler im Gym",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-26T15:05:51.827493+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2283,8 +2296,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 75,
-      "posts": 22
+      "avg_views": 71,
+      "posts": 23
     },
     {
       "hour": 18,
@@ -4264,7 +4277,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-26T14:01+01:00"
+    "updated": "2026-12-26T15:06+01:00"
   },
   "errors": [
     {

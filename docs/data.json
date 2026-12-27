@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T17:01+01:00",
+  "generated_at": "2026-12-27T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2813,
       "views_prev_7d": 3872,
-      "posts": 86
+      "posts": 87
     },
     "tiktok": {
       "followers": 10,
@@ -2324,6 +2324,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-butterfly-maschine-fehler",
+      "title": "Der Butterfly-Maschine Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/Xiu6iO3A-8A",
+      "remote_id": "Xiu6iO3A-8A",
+      "posted_at": "2026-12-27T18:31:36.101178+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2379,8 +2392,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 208,
-      "posts": 18
+      "avg_views": 197,
+      "posts": 19
     },
     {
       "hour": 19,
@@ -3989,7 +4002,7 @@
       "engDelta": "−11 % zur Vorwoche",
       "followers": 23,
       "followersDelta": "+7 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -4083,16 +4096,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-butterfly-maschine-fehler",
-        "title": "Der Butterfly-Maschine Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 27.12. 17:30",
-        "body": "Schluss mit Schulterschmerzen am Butterfly! So triffst du deine Brust endlich zu 100 Prozent. Welchen Fehler machen die meisten deiner Gym-Buddy's an dieser Maschine?\n#fitness #brusttraining #gymtipps #muskelaufbau #krafttraining",
-        "status": "freigegeben",
-        "at": "2026-12-27T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-wadenheben-fehler-im-gym",
         "title": "Der Wadenheben Fehler im Gym",
@@ -4245,13 +4248,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Hör auf zu kämpfen",
+          "title": "Der Butterfly-Maschine Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/VntWsdRuwQw",
-          "posted_at": "2026-12-27T12:31:52.855190+01:00"
+          "url": "https://youtu.be/Xiu6iO3A-8A",
+          "posted_at": "2026-12-27T18:31:36.101178+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4374,7 +4377,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T17:01+01:00"
+    "updated": "2026-12-27T18:31+01:00"
   },
   "errors": [
     {

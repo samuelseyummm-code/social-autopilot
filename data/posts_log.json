@@ -1825,5 +1825,14 @@
     "scheduled": true,
     "scheduled_for": "2026-12-28T19:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-butterfly-maschine-fehler",
+    "platform": "youtube",
+    "title": "Der Butterfly-Maschine Fehler",
+    "at": "2026-12-27T18:31:36.101178+01:00",
+    "status": "ok",
+    "remote_id": "Xiu6iO3A-8A",
+    "url": "https://youtu.be/Xiu6iO3A-8A"
   }
 ]

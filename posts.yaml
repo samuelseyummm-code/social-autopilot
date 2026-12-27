@@ -1094,3 +1094,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-28 20:30"
   approved: true
+
+- id: der-fehler-beim-schulterheben
+  drive_id: 1QOLcKBuSfE5ACn5dRhkVZRLx7X8VKMg1
+  niche: gym
+  style: story
+  title: "Der Fehler beim Schulterheben"
+  description: "Schulterschmerzen beim Training? Erfahre, wie du deine Schulterblätter richtig positionierst und Gelenkprobleme vermeidest. Welcher Fehler passiert dir im Gym am häufigsten?"
+  hashtags: ["#fitness", "#gymtipps", "#krafttraining", "#gesundheit", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-28 12:30"
+  approved: true

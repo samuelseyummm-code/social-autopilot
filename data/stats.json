@@ -13296,6 +13296,15 @@
     {
       "date": "2026-12-27",
       "platform": "youtube",
+      "remote_id": "VntWsdRuwQw",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "youtube",
       "remote_id": "XF5zgfMxOag",
       "views": 832,
       "likes": 5,
@@ -13369,7 +13378,7 @@
       "date": "2026-12-27",
       "platform": "youtube",
       "remote_id": "b-RrHw0QEEA",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "shares": 0
@@ -13378,7 +13387,7 @@
       "date": "2026-12-27",
       "platform": "youtube",
       "remote_id": "bInEDCzPqm0",
-      "views": 1030,
+      "views": 1042,
       "likes": 8,
       "comments": 0,
       "shares": 0
@@ -13666,7 +13675,7 @@
       "date": "2026-12-27",
       "platform": "tiktok",
       "remote_id": "7717795265888931105",
-      "views": 63,
+      "views": 64,
       "likes": 1,
       "comments": 0,
       "shares": 0
@@ -14208,6 +14217,15 @@
       "remote_id": "7723697654806449441",
       "views": 87,
       "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "tiktok",
+      "remote_id": "7723944994226195745",
+      "views": 3,
+      "likes": 0,
       "comments": 0,
       "shares": 0
     }

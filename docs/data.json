@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T12:32+01:00",
+  "generated_at": "2026-12-27T12:37+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
-      "views_7d": 2800,
+      "views_7d": 2813,
       "views_prev_7d": 3872,
       "posts": 86
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
-      "views_7d": 2019,
+      "views_7d": 2023,
       "views_prev_7d": 2064,
       "posts": 75
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-27",
-      "youtube": 1141,
-      "tiktok": 251,
+      "youtube": 1154,
+      "tiktok": 255,
       "instagram": 0
     }
   ],
@@ -220,6 +220,19 @@
       "engagement": 0.3
     },
     {
+      "id": "der-klimmzug-fehler",
+      "title": "Der Klimmzug Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/bInEDCzPqm0",
+      "remote_id": "bInEDCzPqm0",
+      "posted_at": "2026-12-26T21:04:34.709918+01:00",
+      "views": 1042,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.8
+    },
+    {
       "id": "der-geheime-etiketten-trick",
       "title": "Der geheime Etiketten-Trick",
       "platform": "youtube",
@@ -231,19 +244,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.2
-    },
-    {
-      "id": "der-klimmzug-fehler",
-      "title": "Der Klimmzug Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/bInEDCzPqm0",
-      "remote_id": "bInEDCzPqm0",
-      "posted_at": "2026-12-26T21:04:34.709918+01:00",
-      "views": 1030,
-      "likes": 8,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.8
     },
     {
       "id": "der-latzug-fehler",
@@ -1312,6 +1312,19 @@
       "engagement": 6.1
     },
     {
+      "id": "bananen-langer-frisch-halten",
+      "title": "Bananen länger frisch halten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795265888931105",
+      "remote_id": "7717795265888931105",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "views": 64,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.6
+    },
+    {
       "id": "das-geheimnis-fur-eine-massive-brust",
       "title": "Das Geheimnis für eine massive Brust",
       "platform": "tiktok",
@@ -1349,19 +1362,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 4.8
-    },
-    {
-      "id": "bananen-langer-frisch-halten",
-      "title": "Bananen länger frisch halten",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717795265888931105",
-      "remote_id": "7717795265888931105",
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 63,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.6
     },
     {
       "id": "wenn-dir-alles-zu-viel-wird",
@@ -1819,6 +1819,19 @@
       "engagement": 0.0
     },
     {
+      "id": "dokumente-ohne-schatten-scannen",
+      "title": "Dokumente ohne Schatten scannen",
+      "platform": "youtube",
+      "url": "https://youtu.be/b-RrHw0QEEA",
+      "remote_id": "b-RrHw0QEEA",
+      "posted_at": "2026-12-18T18:31:38.973271+01:00",
+      "views": 10,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-kassenbon-pruf-trick",
       "title": "Der geheime Kassenbon-Prüf-Trick",
       "platform": "youtube",
@@ -1856,19 +1869,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 22.2
-    },
-    {
-      "id": "dokumente-ohne-schatten-scannen",
-      "title": "Dokumente ohne Schatten scannen",
-      "platform": "youtube",
-      "url": "https://youtu.be/b-RrHw0QEEA",
-      "remote_id": "b-RrHw0QEEA",
-      "posted_at": "2026-12-18T18:31:38.973271+01:00",
-      "views": 9,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
     },
     {
       "id": "test-001",
@@ -1968,6 +1968,19 @@
       "url": "https://youtu.be/-HKYm2w_uQI",
       "remote_id": "-HKYm2w_uQI",
       "posted_at": "2026-12-09T20:50:28.878102+01:00",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "hor-auf-zu-kampfen",
+      "title": "Hör auf zu kämpfen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7723944994226195745",
+      "remote_id": "7723944994226195745",
+      "posted_at": "2026-12-26T08:01:33.964322+01:00",
       "views": 3,
       "likes": 0,
       "comments": 0,
@@ -2235,19 +2248,6 @@
       "engagement": 0.0
     },
     {
-      "id": "hor-auf-zu-kampfen",
-      "title": "Hör auf zu kämpfen",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-26T08:01:33.964322+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-butterfly-maschine-fehler",
       "title": "Der Butterfly-Maschine Fehler",
       "platform": "tiktok",
@@ -2318,7 +2318,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 66,
+      "avg_views": 67,
       "posts": 15
     },
     {
@@ -2382,7 +2382,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-27T06:01+01:00",
+    "updated": "2026-12-27T12:37+01:00",
     "platforms": {
       "youtube": {
         "rated": 79,
@@ -3957,7 +3957,7 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 4819,
+      "reach": 4836,
       "reachDelta": "−19 % zur Vorwoche",
       "eng": 156,
       "engDelta": "−11 % zur Vorwoche",
@@ -3985,7 +3985,7 @@
             126,
             145,
             259,
-            1141
+            1154
           ]
         },
         {
@@ -3997,7 +3997,7 @@
             252,
             239,
             220,
-            251
+            255
           ]
         }
       ]
@@ -4019,12 +4019,12 @@
         "value": 1042
       },
       {
-        "title": "Der geheime Etiketten-Trick (YouTube)",
-        "value": 1040
+        "title": "Der Klimmzug Fehler (YouTube)",
+        "value": 1042
       },
       {
-        "title": "Der Klimmzug Fehler (YouTube)",
-        "value": 1030
+        "title": "Der geheime Etiketten-Trick (YouTube)",
+        "value": 1040
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
@@ -4229,8 +4229,8 @@
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
-        "views7": 2800,
-        "views7Delta": "−28 % zur Vorwoche",
+        "views7": 2813,
+        "views7Delta": "−27 % zur Vorwoche",
         "eng7": 24,
         "eng7Delta": "+0 % zur Vorwoche",
         "trend": {
@@ -4253,7 +4253,7 @@
                 126,
                 145,
                 259,
-                1141
+                1154
               ]
             }
           ]
@@ -4264,12 +4264,12 @@
             "value": 1042
           },
           {
-            "title": "Der geheime Etiketten-Trick",
-            "value": 1040
+            "title": "Der Klimmzug Fehler",
+            "value": 1042
           },
           {
-            "title": "Der Klimmzug Fehler",
-            "value": 1030
+            "title": "Der geheime Etiketten-Trick",
+            "value": 1040
           },
           {
             "title": "Der Latzug Fehler",
@@ -4284,17 +4284,17 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Klimmzug Fehler",
-          "views": 87,
-          "likes": 1,
+          "title": "Hör auf zu kämpfen",
+          "views": 3,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7723697654806449441",
-          "posted_at": "2026-12-25T15:31:30.477924+01:00"
+          "url": "https://www.tiktok.com/video/7723944994226195745",
+          "posted_at": "2026-12-26T08:01:33.964322+01:00"
         },
         "followers": 10,
         "followersDelta": "+5 diese Woche",
-        "views7": 2019,
+        "views7": 2023,
         "views7Delta": "−2 % zur Vorwoche",
         "eng7": 132,
         "eng7Delta": "−13 % zur Vorwoche",
@@ -4318,7 +4318,7 @@
                 252,
                 239,
                 220,
-                251
+                255
               ]
             }
           ]
@@ -4348,7 +4348,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T12:32+01:00"
+    "updated": "2026-12-27T12:37+01:00"
   },
   "errors": [
     {

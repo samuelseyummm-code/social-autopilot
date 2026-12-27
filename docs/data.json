@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T20:01+01:00",
+  "generated_at": "2026-12-27T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2813,
       "views_prev_7d": 3872,
-      "posts": 87
+      "posts": 88
     },
     "tiktok": {
       "followers": 10,
@@ -2337,6 +2337,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-wadenheben-fehler-im-gym",
+      "title": "Der Wadenheben Fehler im Gym",
+      "platform": "youtube",
+      "url": "https://youtu.be/BOi2F5cGGIk",
+      "remote_id": "BOi2F5cGGIk",
+      "posted_at": "2026-12-27T21:31:47.501407+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2407,8 +2420,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 164,
-      "posts": 27
+      "avg_views": 158,
+      "posts": 28
     },
     {
       "hour": 22,
@@ -4002,7 +4015,7 @@
       "engDelta": "−11 % zur Vorwoche",
       "followers": 23,
       "followersDelta": "+7 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4096,16 +4109,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-wadenheben-fehler-im-gym",
-        "title": "Der Wadenheben Fehler im Gym",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 27.12. 20:30",
-        "body": "Wadenheben richtig ausführen ohne Knieschmerzen im Gym. Welcher Fehler passiert dir beim Beintraining am häufigsten?\n#wadenheben #fitnesstipps #beintraining #gymwissen #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-27T20:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-fehler-beim-schulterheben",
         "title": "Der Fehler beim Schulterheben",
@@ -4248,13 +4251,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Butterfly-Maschine Fehler",
+          "title": "Der Wadenheben Fehler im Gym",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Xiu6iO3A-8A",
-          "posted_at": "2026-12-27T18:31:36.101178+01:00"
+          "url": "https://youtu.be/BOi2F5cGGIk",
+          "posted_at": "2026-12-27T21:31:47.501407+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4377,7 +4380,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T20:01+01:00"
+    "updated": "2026-12-27T21:31+01:00"
   },
   "errors": [
     {

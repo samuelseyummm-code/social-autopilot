@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:01+01:00",
+  "generated_at": "2026-12-27T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
@@ -3937,7 +3937,7 @@
       "engDelta": "−11 % zur Vorwoche",
       "followers": 23,
       "followersDelta": "+7 diese Woche",
-      "planned": 4
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4070,6 +4070,16 @@
         "status": "freigegeben",
         "at": "2026-12-28T17:30:00+01:00",
         "video": null
+      },
+      {
+        "id": "der-langhantel-rudern-fehler",
+        "title": "Der Langhantel-Rudern Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 28.12. 20:30",
+        "body": "Langhantel-Rudern Fehler vermeiden für einen massiven Rücken im Gym. Welcher Fehler passiert dir noch beim Training?\n#fitness #gym #muskelaufbau #training #kraftsport",
+        "status": "freigegeben",
+        "at": "2026-12-28T20:30:00+01:00",
+        "video": "videos/der-langhantel-rudern-fehler.mp4"
       }
     ],
     "tiktok_drafts": [
@@ -4312,7 +4322,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T06:01+01:00"
+    "updated": "2026-12-27T08:01+01:00"
   },
   "errors": [
     {

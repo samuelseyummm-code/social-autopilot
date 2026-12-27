@@ -1083,3 +1083,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-28 17:30"
   approved: true
+
+- id: der-langhantel-rudern-fehler
+  video: videos/der-langhantel-rudern-fehler.mp4
+  niche: gym
+  style: story
+  title: "Der Langhantel-Rudern Fehler"
+  description: "Langhantel-Rudern Fehler vermeiden für einen massiven Rücken im Gym. Welcher Fehler passiert dir noch beim Training?"
+  hashtags: ["#fitness", "#gym", "#muskelaufbau", "#training", "#kraftsport", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-28 20:30"
+  approved: true

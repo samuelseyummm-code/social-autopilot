@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:01+01:00",
+  "generated_at": "2026-12-27T15:26+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 2023,
       "views_prev_7d": 2064,
-      "posts": 76
+      "posts": 77
     },
     "instagram": {
       "followers": null,
@@ -2311,6 +2311,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-langhantel-rudern-fehler",
+      "title": "Der Langhantel-Rudern Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-27T15:25:57.942166+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2361,8 +2374,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 75,
-      "posts": 23
+      "avg_views": 72,
+      "posts": 24
     },
     {
       "hour": 18,
@@ -4361,7 +4374,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T14:01+01:00"
+    "updated": "2026-12-27T15:26+01:00"
   },
   "errors": [
     {

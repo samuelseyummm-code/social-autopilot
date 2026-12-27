@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T11:01+01:00",
+  "generated_at": "2026-12-27T12:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2800,
       "views_prev_7d": 3872,
-      "posts": 85
+      "posts": 86
     },
     "tiktok": {
       "followers": 10,
       "followers_7d": 5,
       "views_7d": 2019,
       "views_prev_7d": 2064,
-      "posts": 74
+      "posts": 75
     },
     "instagram": {
       "followers": null,
@@ -2272,6 +2272,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "hor-auf-zu-kampfen",
+      "title": "Hör auf zu kämpfen",
+      "platform": "youtube",
+      "url": "https://youtu.be/VntWsdRuwQw",
+      "remote_id": "VntWsdRuwQw",
+      "posted_at": "2026-12-27T12:31:52.855190+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-fehler-beim-schulterheben",
+      "title": "Der Fehler beim Schulterheben",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-27T12:31:52.855190+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2307,8 +2333,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 146,
-      "posts": 27
+      "avg_views": 136,
+      "posts": 29
     },
     {
       "hour": 13,
@@ -4032,16 +4058,6 @@
     "approvals": [],
     "scheduled": [
       {
-        "id": "hor-auf-zu-kampfen",
-        "title": "Hör auf zu kämpfen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für So 27.12. 12:30",
-        "body": "Kontrolle loslassen fällt oft unglaublich schwer. Welches Thema raubt dir aktuell den Schlaf und wie hilft dir dein Glaube dabei?\n#glaube #vertrauen #loslassen #bibelvers #hoffnung",
-        "status": "freigegeben",
-        "at": "2026-12-27T12:30:00+01:00",
-        "video": null
-      },
-      {
         "id": "der-butterfly-maschine-fehler",
         "title": "Der Butterfly-Maschine Fehler",
         "type": "Post · YouTube + TikTok",
@@ -4059,6 +4075,16 @@
         "body": "Wadenheben richtig ausführen ohne Knieschmerzen im Gym. Welcher Fehler passiert dir beim Beintraining am häufigsten?\n#wadenheben #fitnesstipps #beintraining #gymwissen #muskelaufbau",
         "status": "freigegeben",
         "at": "2026-12-27T20:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-fehler-beim-schulterheben",
+        "title": "Der Fehler beim Schulterheben",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mo 28.12. 12:30",
+        "body": "Schulterschmerzen beim Training? Erfahre, wie du deine Schulterblätter richtig positionierst und Gelenkprobleme vermeidest. Welcher Fehler passiert dir im Gym am häufigsten?\n#fitness #gymtipps #krafttraining #gesundheit #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-28T12:30:00+01:00",
         "video": null
       },
       {
@@ -4193,13 +4219,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Klimmzug Fehler",
-          "views": 1030,
-          "likes": 8,
+          "title": "Hör auf zu kämpfen",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/bInEDCzPqm0",
-          "posted_at": "2026-12-26T21:04:34.709918+01:00"
+          "url": "https://youtu.be/VntWsdRuwQw",
+          "posted_at": "2026-12-27T12:31:52.855190+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4322,7 +4348,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-27T11:01+01:00"
+    "updated": "2026-12-27T12:32+01:00"
   },
   "errors": [
     {

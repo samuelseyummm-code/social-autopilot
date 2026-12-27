@@ -1072,3 +1072,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-27 20:30"
   approved: true
+
+- id: koffer-schneller-packen
+  drive_id: 1OI6ulDdLpJTfIGzhO_lxkKaEyYnzWmSV
+  niche: lifehack
+  style: story
+  title: "Koffer schneller packen"
+  description: "Koffer packen leicht gemacht! Mit diesem einfachen Trick sparst du enorm viel Platz und Ärger. Rollst du deine Kleidung lieber oder faltest du noch klassisch?"
+  hashtags: ["#reise", "#lifehack", "#urlaub", "#haushalt", "#organisation", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-28 17:30"
+  approved: true

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:01+01:00",
+  "updated": "2026-12-28T14:56+01:00",
   "platforms": {
     "youtube": {
       "rated": 82,
@@ -169,7 +169,7 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 4.19,
+          "score": 4.2,
           "n": 80
         },
         {
@@ -191,7 +191,7 @@
         },
         {
           "key": "glaube",
-          "score": 2.43,
+          "score": 2.44,
           "n": 25
         }
       ],
@@ -208,7 +208,7 @@
         },
         {
           "key": "story",
-          "score": 1.24,
+          "score": 1.25,
           "n": 17
         }
       ],
@@ -798,10 +798,10 @@
             "#zuspruch"
           ],
           "title_len": 20,
-          "views": 125,
+          "views": 126,
           "niche": "glaube",
           "style": "story",
-          "score": 3.29
+          "score": 3.32
         }
       ],
       "flops": [

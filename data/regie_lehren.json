@@ -70,6 +70,11 @@
       "datum": "2026-12-22",
       "fehler": "Fünf Szenen mit dem Coach in fast gleicher Halbnah-Einstellung kurz nacheinander; nur einzelne wurden bemängelt.",
       "regel": "Auch nicht direkt aufeinanderfolgende, aber häufig wiederholte gleiche Bilder (gleiche Figur + Einstellung + Pose 3x in 6 Szenen) sind Fehler 8."
+    },
+    {
+      "datum": "2026-12-28",
+      "fehler": "Im ersten Bild (Langhantel-Rudern) lag das Symbol direkt auf dem Gesicht der Figur; außerdem wurde die Übung in den ersten 24 Sekunden nie gezeigt.",
+      "regel": "Gesicht immer frei (Fehler 6). Die Übung aus dem Titel muss in den ersten 4 Szenen als Bewegung zu sehen sein (Fehler 2)."
     }
   ]
 }

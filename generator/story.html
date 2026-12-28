@@ -169,6 +169,8 @@ const CAST = {
   // Drei eigene Hauptfiguren (Originale, keiner echten Person nachempfunden): dunkelhäutig, athletisch
   athlet:   { coat: '#1f5fbf', coatDk: '#174a96', pants: '#1c1f2a', skin: '#7a4a2c', hair: '#1a1210', style: 'fade', buff: 1.18, jacket: 'sport' },
   mentor:   { coat: '#4a3328', coatDk: '#33231b', pants: '#2a2d38', skin: '#5e3a22', hair: '#1a1210', style: 'shaved', buff: 1.2, beard: true, jacket: 'leather' },
+  // Gegenspieler für Wetten und falsche Ratschläge (frei erfunden)
+  angeber:  { coat: '#e2458a', coatDk: '#b02c68', pants: '#1f2433', skin: '#e8a878', hair: '#f0c93a', style: 'spiky', buff: 1.3, grin: true, sonne: true, text: 'BOSS' },
   charmeur: { coat: '#5f6b3a', coatDk: '#454f29', pants: '#3a3f52', skin: '#8a5434', hair: '#150f0c', style: 'flattop', buff: 1.15, grin: true, jacket: 'bomber' },
 };
 // Posen: Oberarm-/Unterarm-Winkel je Seite (0 = hängt; + = nach außen/oben), Extras
@@ -185,6 +187,8 @@ const POSE = {
   cheer:    { r: [2.7, .2], l: [2.7, .2] },
   walk:     { r: [.15, .1], l: [.15, .1], walk: true },
   sit:      { r: [.25, -.9], l: [.25, -.9], sit: true },
+  hoppla:   { r: [2.15, .5], l: [1.95, .75] }, // Arme fliegen hoch: Schreck, Sturz
+  lachen:   { r: [.3, -1.7], l: [.3, -1.7], front: true, lach: true },
   pockets:  { r: [.25, -1.6], l: [.25, -1.6], search: true },
 };
 // Eigene Posen (data/posen.json, von der KI entworfen): Handpositionen statt Winkel, Rest rechnet solvePose aus.
@@ -281,9 +285,11 @@ function person(id, x, y, s, t, o) {
   const heben = P.walk ? { 1: Math.max(0, sw) * 62, [-1]: Math.max(0, -sw) * 62 } : null;
   const ruhig = K && (K.c.fest || K.c.geraet) || P.sit ? .25 : 1, wieg = (P.walk ? -sw * 15 : noise(t * .45, sd0) * 13) * ruhig, wiegSpaet = (P.walk ? -Math.sin(Math.PI * (sch - .22)) * 15 : noise(t * .45 - .12, sd0) * 13) * ruhig;
   const tief = K ? 0 : (1 - rein) * 6 + Math.max(0, wucht) * 9 + (P.walk ? 2 + (1 - Math.abs(sw)) * 6 : 0) + last * 5 + jx * 14 - Math.min(0, schreck) * 10;
-  const luft = jubel * 26 + Math.max(0, schreck) * 16, neig = wieg * .0016 + (P.cyc2 ? -last * .03 : 0) + noise(t * .3, sd0 + 7) * .008 * ruhig;
+  const lach = P.lach ? Math.abs(Math.sin(t * 13)) : 0;
+  const luft = lach * 12 + jubel * 26 + Math.max(0, schreck) * 16, neig = wieg * .0016 + (P.cyc2 ? -last * .03 : 0) + noise(t * .3, sd0 + 7) * .008 * ruhig;
   const quetsch = 1 + (schreck * .05 - wucht * .025 - jx * .03); // Dehnen/Stauchen mit gleichem Volumen
   // Beine
+  if (o.fall) { g.translate(o.fall * 480, -o.fall * 150); g.rotate(-o.fall * 1.5); }
   g.translate(0, -luft);
   if (K && !TISCH(K)) gear(g, K);
   if (K && K.c.geraet === 'bank') { g.translate(500, -550); g.rotate(-Math.PI / 2); } // liegt seitlich auf der Bank
@@ -326,6 +332,7 @@ function person(id, x, y, s, t, o) {
     g.fillStyle = 'rgba(255,255,255,.12)'; g.fillRect(-150, -600, 30, 260); }
   if (C.jacket === 'bomber') { g.fillStyle = C.coatDk; rr(g, -185 * bw, -340, 370 * bw, 50, 14); g.fill(); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.25)'; g.lineWidth = 3; for (let x = -170; x < 180; x += 22) { g.beginPath(); g.moveTo(x * bw, -336); g.lineTo(x * bw, -294); g.stroke(); } g.strokeStyle = OL; g.lineWidth = lw;
     g.beginPath(); g.moveTo(0, -640); g.lineTo(0, -340); g.stroke(); g.fillStyle = '#e8862e'; g.fillRect(-14, -640, 28, 40); }
+  if (C.text) { g.fillStyle = '#fff'; g.font = '700 58px Fred'; g.textAlign = 'center'; g.fillText(C.text, 0, -510); }
   if (id === 'trainer') { g.fillStyle = '#fff'; g.font = '700 58px Fred'; g.textAlign = 'center'; g.fillText('COACH', 0, -510); }
   g.fillStyle = C.coatDk; g.beginPath(); g.moveTo(-95, -640); g.lineTo(0, -590); g.lineTo(95, -640); g.lineTo(60, -672); g.lineTo(-60, -672); g.closePath(); g.fill(); g.stroke();
   g.restore();
@@ -366,6 +373,7 @@ function head(C, o, P, t, g) {
     if (ex === 'sad') { g.fillStyle = C.skin; g.beginPath(); g.moveTo(exx - 60, hy - 60); g.lineTo(exx + 60, hy - 60); g.lineTo(exx + (exx < 0 ? 60 : -60), hy - 6); g.closePath(); g.fill(); }
   }
   if (C.glasses) { g.lineWidth = 6; g.beginPath(); g.arc(-62, hy + 10, 66, 0, 7); g.stroke(); g.beginPath(); g.arc(62, hy + 10, 66, 0, 7); g.stroke(); g.beginPath(); g.moveTo(-6, hy + 4); g.lineTo(6, hy + 4); g.stroke(); g.lineWidth = 8; }
+  if (C.sonne) { g.fillStyle = '#15151f'; for (const x of [-62, 62]) { rr(g, x - 60, hy - 36, 120, 88, 30); g.fill(); g.stroke(); } g.fillRect(-10, hy - 14, 20, 14); g.fillRect(-152, hy - 14, 34, 12); g.fillRect(118, hy - 14, 34, 12); g.strokeStyle = 'rgba(255,255,255,.55)'; g.lineWidth = 9; for (const x of [-86, 38]) { g.beginPath(); g.moveTo(x, hy + 20); g.lineTo(x + 26, hy - 16); g.stroke(); } g.strokeStyle = OL; g.lineWidth = 8; }
   // Brauen
   g.lineWidth = 12; const bv = { neutral: [0, 0], happy: [-6, 6], sad: [14, -26], shock: [-28, -16], angry: [-4, 30], worried: [8, -22], think: [-10, 10] }[ex] || [0, 0]; if (last) { bv[0] = lerp(bv[0], 6, last); bv[1] = lerp(bv[1], 22, last); } // Brauen ziehen sich bei Last zusammen
   for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(sd * 105, hy - 58 + bv[0]); g.quadraticCurveTo(sd * 65, hy - 78 + bv[0], sd * 25, hy - 64 + bv[0] + bv[1]); g.stroke(); }
@@ -450,6 +458,8 @@ function overlay(ov, l, dur, sc) {
     ctx.font = '220px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ov.emoji || '❓', 0, 14);
     if (ov.text) { ctx.font = '700 66px Fred'; ctx.lineWidth = 16; ctx.strokeStyle = OL; const tx = String(ov.text).toUpperCase().slice(0, 20); ctx.strokeText(tx, 0, 290); ctx.fillStyle = '#fff'; ctx.fillText(tx, 0, 290); }
     ctx.restore(); }
+  if (k === 'countdown') { const n = 3 - Math.min(2, Math.floor(l / dur * 3)), q = (l / dur * 3) % 1, z = 1.35 - .35 * eout(q * 3), a = 1 - sm((q - .8) / .2) * (n > 1 ? 1 : 0); ctx.save(); ctx.translate(540, 520); ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.lineWidth = 18; ctx.beginPath(); ctx.arc(0, 0, 200, 0, 7); ctx.stroke(); ctx.strokeStyle = n === 1 ? '#ff3b3b' : '#ffd84a'; ctx.beginPath(); ctx.arc(0, 0, 200, -Math.PI / 2, -Math.PI / 2 + 6.283 * (1 - q)); ctx.stroke();
+    ctx.scale(z, z); ctx.globalAlpha = a; ctx.font = '700 260px Fred'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 24; ctx.strokeStyle = OL; ctx.strokeText(n, 0, 12); ctx.fillStyle = n === 1 ? '#ff5a4a' : '#ffd84a'; ctx.fillText(n, 0, 12); ctx.restore(); }
   if (k === 'verse') flyIn(l, dur, () => { ctx.font = '600 50px Fred'; const lines = wrapText(ctx, ov.text || '', 520).slice(0, 8), h = 200 + lines.length * 64;
     ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14; ctx.fillStyle = '#f6ecd4'; rr(ctx, -310, -h / 2, 620, h, 26); ctx.fill(); ctx.shadowColor = 'transparent';
     ctx.strokeStyle = '#b8954a'; ctx.lineWidth = 6; rr(ctx, -290, -h / 2 + 20, 580, h - 40, 18); ctx.stroke(); ctx.fillStyle = '#3a2a14'; ctx.textAlign = 'center';
@@ -476,38 +486,68 @@ function subs(t) { const C = DATA.captions || []; let g = null, w = null; for (c
 function stage(v) { const chars = (v.chars || []).slice(0, 2); const xs = chars.length === 2 ? [330, 760] : [chars[0]?.x === 'right' ? 720 : 520]; return chars.map((c, i) => ({ ...c, x: xs[i] })); }
 function camOf(v, l, dur, i) {
   const st = stage(v), f = st[Math.min(v.focus || 0, st.length - 1)] || { x: 540 }, headY = FEET - 830 * GS, dir = i % 2 ? 1 : -1, k = eio(prog(l, 0, dur));
-  const shot = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind) ? 'wide' : v.shot === 'close' && st.some(x => ['latzug', 'hantelstange', 'stange', 'barren'].includes(POSE[x.pose]?.c?.geraet) || ['lift', 'sit', 'cheer'].includes(x.pose)) ? 'medium' : v.shot;
+  const shot = v.ereignis === 'umfallen' ? 'wide' : v.ereignis === 'absturz' && v.shot === 'close' ? 'medium' : v.overlay && ['doc', 'phone', 'number', 'verse', 'item', 'countdown'].includes(v.overlay.kind) ? 'wide' : v.shot === 'close' && st.some(x => ['latzug', 'hantelstange', 'stange', 'barren'].includes(POSE[x.pose]?.c?.geraet) || ['lift', 'sit', 'cheer'].includes(x.pose)) ? 'medium' : v.shot;
   let c; if (shot === 'close') c = { x: f.x, y: headY + 95, z: 2.05 }; else if (shot === 'medium') c = { x: st.length ? st.reduce((a, b) => a + b.x, 0) / st.length : 540, y: FEET - 520 * GS, z: 1.4 }; else c = { x: 540, y: 960, z: 1.0 };
   const K = st.map(x => POSE[x.pose] && POSE[x.pose].c).find(x => x && (['tisch', 'spuele', 'kleiderstange', 'bank'].includes(x.geraet) || (!x.geraet && ((x.dinge || []).length || x.effekt))));
-  const tafel = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind); // Einblendung oben: Kamera bleibt weit, sonst liegt sie auf dem Gesicht
+  const tafel = v.overlay && ['doc', 'phone', 'number', 'verse', 'item', 'countdown'].includes(v.overlay.kind); // Einblendung oben: Kamera bleibt weit, sonst liegt sie auf dem Gesicht
   if (K && st.length === 1 && shot === v.shot && !tafel) { const breit = Math.max(...[K.hand_r, K.hand_l, K.hand_r2, K.hand_l2].filter(Boolean).map(h => Math.abs(h[0]))), weit = breit > 28; const z = K.geraet === 'bank' ? 1.18 : K.geraet === 'kleiderstange' ? 1.12 : Math.min(breit > 44 ? 1.12 : weit ? 1.38 : 9, { wide: 1.3, medium: 1.5, close: 1.72 }[shot] || 1.4); c = { x: f.x + (K.geraet === 'kleiderstange' ? 130 : 0), y: 1400 - 240 / z, z }; } // Handlung groß, Hände über dem Untertitel
   if (st.length === 2 && shot === 'medium') { c.z = 1.18; c.y = 1130; } // zwei Figuren: nichts abschneiden
   c.z *= 1 + .05 * k; c.y = Math.min(c.y, H - 960 / c.z); /* nie unter den Boden schauen (schwarzer Balken) */ c.x += dir * 30 * (k - .5); if (v.shot !== 'close') c.y += 0; return c; }
+// Ereignisse: es passiert sichtbar etwas (Hantel stürzt ab, Figur fällt um, Schmerz blitzt)
+const TREFFER = { absturz: .42, umfallen: .62, schmerz: .1 };
+const beben = (v, l) => { const h = TREFFER[v.ereignis]; if (h == null || l < h) return 0; return Math.exp(-(l - h) * 7) * (v.ereignis === 'schmerz' ? 14 : 30); };
+const fallK = l => { const x = l / .62; if (x < 1) return x < .3 ? -.05 * Math.sin(Math.PI * x / .3) : Math.pow((x - .3) / .7, 2.2); return 1 - Math.abs(Math.sin((l - .62) * 11)) * .06 * Math.exp(-(l - .62) * 7); };
+function absturz(x, l) { const h = TREFFER.absturz, k = (l + .12) / (h + .12), n = l - h, hoehe = l < h ? 1000 * (1 - k * k) : Math.abs(Math.sin(n * 9)) * 95 * Math.exp(-n * 5), dreh = l < h ? .5 * (1 - k) + .06 : .06 * Math.cos(n * 20) * Math.exp(-n * 6);
+  const g = ctx; if (n > 0) { g.fillStyle = 'rgba(225,215,205,.55)'; for (let i = 0; i < 14; i++) { const q = clamp(n / .8), s = i % 2 ? 1 : -1, d = (90 + hash(i) * 330) * eout(q); g.globalAlpha = (1 - q) * .8; g.beginPath(); g.arc(x + s * d, FEET + 34 - hash(i, 2) * 130 * eout(q), 16 + 38 * q * hash(i, 3), 0, 7); g.fill(); } g.globalAlpha = 1;
+    g.strokeStyle = 'rgba(20,16,30,.55)'; g.lineWidth = 6; for (const sx of [-1, 1]) for (const a of [-.5, .15, .7]) { g.beginPath(); g.moveTo(x + sx * 250, FEET + 60); g.lineTo(x + sx * 250 + sx * 80 * Math.cos(a), FEET + 60 + 42 * Math.sin(a) + 10); g.stroke(); } }
+  g.save(); g.translate(x, FEET - 24 - hoehe); g.rotate(dreh); g.strokeStyle = OL; g.lineWidth = 8; g.fillStyle = '#9aa0ad'; rr(g, -330, -12, 660, 24, 10); g.fill(); g.stroke();
+  for (const sx of [-1, 1]) for (const [dx, hh, c] of [[250, 92, '#d33a3a'], [292, 74, '#2b2f38']]) { g.fillStyle = c; rr(g, sx * dx - 20, -hh, 40, hh * 2, 12); g.fill(); g.stroke(); } g.restore(); }
+function blitze(x, y, l) { const q = clamp(l / .75); if (q >= 1) return; const g = ctx; g.save(); g.translate(x, y); g.lineJoin = 'round'; for (let i = 0; i < 7; i++) { const a = i / 7 * 6.283 + .3, r0 = 70 + 40 * q, r1 = r0 + (90 + 60 * hash(i)) * eout(q * 2.5); g.save(); g.rotate(a); g.globalAlpha = 1 - q; g.beginPath(); g.moveTo(r0, 0); g.lineTo(lerp(r0, r1, .45), -20); g.lineTo(lerp(r0, r1, .55), 12); g.lineTo(r1, 0); g.strokeStyle = OL; g.lineWidth = 24; g.stroke(); g.strokeStyle = i % 2 ? '#ffd84a' : '#ff4b3b'; g.lineWidth = 12; g.stroke(); g.restore(); } g.restore(); }
+function sterne(x, y, t) { for (let i = 0; i < 4; i++) { const a = t * 4 + i * 1.571, sx = x + Math.cos(a) * 120, sy = y + Math.sin(a) * 34; ctx.save(); ctx.translate(sx, sy); ctx.rotate(t * 3 + i); ctx.beginPath(); for (let k = 0; k < 10; k++) { const r = k % 2 ? 13 : 30, b = k * .628; ctx[k ? 'lineTo' : 'moveTo'](Math.sin(b) * r, -Math.cos(b) * r); } ctx.closePath(); ctx.fillStyle = '#ffd84a'; ctx.strokeStyle = OL; ctx.lineWidth = 6; ctx.fill(); ctx.stroke(); ctx.restore(); } }
+// Lichtstimmung: Gefahr rot, Spannung dunkel mit Lichtkegel, Sieg golden mit Konfetti
+function licht(v, l, dur, t, cx) { const ein = v.ereignis ? 1 : sm(prog(l, 0, .3)); if (!v.licht) return; ctx.save(); ctx.globalAlpha = ein; let q;
+  if (v.licht === 'gefahr') { const a = .2 + .1 * Math.sin(t * 7); q = ctx.createRadialGradient(W / 2, H * .46, 380, W / 2, H * .5, 1120); q.addColorStop(0, 'rgba(200,0,20,.05)'); q.addColorStop(1, `rgba(215,8,24,${a + .25})`); ctx.fillStyle = q; ctx.fillRect(0, 0, W, H); }
+  if (v.licht === 'spannung') { q = ctx.createRadialGradient(cx, H * .5, 260, cx, H * .52, 900); q.addColorStop(0, 'rgba(8,10,40,0)'); q.addColorStop(1, 'rgba(6,8,34,.72)'); ctx.fillStyle = q; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'lighter'; q = ctx.createLinearGradient(0, 0, 0, H * .9); q.addColorStop(0, 'rgba(255,240,200,.26)'); q.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = q; ctx.beginPath(); ctx.moveTo(cx - 70, 0); ctx.lineTo(cx + 70, 0); ctx.lineTo(cx + 420, H * .9); ctx.lineTo(cx - 420, H * .9); ctx.fill(); }
+  if (v.licht === 'sieg') { ctx.globalCompositeOperation = 'lighter'; q = ctx.createRadialGradient(cx, H * .42, 60, cx, H * .42, 1050); q.addColorStop(0, 'rgba(255,205,90,.30)'); q.addColorStop(1, 'rgba(255,150,20,.10)'); ctx.fillStyle = q; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
+    for (let i = 0; i < 60; i++) { const y = -60 + ((hash(i, 1) * 1.1 + l * (.35 + hash(i, 2) * .35)) % 1.15) * H, x = hash(i, 3) * W + Math.sin(l * 3 + i) * 40; ctx.save(); ctx.translate(x, y); ctx.rotate(l * 5 * (hash(i, 4) - .5) + i); ctx.fillStyle = ['#ffd84a', '#ff5a7a', '#5ad1ff', '#8be05a'][i % 4]; ctx.fillRect(-11, -7 * Math.abs(Math.cos(l * 6 + i)) - 2, 22, 14); ctx.restore(); } }
+  ctx.restore(); }
+// Drei verschiedene Hallen, damit nicht jedes Video im selben grauen Gym spielt (DATA.halle)
+LOC.gym_neon = { ...LOC.gym, tint: 'rgba(120,20,220,.13)', vig: 'rgba(8,0,24,.55)', far(g) { const q = g.createLinearGradient(0, 0, 0, 1300); q.addColorStop(0, '#1a1238'); q.addColorStop(1, '#3a1f66'); g.fillStyle = q; g.fillRect(0, 0, WW, H); g.fillStyle = 'rgba(255,255,255,.04)'; for (let x = 0; x < WW; x += 180) g.fillRect(x, 0, 90, 1300);
+  for (const [y, c, gl] of [[190, '#ff4fd0', 'rgba(255,60,200,'], [560, '#3fe0ff', 'rgba(60,220,255,']]) { for (let x = 100; x < WW; x += 330) glow(g, x, y, 260, gl, .28); g.fillStyle = c; rr(g, 40, y, WW - 80, 16, 8); g.fill(); } g.fillStyle = '#ff6fdc'; g.font = '700 170px Fred'; g.globalAlpha = .55; g.fillText('BEAST', 420, 920); g.globalAlpha = 1; }, gnd(g) { floor(g, 1290, '#43306e', '#1d1438', 'rgba(255,120,240,.10)'); g.fillStyle = 'rgba(63,224,255,.30)'; g.fillRect(0, 1290, WW, 8); } };
+LOC.gym_backstein = { ...LOC.gym, tint: 'rgba(255,170,70,.07)', vig: 'rgba(40,14,0,.38)', far(g) { brick(g, 0, WW, 0, 1300, '#a4553c'); for (let x = 90; x < WW; x += 480) { g.fillStyle = '#ffe9b8'; g.fillRect(x, 200, 320, 480); glow(g, x + 160, 420, 420, 'rgba(255,225,150,', .4); g.strokeStyle = '#3a221a'; g.lineWidth = 16; g.strokeRect(x, 200, 320, 480); g.lineWidth = 9; for (const d of [107, 213]) { g.beginPath(); g.moveTo(x + d, 200); g.lineTo(x + d, 680); g.stroke(); } for (const d of [160, 320]) { g.beginPath(); g.moveTo(x, 200 + d); g.lineTo(x + 320, 200 + d); g.stroke(); } }
+  g.fillStyle = '#fff3d8'; g.font = '700 150px Fred'; g.globalAlpha = .35; g.fillText('IRON', 440, 930); g.globalAlpha = 1; }, gnd(g) { floor(g, 1290, '#a87a52', '#6a4427', 'rgba(60,25,5,.22)'); } };
+const ORT = v => v.loc === 'gym' && LOC[(DATA || {}).halle] ? DATA.halle : v.loc in LOC ? v.loc : 'street_night';
 const BUF = mk(W, H);
 function scene(sc, l, i, t) {
-  const v = sc.visual || {}, dur = sc.end - sc.start, L = LOC[v.loc] || LOC.street_night, ly = layers(v.loc in LOC ? v.loc : 'street_night'), set = (v.shot === 'close' || v.shot === 'medium') && !(v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind)) ? ly.soft : ly.sharp, cam = camOf(v, l, dur, i);
-  ctx.save(); ctx.translate(W / 2, 960); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y);
+  const v = sc.visual || {}, dur = sc.end - sc.start, L = LOC[ORT(v)], ly = layers(ORT(v)), set = (v.shot === 'close' || v.shot === 'medium') && !(v.overlay && ['doc', 'phone', 'number', 'verse', 'item', 'countdown'].includes(v.overlay.kind)) ? ly.soft : ly.sharp, cam = camOf(v, l, dur, i);
+  const bb = beben(v, l); ctx.save(); ctx.translate(W / 2 + bb * noise(t * 26, 1), 960 + bb * noise(t * 26, 2)); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y);
   for (const [k, f] of [['far', .35], ['mid', .7], ['gnd', 1]]) ctx.drawImage(set[k], OX + (cam.x - 540) * (1 - f), 0);
   weather(L.weather, t, false);
-  const st = stage(v); let anchor = null;
+  const st = stage(v), haupt = st[Math.min(v.focus || 0, st.length - 1)] || { x: 540 }; let anchor = null;
+  const fallL = v.ereignis === 'umfallen' ? fallK(l) : 0;
   const vor = i > 0 ? DATA.scenes[i - 1].visual || {} : {}; // gleiche Figur in gleicher Haltung: nicht neu ausholen
   for (const [j, c] of st.entries()) { const gleich = vor.loc === v.loc && (vor.chars || []).some(x => x.who === c.who && x.pose === c.pose); ctx.fillStyle = 'rgba(0,0,0,.3)'; ctx.beginPath(); ctx.ellipse(c.x, FEET, 170, 28, 0, 0, 7); ctx.fill();
     const talk = v.overlay && v.overlay.kind === 'bubble' && (v.overlay.from || 0) === j && l > .2 && l < dur - .3;
     // Reaktion: Schock-Pose kurz „einschlagen“ lassen
     const tilt = c.expr === 'shock' ? settle(l, .1, 14, 6) * .05 : 0;
-    person(c.who, c.x, FEET, GS * (c.who === 'opa' ? .95 : 1), t, { pose: c.pose, expr: c.expr, talk, tilt, l, gleich, look: st.length === 2 ? (j ? -.6 : .6) : 0, px: st.length === 2 ? (j ? -.5 : .5) : 0 });
+    person(c.who, c.x, FEET, GS * (c.who === 'opa' ? .95 : 1), t, { pose: c.pose, expr: c.expr, talk, tilt, l, gleich, fall: c === haupt ? fallL : 0, look: st.length === 2 ? (j ? -.6 : .6) : 0, px: st.length === 2 ? (j ? -.5 : .5) : 0 });
     if (talk) anchor = new DOMPoint(c.x, FEET - 980 * GS); }
+  if (v.ereignis === 'absturz') absturz(haupt.x, l);
+  if (v.ereignis === 'schmerz') { const pk = POSE[haupt.pose]?.c?.punkt || [15, 64]; blitze(haupt.x + pk[0] * U * GS, FEET - pk[1] * U * GS, l); }
+  if (v.ereignis === 'umfallen' && l > .75) sterne(haupt.x - 270, FEET - 330, t);
   const toScreen = p => { const m = ctx.getTransform(); return m.transformPoint(p); }; const anc = anchor ? toScreen(anchor) : null;
   ctx.restore();
   weather(L.weather, t, true);
   ctx.fillStyle = L.tint; ctx.fillRect(0, 0, W, H);
   const vg = ctx.createRadialGradient(W / 2, H * .48, 300, W / 2, H * .5, 1200); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, L.vig); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+  licht(v, l, dur, t, clamp(W / 2 + (haupt.x - cam.x) * cam.z, 260, 820));
+  if (v.ereignis === 'schmerz') { const f = 1 - prog(l, 0, .35); if (f > 0) { ctx.fillStyle = `rgba(255,30,30,${f * .28})`; ctx.fillRect(0, 0, W, H); } }
   bubble(v.overlay, l, dur, anc); overlay(v.overlay, l, dur, sc);
 }
 let DATA = null;
 window.setData = async d => { DATA = d; for (const [n, c] of Object.entries(d.poses || {})) POSE[n] = { r: [.18, .1], l: [.18, .1], c }; await document.fonts.load('700 50px Fred'); await document.fonts.load('600 30px Fred');
   if (!(DATA.payoff >= 0)) DATA.payoff = Math.round(DATA.scenes.length * .66);
-  for (const s of DATA.scenes) layers((s.visual && s.visual.loc) in LOC ? s.visual.loc : 'street_night'); };
+  for (const s of DATA.scenes) layers(ORT(s.visual || {})); };
 window.draw = function (t) {
   const S = DATA.scenes; let i = S.findIndex(s => t >= s.start && t < s.end); if (i < 0) i = t < S[0].start ? 0 : S.length - 1;
   const sc = S[i], l = t - sc.start; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);

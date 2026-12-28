@@ -16,6 +16,10 @@ for attempt in range(8):
         continue
     raw['scenes'] = [x for x in raw['scenes'] if isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip()]
     sc = m.fill_verses(raw, niche)
+    fad = m.langweilig(sc) if niche == 'gym' else []
+    print('  zu langweilig:' if fad else '  Spannungs-Regeln erfüllt', '; '.join(fad), file=sys.stderr)
+    if fad and attempt < 5:
+        feedback = 'Zu langweilig! ' + '; '.join(fad) + '. Halte die DRAMATURGIE genau ein.'; continue
     rv = m.review(niche, sc)
     if rv.get('ok'):
         cands.append(sc); feedback = m.HOOK_STYLES[(len(cands) - 1) % len(m.HOOK_STYLES)]

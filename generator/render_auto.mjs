@@ -61,6 +61,12 @@ function makeAudio() {
     scenes.forEach((sc, i) => { const v = sc.visual || {}, d = sc.end - sc.start, ov = v.overlay || {};
       if (v.loc === 'street_night') amb(sc.start, sc.end, 'rain'); else if (v.loc === 'park') amb(sc.start, sc.end, 'wind');
       if (i > 0 && v.trans === 'whip') whoosh(sc.start - .1, .45, .5);
+      // Treffer genau auf dem sichtbaren Einschlag
+      if (v.ereignis === 'absturz') { whoosh(sc.start - .05, .45, .5); boom(sc.start + .42, .8); for (const [f, g] of [[523, .3], [817, .22], [1290, .16], [2110, .1]]) add(sc.start + .42, 1.1, x => Math.sin(2 * Math.PI * f * x) * Math.exp(-x * 5) * g); thock(sc.start + .77, 160, .35); }
+      if (v.ereignis === 'umfallen') { whoosh(sc.start + .15, .5, .5); boom(sc.start + .62, .6); thock(sc.start + .62, 90, .6); }
+      if (v.ereignis === 'schmerz') { add(sc.start + .08, .5, x => (Math.sign(Math.sin(2 * Math.PI * (190 - 120 * x) * x)) * .5 + rnd()) * Math.exp(-x * 9) * .32); boom(sc.start + .08, .3); }
+      if (v.licht === 'spannung' && scenes[i - 1]?.visual?.licht !== 'spannung') add(sc.start, Math.min(d, 2.4), (x, q) => { const y = x % .8; return Math.sin(2 * Math.PI * 52 * x) * (Math.exp(-y * 16) + .7 * Math.exp(-Math.abs(y - .22) * 30)) * .7; }); // Herzschlag
+      if (ov.kind === 'countdown') for (let k = 0; k < 3; k++) { click(sc.start + d * k / 3, .6); thock(sc.start + d * k / 3, k === 2 ? 440 : 300, .35); }
       if (i === PAY) { riser(sc.start, 1.1, 0.5); boom(sc.start, 0.75); }
       if (['doc', 'phone', 'verse'].includes(ov.kind)) { whoosh(sc.start + .2, .45, .3); if (.85 < d) thock(sc.start + .8, 220, .2); }
       if (ov.kind === 'doc' && ov.stamp && d * .5 < d - .1) { boom(sc.start + d * .5, .35); thock(sc.start + d * .5, 120, .5); }

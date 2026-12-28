@@ -1138,3 +1138,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-29 20:30"
   approved: true
+
+- id: der-leg-extension-fehler
+  drive_id: 1kBaBHNg4DDRqn1EvOjJhIEij6cdtoDJd
+  niche: gym
+  style: story
+  title: "Der Leg Extension Fehler"
+  description: "Beinstrecker richtig ausführen ohne Knieschmerzen! Wo hattest du bisher das Polster?"
+  hashtags: ["#beinstrecker", "#gymfails", "#fitnesstipps", "#beinトレーニング", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-30 12:30"
+  approved: true

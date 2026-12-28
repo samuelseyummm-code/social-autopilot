@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T17:01+01:00",
+  "generated_at": "2026-12-28T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2367,
       "views_prev_7d": 3957,
-      "posts": 89
+      "posts": 90
     },
     "tiktok": {
       "followers": 12,
@@ -2402,6 +2402,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "koffer-schneller-packen",
+      "title": "Koffer schneller packen",
+      "platform": "youtube",
+      "url": "https://youtu.be/R-wlfvWAF10",
+      "remote_id": "R-wlfvWAF10",
+      "posted_at": "2026-12-28T18:31:32.916232+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2457,8 +2470,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 206,
-      "posts": 19
+      "avg_views": 195,
+      "posts": 20
     },
     {
       "hour": 19,
@@ -4105,7 +4118,7 @@
       "engDelta": "−10 % zur Vorwoche",
       "followers": 25,
       "followersDelta": "+8 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -4199,16 +4212,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "koffer-schneller-packen",
-        "title": "Koffer schneller packen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 28.12. 17:30",
-        "body": "Koffer packen leicht gemacht! Mit diesem einfachen Trick sparst du enorm viel Platz und Ärger. Rollst du deine Kleidung lieber oder faltest du noch klassisch?\n#reise #lifehack #urlaub #haushalt #organisation",
-        "status": "freigegeben",
-        "at": "2026-12-28T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-langhantel-rudern-fehler",
         "title": "Der Langhantel-Rudern Fehler",
@@ -4361,13 +4364,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Fehler beim Schulterheben",
-          "views": 31,
-          "likes": 1,
+          "title": "Koffer schneller packen",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/u7Qz8QUID7g",
-          "posted_at": "2026-12-28T12:31:37.144639+01:00"
+          "url": "https://youtu.be/R-wlfvWAF10",
+          "posted_at": "2026-12-28T18:31:32.916232+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4490,7 +4493,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T17:01+01:00"
+    "updated": "2026-12-28T18:31+01:00"
   },
   "errors": [
     {

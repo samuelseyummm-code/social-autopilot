@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:56+01:00",
+  "generated_at": "2026-12-28T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
@@ -13,7 +13,7 @@
       "followers_7d": 6,
       "views_7d": 1935,
       "views_prev_7d": 2363,
-      "posts": 79
+      "posts": 80
     },
     "instagram": {
       "followers": null,
@@ -2389,6 +2389,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-griff-fehler-beim-bankdrucken",
+      "title": "Der Griff-Fehler beim Bankdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-28T15:31:35.783013+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2439,8 +2452,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 76,
-      "posts": 24
+      "avg_views": 73,
+      "posts": 25
     },
     {
       "hour": 18,
@@ -4477,7 +4490,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T14:56+01:00"
+    "updated": "2026-12-28T15:31+01:00"
   },
   "errors": [
     {

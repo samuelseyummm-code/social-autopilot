@@ -10,7 +10,7 @@ os.makedirs('proben', exist_ok=True)
 ok = 0
 for v in sys.argv[1].split(','):
     try:
-        pcm = gemini_tts.tts_any(TEXT, v, make_video.NICHES['gym']['style'])
+        pcm = gemini_tts.tts_any(TEXT, v, os.environ.get('STIL') or make_video.NICHES['gym']['style'])
     except (Exception, SystemExit) as e:
         print(f'{v}: Fehler {type(e).__name__} {e}', file=sys.stderr); continue
     with wave.open('p.wav', 'wb') as w:

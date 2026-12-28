@@ -5,6 +5,9 @@ on:
       voices:
         description: "Gemini-Stimmen, mit Komma getrennt"
         default: "Fenrir,Puck,Orus"
+      stil:
+        description: "Sprechanweisung (leer = wie im Gym-Video)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -14,6 +17,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       VOICES: ${{ inputs.voices }}
+      STIL: ${{ inputs.stil }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

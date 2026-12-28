@@ -15,6 +15,26 @@ const eout = x => 1 - Math.pow(1 - clamp(x), 3);
 const sm = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 const antic = x => { x = clamp(x); return x < .3 ? -.12 * Math.sin(Math.PI / 2 * x / .3) : -.12 + 1.12 * eio((x - .3) / .7); };
 const settle = (t, t0, f = 10, k = 5) => t < t0 ? 0 : Math.sin((t - t0) * f) * Math.exp(-(t - t0) * k);
+// ---- Bewegungslehre (Skills 2d-character-rig-animation + character-animation), alles rein aus t berechnet ----
+const hash = (n, s = 0) => { const x = Math.sin(n * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
+const noise = (t, s = 0) => { const i = Math.floor(t); return lerp(hash(i, s), hash(i + 1, s), sm(t - i)) * 2 - 1; }; // weich, unregelmäßig, -1..1
+// Pose einnehmen: kurz ausholen, durchziehen, leicht überschwingen, ruhig stehen
+const einnehmen = (l, t0, d) => { const x = (l - t0) / d; if (x <= 0) return 0; if (x < .28) return -.1 * Math.sin(Math.PI * x / .56); if (x < 1) return -.1 + 1.1 * eio((x - .28) / .72); return 1 + Math.sin((x - 1) * d * 13) * .07 * Math.exp(-(x - 1) * d * 6); };
+// Schwere Last, eine Wiederholung (x 0..1): langsam anziehen, zäher Punkt, oben halten, kontrolliert ablassen, unten sammeln
+function wiederholung(x) { x -= Math.floor(x); if (x < .08) return 0; if (x < .46) { const k = (x - .08) / .38; return clamp(sm(k) - .07 * Math.sin(Math.PI * clamp((k - .35) / .4)) ); } if (x < .56) return 1; if (x < .94) return 1 - sm((x - .56) / .38); return 0; }
+const muehe = x => { x -= Math.floor(x); return sm(prog(x, .08, .2)) * (1 - sm(prog(x, .5, .6))); }; // Anstrengung nur beim Hochdrücken/Ziehen
+const SCHWER = c => ['hantelstange', 'latzug', 'stange', 'barren', 'bank'].includes(c.geraet) || (c.dinge || []).some(d => ['kurzhantel', '🏋️'].includes(d.emoji));
+// Blick: springt in unregelmäßigen Abständen, der Kopf folgt später und weniger weit
+function blick(t, s) { const n = 1.7, i = Math.floor(t / n), at = k => k * n + hash(k, s) * .9, v = k => hash(k, s + 5) < .45 ? 0 : hash(k, s + 9) * 2 - 1; const j = t >= at(i) ? i : i - 1; return { x: lerp(v(j - 1), v(j), eout((t - at(j)) / .07)), kopf: lerp(v(j - 1), v(j), sm((t - at(j) - .1) / .35)), seit: t - at(j), gross: Math.abs(v(j) - v(j - 1)) }; }
+// Lidschlag: unregelmäßig, oft zusammen mit einem Blickwechsel; zu in 2, auf in 4 Bildern
+function lid(t, s) { const f = x => x < 0 || x > .2 ? 0 : x < .067 ? x / .067 : 1 - (x - .067) / .133; const n = 2.9, i = Math.floor(t / n), b = blick(t, s); return Math.max(f(t - i * n - .3 - hash(i, s + 3) * 2.2), b.gross > 1 ? f(b.seit) : 0); }
+// Mundform aus dem Wort, das gerade gesprochen wird: [Breite, Öffnung, Rundung]
+const MUND = { zu: [30, 0, 0], auf: [34, 40, 0], breit: [44, 20, 0], rund: [24, 32, 1], spitz: [15, 15, 1], halb: [32, 14, 0], fv: [32, 7, 0] };
+function formen(w) { const f = []; for (const c of String(w).toLowerCase().replace(/[^a-zäöüß]/g, '').replace(/au/g, 'ao').replace(/ei|ai/g, 'ai').replace(/ie/g, 'i').replace(/sch|ch/g, 'x')) { const m = 'aä'.includes(c) ? 'auf' : 'ei'.includes(c) ? 'breit' : 'oö'.includes(c) ? 'rund' : 'uü'.includes(c) ? 'spitz' : 'mbp'.includes(c) ? 'zu' : 'fvw'.includes(c) ? 'fv' : 'halb'; if (!(m === 'halb' && f.at(-1) === 'halb')) f.push(m); } return f; }
+function mund(t) { let a = null; for (const grp of DATA.captions || []) for (const w of grp) if (t >= w.s && t < w.e) { a = w; break; } if (!a) return null; const f = formen(a.w); if (!f.length) return null;
+  const q = prog(t, a.s, Math.min(a.e, a.s + .12 * f.length + .1)) * f.length, i = Math.min(f.length - 1, Math.floor(q)), k = sm((q - i) / .55), A = MUND[i ? f[i - 1] : 'zu'], B = MUND[f[i]], aus = 1 - sm(prog(t, a.e - .05, a.e)); return [lerp(A[0], B[0], k), lerp(A[1], B[1], k) * aus, lerp(A[2], B[2], k)]; }
+// Betonung: längere Wörter bekommen einen Hand-/Kopfakzent
+function betonung(t) { let v = 0; for (const grp of DATA.captions || []) for (const w of grp) if (w.w.length >= 7 && t > w.s - .12 && t < w.s + .7) v = Math.max(v, einnehmen(t, w.s - .12, .22) * (1 - sm(prog(t, w.s + .2, w.s + .7)))); return v; }
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const OL = '#191230', FEET = 1720, GS = 0.8;
 const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
@@ -171,11 +191,13 @@ const POSE = {
 // Einheiten: x 0 = Körpermitte, + = rechts im Bild; y 0 = Boden, 37 = Hüfte, 66 = Schulter, 85 = Gesicht, 100 = Haare.
 const U = 9;
 const TISCH = K => K.c.geraet === 'tisch' || K.c.geraet === 'spuele';
-function solvePose(c, t) {
-  const f = c.tempo || 0, q = f ? .5 - .5 * Math.cos(2 * Math.PI * f * t) : 0, mix = (a, b) => b == null ? a : lerp(a, b, q);
-  const h = (a, b) => ({ x: mix(a[0], b && b[0]) * U, y: -mix(a[1], b && b[1]) * U });
+function solvePose(c, t, l = 9) {
+  const f = c.tempo || 0, schwer = SCHWER(c), runter = (c.tief2 ?? c.tief ?? 0) > (c.tief || 0), q = !f ? 0 : schwer ? (runter ? 1 - wiederholung(f * t + .5) : wiederholung(f * t)) : .5 - .5 * Math.cos(2 * Math.PI * f * t), last = f && schwer ? muehe(f * t + (runter ? .5 : 0)) : 0, mix = (a, b) => b == null ? a : lerp(a, b, q);
+  // Hände kommen im Bogen aus der Ruhelage; an Geräten und auf dem Tisch bleiben sie, wo sie sind
+  const frei = !c.geraet && !c.fest, zitter = last * noise(t * 17, 4) * .35;
+  const h = (a, b, sd) => { const x = mix(a[0], b && b[0]), y = mix(a[1], b && b[1]) + zitter, e = frei ? einnehmen(l, sd > 0 ? .04 : .1, .42) : 1, bogen = frei ? Math.sin(Math.PI * clamp(e)) * 5 * sd : 0; return { x: (lerp(sd * 22, x, .55 + .45 * e) + bogen) * U, y: -lerp(36, y, .55 + .45 * e) * U }; };
   const low = { knien: 165, sitzen: 60 }[c.beine] || 0;
-  return { c, t, legs: c.beine || 'stehen', drop: low + mix(c.tief || 0, c.tief2) * U, lean: mix(c.neigung || 0, c.neigung2) * Math.PI / 180, hand: { 1: h(c.hand_r, c.hand_r2), [-1]: h(c.hand_l, c.hand_l2) } };
+  return { c, t, l, legs: c.beine || 'stehen', drop: low + mix(c.tief || 0, c.tief2) * U, lean: mix(c.neigung || 0, c.neigung2) * Math.PI / 180, hand: { 1: h(c.hand_r, c.hand_r2, 1), [-1]: h(c.hand_l, c.hand_l2, -1) }, last };
 }
 function limb(g, x1, y1, x2, y2, w, col, ext = 15) { g.save(); g.translate(x1, y1); g.rotate(Math.atan2(-(x2 - x1), y2 - y1)); g.fillStyle = col; rr(g, -w / 2, 0, w, Math.hypot(x2 - x1, y2 - y1) + ext, Math.min(w / 2, 34)); g.fill(); g.stroke(); g.restore(); }
 function joint(ax, ay, bx, by, l1, l2, better) { // Gelenk zwischen a und b; Ziel wird auf erreichbare Länge begrenzt
@@ -185,7 +207,7 @@ function joint(ax, ay, bx, by, l1, l2, better) { // Gelenk zwischen a und b; Zie
 function shoe(g, x, y) { g.fillStyle = '#3a2a2a'; rr(g, x - 64, y, 122, 46, 22); g.fill(); g.stroke(); }
 function legsK(g, C, K) { const hip = -330 + K.drop;
   if (K.legs === 'knien' || K.legs === 'haengen') { for (const sd of [-1, 1]) { shoe(g, sd * 62, hip + 150); limb(g, sd * 55, hip, sd * 62, hip + 160, 82, C.pants); } return; }
-  for (const sd of [-1, 1]) { const fx = sd * (55 + Math.max(0, K.drop) * .3), r = joint(sd * 55, hip, fx, -10, 160.5, 160.5, (A, B) => sd * A.x > sd * B.x); shoe(g, fx, -30); limb(g, r.j.x, r.j.y, r.e.x, r.e.y, 76, C.pants, 5); limb(g, sd * 55, hip, r.j.x, r.j.y, 82, C.pants); } }
+  for (const sd of [-1, 1]) { const hoch = K.heben ? K.heben[sd] : 0, dx = K.dx || 0, fx = sd * (55 + Math.max(0, K.drop) * .3 + hoch * .12), r = joint(sd * 55 + dx, hip, fx, -10 - hoch, 160.5, 160.5, (A, B) => sd * A.x > sd * B.x); shoe(g, fx, -30 - hoch); limb(g, r.j.x, r.j.y, r.e.x, r.e.y, 76, C.pants, 5); limb(g, sd * 55 + dx, hip, r.j.x, r.j.y, 82, C.pants); } }
 // Gezeichnete Gegenstände, für die es kein gutes Emoji gibt. Maß: etwa 100 Einheiten groß, Griff/Mitte bei 0/0.
 const DING = {
   kurzhantel(g) { g.fillStyle = '#5b606e'; rr(g, -45, -9, 90, 18, 6); g.fill(); g.stroke(); g.fillStyle = '#2b2f38'; for (const x of [-62, 36]) { rr(g, x, -32, 26, 64, 8); g.fill(); g.stroke(); } },
@@ -250,25 +272,39 @@ function armsK(g, C, K, bw) { const ends = {}; // Hände: 'fest' = am Gerät ver
     for (const d of K.c.dinge || []) if (d.wo === 'beide') { g.save(); g.globalAlpha = .9; emo(g, d.emoji, x, (ends[1].y + ends[-1].y) / 2 + 20, 172 * (d.groesse || 1), d.dreh); g.restore(); } hand(ends[1]); hand(ends[-1]); }
   effekt(g, K, ends, K.t); }
 function person(id, x, y, s, t, o) {
-  const C = CAST[id] || CAST.du, P = POSE[o.pose] || POSE.stand, g = ctx, K = P.c ? solvePose(P.c, t) : null; g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round';
-  const lw = 8, br = Math.sin(t * 2.6 + x) * 5; g.strokeStyle = OL; g.lineWidth = lw;
-  const ws = P.walk ? Math.sin(t * 7) : 0;
+  const l = o.l ?? 9, C = CAST[id] || CAST.du, P = POSE[o.pose] || POSE.stand, g = ctx, K = P.c ? solvePose(P.c, t, o.gleich ? 9 : l) : null, sd0 = x * .013 + 1; g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round';
+  const lw = 8, atem = Math.sin(t * 1.9 + x) , br = atem * 3; g.strokeStyle = OL; g.lineWidth = lw;
+  // Körpermechanik: Gewicht wandert unregelmäßig von Bein zu Bein, Pose mit Schwung, Wiederholungen mit Last
+  const rein = o.gleich ? 1 : einnehmen(l, 0, .42), wucht = o.gleich ? 0 : settle(l, .3, 13, 6), schreck = o.expr === 'shock' ? settle(l, .06, 12, 5) : 0, jubel = o.pose === 'cheer' ? Math.pow(Math.abs(Math.sin(t * 5.2)), .7) : 0, jx = o.pose === 'cheer' ? 1 - jubel : 0;
+  const rep = P.cyc ? t / 2.6 : P.cyc2 ? t / 2.3 : 0, heb = P.cyc || P.cyc2 ? wiederholung(rep) : 0, last = P.cyc || P.cyc2 ? muehe(rep) : K ? K.last : 0;
+  const sch = P.walk ? t * 1.9 : 0, sw = P.walk ? Math.sin(Math.PI * sch) : 0; // 1,9 Schritte pro Sekunde
+  const heben = P.walk ? { 1: Math.max(0, sw) * 62, [-1]: Math.max(0, -sw) * 62 } : null;
+  const ruhig = K && (K.c.fest || K.c.geraet) || P.sit ? .25 : 1, wieg = (P.walk ? -sw * 15 : noise(t * .45, sd0) * 13) * ruhig, wiegSpaet = (P.walk ? -Math.sin(Math.PI * (sch - .22)) * 15 : noise(t * .45 - .12, sd0) * 13) * ruhig;
+  const tief = K ? 0 : (1 - rein) * 6 + Math.max(0, wucht) * 9 + (P.walk ? 2 + (1 - Math.abs(sw)) * 6 : 0) + last * 5 + jx * 14 - Math.min(0, schreck) * 10;
+  const luft = jubel * 26 + Math.max(0, schreck) * 16, neig = wieg * .0016 + (P.cyc2 ? -last * .03 : 0) + noise(t * .3, sd0 + 7) * .008 * ruhig;
+  const quetsch = 1 + (schreck * .05 - wucht * .025 - jx * .03); // Dehnen/Stauchen mit gleichem Volumen
   // Beine
+  g.translate(0, -luft);
   if (K && !TISCH(K)) gear(g, K);
   if (K && K.c.geraet === 'bank') { g.translate(500, -550); g.rotate(-Math.PI / 2); } // liegt seitlich auf der Bank
   const root = g.getTransform();
   if (P.sit) { g.fillStyle = '#8b6343'; for (const x of [-120, 70]) { rr(g, x, -230, 28, 230, 8); g.fill(); g.stroke(); } g.fillStyle = '#b48a62'; rr(g, -150, -262, 280, 40, 14); g.fill(); g.stroke(); } // Hocker
   if (K && K.legs !== 'sitzen') legsK(g, C, K);
   else if (P.sit || K) { g.fillStyle = C.pants; rr(g, -95, -330, 240, 80, 34); g.fill(); g.stroke(); rr(g, 70, -330, 80, 300, 34); g.fill(); g.stroke(); rr(g, -95, -330, 80, 120, 30); g.fill(); g.stroke(); g.fillStyle = '#3a2a2a'; rr(g, 60, -40, 140, 46, 22); g.fill(); g.stroke(); }
-  else { for (const [sx, k] of [[-95, ws], [15, -ws]]) { g.save(); g.translate(sx + 40, -330); g.rotate(k * .28); g.fillStyle = C.pants; rr(g, -40, 0, 80, 320, 30); g.fill(); g.stroke(); g.fillStyle = '#3a2a2a'; rr(g, -64, 300, 122, 46, 22); g.fill(); g.stroke(); g.restore(); } }
+  else legsK(g, C, { drop: tief, dx: wieg, heben });
   if (K) { g.translate(0, K.drop - 330); g.rotate(K.lean); g.translate(0, 330); }
-  g.translate(0, K ? (K.c.fest || TISCH(K) ? 0 : br * .5) : br + (P.walk ? -Math.abs(ws) * 10 : 0) + (P.sit ? 60 : 0));
+  if (K) g.translate(0, K.c.fest || TISCH(K) ? 0 : br * .5);
+  else { g.translate(P.sit ? 0 : wieg, (P.sit ? 60 : tief) + br * .4); g.translate(0, -330); g.rotate(neig); g.scale(1 / quetsch, quetsch); g.translate(0, 330); }
   const bw = C.buff === true ? 1.12 : (C.buff || 1);
-  const cyc = P.cyc ? (Math.sin(t * 3.2) * .5 + .5) : 0, cyc2 = P.cyc2 ? (Math.sin(t * 3.2) * .5 + .5) : 0;
+  const cyc = heb, cyc2 = heb, akz = o.talk ? betonung(t) : 0;
   const armA = (side) => { const a = side > 0 ? P.r : P.l; let up = a[0], el = a[1];
     if (P.cyc) { up = lerp(1.7, 2.75, cyc); el = lerp(1.4, .15, cyc); } if (P.cyc2) el = lerp(.6, 2.35, cyc2);
-    if (P.walk) up += (side > 0 ? -ws : ws) * .3; if (P.search) { up += Math.sin(t * 7 + side) * .1; }
-    if (o.talk && side > 0 && o.pose === 'stand') { up = .5 + Math.sin(t * 4) * .15; el = .9; }
+    // Aus der Ruhelage in die Pose: Unterarm folgt dem Oberarm, linke Seite etwas später als rechte
+    if (!P.cyc && !P.cyc2 && !o.gleich) { const t0 = side > 0 ? 0 : .06; up = lerp(.16, up, einnehmen(l, t0, .4)); el = lerp(.12, el, einnehmen(l, t0 + .07, .42)); }
+    if (P.walk) { up += .06 + side * sw * .08; el += .18 + Math.max(0, side * sw) * .32; } if (P.search) { up += noise(t * 3.4, side) * .16; el += noise(t * 3.4 - .3, side) * .12; }
+    if (P.cyc) up += last * noise(t * 15, side) * .012; if (P.cyc2) el += last * noise(t * 15, side) * .02;
+    if (o.talk && o.pose === 'stand') { const k = sm(prog(l, .15, .5)) * (side > 0 ? 1 : .22); up += k * (.12 + akz * .3); el += k * (1.75 + akz * .35); }
+    up += (atem * .012 + (wiegSpaet - wieg) * .006 * side) * (P.cyc ? 0 : 1); el += Math.sin(t * 1.9 + x - .7) * .02;
     return [up, el]; };
   const hands = {};
   const arm = (side) => { const [up, el] = armA(side); g.save(); g.translate(side * 140 * bw, -590); g.rotate(-side * up);
@@ -276,7 +312,8 @@ function person(id, x, y, s, t, o) {
     g.fillStyle = C.coat; rr(g, -34 * bw, 0, 68 * bw, 150, 32); g.fill(); g.stroke(); g.fillStyle = C.skin; g.beginPath(); g.arc(0, 165, 34, 0, 7); g.fill(); g.stroke();
     const m = g.getTransform(); hands[side] = m.transformPoint(new DOMPoint(0, 165)); g.restore(); };
   if (!K && !P.down && !P.front) arm(1);
-  // Oberkörper
+  // Oberkörper (Brust hebt sich beim Atmen, beim Heben wird sie fest)
+  g.save(); { const a = 1 + (atem * .008 + last * .02); g.translate(0, -300); g.scale(1 + (a - 1) * 1.2, a); g.translate(0, 300); }
   g.fillStyle = C.coat; g.beginPath(); g.moveTo(-150 * bw, -620); g.quadraticCurveTo(0, -660, 150 * bw, -620); g.lineTo(185 * bw, -300); g.quadraticCurveTo(0, -275, -185 * bw, -300); g.closePath(); g.fill(); g.stroke();
   g.save(); g.clip(); g.fillStyle = 'rgba(60,30,0,.16)'; g.fillRect(40, -700, 220, 450); g.fillStyle = 'rgba(170,205,255,.25)'; g.fillRect(-210, -700, 28, 450); g.restore();
   if (id === 'du') { g.beginPath(); g.moveTo(0, -640); g.lineTo(0, -290); g.stroke(); g.fillStyle = C.coatDk; for (const by of [-560, -480, -400]) { g.beginPath(); g.arc(-22, by, 10, 0, 7); g.fill(); }
@@ -291,6 +328,7 @@ function person(id, x, y, s, t, o) {
     g.beginPath(); g.moveTo(0, -640); g.lineTo(0, -340); g.stroke(); g.fillStyle = '#e8862e'; g.fillRect(-14, -640, 28, 40); }
   if (id === 'trainer') { g.fillStyle = '#fff'; g.font = '700 58px Fred'; g.textAlign = 'center'; g.fillText('COACH', 0, -510); }
   g.fillStyle = C.coatDk; g.beginPath(); g.moveTo(-95, -640); g.lineTo(0, -590); g.lineTo(95, -640); g.lineTo(60, -672); g.lineTo(-60, -672); g.closePath(); g.fill(); g.stroke();
+  g.restore();
   const upper = K && (K.c.effekt === 'puls' && (K.c.punkt || [])[1] > 75) || K && Object.entries(K.hand).some(([, h]) => h.y < -70 * U && Math.abs(h.x) < 17 * U); // Hand am Gesicht -> vor dem Kopf zeichnen
   if (K) { if (TISCH(K)) { const m = g.getTransform(); g.setTransform(root); gear(g, K); g.setTransform(m); } if (!upper) armsK(g, C, K, bw); }
   else { if (P.down || P.front) arm(1); arm(-1); }
@@ -300,12 +338,16 @@ function person(id, x, y, s, t, o) {
   if (P.dumb) for (const sd of [1, -1]) if (hands[sd]) { const a = g.getTransform().inverse().transformPoint(hands[sd]); g.save(); g.translate(a.x, a.y); g.fillStyle = '#5b606e'; rr(g, -70, -14, 140, 28, 10); g.fill(); g.stroke(); g.fillStyle = '#2b2f38'; rr(g, -90, -40, 40, 80, 10); g.fill(); g.stroke(); rr(g, 50, -40, 40, 80, 10); g.fill(); g.stroke(); g.restore(); }
   if (P.phone && hands[1]) { const a = g.getTransform().inverse().transformPoint(hands[1]); g.save(); g.translate(a.x - 30, a.y - 40); g.rotate(-.15); g.fillStyle = '#1d2030'; rr(g, -45, -80, 90, 160, 16); g.fill(); g.stroke(); g.fillStyle = '#7fd6ff'; rr(g, -35, -66, 70, 130, 8); g.fill(); g.restore(); }
   // Kopf
-  head(C, o, P, t, g);
+  // Kopf folgt dem Körper verzögert
+  g.translate((wiegSpaet - wieg) * .8, (o.pose === 'cheer' ? 0 : wucht * 7) - last * 4 - akz * 5); head(C, { ...o, last, s: sd0, tilt: (o.tilt || 0) + (wieg - wiegSpaet) * .004 + akz * .03 }, P, t, g); g.translate(-(wiegSpaet - wieg) * .8, -((o.pose === 'cheer' ? 0 : wucht * 7) - last * 4 - akz * 5));
   if (upper) armsK(g, C, K, bw);
   g.restore();
 }
 function head(C, o, P, t, g) {
-  const ex = o.expr || 'neutral', hy = -830; g.save(); g.translate((o.look ?? P.look ?? 0) * 14, P.down ? 14 : 0); g.rotate(o.tilt || 0);
+  const ex = o.expr || 'neutral', hy = -830, l = o.l ?? 9, B = blick(t, o.s || 1), last = o.last || 0; g.save();
+  // Erst die Augen, dann der Kopf
+  const auge = o.gleich ? 1 : eout(l / .1), kopf = o.gleich ? 1 : einnehmen(l, .1, .4), ziel = o.look ?? P.look ?? 0;
+  const frei = P.down || last > .2 || ex === 'shock' ? 0 : 1, kx = ziel * 14 * kopf + B.kopf * 7 * frei; g.translate(kx, P.down ? 14 * kopf : 0); g.translate(0, hy + 160); g.rotate((o.tilt || 0) + B.kopf * .022 * frei + (ex === 'think' ? .05 * kopf : 0) + (ex === 'sad' ? -.04 * kopf : 0)); g.translate(0, -hy - 160);
   g.fillStyle = C.skin; g.beginPath(); g.arc(-150, hy + 20, 32, 0, 7); g.arc(150, hy + 20, 32, 0, 7); g.fill(); g.stroke();
   if (C.style === 'long') { g.fillStyle = C.hair; for (const sd of [-1, 1]) { rr(g, sd > 0 ? 80 : -185, hy - 80, 105, 330, 50); g.fill(); g.stroke(); } }
   g.fillStyle = C.skin; g.beginPath(); g.ellipse(0, hy, 155, 165, 0, 0, 7); g.fill(); g.stroke();
@@ -313,22 +355,27 @@ function head(C, o, P, t, g) {
   hair(C, g, hy);
   if (C.beard) { g.fillStyle = C.hair; g.beginPath(); g.moveTo(-150, hy + 10); g.quadraticCurveTo(-150, hy + 175, 0, hy + 185); g.quadraticCurveTo(150, hy + 175, 150, hy + 10); g.lineTo(118, hy + 30); g.quadraticCurveTo(100, hy + 135, 0, hy + 140); g.quadraticCurveTo(-100, hy + 135, -118, hy + 30); g.closePath(); g.fill(); g.stroke();
     g.beginPath(); g.moveTo(-62, hy + 84); g.quadraticCurveTo(0, hy + 64, 62, hy + 84); g.lineTo(52, hy + 96); g.quadraticCurveTo(0, hy + 82, -52, hy + 96); g.closePath(); g.fill(); }
-  const blink = (t % 3.3 > 3.16) ? 1 : 0, shock = ex === 'shock' ? 1 : 0, happy = (ex === 'happy' || (C.grin && ex === 'neutral')) ? 1 : 0;
-  const px = (o.px ?? (P.look || 0)) * 16, py = P.down ? 14 : (ex === 'think' ? -16 : (ex === 'sad' ? 8 : 0));
-  for (const exx of [-62, 62]) { const rx = shock ? 60 : 52; let ry = shock ? 74 : 62; if (happy) ry = 46; if (ex === 'sad' || ex === 'worried') ry = 56; ry *= (1 - blink * .95);
-    g.fillStyle = '#fff'; g.beginPath(); g.ellipse(exx, hy + 10, rx, Math.max(3, ry), 0, 0, 7); g.fill(); g.stroke();
-    if (blink < .5) { const pr = shock ? 11 : 19; g.fillStyle = OL; g.beginPath(); g.arc(exx + px + (ex === 'think' ? 14 : 0), hy + 14 + py, pr, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(exx + px - 6, hy + 8 + py, 5, 0, 7); g.fill(); }
+  const blink = lid(t, o.s || 1), shock = ex === 'shock' ? 1 : 0, happy = (ex === 'happy' || (C.grin && ex === 'neutral')) ? 1 : 0;
+  const px = (o.px ?? (P.look || 0)) * 16 * auge + B.x * 15 * frei, weit = ex === 'shock' ? 1 + settle(l, .04, 16, 7) * .16 : 1, py = P.down ? 14 : (ex === 'think' ? -16 : (ex === 'sad' ? 8 : 0));
+  for (const exx of [-62, 62]) { const rx = shock ? 60 : 52; let ry = shock ? 74 : 62; if (happy) ry = 46; if (ex === 'sad' || ex === 'worried') ry = 56; ry *= weit; const zuLid = Math.max(blink, last * .3);
+    g.fillStyle = '#fff'; g.beginPath(); g.ellipse(exx, hy + 10, rx, ry, 0, 0, 7); g.fill();
+    g.save(); g.beginPath(); g.ellipse(exx, hy + 10, rx, ry, 0, 0, 7); g.clip(); { const pr = shock ? 11 : 19; g.fillStyle = OL; g.beginPath(); g.arc(exx + px + (ex === 'think' ? 14 : 0), hy + 14 + py, pr, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(exx + px - 6, hy + 8 + py, 5, 0, 7); g.fill(); }
+    if (zuLid > .02) { const ly = hy + 10 - ry + zuLid * ry * 1.35; g.fillStyle = C.skin; g.fillRect(exx - 80, hy - 90, 160, ly - hy + 90); g.beginPath(); g.moveTo(exx - 70, ly - 6); g.quadraticCurveTo(exx, ly + 8, exx + 70, ly - 6); g.stroke(); if (blink > .85) { g.fillStyle = C.skin; g.fillRect(exx - 80, ly + 6, 160, 200); } }
+    g.restore(); if (blink <= .85) { g.beginPath(); g.ellipse(exx, hy + 10, rx, ry, 0, 0, 7); g.stroke(); }
     if (happy) { g.fillStyle = C.skin; g.fillRect(exx - 62, hy + 30, 124, 50); g.beginPath(); g.moveTo(exx - 52, hy + 32); g.quadraticCurveTo(exx, hy + 14, exx + 52, hy + 32); g.stroke(); }
     if (ex === 'sad') { g.fillStyle = C.skin; g.beginPath(); g.moveTo(exx - 60, hy - 60); g.lineTo(exx + 60, hy - 60); g.lineTo(exx + (exx < 0 ? 60 : -60), hy - 6); g.closePath(); g.fill(); }
   }
   if (C.glasses) { g.lineWidth = 6; g.beginPath(); g.arc(-62, hy + 10, 66, 0, 7); g.stroke(); g.beginPath(); g.arc(62, hy + 10, 66, 0, 7); g.stroke(); g.beginPath(); g.moveTo(-6, hy + 4); g.lineTo(6, hy + 4); g.stroke(); g.lineWidth = 8; }
   // Brauen
-  g.lineWidth = 12; const bv = { neutral: [0, 0], happy: [-6, 6], sad: [14, -26], shock: [-28, -16], angry: [-4, 30], worried: [8, -22], think: [-10, 10] }[ex] || [0, 0];
+  g.lineWidth = 12; const bv = { neutral: [0, 0], happy: [-6, 6], sad: [14, -26], shock: [-28, -16], angry: [-4, 30], worried: [8, -22], think: [-10, 10] }[ex] || [0, 0]; if (last) { bv[0] = lerp(bv[0], 6, last); bv[1] = lerp(bv[1], 22, last); } // Brauen ziehen sich bei Last zusammen
   for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(sd * 105, hy - 58 + bv[0]); g.quadraticCurveTo(sd * 65, hy - 78 + bv[0], sd * 25, hy - 64 + bv[0] + bv[1]); g.stroke(); }
   g.lineWidth = 8;
-  // Mund (spricht: auf/zu)
-  const talk = o.talk ? (Math.sin(t * 22) * .5 + .5) : 0;
-  if (shock || talk > .35) { const k = shock || talk; g.fillStyle = '#6b1f2c'; g.beginPath(); g.ellipse(0, hy + 100, 30 * k + 6, 40 * k + 4, 0, 0, 7); g.fill(); g.stroke(); }
+  // Mund: beim Sprechen Form nach Laut, bei schwerer Last zusammengebissene Zähne
+  const m = o.talk && !shock ? mund(t) : null;
+  if (shock) { const k = clamp(eout(l / .14)) * weit; g.fillStyle = '#6b1f2c'; g.beginPath(); g.ellipse(0, hy + 100, 30 * k + 6, 40 * k + 4, 0, 0, 7); g.fill(); g.stroke(); }
+  else if (last > .35) { g.fillStyle = '#fff'; rr(g, -40, hy + 84, 80, 30, 12); g.fill(); g.stroke(); g.lineWidth = 4; g.beginPath(); g.moveTo(-36, hy + 99); g.lineTo(36, hy + 99); for (const x of [-18, 0, 18]) { g.moveTo(x, hy + 86); g.lineTo(x, hy + 112); } g.stroke(); g.lineWidth = 8; }
+  else if (m) { const [w, h, r] = m, hh = Math.max(h, 0); if (hh < 5) { g.beginPath(); g.moveTo(-w, hy + 102); g.quadraticCurveTo(0, hy + 106, w, hy + 102); g.stroke(); }
+    else { g.fillStyle = '#6b1f2c'; g.beginPath(); if (r > .5) g.ellipse(0, hy + 102, w, hh, 0, 0, 7); else { g.moveTo(-w, hy + 92); g.quadraticCurveTo(0, hy + 84, w, hy + 92); g.quadraticCurveTo(w * .8, hy + 92 + hh * 1.35, 0, hy + 92 + hh * 1.4); g.quadraticCurveTo(-w * .8, hy + 92 + hh * 1.35, -w, hy + 92); } g.closePath(); g.fill(); g.save(); g.clip(); if (hh > 12) { g.fillStyle = '#fff'; g.fillRect(-w, hy + 80, 2 * w, 19); g.fillStyle = '#d9606e'; g.beginPath(); g.ellipse(0, hy + 100 + hh * 1.3, w * .7, hh * .6, 0, 0, 7); g.fill(); } g.restore(); g.stroke(); } }
   else if (happy) { g.fillStyle = '#6b1f2c'; g.beginPath(); g.moveTo(-50, hy + 88); g.quadraticCurveTo(0, hy + 150, 50, hy + 88); g.closePath(); g.fill(); g.stroke(); }
   else if (ex === 'sad' || ex === 'worried' || ex === 'angry') { g.beginPath(); g.moveTo(-36, hy + 114); g.quadraticCurveTo(0, hy + 88, 36, hy + 114); g.stroke(); }
   else if (ex === 'think') { g.beginPath(); g.moveTo(-26, hy + 104); g.lineTo(30, hy + 98); g.stroke(); }
@@ -432,7 +479,7 @@ function camOf(v, l, dur, i) {
   const shot = v.overlay && ['doc', 'phone', 'number', 'verse', 'item'].includes(v.overlay.kind) ? 'wide' : v.shot === 'close' && st.some(x => ['latzug', 'hantelstange', 'stange', 'barren'].includes(POSE[x.pose]?.c?.geraet) || ['lift', 'sit', 'cheer'].includes(x.pose)) ? 'medium' : v.shot;
   let c; if (shot === 'close') c = { x: f.x, y: headY + 95, z: 2.05 }; else if (shot === 'medium') c = { x: st.length ? st.reduce((a, b) => a + b.x, 0) / st.length : 540, y: FEET - 520 * GS, z: 1.4 }; else c = { x: 540, y: 960, z: 1.0 };
   const K = st.map(x => POSE[x.pose] && POSE[x.pose].c).find(x => x && (['tisch', 'spuele', 'kleiderstange', 'bank'].includes(x.geraet) || (!x.geraet && ((x.dinge || []).length || x.effekt))));
-  if (K && st.length === 1 && shot === v.shot) { const weit = Math.max(...[K.hand_r, K.hand_l, K.hand_r2, K.hand_l2].filter(Boolean).map(h => Math.abs(h[0]))) > 28; const z = K.geraet === 'bank' ? 1.18 : K.geraet === 'kleiderstange' ? 1.12 : Math.min(weit ? 1.38 : 9, { wide: 1.3, medium: 1.5, close: 1.72 }[shot] || 1.4); c = { x: f.x + (K.geraet === 'kleiderstange' ? 130 : 0), y: 1400 - 240 / z, z }; } // Handlung groß, Hände über dem Untertitel
+  if (K && st.length === 1 && shot === v.shot) { const breit = Math.max(...[K.hand_r, K.hand_l, K.hand_r2, K.hand_l2].filter(Boolean).map(h => Math.abs(h[0]))), weit = breit > 28; const z = K.geraet === 'bank' ? 1.18 : K.geraet === 'kleiderstange' ? 1.12 : Math.min(breit > 44 ? 1.12 : weit ? 1.38 : 9, { wide: 1.3, medium: 1.5, close: 1.72 }[shot] || 1.4); c = { x: f.x + (K.geraet === 'kleiderstange' ? 130 : 0), y: 1400 - 240 / z, z }; } // Handlung groß, Hände über dem Untertitel
   if (st.length === 2 && shot === 'medium') { c.z = 1.18; c.y = 1130; } // zwei Figuren: nichts abschneiden
   c.z *= 1 + .05 * k; c.y = Math.min(c.y, H - 960 / c.z); /* nie unter den Boden schauen (schwarzer Balken) */ c.x += dir * 30 * (k - .5); if (v.shot !== 'close') c.y += 0; return c; }
 const BUF = mk(W, H);
@@ -442,11 +489,12 @@ function scene(sc, l, i, t) {
   for (const [k, f] of [['far', .35], ['mid', .7], ['gnd', 1]]) ctx.drawImage(set[k], OX + (cam.x - 540) * (1 - f), 0);
   weather(L.weather, t, false);
   const st = stage(v); let anchor = null;
-  for (const [j, c] of st.entries()) { ctx.fillStyle = 'rgba(0,0,0,.3)'; ctx.beginPath(); ctx.ellipse(c.x, FEET, 170, 28, 0, 0, 7); ctx.fill();
+  const vor = i > 0 ? DATA.scenes[i - 1].visual || {} : {}; // gleiche Figur in gleicher Haltung: nicht neu ausholen
+  for (const [j, c] of st.entries()) { const gleich = vor.loc === v.loc && (vor.chars || []).some(x => x.who === c.who && x.pose === c.pose); ctx.fillStyle = 'rgba(0,0,0,.3)'; ctx.beginPath(); ctx.ellipse(c.x, FEET, 170, 28, 0, 0, 7); ctx.fill();
     const talk = v.overlay && v.overlay.kind === 'bubble' && (v.overlay.from || 0) === j && l > .2 && l < dur - .3;
     // Reaktion: Schock-Pose kurz „einschlagen“ lassen
     const tilt = c.expr === 'shock' ? settle(l, .1, 14, 6) * .05 : 0;
-    person(c.who, c.x, FEET, GS * (c.who === 'opa' ? .95 : 1), t, { pose: c.pose, expr: c.expr, talk, tilt, look: st.length === 2 ? (j ? -.6 : .6) : 0, px: st.length === 2 ? (j ? -.5 : .5) : 0 });
+    person(c.who, c.x, FEET, GS * (c.who === 'opa' ? .95 : 1), t, { pose: c.pose, expr: c.expr, talk, tilt, l, gleich, look: st.length === 2 ? (j ? -.6 : .6) : 0, px: st.length === 2 ? (j ? -.5 : .5) : 0 });
     if (talk) anchor = new DOMPoint(c.x, FEET - 980 * GS); }
   const toScreen = p => { const m = ctx.getTransform(); return m.transformPoint(p); }; const anc = anchor ? toScreen(anchor) : null;
   ctx.restore();

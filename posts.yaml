@@ -1105,3 +1105,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-28 12:30"
   approved: true
+
+- id: die-last-der-entscheidungen
+  drive_id: 1C_zDCW9OMRubv74qaa_0_f_CAGqfbiMt
+  niche: glaube
+  style: story
+  title: "Die Last der Entscheidungen"
+  description: "Wie triffst du wichtige Entscheidungen, wenn du Angst vor Fehlern hast? Schreib es in die Kommentare."
+  hashtags: ["#glaube", "#vertrauen", "#zweifel", "#hoffnung", "#alltag", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-29 12:30"
+  approved: true

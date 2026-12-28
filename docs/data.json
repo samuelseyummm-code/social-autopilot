@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T20:23+01:00",
+  "generated_at": "2026-12-28T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2367,
       "views_prev_7d": 3957,
-      "posts": 90
+      "posts": 91
     },
     "tiktok": {
       "followers": 12,
@@ -2415,6 +2415,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-langhantel-rudern-fehler",
+      "title": "Der Langhantel-Rudern Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/a7-iQz1oOdU",
+      "remote_id": "a7-iQz1oOdU",
+      "posted_at": "2026-12-28T21:31:37.779445+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2485,8 +2498,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 162,
-      "posts": 28
+      "avg_views": 156,
+      "posts": 29
     },
     {
       "hour": 22,
@@ -4118,7 +4131,7 @@
       "engDelta": "−10 % zur Vorwoche",
       "followers": 25,
       "followersDelta": "+8 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4212,16 +4225,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-langhantel-rudern-fehler",
-        "title": "Der Langhantel-Rudern Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 28.12. 20:30",
-        "body": "Langhantel-Rudern Fehler vermeiden für einen massiven Rücken im Gym. Welcher Fehler passiert dir noch beim Training?\n#fitness #gym #muskelaufbau #training #kraftsport",
-        "status": "freigegeben",
-        "at": "2026-12-28T20:30:00+01:00",
-        "video": "videos/der-langhantel-rudern-fehler.mp4"
-      },
       {
         "id": "die-last-der-entscheidungen",
         "title": "Die Last der Entscheidungen",
@@ -4364,13 +4367,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Koffer schneller packen",
+          "title": "Der Langhantel-Rudern Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/R-wlfvWAF10",
-          "posted_at": "2026-12-28T18:31:32.916232+01:00"
+          "url": "https://youtu.be/a7-iQz1oOdU",
+          "posted_at": "2026-12-28T21:31:37.779445+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4493,7 +4496,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T20:23+01:00"
+    "updated": "2026-12-28T21:31+01:00"
   },
   "errors": [
     {

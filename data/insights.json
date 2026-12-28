@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-27T12:37+01:00",
+  "updated": "2026-12-28T06:01+01:00",
   "platforms": {
     "youtube": {
-      "rated": 79,
+      "rated": 82,
       "ready": true,
-      "median_views": 37,
+      "median_views": 38.0,
       "best_hours": [
         {
           "key": 18,
-          "score": 7.11,
-          "n": 13
-        },
-        {
-          "key": 12,
-          "score": 5.87,
+          "score": 6.49,
           "n": 14
         },
         {
+          "key": 12,
+          "score": 5.55,
+          "n": 15
+        },
+        {
           "key": 9,
-          "score": 5.1,
+          "score": 4.96,
           "n": 12
         }
       ],
       "best_weekdays": [
         {
           "key": "Sa",
-          "score": 11.12,
+          "score": 10.82,
           "n": 10
         },
         {
           "key": "Fr",
-          "score": 6.98,
-          "n": 10
+          "score": 5.8,
+          "n": 13
         },
         {
           "key": "So",
-          "score": 4.77,
+          "score": 4.65,
           "n": 11
         }
       ],
       "best_hashtags": [
         {
           "key": "#clever",
-          "score": 17.63,
+          "score": 17.18,
           "n": 2
         },
         {
           "key": "#fitnesswissen",
-          "score": 15.5,
+          "score": 15.1,
           "n": 3
         },
         {
           "key": "#christlichertiktok",
-          "score": 14.52,
+          "score": 14.13,
           "n": 2
         },
         {
           "key": "#putzen",
-          "score": 14.46,
+          "score": 14.07,
           "n": 2
         },
         {
           "key": "#gymbasics",
-          "score": 13.21,
+          "score": 12.86,
           "n": 2
         }
       ],
@@ -70,82 +70,82 @@
         "glaube": [
           {
             "key": "#christlichertiktok",
-            "score": 14.52,
+            "score": 14.13,
             "n": 2
           },
           {
             "key": "#bibelvers",
-            "score": 5.61,
+            "score": 5.46,
             "n": 8
           },
           {
             "key": "#hoffnung",
-            "score": 3.06,
-            "n": 17
+            "score": 3.0,
+            "n": 18
           },
           {
             "key": "#vergebung",
-            "score": 2.86,
+            "score": 2.78,
             "n": 4
           },
           {
             "key": "#glaube",
-            "score": 2.67,
-            "n": 21
+            "score": 2.63,
+            "n": 22
           }
         ],
         "lifehack": [
           {
             "key": "#clever",
-            "score": 17.63,
+            "score": 17.18,
             "n": 2
           },
           {
             "key": "#putzen",
-            "score": 14.46,
+            "score": 14.07,
             "n": 2
           },
           {
             "key": "#putzhacks",
-            "score": 10.82,
+            "score": 10.54,
             "n": 2
           },
           {
             "key": "#alltagstricks",
-            "score": 10.21,
+            "score": 9.94,
             "n": 4
           },
           {
             "key": "#haushalt",
-            "score": 10.1,
-            "n": 6
+            "score": 8.55,
+            "n": 7
           }
         ],
         "gym": [
           {
             "key": "#fitnesswissen",
-            "score": 15.5,
+            "score": 15.1,
             "n": 3
           },
           {
             "key": "#gymbasics",
-            "score": 13.21,
+            "score": 12.86,
             "n": 2
           },
           {
             "key": "#fitnessfehler",
-            "score": 13.21,
+            "score": 12.86,
             "n": 2
           },
           {
             "key": "#gymtips",
-            "score": 10.56,
-            "n": 4
+            "score": 8.88,
+            "n": 5
           },
           {
-            "key": "#krafttraining",
-            "score": 5.91,
-            "n": 14
+            "key": "#kreuzheben",
+            "score": 5.75,
+            "n": 2
           }
         ]
       },
@@ -169,47 +169,47 @@
       "title_length": [
         {
           "key": "kurz (≤40 Zeichen)",
-          "score": 4.38,
-          "n": 77
+          "score": 4.19,
+          "n": 80
         },
         {
           "key": "lang (>40 Zeichen)",
-          "score": 0.31,
+          "score": 0.3,
           "n": 2
         }
       ],
       "best_niches": [
         {
           "key": "gym",
-          "score": 5.37,
-          "n": 20
+          "score": 5.14,
+          "n": 21
         },
         {
           "key": "lifehack",
-          "score": 5.03,
-          "n": 34
+          "score": 4.78,
+          "n": 35
         },
         {
           "key": "glaube",
-          "score": 2.46,
-          "n": 24
+          "score": 2.43,
+          "n": 25
         }
       ],
       "best_styles": [
         {
           "key": "cartoon",
-          "score": 7.27,
+          "score": 7.08,
           "n": 15
         },
         {
           "key": "pictogram",
-          "score": 3.95,
+          "score": 3.84,
           "n": 45
         },
         {
           "key": "story",
-          "score": 1.01,
-          "n": 14
+          "score": 1.24,
+          "n": 17
         }
       ],
       "hits": [
@@ -231,7 +231,7 @@
           "views": 915,
           "niche": "glaube",
           "style": null,
-          "score": 24.73
+          "score": 24.08
         },
         {
           "id": "der-geheime-tastatur-trick",
@@ -250,7 +250,7 @@
           "views": 280,
           "niche": "lifehack",
           "style": null,
-          "score": 7.57
+          "score": 7.37
         },
         {
           "id": "geduld-bei-ruckschlagen",
@@ -269,7 +269,7 @@
           "views": 256,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 6.92
+          "score": 6.74
         },
         {
           "id": "kassenbon-trick",
@@ -288,7 +288,7 @@
           "views": 275,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 7.43
+          "score": 7.24
         },
         {
           "id": "wenn-dir-alles-zu-viel-wird",
@@ -307,7 +307,7 @@
           "views": 159,
           "niche": "glaube",
           "style": null,
-          "score": 4.3
+          "score": 4.18
         },
         {
           "id": "schuld-und-vergebung",
@@ -326,7 +326,7 @@
           "views": 395,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 10.68
+          "score": 10.39
         },
         {
           "id": "der-latzug-fehler",
@@ -344,7 +344,7 @@
           "views": 1015,
           "niche": "gym",
           "style": "cartoon",
-          "score": 27.43
+          "score": 26.71
         },
         {
           "id": "stark-bei-kritik",
@@ -363,7 +363,7 @@
           "views": 169,
           "niche": "glaube",
           "style": "cartoon",
-          "score": 4.57
+          "score": 4.45
         },
         {
           "id": "der-geheime-folien-trick",
@@ -382,7 +382,7 @@
           "views": 951,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 25.7
+          "score": 25.03
         },
         {
           "id": "fettige-dosen-sekundenschnell-sauber",
@@ -401,7 +401,7 @@
           "views": 295,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 7.97
+          "score": 7.76
         },
         {
           "id": "der-kadenz-fehler",
@@ -420,7 +420,7 @@
           "views": 831,
           "niche": "gym",
           "style": "pictogram",
-          "score": 22.46
+          "score": 21.87
         },
         {
           "id": "klamotten-ohne-bugeleisen-glatten",
@@ -439,7 +439,7 @@
           "views": 1030,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 27.84
+          "score": 27.11
         },
         {
           "id": "der-kniebeugen-fehler",
@@ -458,7 +458,7 @@
           "views": 474,
           "niche": "gym",
           "style": "pictogram",
-          "score": 12.81
+          "score": 12.47
         },
         {
           "id": "mehr-saft-aus-zitrusfruchten",
@@ -477,7 +477,7 @@
           "views": 88,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 2.38
+          "score": 2.32
         },
         {
           "id": "der-kreatin-fehler",
@@ -496,7 +496,7 @@
           "views": 146,
           "niche": "gym",
           "style": "cartoon",
-          "score": 3.95
+          "score": 3.84
         },
         {
           "id": "matratze-milbenfrei-machen",
@@ -515,7 +515,7 @@
           "views": 316,
           "niche": "lifehack",
           "style": "cartoon",
-          "score": 8.54
+          "score": 8.32
         },
         {
           "id": "das-geheimnis-fur-eine-massive-brust",
@@ -534,7 +534,7 @@
           "views": 351,
           "niche": "gym",
           "style": "cartoon",
-          "score": 9.49
+          "score": 9.24
         },
         {
           "id": "der-ruder-fehler",
@@ -554,7 +554,7 @@
           "views": 80,
           "niche": "gym",
           "style": "pictogram",
-          "score": 2.16
+          "score": 2.11
         },
         {
           "id": "der-geheime-etiketten-trick",
@@ -573,7 +573,7 @@
           "views": 1033,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 27.92
+          "score": 27.18
         },
         {
           "id": "der-geheime-backpapier-trick",
@@ -592,7 +592,7 @@
           "views": 460,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 12.43
+          "score": 12.11
         },
         {
           "id": "der-bauchpressen-fehler",
@@ -611,7 +611,7 @@
           "views": 378,
           "niche": "gym",
           "style": "pictogram",
-          "score": 10.22
+          "score": 9.95
         },
         {
           "id": "der-geheime-backofen-trick",
@@ -630,7 +630,7 @@
           "views": 506,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 13.68
+          "score": 13.32
         },
         {
           "id": "der-kreuzheben-fehler",
@@ -649,7 +649,7 @@
           "views": 355,
           "niche": "gym",
           "style": "pictogram",
-          "score": 9.59
+          "score": 9.34
         },
         {
           "id": "der-wasser-vakuum-trick",
@@ -668,7 +668,7 @@
           "views": 79,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 2.14
+          "score": 2.08
         },
         {
           "id": "der-geheime-mikrowellen-trick",
@@ -687,7 +687,7 @@
           "views": 114,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 3.08
+          "score": 3.0
         },
         {
           "id": "der-geheime-glasdeckel-trick",
@@ -706,7 +706,7 @@
           "views": 309,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 8.35
+          "score": 8.13
         },
         {
           "id": "der-griff-fehler-beim-kreuzheben",
@@ -725,7 +725,7 @@
           "views": 82,
           "niche": "gym",
           "style": "story",
-          "score": 2.22
+          "score": 2.16
         },
         {
           "id": "eingelaufene-kleidung-retten",
@@ -744,7 +744,7 @@
           "views": 86,
           "niche": "lifehack",
           "style": "story",
-          "score": 2.32
+          "score": 2.26
         },
         {
           "id": "der-geheime-krawatten-trick",
@@ -763,7 +763,45 @@
           "views": 83,
           "niche": "lifehack",
           "style": "story",
-          "score": 2.24
+          "score": 2.18
+        },
+        {
+          "id": "der-handgelenk-fehler-beim-bankdrucken",
+          "platform": "youtube",
+          "title": "Der Handgelenk Fehler beim Bankdrücken",
+          "hour": 12,
+          "weekday": 4,
+          "hashtags": [
+            "#bankdrücken",
+            "#krafttraining",
+            "#fitness",
+            "#muskelaufbau",
+            "#gymtips"
+          ],
+          "title_len": 38,
+          "views": 125,
+          "niche": "gym",
+          "style": "story",
+          "score": 3.29
+        },
+        {
+          "id": "wenn-die-kraft-fehlt",
+          "platform": "youtube",
+          "title": "Wenn die Kraft fehlt",
+          "hour": 21,
+          "weekday": 4,
+          "hashtags": [
+            "#glaube",
+            "#hoffnung",
+            "#stärke",
+            "#bibel",
+            "#zuspruch"
+          ],
+          "title_len": 20,
+          "views": 125,
+          "niche": "glaube",
+          "style": "story",
+          "score": 3.29
         }
       ],
       "flops": [
@@ -914,7 +952,7 @@
           "views": 7,
           "niche": "gym",
           "style": null,
-          "score": 0.19
+          "score": 0.18
         },
         {
           "id": "brot-richtig-einfrieren",
@@ -971,7 +1009,7 @@
           "views": 7,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.19
+          "score": 0.18
         },
         {
           "id": "der-geheime-screenshot-trick",
@@ -1010,7 +1048,7 @@
           "views": 8,
           "niche": "glaube",
           "style": "pictogram",
-          "score": 0.22
+          "score": 0.21
         },
         {
           "id": "angst-vor-der-zukunft",
@@ -1025,7 +1063,7 @@
           "views": 8,
           "niche": "glaube",
           "style": "pictogram",
-          "score": 0.22
+          "score": 0.21
         },
         {
           "id": "wenn-die-eigenen-fehler-dich-festhalten",
@@ -1045,7 +1083,7 @@
           "views": 5,
           "niche": "glaube",
           "style": "pictogram",
-          "score": 0.14
+          "score": 0.13
         },
         {
           "id": "allen-gefallen-wollen",
@@ -1083,7 +1121,7 @@
           "views": 13,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.35
+          "score": 0.34
         },
         {
           "id": "der-geheime-reiverschluss-trick",
@@ -1102,7 +1140,7 @@
           "views": 17,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.46
+          "score": 0.45
         },
         {
           "id": "dokumente-ohne-schatten-scannen",
@@ -1121,7 +1159,7 @@
           "views": 7,
           "niche": "lifehack",
           "style": "pictogram",
-          "score": 0.19
+          "score": 0.18
         },
         {
           "id": "umgang-mit-unbezahlter-arbeit",
@@ -1216,7 +1254,7 @@
           "views": 7,
           "niche": "lifehack",
           "style": "story",
-          "score": 0.19
+          "score": 0.18
         },
         {
           "id": "der-wahre-grund-fur-deine-unruhe",
@@ -1235,7 +1273,7 @@
           "views": 11,
           "niche": "glaube",
           "style": "story",
-          "score": 0.3
+          "score": 0.29
         },
         {
           "id": "der-geheime-kassenbon-pruf-trick",
@@ -1254,14 +1292,14 @@
           "views": 10,
           "niche": "lifehack",
           "style": "story",
-          "score": 0.27
+          "score": 0.26
         }
       ]
     },
     "tiktok": {
-      "rated": 63,
+      "rated": 66,
       "ready": true,
-      "median_views": 75,
+      "median_views": 75.0,
       "best_hours": [
         {
           "key": 9,
@@ -1270,8 +1308,8 @@
         },
         {
           "key": 15,
-          "score": 1.07,
-          "n": 10
+          "score": 1.08,
+          "n": 11
         },
         {
           "key": 13,
@@ -1287,8 +1325,8 @@
         },
         {
           "key": "Fr",
-          "score": 0.99,
-          "n": 8
+          "score": 1.02,
+          "n": 11
         },
         {
           "key": "Mo",
@@ -1385,9 +1423,14 @@
             "n": 2
           },
           {
-            "key": "#rückentraining",
-            "score": 1.05,
-            "n": 2
+            "key": "#gym",
+            "score": 1.07,
+            "n": 3
+          },
+          {
+            "key": "#fitness",
+            "score": 1.04,
+            "n": 11
           },
           {
             "key": "#bankdrücken",
@@ -1395,14 +1438,9 @@
             "n": 2
           },
           {
-            "key": "#fitness",
-            "score": 1.03,
-            "n": 8
-          },
-          {
             "key": "#krafttraining",
-            "score": 1.02,
-            "n": 10
+            "score": 1.03,
+            "n": 11
           }
         ]
       },
@@ -1432,7 +1470,7 @@
         {
           "key": "kurz (≤40 Zeichen)",
           "score": 0.93,
-          "n": 62
+          "n": 65
         }
       ],
       "best_niches": [
@@ -1443,8 +1481,8 @@
         },
         {
           "key": "gym",
-          "score": 0.93,
-          "n": 16
+          "score": 0.96,
+          "n": 19
         },
         {
           "key": "glaube",
@@ -1455,8 +1493,8 @@
       "best_styles": [
         {
           "key": "story",
-          "score": 1.03,
-          "n": 17
+          "score": 1.04,
+          "n": 20
         },
         {
           "key": "pictogram",

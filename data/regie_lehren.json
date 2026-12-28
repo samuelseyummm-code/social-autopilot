@@ -75,6 +75,11 @@
       "datum": "2026-12-28",
       "fehler": "Im ersten Bild (Langhantel-Rudern) lag das Symbol direkt auf dem Gesicht der Figur; außerdem wurde die Übung in den ersten 24 Sekunden nie gezeigt.",
       "regel": "Gesicht immer frei (Fehler 6). Die Übung aus dem Titel muss in den ersten 4 Szenen als Bewegung zu sehen sein (Fehler 2)."
+    },
+    {
+      "datum": "2026-12-28",
+      "fehler": "Testvideo Seitheben: Text beschrieb Kurzhanteln, im Bild fiel eine Langhantel; die Übung kam erst nach 42 Sekunden; Figur stand in 10 von 21 Szenen nur redend da.",
+      "regel": "Gerät im Bild = Gerät im Satz (Fehler 1). Übung früh und regelmäßig in Bewegung zeigen, höchstens 5 reine Rede-Szenen (Fehler 8)."
     }
   ]
 }

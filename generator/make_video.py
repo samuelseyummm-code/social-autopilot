@@ -429,7 +429,7 @@ Regeln:
 - Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
 {DRAMA_GYM if niche == 'gym' and style == 'story' else ''}
 - ERSTES BILD (die meisten wischen nach 1 Sekunde weg!){' – im Gym IMMER mit "ereignis" statt nur mit Symbol' if niche == 'gym' and style == 'story' else ''}: Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: ein "ereignis" ODER "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
-- 20–26 Szenen (alle 2,5–3,5 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 14 Wörter), "visual" = was man sieht.
+- 20–26 Szenen (alle 2,5–3,5 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 10 Wörter), "visual" = was man sieht.
 {verse_rule}
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Dein Pulli ist nicht kaputt." – letzter Satz "Also wirf ihn nicht weg, denn:" bzw. eine Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Die Rahmenhandlung (Wette, Angeber, Missgeschick) darfst du erfinden, die FAKTEN nie.
@@ -451,14 +451,14 @@ Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur ec
 DRAMA_GYM = """- DRAMATURGIE (Skills viral-hooks + viral-short-form + story-loop; WICHTIGER als alles andere außer Fakten):
   Neugier entsteht beim WARTEN auf die Antwort, nicht bei der Antwort. Deshalb ist jedes Video eine kleine Geschichte mit Einsatz:
   1) KNALL (Szene 1): mitten im Missgeschick starten, "ereignis" Pflicht. Der Satz nennt konkret, was gerade schiefgeht – kein Thema, keine Frage nach dem Muster "Machst du auch …?". Gut: "Die Hantel kracht runter – 3. Mal diese Woche."
-  2) EINSATZ (Szene 2–4): Was steht auf dem Spiel? Eine Wette, ein Gegner ("angeber"), eine Blamage oder ein Zeitlimit. Dabei sieht man SOFORT die Übung, um die es geht (passende Pose, nicht nur reden).
+  2) EINSATZ (Szene 2–4): Was steht auf dem Spiel? Eine Wette, ein Gegner ("angeber"), eine Blamage oder ein Zeitlimit. Dabei sieht man SOFORT die Übung, um die es geht (passende Pose, nicht nur reden). Über Technik wird nie nur geredet: Fehler und Lösung werden an der Übung GEZEIGT.
   3) OFFENE FRAGE: ein Satz, der die Antwort ankündigt, aber zurückhält – mit klarer Form ("Es liegt nicht am Gewicht. Es liegt an 1 Finger."), nie vage ("Du glaubst nicht, was passiert").
   4) FALSCHE FÄHRTE (Mitte): Die naheliegende Lösung wird ausprobiert und SCHEITERT sichtbar (zweites "ereignis"). Der Hinweis auf die echte Lösung fiel schon vorher.
   5) SPANNUNG (kurz vor der Lösung): letzter Versuch, "licht":"spannung" und/oder countdown.
   6) AUFLÖSUNG (bei etwa drei Vierteln, NICHT früher): der eine konkrete Fix, "licht":"sieg". Der Gegner staunt oder fällt selbst auf die Nase.
   7) Danach 2–3 Szenen: so machst du es heute im Training, dann Loop-Satz.
   Zwischen zwei Szenen passt gedanklich immer "ABER" oder "DESHALB", nie "und dann". Sprache: starke Verben (kracht, reißt, kippt, brennt), konkrete Zahlen aus der Geschichte (Kilo, Wiederholungen, Minuten), Humor. Traurig und belehrend verliert Zuschauer.
-  EHRLICH BLEIBEN: Der Hook verspricht nur, was das Video einlöst. Keine Panikmache: ein Fehler "kann" schaden, er zerstört nicht sicher etwas."""
+  EHRLICH BLEIBEN: Der Hook verspricht nur, was das Video einlöst. FEHLER und LÖSUNG müssen klar verschiedene Bewegungen sein, sonst ist das Video falsch. Keine Panikmache: ein Fehler "kann" schaden, er zerstört nicht sicher etwas."""
 
 
 VERBOTEN_START = ('das ist der grund', 'du stehst', 'stell dir vor', 'heute', 'viele leute', 'wusstest du', 'machst du', 'kennst du')
@@ -486,6 +486,49 @@ def langweilig(script):
     if q < .6:
         g.append(f'Auflösung kommt schon bei {q:.0%}, sie muss bei etwa 75 % kommen')
     return g
+
+
+def uebung(script):
+    """Pose der Übung, um die es im Video geht (aus Titel/Text), z. B. 'seitheben'."""
+    text = _slug_de(script.get('title', '') + ' ' + ' '.join(str(s.get('say', '')) for s in script['scenes']))
+    kand = {k: text.count(_slug_de(k.replace('_', ' '))) for k, c in posen.specs().items() if posen.nur_gym(c)}
+    for wort, pose in (('bizeps', 'bizepscurl'), ('curl', 'bizepscurl'), ('lat ziehen', 'latzug'), ('latziehen', 'latzug'), ('squat', 'kniebeuge'), ('deadlift', 'kreuzheben'), ('uberkopf', 'schulterdruecken')):
+        if pose in kand:
+            kand[pose] += text.count(wort)
+    best = max(kand, key=kand.get, default=None)
+    return best if best and kand[best] else None
+
+
+def _slug_de(t):
+    for a, b in (('ä', 'ae'), ('ö', 'oe'), ('ü', 'ue'), ('ß', 'ss')):
+        t = t.lower().replace(a, b)
+    return t
+
+
+def zeig_uebung(script):
+    """Nach beleben(): Übung schon in Szene 2–3 zeigen und leere Redeposen durch die Übung ersetzen (abwechselnd, nicht am Stück)."""
+    pose, S = uebung(script), script['scenes']
+    if not pose:
+        return script
+    leer = ('stand', 'think', 'erklaeren', 'shrug', 'point', 'pockets', 'facepalm')
+    def setze(i):
+        v = S[i]['visual']
+        c = next((c for c in v['chars'] if c['pose'] in leer and c['who'] not in ('trainer', 'opa')), None)
+        if v.get('ereignis') or not c or v.get('loc') not in ('gym', 'park') or (v.get('overlay') or {}).get('kind') in ('doc', 'phone', 'bubble'):
+            return False
+        v['chars'], v['focus'], c['pose'] = [c], 0, pose  # Übung braucht Platz
+        return True
+    da = [i for i, sc in enumerate(S[:-1]) if any(c['pose'] == pose for c in sc['visual']['chars'])]
+    if not any(1 <= i <= 3 for i in da):
+        da += [i for i in (1, 2, 3) if i < len(S) - 1 and setze(i)][:1]
+    letzte = -9
+    for i in range(4, len(S) - 1):
+        if i in da:
+            letzte = i
+        elif i - letzte >= 3 and (i + 1) not in da and len(da) < 7 and setze(i):
+            da.append(i); letzte = i
+    print(f'  Übung „{pose}“ zu sehen in Szene {sorted(x + 1 for x in da)}', file=sys.stderr)
+    return script
 
 
 def aufpeppen(script):
@@ -617,7 +660,7 @@ def teilen(script):
     payoff = script.get('payoff')
     for k, sc in enumerate(script['scenes']):
         w = sc['say'].split()
-        if len(w) > 14 and (sc['visual'].get('overlay') or {}).get('kind') != 'verse':
+        if len(w) > 11 and (sc['visual'].get('overlay') or {}).get('kind') != 'verse':
             cuts = [i for i in range(4, len(w) - 3) if w[i - 1][-1] in '.,:;!?'] or \
                    [i for i in range(4, len(w) - 3) if w[i].lower() in ('und', 'oder', 'weil', 'dass', 'aber', 'wenn', 'als', 'ob')] or [len(w) // 2]
             c = min(cuts, key=lambda i: abs(i - len(w) / 2))
@@ -663,14 +706,29 @@ def review(niche, script):
 2) gefährliche oder gesundheitlich riskante Tipps,
 3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
 4) erfundene Belege: Studien, Umfragen, Experten, Institute, Prozentwerte oder genaue Messwerte, die nicht allgemein bekannt und sicher belegt sind – auch in den Einblendungen (doc, number),
+4b) INNERE WIDERSPRÜCHE: Beschreibt der Text als FEHLER dieselbe Technik, die er am Ende als LÖSUNG empfiehlt (z. B. "Daumen nach oben" falsch, aber "leichte Außenrotation" richtig – das ist dasselbe)? Schreibe für dich Fehler und Lösung in je einem Satz auf und vergleiche sie Bewegung für Bewegung. Passt der letzte Satz logisch zum ersten?
+4c) Übertreibungen, die wörtlich falsch sind ("reißt dir die Schulter ab", "zerstört den Muskel") und erfundene Zahlen in Einblendungen ("3 Monate verschwendet"),
 5) einen schwachen Hook in Szene 1 (macht nicht neugierig),
 6) den letzten Satz: Er soll in den Hook übergehen (Loop) und darf KEIN Abschied/Speichern/Folgen enthalten. Ein nur thematischer Übergang ist in Ordnung. Ein offener Schluss ("…, denn:", "…, weil") ist ABSICHT und KEIN Fehler – er wird durch den Hook vollendet.
 Die Rahmenhandlung ist erfunden und das ist ERLAUBT (Wette, Angeber, herunterfallende Hantel, Comic-Sturz, Kilo-Angaben der Figur) – prüfe nur die Trainings-Aussagen.
 Nenne nur echte Fehler, keine Geschmacksfragen. Ob ein Bild zum Satz passt, prüft später jemand anderes – das ist hier KEIN Grund.
 Skript: {json.dumps(script, ensure_ascii=False)}
-Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
+Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 samt 4b und 4c oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
     r = gemini_json(prompt, temperature=0.2)
     return r if isinstance(r, dict) else {'ok': False, 'problems': ['Prüfung unlesbar']}
+
+
+MAX_WOERTER = 185  # ca. 70 Sekunden mit der tiefen Stimme
+
+
+def kuerzen(niche, script, n_words):
+    """Zu langes Skript straffen: ganze Füll-Szenen raus, Hook, Auflösung und Loop bleiben."""
+    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat {n_words} gesprochene Wörter. Es dürfen höchstens 178 sein, mindestens 165.
+Streiche zuerst Szenen, die nichts Neues bringen (Wiederholungen, Überleitungen), dann kürze lange Sätze. Szene 1, die Auflösung und der letzte Satz bleiben.
+Jede übrige Szene behält ihr "visual". Passe "payoff" an die neue Szenen-Nummer der Auflösung an. Fakten nicht ändern.
+Skript: {json.dumps(script, ensure_ascii=False)}
+Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.3)
+    return {**script, **r} if _szenen_ok(r) and len(r['scenes']) >= 12 else script
 
 
 def korrigieren(niche, script, problems):
@@ -965,7 +1023,7 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
             old_ov, new = best[i][1].get('overlay'), f['visual']
             if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
                 new['overlay'] = old_ov  # Verstext nie ändern
-            for feld in ('ereignis', 'licht'):  # Action und Licht bleiben, auch wenn die Kontrolle sie nicht nennt
+            for feld in ('ereignis', 'licht', 'ding'):  # Action und Licht bleiben, auch wenn die Kontrolle sie nicht nennt
                 if best[i][1].get(feld) and not new.get(feld):
                     new[feld] = best[i][1][feld]
             if i == 0 and not hook_ok(new):
@@ -1175,6 +1233,18 @@ def main():
                 feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 165 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
                 print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
                 continue
+            for _ in range(2):
+                if woerter(script) <= MAX_WOERTER:
+                    break
+                print(f'  {woerter(script)} Wörter, wird gekürzt', file=sys.stderr)
+                kurz = kuerzen(a.niche, script, woerter(script))
+                if woerter(kurz) < 158:
+                    break
+                script = kurz
+            if woerter(script) > MAX_WOERTER + 12:
+                feedback = f'Das Skript hat {woerter(script)} Wörter, erlaubt sind höchstens 180. Weniger Szenen, kürzere Sätze.'
+                print('  zu lang, neuer Versuch', file=sys.stderr)
+                continue
             fad = langweilig(script) if a.niche == 'gym' and style == 'story' else []
             if fad and zu_fad < 3 and time.time() - t_start < SCRIPT_BUDGET:  # höchstens 3-mal zurückschicken, danach hilft aufpeppen()
                 zu_fad += 1
@@ -1235,6 +1305,12 @@ def main():
         script = story_clean(script, a.niche)
         hero = pick_hero()
         script = beleben(apply_hero(script, hero), a.niche)
+        if a.niche == 'gym':
+            script = zeig_uebung(script)
+            kurzhantel = any(d.get('emoji') == 'kurzhantel' for d in (posen.specs().get(uebung(script)) or {}).get('dinge', []))
+            for sc in script['scenes']:
+                if sc['visual'].get('ereignis') == 'absturz' and (kurzhantel or 'kurzhantel' in sc['say'].lower()):
+                    sc['visual']['ding'] = 'kurzhantel'
         werkstatt = posen.Werkstatt(gemini_json, STORY_POSES)
         for sc in script['scenes']:
             werkstatt.resolve(sc['visual'])

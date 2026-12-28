@@ -497,9 +497,10 @@ function camOf(v, l, dur, i) {
 const TREFFER = { absturz: .42, umfallen: .62, schmerz: .1 };
 const beben = (v, l) => { const h = TREFFER[v.ereignis]; if (h == null || l < h) return 0; return Math.exp(-(l - h) * 7) * (v.ereignis === 'schmerz' ? 6 : 15); };
 const fallK = l => { const x = l / .62; if (x < 1) return x < .3 ? -.05 * Math.sin(Math.PI * x / .3) : Math.pow((x - .3) / .7, 2.2); return 1 - Math.abs(Math.sin((l - .62) * 11)) * .06 * Math.exp(-(l - .62) * 7); };
-function absturz(x, l) { const h = TREFFER.absturz, k = (l + .12) / (h + .12), n = l - h, hoehe = l < h ? 1000 * (1 - k * k) : Math.abs(Math.sin(n * 9)) * 95 * Math.exp(-n * 5), dreh = l < h ? .5 * (1 - k) + .06 : .06 * Math.cos(n * 20) * Math.exp(-n * 6);
+function absturz(x, l, ding) { const h = TREFFER.absturz, k = (l + .12) / (h + .12), n = l - h, hoehe = l < h ? 1000 * (1 - k * k) : Math.abs(Math.sin(n * 9)) * 95 * Math.exp(-n * 5), dreh = l < h ? .5 * (1 - k) + .06 : .06 * Math.cos(n * 20) * Math.exp(-n * 6);
   const g = ctx; if (n > 0) { g.fillStyle = 'rgba(225,215,205,.55)'; for (let i = 0; i < 14; i++) { const q = clamp(n / .8), s = i % 2 ? 1 : -1, d = (90 + hash(i) * 330) * eout(q); g.globalAlpha = (1 - q) * .8; g.beginPath(); g.arc(x + s * d, FEET + 34 - hash(i, 2) * 130 * eout(q), 16 + 38 * q * hash(i, 3), 0, 7); g.fill(); } g.globalAlpha = 1;
     g.strokeStyle = 'rgba(20,16,30,.55)'; g.lineWidth = 6; for (const sx of [-1, 1]) for (const a of [-.5, .15, .7]) { g.beginPath(); g.moveTo(x + sx * 250, FEET + 60); g.lineTo(x + sx * 250 + sx * 80 * Math.cos(a), FEET + 60 + 42 * Math.sin(a) + 10); g.stroke(); } }
+  if (ding === 'kurzhantel') { for (const sx of [-1, 1]) { const h2 = l < h ? hoehe : Math.abs(Math.sin(n * (9 + sx))) * 95 * Math.exp(-n * 5); g.save(); g.translate(x + sx * (150 + 60 * clamp(n / .6)), FEET - 6 - h2); g.rotate(sx * (dreh * 2.2 + .12)); emo(g, 'kurzhantel', 0, 0, 215); g.restore(); } return; }
   g.save(); g.translate(x, FEET - 24 - hoehe); g.rotate(dreh); g.strokeStyle = OL; g.lineWidth = 8; g.fillStyle = '#9aa0ad'; rr(g, -330, -12, 660, 24, 10); g.fill(); g.stroke();
   for (const sx of [-1, 1]) for (const [dx, hh, c] of [[250, 92, '#d33a3a'], [292, 74, '#2b2f38']]) { g.fillStyle = c; rr(g, sx * dx - 20, -hh, 40, hh * 2, 12); g.fill(); g.stroke(); } g.restore(); }
 function blitze(x, y, l) { const q = clamp(l / .75); if (q >= 1) return; const g = ctx; g.save(); g.translate(x, y); g.lineJoin = 'round'; for (let i = 0; i < 7; i++) { const a = i / 7 * 6.283 + .3, r0 = 70 + 40 * q, r1 = r0 + (90 + 60 * hash(i)) * eout(q * 2.5); g.save(); g.rotate(a); g.globalAlpha = 1 - q; g.beginPath(); g.moveTo(r0, 0); g.lineTo(lerp(r0, r1, .45), -20); g.lineTo(lerp(r0, r1, .55), 12); g.lineTo(r1, 0); g.strokeStyle = OL; g.lineWidth = 24; g.stroke(); g.strokeStyle = i % 2 ? '#f0cf6a' : '#e06a55'; g.lineWidth = 12; g.stroke(); g.restore(); } g.restore(); }
@@ -532,7 +533,7 @@ function scene(sc, l, i, t) {
     const tilt = c.expr === 'shock' ? settle(l, .1, 14, 6) * .05 : 0;
     person(c.who, c.x, FEET, GS * (c.who === 'opa' ? .95 : 1), t, { pose: c.pose, expr: c.expr, talk, tilt, l, gleich, fall: c === haupt ? fallL : 0, look: st.length === 2 ? (j ? -.6 : .6) : 0, px: st.length === 2 ? (j ? -.5 : .5) : 0 });
     if (talk) anchor = new DOMPoint(c.x, FEET - 980 * GS); }
-  if (v.ereignis === 'absturz') absturz(haupt.x, l);
+  if (v.ereignis === 'absturz') absturz(haupt.x, l, v.ding);
   if (v.ereignis === 'schmerz') { const pk = POSE[haupt.pose]?.c?.punkt || [15, 64]; blitze(haupt.x + pk[0] * U * GS, FEET - pk[1] * U * GS, l); }
   if (v.ereignis === 'umfallen' && l > .75) sterne(haupt.x - 270, FEET - 330, t);
   const toScreen = p => { const m = ctx.getTransform(); return m.transformPoint(p); }; const anc = anchor ? toScreen(anchor) : null;

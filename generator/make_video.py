@@ -399,7 +399,7 @@ Schon gemacht (NICHT wiederholen, auch nicht dasselbe Ding/dieselbe Übung unter
 Titel konkret und abwechslungsreich formulieren, NICHT nach dem Schema "Der geheime …-Trick" oder "Der … Fehler".
 
 Regeln:
-- Gesprochene Länge 62–70 Sekunden (180–200 Wörter insgesamt, NICHT kürzer – das Video muss über 60 Sekunden lang sein, aber KEIN Satz Füllstoff: jeder Satz bringt Info, Spannung oder einen Witz), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~15 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
+- Gesprochene Länge 62–70 Sekunden (195–215 Wörter insgesamt, NICHT kürzer – das Video muss über 60 Sekunden lang sein, aber KEIN Satz Füllstoff: jeder Satz bringt Info, Spannung oder einen Witz), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~15 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
 - ERSTES BILD (die meisten wischen nach 1 Sekunde weg!): Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
 - 20–26 Szenen (alle 2,5–3,5 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 14 Wörter), "visual" = was man sieht.
@@ -527,8 +527,8 @@ def woerter(script):
 
 def verlaengern(niche, script, n_words):
     """Zu kurzes Skript ausbauen statt neu schreiben – neue Versuche werden sonst oft wieder zu kurz."""
-    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 180 bis 200.
-Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (190 - n_words) // 10)} neue Szenen ein
+    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 195 bis 215.
+Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (205 - n_words) // 10)} neue Szenen ein
 (konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres, keine erfundenen Studien oder Zahlen{'' if niche == 'glaube' else ', keine Bibelverse'}. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
 Jede neue Szene hat "say" (8–12 Wörter) und "visual" im selben Format wie die vorhandenen. "payoff" zählt danach neu.
 Skript: {json.dumps(script, ensure_ascii=False)}
@@ -558,7 +558,7 @@ def korrigieren(niche, script, problems):
     r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) wurde geprüft. Behebe GENAU diese Fehler, lass alles andere wörtlich stehen:
 {json.dumps(problems, ensure_ascii=False)}
 Falsche oder unbelegte Aussagen durch wahre, allgemein bekannte ersetzen – nichts erfinden, keine Studien, keine Prozentwerte. Lässt sich eine Szene nicht retten, ersetze sie durch eine neue mit einem wahren, sicheren Detail zum Thema.
-Mindestens 180 gesprochene Wörter, gleiches Format ("say" + "visual" je Szene, "visual" passt zum Satz).{'' if niche == 'glaube' else ' Keine Bibelverse, keine Kirche.'} Der letzte Satz leitet direkt in Szene 1 über.
+Mindestens 195 gesprochene Wörter, gleiches Format ("say" + "visual" je Szene, "visual" passt zum Satz).{'' if niche == 'glaube' else ' Keine Bibelverse, keine Kirche.'} Der letzte Satz leitet direkt in Szene 1 über.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.3)
     return {**script, **r} if _szenen_ok(r) and len(r['scenes']) >= 15 else None
@@ -1034,13 +1034,13 @@ def main():
         script = fill_verses(raw, a.niche)
         n_words = woerter(script)
         for _ in range(2):
-            if not 100 <= n_words < 175:
+            if not 100 <= n_words < 190:
                 break
             print(f'  {n_words} Wörter, wird ausgebaut', file=sys.stderr)
             script = verlaengern(a.niche, script, n_words)
             n_words = woerter(script)
-        if n_words < 170:  # unter ca. 60 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
-            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 180 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
+        if n_words < 185:  # unter ca. 60 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
+            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 195 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
             print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
             continue
         rv = review(a.niche, script)
@@ -1052,9 +1052,9 @@ def main():
             if not neu:
                 break
             neu = fill_verses(neu, a.niche)
-            if woerter(neu) < 170:
+            if woerter(neu) < 185:
                 neu = verlaengern(a.niche, neu, woerter(neu))
-            if woerter(neu) < 170:
+            if woerter(neu) < 185:
                 break
             script = neu
             rv = review(a.niche, script)
@@ -1095,8 +1095,8 @@ def main():
     text = ' '.join(s['say'] for s in script['scenes'])
     words = make_tts(text, n['style'], os.path.join(job, 'voice.wav'))
     scenes, caps, dur = build_timeline(script, words)
-    if dur < 65:  # harte Sperre: nie ein Video unter ~1 Minute veröffentlichen
-        raise SystemExit(f'Video nur {dur:.0f} s lang (Minimum 65 s) – verworfen')
+    if dur < 61:  # harte Sperre: nie ein Video unter ~1 Minute veröffentlichen
+        raise SystemExit(f'Video nur {dur:.0f} s lang (Minimum 61 s) – verworfen')
     print(f'Stil: {style}', file=sys.stderr)
     track = pick_music(a.niche, script.get('music'))
     print('Musik:', track, '(Wunsch:', script.get('music'), ')', file=sys.stderr)

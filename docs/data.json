@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T11:01+01:00",
+  "generated_at": "2026-12-28T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
       "followers_7d": 2,
       "views_7d": 2319,
       "views_prev_7d": 3957,
-      "posts": 88
+      "posts": 89
     },
     "tiktok": {
       "followers": 12,
       "followers_7d": 6,
       "views_7d": 1869,
       "views_prev_7d": 2363,
-      "posts": 78
+      "posts": 79
     },
     "instagram": {
       "followers": null,
@@ -2363,6 +2363,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-fehler-beim-schulterheben",
+      "title": "Der Fehler beim Schulterheben",
+      "platform": "youtube",
+      "url": "https://youtu.be/u7Qz8QUID7g",
+      "remote_id": "u7Qz8QUID7g",
+      "posted_at": "2026-12-28T12:31:37.144639+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "harte-kekse-retten",
+      "title": "Harte Kekse retten",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-28T12:31:37.144639+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2398,8 +2424,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 139,
-      "posts": 29
+      "avg_views": 130,
+      "posts": 31
     },
     {
       "hour": 13,
@@ -4066,7 +4092,7 @@
       "engDelta": "−18 % zur Vorwoche",
       "followers": 25,
       "followersDelta": "+8 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4160,16 +4186,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-fehler-beim-schulterheben",
-        "title": "Der Fehler beim Schulterheben",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mo 28.12. 12:30",
-        "body": "Schulterschmerzen beim Training? Erfahre, wie du deine Schulterblätter richtig positionierst und Gelenkprobleme vermeidest. Welcher Fehler passiert dir im Gym am häufigsten?\n#fitness #gymtipps #krafttraining #gesundheit #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-28T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "koffer-schneller-packen",
         "title": "Koffer schneller packen",
@@ -4332,13 +4348,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Wadenheben Fehler im Gym",
-          "views": 74,
+          "title": "Der Fehler beim Schulterheben",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/BOi2F5cGGIk",
-          "posted_at": "2026-12-27T21:31:47.501407+01:00"
+          "url": "https://youtu.be/u7Qz8QUID7g",
+          "posted_at": "2026-12-28T12:31:37.144639+01:00"
         },
         "followers": 13,
         "followersDelta": "+2 diese Woche",
@@ -4461,7 +4477,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T11:01+01:00"
+    "updated": "2026-12-28T12:31+01:00"
   },
   "errors": [
     {

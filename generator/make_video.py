@@ -1133,74 +1133,86 @@ def main():
     feedback = None
     candidates = []  # Qualität vor Menge: bis zu 3 geprüfte Skripte, das beste gewinnt
     t_start, zu_fad = time.time(), 0
+    ausfall = 0
     for attempt in range(8 if a.niche != 'gym' else 11):
-        if len(candidates) >= CANDIDATES or (candidates and attempt >= 6):
-            break
-        if candidates and time.time() - t_start > SCRIPT_BUDGET:  # Zeitbudget: nicht ewig auf langsames Gemini warten
-            print(f'  Zeitbudget erreicht – nehme die besten von {len(candidates)} Kandidaten', file=sys.stderr)
-            break
-        print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
-        raw = write_script(a.niche, a.topic, feedback, a.hints, style)
-        if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
-            raw = next((x for x in raw if isinstance(x, dict) and 'scenes' in x), None)
-        if not isinstance(raw, dict) or not raw.get('scenes'):
-            print('  Antwort hatte nicht das erwartete Format, neuer Versuch', file=sys.stderr)
-            feedback = 'Antworte ausschließlich mit EINEM JSON-Objekt {"title":...,"scenes":[...],"caption":...,"hashtags":[...]}, keine Liste.'
-            continue
-        good = [x for x in raw['scenes'] if isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip()]
-        if len(good) < max(8, int(len(raw['scenes']) * 0.8)):
-            print(f'  Szenen unvollständig ({len(good)}/{len(raw["scenes"])}), neuer Versuch', file=sys.stderr)
-            feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt). Halte das JSON-Format exakt ein.'
-            continue
-        raw['scenes'] = good
-        alt = None if a.topic or attempt >= 5 else schon_gemacht(raw.get('title', ''), a.niche)
-        if alt:
-            print(f"  Thema schon gemacht: {raw.get('title')} (wie „{alt}“), neues Thema", file=sys.stderr)
-            feedback = f'Das Thema „{alt}“ gab es schon. Nimm ein GANZ anderes Thema mit einem anderen Gegenstand bzw. einer anderen Übung.'
-            continue
-        if any(_kern(raw.get('title', '')) == _kern(c[1]['title'] if isinstance(c, tuple) else c['title']) for c in candidates):
-            feedback = f"Das Thema „{raw.get('title')}“ hast du gerade schon geschrieben. Nimm ein ganz anderes."
-            continue
-        script = fill_verses(raw, a.niche)
-        n_words = woerter(script)
-        for _ in range(2):
-            if not 95 <= n_words < 162:
+        try:
+            if len(candidates) >= CANDIDATES or (candidates and attempt >= 6):
                 break
-            print(f'  {n_words} Wörter, wird ausgebaut', file=sys.stderr)
-            script = verlaengern(a.niche, script, n_words)
+            if candidates and time.time() - t_start > SCRIPT_BUDGET:  # Zeitbudget: nicht ewig auf langsames Gemini warten
+                print(f'  Zeitbudget erreicht – nehme die besten von {len(candidates)} Kandidaten', file=sys.stderr)
+                break
+            print(f'Skript (Versuch {attempt + 1}) …', file=sys.stderr)
+            raw = write_script(a.niche, a.topic, feedback, a.hints, style)
+            if isinstance(raw, list):  # Gemini liefert manchmal nur die Szenen-Liste statt des Objekts
+                raw = next((x for x in raw if isinstance(x, dict) and 'scenes' in x), None)
+            if not isinstance(raw, dict) or not raw.get('scenes'):
+                print('  Antwort hatte nicht das erwartete Format, neuer Versuch', file=sys.stderr)
+                feedback = 'Antworte ausschließlich mit EINEM JSON-Objekt {"title":...,"scenes":[...],"caption":...,"hashtags":[...]}, keine Liste.'
+                continue
+            good = [x for x in raw['scenes'] if isinstance(x, dict) and isinstance(x.get('visual'), dict) and str(x.get('say', '')).strip()]
+            if len(good) < max(8, int(len(raw['scenes']) * 0.8)):
+                print(f'  Szenen unvollständig ({len(good)}/{len(raw["scenes"])}), neuer Versuch', file=sys.stderr)
+                feedback = 'Jede Szene braucht "say" (Text) UND "visual" (Objekt). Halte das JSON-Format exakt ein.'
+                continue
+            raw['scenes'] = good
+            alt = None if a.topic or attempt >= 5 else schon_gemacht(raw.get('title', ''), a.niche)
+            if alt:
+                print(f"  Thema schon gemacht: {raw.get('title')} (wie „{alt}“), neues Thema", file=sys.stderr)
+                feedback = f'Das Thema „{alt}“ gab es schon. Nimm ein GANZ anderes Thema mit einem anderen Gegenstand bzw. einer anderen Übung.'
+                continue
+            if any(_kern(raw.get('title', '')) == _kern(c[1]['title'] if isinstance(c, tuple) else c['title']) for c in candidates):
+                feedback = f"Das Thema „{raw.get('title')}“ hast du gerade schon geschrieben. Nimm ein ganz anderes."
+                continue
+            script = fill_verses(raw, a.niche)
             n_words = woerter(script)
-        if n_words < 158:  # unter ca. 60 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
-            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 165 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
-            print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
-            continue
-        fad = langweilig(script) if a.niche == 'gym' and style == 'story' else []
-        if fad and zu_fad < 3 and time.time() - t_start < SCRIPT_BUDGET:  # höchstens 3-mal zurückschicken, danach hilft aufpeppen()
-            zu_fad += 1
-            feedback = 'Zu langweilig! ' + '; '.join(fad) + '. Halte die DRAMATURGIE genau ein.'
-            print('  zu langweilig:', '; '.join(fad), file=sys.stderr)
-            continue
-        rv = review(a.niche, script)
-        for _ in range(2):  # erst korrigieren, nur im Notfall neu schreiben
-            if rv.get('ok'):
-                break
-            print(f"  Prüfung: {'; '.join(map(str, rv.get('problems', [])))} → wird korrigiert", file=sys.stderr)
-            neu = korrigieren(a.niche, script, rv.get('problems', []))
-            if not neu:
-                break
-            neu = fill_verses(neu, a.niche)
-            if woerter(neu) < 158:
-                neu = verlaengern(a.niche, neu, woerter(neu))
-            if woerter(neu) < 158:
-                break
-            script = neu
+            for _ in range(2):
+                if not 95 <= n_words < 162:
+                    break
+                print(f'  {n_words} Wörter, wird ausgebaut', file=sys.stderr)
+                script = verlaengern(a.niche, script, n_words)
+                n_words = woerter(script)
+            if n_words < 158:  # unter ca. 60 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
+                feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 165 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
+                print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
+                continue
+            fad = langweilig(script) if a.niche == 'gym' and style == 'story' else []
+            if fad and zu_fad < 3 and time.time() - t_start < SCRIPT_BUDGET:  # höchstens 3-mal zurückschicken, danach hilft aufpeppen()
+                zu_fad += 1
+                feedback = 'Zu langweilig! ' + '; '.join(fad) + '. Halte die DRAMATURGIE genau ein.'
+                print('  zu langweilig:', '; '.join(fad), file=sys.stderr)
+                continue
             rv = review(a.niche, script)
-        if rv.get('ok'):
-            candidates.append(script)
-            print(f'  Kandidat {len(candidates)}: {script.get("title")}', file=sys.stderr)
-            feedback = HOOK_STYLES[len(candidates) % len(HOOK_STYLES)]
-            continue
-        feedback = '; '.join(map(str, rv.get('problems', [])))
-        print(f'  Prüfung: {feedback}', file=sys.stderr)
+            for _ in range(2):  # erst korrigieren, nur im Notfall neu schreiben
+                if rv.get('ok'):
+                    break
+                print(f"  Prüfung: {'; '.join(map(str, rv.get('problems', [])))} → wird korrigiert", file=sys.stderr)
+                neu = korrigieren(a.niche, script, rv.get('problems', []))
+                if not neu:
+                    break
+                neu = fill_verses(neu, a.niche)
+                if woerter(neu) < 158:
+                    neu = verlaengern(a.niche, neu, woerter(neu))
+                if woerter(neu) < 158:
+                    break
+                script = neu
+                rv = review(a.niche, script)
+            if rv.get('ok'):
+                candidates.append(script)
+                print(f'  Kandidat {len(candidates)}: {script.get("title")}', file=sys.stderr)
+                feedback = HOOK_STYLES[len(candidates) % len(HOOK_STYLES)]
+                continue
+            feedback = '; '.join(map(str, rv.get('problems', [])))
+            print(f'  Prüfung: {feedback}', file=sys.stderr)
+        except (Exception, SystemExit) as e:
+            if candidates:
+                print(f'  Gemini fällt aus ({str(e)[:80]}) – weiter mit {len(candidates)} fertigen Kandidaten', file=sys.stderr)
+                break
+            ausfall += 1
+            if ausfall > 4 or 'bei allen Modellen aufgebraucht' in str(e):
+                raise
+            print(f'  Gemini fällt aus ({str(e)[:80]}), warte 4 Minuten', file=sys.stderr)
+            _OVERLOAD.clear()
+            time.sleep(240)
     if not candidates:
         raise SystemExit('Kein Skript hat die Prüfung bestanden')
     script = pick_best(candidates, a.niche)

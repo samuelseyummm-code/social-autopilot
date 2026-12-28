@@ -47,6 +47,7 @@ jobs:
           mkdir -p beispiel
           V=$(ls -t generator/out/*/video.mp4 out/*/video.mp4 2>/dev/null | head -1)
           cp "$V" beispiel/video.mp4
+          cp "$(dirname "$V")"/{timeline.json,script.json,voice.wav,caption.txt} beispiel/ || true
           for t in 1 8 20 35 50 70; do ffmpeg -v error -ss $t -i "$V" -frames:v 1 -vf scale=540:-1 beispiel/still_$t.jpg || true; done
       - name: Auf Zweig "beispiel" ablegen
         run: |

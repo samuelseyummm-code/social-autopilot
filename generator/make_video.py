@@ -76,7 +76,7 @@ Nur wenn weder POSEN noch "mach:" passt: "neu:<Handlung in 3–8 Wörtern mit Ge
 GEGENSTÄNDE: Nennt der Satz einen Gegenstand oder ein Hilfsmittel (Schlüssel, Münze, Hantel, Shake, Essen, Handy, Geld, Werkzeug …), MUSS er zu sehen sein: in der Hand ("mach:…") oder als "item". Die Zuschauer sollen sehen, worum es geht – nicht nur die Figur.
 KÖRPER & TECHNIK: Geht es um einen Körperteil oder eine Technik (Ellenbogen, Hohlkreuz, Bauch anspannen, Winkel), zeige es: "mach:spueren:<körperteil>" oder passende Pose (lift/curl) PLUS item (💪 🦴 🫁 📐) oder number (z. B. "45 Grad"). Nur eine stehende Figur reicht NICHT.
 EREIGNISSE (es PASSIERT etwas, mit Knall und Wackeln): Feld "ereignis" in "visual": "absturz" (Langhantel kracht vor der Figur auf den Boden), "umfallen" (die Figur kippt um, Sterne kreisen), "schmerz" (Blitze an der Stelle; mit "mach:spueren:<körperteil>"). Nur im Gym/Park, 3–5 Stück pro Video, nie dasselbe zweimal hintereinander, Pose dazu "hoppla", expr "shock".
-LICHT: Feld "licht": "gefahr" (rot pulsierend), "spannung" (dunkel, Lichtkegel, Herzschlag), "sieg" (golden, Konfetti – nur bei Auflösung/Erfolg) oder weglassen. Etwa jede 3. Szene, passend zur Stimmung.
+LICHT: Feld "licht": "gefahr" (rot pulsierend), "spannung" (dunkel, Lichtkegel, Herzschlag), "sieg" (golden, Konfetti – nur bei Auflösung/Erfolg) oder weglassen. Sparsam: höchstens 5 Szenen im ganzen Video, der Zuschauer soll die Stimmung spüren, nicht den Effekt bemerken.
 COUNTDOWN: overlay {"kind":"countdown"} zählt 3-2-1 herunter; höchstens einmal, direkt vor einem entscheidenden Versuch.
 GEGENSPIELER: "angeber" (Sonnenbrille, BOSS-Shirt, lacht dich aus, gibt falsche Tipps). Posen für ihn: lachen, curl, lift, erklaeren. Er verliert am Ende oder lernt dazu – nie fies wegen Aussehen, Herkunft oder Körper.
 NEUE FIGUREN nur mit Einführung: Eine Figur, die neu auftaucht, muss im Satz vorgestellt werden ("Dein Trainer sagt …"); keine Figur taucht ohne Grund auf.
@@ -504,6 +504,10 @@ def aufpeppen(script):
         S[p - 1]['visual']['licht'] = 'spannung'
     if not any(sc['visual'].get('licht') == 'sieg' for sc in S):
         S[p]['visual']['licht'] = 'sieg'
+    # Licht dezent halten: höchstens 5 Szenen; Spannung und Sieg haben Vorrang vor Gefahr
+    mit = sorted((i for i, sc in enumerate(S) if sc['visual'].get('licht')), key=lambda i: (S[i]['visual']['licht'] == 'gefahr', abs(i - p)))
+    for i in mit[5:]:
+        S[i]['visual'].pop('licht')
     letzt = None  # nie zweimal hintereinander dasselbe Ereignis, höchstens 5
     n = 0
     for sc in S:
@@ -843,6 +847,7 @@ STORY_CHECKLIST = """FEHLER-CHECKLISTE (jeden Punkt einzeln prüfen, nichts durc
 6. Verdeckt/abgeschnitten: Einblendung verdeckt das Gesicht, Figur oder Text ist abgeschnitten.
 7. Text-Probleme: Text überlappt, ist unleserlich, zu lang, falsch geschrieben oder passt nicht zum Satz.
 8. Langweilig: Bild sieht fast aus wie die Szene davor (gleiche Einstellung, gleiche Pose, nichts Neues).
+11. Zu grell: Licht oder Farbe drängt sich vor die Figur oder den Text (dann "licht" weglassen).
 9. Unlogisch: Requisit schwebt, Hantel steckt in einer anderen Figur, zwei Figuren überlappen sich.
 10. Ereignis fehlt: Der Satz erzählt von Sturz, Krachen oder Schmerz, aber im Bild passiert nichts ("ereignis" setzen: absturz, umfallen, schmerz)."""
 

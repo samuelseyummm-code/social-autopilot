@@ -1,0 +1,29 @@
+name: Stimmprobe (nur anhören, wird nicht gepostet)
+on:
+  workflow_dispatch:
+    inputs:
+      voices:
+        description: "Gemini-Stimmen, mit Komma getrennt"
+        default: "Fenrir,Puck,Orus"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      VOICES: ${{ inputs.voices }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: python tools/stimmprobe.py "$VOICES"
+      - run: |
+          cd proben && git init -q -b stimmprobe && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Stimmproben"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stimmprobe

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:31+01:00",
+  "generated_at": "2026-12-28T16:36+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
@@ -2482,11 +2482,11 @@
     }
   ],
   "report": {
-    "generated_at": "2026-12-15T01:33+01:00",
-    "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 8037 Aufrufe in 7 Tagen (Vorwoche 0), Follower 6\n- **tiktok**: 728 Aufrufe in 7 Tagen (Vorwoche 0), Follower 3\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Klamotten ohne Bügeleisen glätten“ (youtube, 1030 Aufrufe)"
+    "generated_at": "2026-12-28T16:36+01:00",
+    "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 2367 Aufrufe in 7 Tagen (Vorwoche 3957), Follower 13\n- **tiktok**: 1935 Aufrufe in 7 Tagen (Vorwoche 2363), Follower 12\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Der Klimmzug Fehler“ (youtube, 1059 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-28T14:56+01:00",
+    "updated": "2026-12-28T16:36+01:00",
     "platforms": {
       "youtube": {
         "rated": 82,
@@ -4490,7 +4490,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T15:31+01:00"
+    "updated": "2026-12-28T16:36+01:00"
   },
   "errors": [
     {

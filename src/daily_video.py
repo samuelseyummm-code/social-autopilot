@@ -21,7 +21,9 @@ import notify
 from common import POSTS_FILE, ROOT, config, load_yaml, now
 
 GEN = ROOT / "generator"
-NICHES = ["glaube", "lifehack", "gym"]
+ALL_NICHES = ["glaube", "lifehack", "gym"]
+# Fokus (28.12.): nur noch Gym – klares Profil. Über die Variable NICHES wieder erweiterbar.
+NICHES = [n for n in os.environ.get("NICHES", "gym").split(",") if n in ALL_NICHES] or ["gym"]
 DAYS_AHEAD = 1    # plant heute + morgen
 MAX_PER_RUN = 6   # höchstens so viele Videos pro Lauf (Stimmen-Tageslimit, Laufzeit)
 
@@ -60,8 +62,10 @@ def free_slots(posts: list) -> list[str]:
 
 def pick_niche(posts: list) -> str:
     forced = os.environ.get("NICHE", "").strip()
-    if forced in NICHES:
+    if forced in ALL_NICHES:
         return forced
+    if len(NICHES) == 1:
+        return NICHES[0]
     recent = [p.get("niche") for p in posts if p.get("niche") in NICHES][-len(NICHES):]
     rotation = next((n for n in NICHES if n not in recent), None)
     if rotation is None:  # alle kamen zuletzt dran -> die am längsten nicht gemacht

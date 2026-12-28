@@ -33,10 +33,14 @@ NICHES = {
     },
     'gym': {
         'label': 'Gym & Fitness',
-        'brief': ('Konkrete Gym-Tipps für Anfänger und Fortgeschrittene: Technikfehler, Trainingsprinzipien, '
-                  'Regeneration, einfache Ernährungsbasics. Nur gut belegtes Mainstream-Wissen, nichts '
-                  'Gefährliches, keine Medikamente/Steroide, keine extremen Diäten, keine Heilversprechen.'),
-        'style': 'Sag das motivierend, energisch und direkt, wie ein guter Trainer im Gym',
+        'brief': ('Kanal-Profil: DER Kanal für Gym-Fehler und Gym-Mythen – frech, ehrlich, direkt, mit Humor. '
+                  'Jedes Video räumt mit GENAU EINEM Fehler oder Mythos auf, den fast jeder im Gym macht '
+                  '(Technik bei Grund- und Maschinenübungen, Muskelaufbau, Satz/Pausen/Wiederholungen, Regeneration, '
+                  'Protein-/Ernährungsbasics). Konflikt statt Vortrag: Zeig, was schiefgeht, was es kostet (kein '
+                  'Wachstum, Schmerzen, verschwendete Monate) und den einen Fix. Nie belehrend, nie langweilig. '
+                  'Nur gut belegtes Mainstream-Wissen, nichts Gefährliches, keine Medikamente/Steroide, keine extremen '
+                  'Diäten, keine Heilversprechen.'),
+        'style': 'Sprich schnell, energisch und mitreißend, wie ein guter Kumpel, der dich im Gym anfeuert – hohes Tempo, Punch auf den wichtigen Wörtern, keine Pausen, nie gelangweilt',
         'theme': 'gym',
     },
     'lifehack': {
@@ -127,6 +131,7 @@ Antworte NUR mit JSON: {{"icons": ["<Emoji für nr 0>", "..."]}}"""
     return script
 
 
+VOICE = os.environ.get('TTS_VOICE', 'Fenrir')  # männlich, energisch (vorher Leda, weiblich)
 STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'story')  # 'story' = Zeichentrick-Geschichte
 STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
 STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer', 'athlet', 'mentor', 'charmeur']
@@ -394,10 +399,10 @@ Schon gemacht (NICHT wiederholen, auch nicht dasselbe Ding/dieselbe Übung unter
 Titel konkret und abwechslungsreich formulieren, NICHT nach dem Schema "Der geheime …-Trick" oder "Der … Fehler".
 
 Regeln:
-- Gesprochene Länge 85–95 Sekunden (225–250 Wörter insgesamt, NICHT kürzer – das Video muss länger als 85 Sekunden sein), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~20 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
+- Gesprochene Länge 62–70 Sekunden (180–200 Wörter insgesamt, NICHT kürzer – das Video muss über 60 Sekunden lang sein, aber KEIN Satz Füllstoff: jeder Satz bringt Info, Spannung oder einen Witz), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~15 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
 - ERSTES BILD (die meisten wischen nach 1 Sekunde weg!): Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
-- 24–32 Szenen (alle 2,5–4 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 14 Wörter), "visual" = was man sieht.
+- 20–26 Szenen (alle 2,5–3,5 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 14 Wörter), "visual" = was man sieht.
 {verse_rule}
 - LOOP (wichtigste Regel): Das Video wiederholt sich endlos. Der LETZTE gesprochene Satz muss ohne Pause in den Hook (Szene 1) übergehen, sodass beim Wiederholen ein durchgehender Satz entsteht. Beispiel: Hook "Dein Pulli ist nicht kaputt." – letzter Satz "Also wirf ihn nicht weg, denn:" bzw. eine Frage, die der Hook beantwortet. Kein Abschied, kein "Speichern/Folgen/Abonniere", kein "bis bald". Die letzte Szene ist nur dieser kurze Überleitungssatz (max. 8 Wörter). Der Loop-Satz kommt erst ganz am Ende, nicht schon in der Mitte.
 - STORY-LOOP (Skill story-loop, gilt für TikTok und YouTube): Halte von der ersten bis zur letzten Sekunde genau EINE offene Frage. 1) Einsatz: Beginne mit einer konkreten Person oder dem Zuschauer, der etwas verlieren kann (Zeit, Geld, Kraft, Frieden), nicht mit einem Thema. 2) Große Frage: gib gerade so viel Kontext, dass sich der Zuschauer EINE Frage selbst stellt, und halte die Antwort zurück. 3) Falsche Fährte: bestätige kurz die naheliegende Antwort und widerlege sie dann mit einem Hinweis, der vorher schon fiel (fair, nie aus dem Nichts). 4) Neuer Haken: beim Auflösen öffnet derselbe Satz schon die nächste Frage – keine Pause dazwischen. Etwa alle 8–12 Sekunden Sprechzeit ein solcher Wechsel. Jedes Beispiel konkret (\"ein Fahrer in Hamburg\" statt \"jemand\"). Nie Drama erfinden, das nicht stimmt.
@@ -522,8 +527,8 @@ def woerter(script):
 
 def verlaengern(niche, script, n_words):
     """Zu kurzes Skript ausbauen statt neu schreiben – neue Versuche werden sonst oft wieder zu kurz."""
-    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 230 bis 250.
-Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (240 - n_words) // 10)} neue Szenen ein
+    r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 180 bis 200.
+Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (190 - n_words) // 10)} neue Szenen ein
 (konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres, keine erfundenen Studien oder Zahlen{'' if niche == 'glaube' else ', keine Bibelverse'}. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
 Jede neue Szene hat "say" (8–12 Wörter) und "visual" im selben Format wie die vorhandenen. "payoff" zählt danach neu.
 Skript: {json.dumps(script, ensure_ascii=False)}
@@ -553,7 +558,7 @@ def korrigieren(niche, script, problems):
     r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) wurde geprüft. Behebe GENAU diese Fehler, lass alles andere wörtlich stehen:
 {json.dumps(problems, ensure_ascii=False)}
 Falsche oder unbelegte Aussagen durch wahre, allgemein bekannte ersetzen – nichts erfinden, keine Studien, keine Prozentwerte. Lässt sich eine Szene nicht retten, ersetze sie durch eine neue mit einem wahren, sicheren Detail zum Thema.
-Mindestens 225 gesprochene Wörter, gleiches Format ("say" + "visual" je Szene, "visual" passt zum Satz).{'' if niche == 'glaube' else ' Keine Bibelverse, keine Kirche.'} Der letzte Satz leitet direkt in Szene 1 über.
+Mindestens 180 gesprochene Wörter, gleiches Format ("say" + "visual" je Szene, "visual" passt zum Satz).{'' if niche == 'glaube' else ' Keine Bibelverse, keine Kirche.'} Der letzte Satz leitet direkt in Szene 1 über.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.3)
     return {**script, **r} if _szenen_ok(r) and len(r['scenes']) >= 15 else None
@@ -597,7 +602,7 @@ Antworte NUR mit JSON: {{"poses": ["<pose für Szene 0>", "..."]}}"""
 
 def make_tts(text, style, wav):
     for attempt in range(5):
-        pcm = gemini_tts.tts_any(text, 'Leda', style)
+        pcm = gemini_tts.tts_any(text, VOICE, style)
         import wave
         with wave.open(wav, 'wb') as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
@@ -1029,13 +1034,13 @@ def main():
         script = fill_verses(raw, a.niche)
         n_words = woerter(script)
         for _ in range(2):
-            if not 100 <= n_words < 200:
+            if not 100 <= n_words < 175:
                 break
             print(f'  {n_words} Wörter, wird ausgebaut', file=sys.stderr)
             script = verlaengern(a.niche, script, n_words)
             n_words = woerter(script)
-        if n_words < 200:  # unter ca. 75 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
-            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 225 sein (Video über 85 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
+        if n_words < 170:  # unter ca. 60 Sekunden: für die Monetarisierung (mind. 60 s) zu riskant
+            feedback = f'Das Skript hat nur {n_words} Wörter. Es müssen mindestens 180 sein (Video über 60 Sekunden). Füge weitere Schritte, Beispiele und Spannungsbögen hinzu.'
             print(f'  zu kurz: {n_words} Wörter', file=sys.stderr)
             continue
         rv = review(a.niche, script)
@@ -1047,9 +1052,9 @@ def main():
             if not neu:
                 break
             neu = fill_verses(neu, a.niche)
-            if woerter(neu) < 200:
+            if woerter(neu) < 170:
                 neu = verlaengern(a.niche, neu, woerter(neu))
-            if woerter(neu) < 200:
+            if woerter(neu) < 170:
                 break
             script = neu
             rv = review(a.niche, script)

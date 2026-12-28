@@ -1116,3 +1116,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-29 12:30"
   approved: true
+
+- id: harte-kekse-retten
+  drive_id: 11tCHQ7bIT-M5SggVzSEbIRimcY0fxE1z
+  niche: lifehack
+  style: story
+  title: "Harte Kekse retten"
+  description: "Wie du harte Kekse mit einem einfachen Apfel blitzschnell wieder weich machst. Kanntest du diesen cleveren Haushaltstrick schon?"
+  hashtags: ["#lifehack", "#küche", "#haushalt", "#essen", "#trick", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-29 17:30"
+  approved: true

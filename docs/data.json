@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:01+01:00",
+  "generated_at": "2026-12-28T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
@@ -13,7 +13,7 @@
       "followers_7d": 6,
       "views_7d": 1869,
       "views_prev_7d": 2363,
-      "posts": 77
+      "posts": 78
     },
     "instagram": {
       "followers": null,
@@ -2350,6 +2350,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-entscheidungen",
+      "title": "Die Last der Entscheidungen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-28T08:01:38.576246+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2370,8 +2383,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 71,
-      "posts": 15
+      "avg_views": 67,
+      "posts": 16
     },
     {
       "hour": 9,
@@ -4053,7 +4066,7 @@
       "engDelta": "−18 % zur Vorwoche",
       "followers": 25,
       "followersDelta": "+8 diese Woche",
-      "planned": 5
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -4195,6 +4208,16 @@
         "body": "Wie du harte Kekse mit einem einfachen Apfel blitzschnell wieder weich machst. Kanntest du diesen cleveren Haushaltstrick schon?\n#lifehack #küche #haushalt #essen #trick",
         "status": "freigegeben",
         "at": "2026-12-29T17:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-griff-fehler-beim-bankdrucken",
+        "title": "Der Griff-Fehler beim Bankdrücken",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Di 29.12. 20:30",
+        "body": "Richtiger Griff beim Bankdrücken für schmerzfreie Handgelenke im Gym. Wie hältst du die Stange?\n#bankdrücken #krafttraining #fitness #technik #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-29T20:30:00+01:00",
         "video": null
       }
     ],
@@ -4438,7 +4461,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T06:01+01:00"
+    "updated": "2026-12-28T08:01+01:00"
   },
   "errors": [
     {

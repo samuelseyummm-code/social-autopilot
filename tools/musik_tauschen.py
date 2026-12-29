@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 MUSIC = ROOT / 'generator' / 'music'
 SR = 48000
+INFO = {}
 ALT = ['eigen-gym-episch-161bpm.mp3', 'eigen-gym-oldschool-90bpm.mp3']
 
 
@@ -97,6 +98,10 @@ def stimme_und_effekte(video, work):
     s, t, m, d = best
     y, g, db = abziehen(x, schieben(m, d, len(x)))
     print(f'  alte Musik: {t}, in Sprechpausen um {db:.1f} dB leiser', flush=True)
+    f = lambda z: [round(float(20 * np.log10(np.percentile([np.sqrt((z[i:i + 4800] ** 2).mean()) for i in range(0, len(z) - 4800, 4800)], p) + 1e-7)), 1) for p in (5, 20, 50)]
+    INFO.update(alt=t, staerke=round(s), versatz=round(d, 2), daempfung_db=round(db, 1), pegel=[round(float(v), 3) for v in np.percentile(g, [5, 50, 95])],
+                leise_vorher=f(x), leise_nachher=f(y), staerke_nachher=round(versatz(y, schieben(m, d, len(y)))[1]))
+    print('  ', INFO, flush=True)
     return y, g, db, t
 
 
@@ -133,10 +138,11 @@ def main():
         src, out = work / f'{pid}.mp4', work / f'{pid}_neu.mp4'
         drive.download(p['drive_id'], src)
         y, g, db, alt = stimme_und_effekte(src, work)
-        if db < 12: raise SystemExit(f'{pid}: alte Musik nur {db:.1f} dB leiser – abgebrochen, nichts geändert')
+        if db < 12 and not (INFO['staerke'] > 12 and INFO['staerke_nachher'] < INFO['staerke'] / 3 and db >= 6):
+            print(f'{pid}: alte Musik nur {db:.1f} dB leiser – nichts geändert'); erg[pid] = {'abgebrochen': True, **INFO}; save_json(erg_p, erg); continue
         mischen(y, g, T[auftrag[pid]], dauer(src), src, out)
         assert abs(dauer(out) - dauer(src)) < .1 and out.stat().st_size > .8 * src.stat().st_size
-        erg[pid] = {'alt': alt, 'neu': T[auftrag[pid]], 'daempfung_db': round(db, 1), 'drive_alt': p['drive_id']}
+        erg[pid] = {**INFO, 'neu': T[auftrag[pid]], 'drive_alt': p['drive_id']}
         if os.environ.get('NUR_TEST'):
             continue
         res = drive.upload(out, f"Geplant/{p['niche']}", f'{pid}.mp4')

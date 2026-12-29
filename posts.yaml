@@ -1149,6 +1149,7 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-30 12:30"
   approved: true
+  skip: true
 
 - id: der-fehler-beim-schragbankdrucken
   drive_id: 100L85eu1QylYsxPGOy4dlUEEcWMcSxLM

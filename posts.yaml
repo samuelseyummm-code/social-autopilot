@@ -1174,7 +1174,7 @@
   approved: true
 
 - id: kniebeuge-fix
-  drive_id: 108ef7iC6LwgYNL7UtFf3HQ4mHKNkwxqs
+  drive_id: 10IjJ1A1zDgG8xcSvZll-7EltTvstMq5t
   niche: gym
   style: story
   title: "Kniebeuge Fix"
@@ -1183,4 +1183,3 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-30 12:30"
   approved: true
-  skip: true

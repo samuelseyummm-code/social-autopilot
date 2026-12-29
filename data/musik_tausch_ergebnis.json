@@ -8,5 +8,61 @@
     "buffer_alt": "6b339a2b20d34eac647fd061",
     "buffer_neu": "6b3438228c7ad6599ffcbff1",
     "fertig": true
+  },
+  "der-griff-fehler-beim-latziehen": {
+    "alt": "eigen-gym-episch-161bpm.mp3",
+    "staerke": 33,
+    "versatz": -0.01,
+    "daempfung_db": 11.1,
+    "pegel": [
+      0.234,
+      0.248,
+      0.287
+    ],
+    "leise_vorher": [
+      -28.5,
+      -19.6,
+      -13.8
+    ],
+    "leise_nachher": [
+      -40.6,
+      -20.5,
+      -13.9
+    ],
+    "staerke_nachher": 4,
+    "neu": "poulj-soul-breaker-616944.mp3",
+    "drive_alt": "1EH6LB7j8Uj_eQqx0Fb791cVWMQY89x1O",
+    "drive_neu": "1Y6r4HU6bSkbyxY4KYYOIcVk4IQgB5VFI",
+    "buffer_alt": "6b33c453ee76f8b08efb210e",
+    "buffer_neu": "6b3438a5ee76f8b08e2f54cf",
+    "fertig": true
+  },
+  "kniebeuge-fix": {
+    "alt": "eigen-gym-episch-161bpm.mp3",
+    "staerke": 36,
+    "versatz": 0.0,
+    "daempfung_db": 19.3,
+    "pegel": [
+      0.323,
+      0.375,
+      0.387
+    ],
+    "leise_vorher": [
+      -26.2,
+      -21.1,
+      -15.8
+    ],
+    "leise_nachher": [
+      -48.9,
+      -24.1,
+      -16.5
+    ],
+    "staerke_nachher": 4,
+    "neu": "poulj-revenant-469432.mp3",
+    "drive_alt": "10IjJ1A1zDgG8xcSvZll-7EltTvstMq5t",
+    "drive_neu": "1FlI8kfP-UuLtx7lQ0t3f8zOFdAgE3FIa",
+    "buffer_alt": "6b342fa02a68e87cc68c561f",
+    "buffer_neu": "6b3438b6816c717eb75922ce",
+    "fertig": true
   }
 }

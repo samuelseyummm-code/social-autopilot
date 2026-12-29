@@ -9,3 +9,6 @@ generator/out/
 generator/fonts/
 .wecker_testkey
 wecker/.wrangler/
+# lizenzierte Songs: nur verschlüsselt ins Repo (src/musik_tresor.py)
+generator/music/gym/*
+!generator/music/gym/eigen-*

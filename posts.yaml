@@ -1172,3 +1172,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-30 20:30"
   approved: true
+
+- id: kniebeuge-fix
+  drive_id: 108ef7iC6LwgYNL7UtFf3HQ4mHKNkwxqs
+  niche: gym
+  style: story
+  title: "Kniebeuge Fix"
+  description: "Kniebeuge Technik verbessern und nie wieder nach vorne kippen. Welchen Fehler machst du im Gym noch?"
+  hashtags: ["#kniebeuge", "#gym", "#fitness", "#krafttraining", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-30 12:30"
+  approved: true

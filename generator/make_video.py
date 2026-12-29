@@ -236,6 +236,8 @@ def vergleiche_bauen(script, hero):
             posen.FERTIG[name] = {**basis, **f[seite].get('c', {})}
             bild[seite] = {'who': wer, 'pose': name, 'muskel': f[seite].get('muskel', basis.get('muskel')), 'text': f[seite]['text']}
         v['vergleich'], v['overlay'], n = bild, None, n + 1
+        if n == 1:
+            script['payoff'] = i + 1  # hier sitzt die Auflösung: Musikpause und Schlag passen dazu
         v.pop('ereignis', None)
         v.pop('licht', None)
         v['chars'], v['focus'], v['shot'] = [{'who': hero or 'athlet', 'pose': f['uebung'], 'expr': 'happy'}], 0, 'wide'
@@ -556,6 +558,9 @@ NICHT_ZEIGBAR = re.compile(r'schr(ä|ae)g|leg.?extension|beinstreck|beinbeug|leg
 ZEIGBAR = 'Bankdrücken (flach), Schulterdrücken, Kniebeuge, Kreuzheben, Klimmzug, Latzug, Seitheben, Bizepscurl, Dips'
 
 
+FUELLSATZ = re.compile(r'merk(e)? dir|für immer|trainiere (stets|immer)|kompromiss|nicht stoppen|bleib dran|probiere? (das|es) (heute|gleich|ab)|kontrolliere die bewegung|mach das ab heute|hier siehst du|jetzt kommt der|hier kommt', re.I)
+
+
 def langweilig(script):
     """Harte Spannungs-Regeln fürs Gym: gibt die Gründe zurück, warum ein Skript langweilig wäre."""
     S, g = script['scenes'], []
@@ -579,7 +584,29 @@ def langweilig(script):
         q = .75
     if q < .6:
         g.append(f'Auflösung kommt schon bei {q:.0%}, sie muss bei etwa 75 % kommen')
+    v = [i for i, sc in enumerate(S) if sc['visual'].get('vergleich')]
+    if v and v[0] < len(S) * .62:
+        g.append(f'die Lösung ("vergleich") kommt schon in Szene {v[0] + 1} von {len(S)}; davor fehlt ein weiterer gescheiterter Versuch, danach sind höchstens 5 Szenen erlaubt')
+    leer = [sc['say'] for sc in S[:-1] if FUELLSATZ.search(sc['say'])]
+    if len(leer) >= 2:
+        g.append('Füllsätze ohne Inhalt: ' + ' / '.join(leer[:4]) + ' – ersetze sie durch Handlung oder konkrete Info')
     return g
+
+
+def entfuellen(script):
+    """Übrig gebliebene Füllsätze streichen, solange das Video über 60 Sekunden bleibt."""
+    S = script['scenes']
+    for i in range(len(S) - 2, 1, -1):
+        rest = woerter(script) - len(S[i]['say'].split())
+        if FUELLSATZ.search(S[i]['say']) and rest >= MIN_WOERTER and not S[i]['visual'].get('vergleich'):
+            print(f"Füllsatz gestrichen: {S[i]['say']}", file=sys.stderr)
+            del S[i]
+            try:
+                if i < int(script.get('payoff')):
+                    script['payoff'] = int(script['payoff']) - 1
+            except (TypeError, ValueError):
+                pass
+    return script
 
 
 def uebung(script):
@@ -785,8 +812,8 @@ def woerter(script):
 def verlaengern(niche, script, n_words):
     """Zu kurzes Skript ausbauen statt neu schreiben – neue Versuche werden sonst oft wieder zu kurz."""
     r = gemini_json(f"""Dieses Kurzvideo-Skript ({NICHES[niche]['label']}) hat nur {n_words} gesprochene Wörter. Es braucht 203 bis 220.
-Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge in der Mitte mindestens {max(4, (212 - n_words) // 10)} neue Szenen ein
-(konkretes Beispiel, häufiger Fehler, Mini-Frage, Zwischenschritt) – keine Wiederholungen, kein Füllmaterial, nur Wahres, keine erfundenen Studien oder Zahlen{'' if niche == 'glaube' else ', keine Bibelverse'}. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
+Baue es aus: Behalte Titel, Hook (Szene 1) und den letzten Satz WÖRTLICH. Füge ausschließlich VOR der Auflösung (Szene "payoff") mindestens {max(4, (212 - n_words) // 10)} neue Szenen ein
+(noch ein gescheiterter Versuch, was der Gegner sagt, ein Hinweis auf die Lösung, eine Mini-Frage). Nach der Auflösung kommen höchstens 5 Szenen, dort KEINE Ergänzung und keine Appelle ("Merke dir", "Trainiere sauber", "Bleib dran") – keine Wiederholungen, kein Füllmaterial, nur Wahres, keine erfundenen Studien oder Zahlen{'' if niche == 'glaube' else ', keine Bibelverse'}. Szenen mit "{{VERS}}" bzw. Bibelvers nicht ändern.
 Jede neue Szene hat "say" (8–12 Wörter) und "visual" im selben Format wie die vorhandenen. "payoff" zählt danach neu.
 Skript: {json.dumps(script, ensure_ascii=False)}
 Antworte NUR mit dem vollständigen JSON-Objekt im selben Format.""", temperature=0.6)
@@ -1431,7 +1458,7 @@ def main():
     if any('{' in str(s['say']) for s in script['scenes']):
         raise SystemExit('Platzhalter im Sprechertext – Video wird nicht gebaut')
     if style == 'story':
-        script = teilen(ensure_hook(script))
+        script = teilen(ensure_hook(entfuellen(script) if a.niche == 'gym' else script))
     script['scenes'][-1]['visual'] = schlussbild(script['scenes'][0]['visual'])  # Loop: Schlussbild = Hook-Bild
     hero = None
     if style == 'story':

@@ -560,10 +560,12 @@ function bubble(ov, l, dur, anchor) { if (!ov || ov.kind !== 'bubble' || !anchor
 // ---------------------------------------------------------------- Untertitel (2–3 Wörter, groß, mittig)
 function subs(t) { const C = DATA.captions || []; let g = null, w = null; for (const grp of C) { if (t >= grp[0].s - .05 && t <= (grp[grp.length - 1].gend ?? grp[grp.length - 1].e) + .02) { g = grp; break; } } if (!g) return;
   const txt = g.map(x => x.w).join(' '), p = eout(prog(t, g[0].s - .05, g[0].s + .1));
-  ctx.save(); ctx.translate(W / 2, DATA.scenes.some(s => t >= s.start && t < s.end && s.visual && s.visual.vergleich) ? 960 : DATA.scenes.some(s => t >= s.start && t < s.end && s.visual && s.visual.overlay && s.visual.overlay.kind === 'choice') ? 1290 : 1400); ctx.scale(.86 + .14 * p, .86 + .14 * p); ctx.globalAlpha = p; ctx.font = '700 92px Fred'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.save(); ctx.translate(W / 2, DATA.scenes.some(s => t >= s.start && t < s.end && s.visual && s.visual.vergleich) ? 960 : DATA.scenes.some(s => t >= s.start && t < s.end && beinSzene(s.visual)) ? 1290 : DATA.scenes.some(s => t >= s.start && t < s.end && s.visual && s.visual.overlay && s.visual.overlay.kind === 'choice') ? 1290 : 1400); ctx.scale(.86 + .14 * p, .86 + .14 * p); ctx.globalAlpha = p; ctx.font = '700 92px Fred'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   const sc = Math.min(1, 980 / ctx.measureText(txt).width); ctx.scale(sc, sc);
   ctx.shadowColor = 'rgba(0,0,0,.75)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5; ctx.lineWidth = 14; ctx.strokeStyle = 'rgba(20,15,40,.55)'; ctx.strokeText(txt, 0, 0); ctx.fillStyle = '#fff'; ctx.fillText(txt, 0, 0); ctx.restore(); }
 
+// Beinübung groß im Bild: Untertitel etwas höher, damit der leuchtende Muskel frei bleibt
+const beinSzene = v => ATHL() && v && v.shot !== 'wide' && (v.chars || []).some(c => ['beine', 'knie'].includes(c.muskel || fuehlt(c.pose) || POSE[c.pose]?.c?.muskel));
 // ---------------------------------------------------------------- Kamera + Szene
 function stage(v) { const chars = (v.chars || []).slice(0, 2); const xs = chars.length === 2 ? [330, 760] : [chars[0]?.x === 'right' ? 720 : 520]; return chars.map((c, i) => ({ ...c, x: xs[i] })); }
 function camOf(v, l, dur, i) {

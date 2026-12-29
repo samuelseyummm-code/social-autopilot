@@ -1,36 +1,35 @@
 name: Musik in fertigen Videos tauschen
 on:
   workflow_dispatch:
-    inputs:
-      ids:
-        description: "Post-IDs, durch Komma getrennt"
-        required: true
+  push:
+    branches: [main]
+    paths: ["data/musik_tausch.json"]
 permissions:
   contents: write
 concurrency: { group: autopilot, cancel-in-progress: false }
 jobs:
   swap:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.11" }
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q -r requirements.txt && pip install -q numpy soundfile demucs torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -q -r requirements.txt numpy
       - run: python src/musik_tresor.py laden
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
       - run: python tools/musik_tauschen.py
-        env:
-          IDS: ${{ inputs.ids }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
-      - run: |
-          git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add -A posts.yaml videos data/drive_index.json data/drive_folders.json 2>/dev/null || true
-          git commit -qm "Musik in fertigen Videos getauscht" || exit 0
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Speichern
+        if: always()
+        run: |
+          git config user.name "social-autopilot"; git config user.email "actions@users.noreply.github.com"
+          git add -A posts.yaml data/drive_index.json data/drive_folders.json data/posts_log.json
+          [ -f data/musik_tausch_ergebnis.json ] && git add data/musik_tausch_ergebnis.json
+          git diff --cached --quiet || (git commit -qm "Musik in fertigen Videos getauscht" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done)

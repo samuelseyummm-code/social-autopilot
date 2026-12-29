@@ -1,0 +1,666 @@
+{
+ "title": "Kniebeuge Knie innen Fix",
+ "music": "aggressiv",
+ "payoff": 26,
+ "scenes": [
+  {
+   "say": "Die Hantel drückt nach unten – dein Knie knickt weg.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "hoppla",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "ereignis": "absturz",
+    "licht": "gefahr",
+    "overlay": {
+     "kind": "item",
+     "emoji": "🏋️",
+     "text": "Kniebeuge"
+    },
+    "hook": true
+   }
+  },
+  {
+   "say": "Jedes Mal beim Hochkommen wandern deine Beine nach innen.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "worried",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Der Angeber im Studio lacht nur.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "angeber",
+      "pose": "lachen",
+      "expr": "happy"
+     },
+     {
+      "who": "mentor",
+      "pose": "stand",
+      "expr": "sad"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Er ruft: Zu wenig Gewicht in den Beinen!",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "angeber",
+      "pose": "stand",
+      "expr": "happy"
+     }
+    ],
+    "focus": 0,
+    "overlay": {
+     "kind": "bubble",
+     "text": "Mehr Gewicht!",
+     "from": 1
+    }
+   }
+  },
+  {
+   "say": "Also packst du sofort fünf Kilo mehr drauf.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "think",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Du gehst tief in die Hocke.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "neutral",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Beim Hochdrücken passiert genau das Gleiche.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "hoppla",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "ereignis": "schmerz",
+    "licht": "spannung",
+    "overlay": null
+   }
+  },
+  {
+   "say": "Die Knie knicken wieder zusammen wie feuchtes Papier.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "mach:spueren:knie",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Es liegt nicht am fehlenden Gewicht.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "think",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Es liegt an einer einzigen Sache im Fuß.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "mach:zeigen:papier",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "number",
+     "value": "1",
+     "unit": "Punkt",
+     "text": "Im Fuß"
+    }
+   }
+  },
+  {
+   "say": "Der Trainer schüttelt den Kopf.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "worried"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Er kommt direkt auf dich zu.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "walk",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Deine Fersen heben sich minimal ab.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "think",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Deshalb stürzt die Stabilität sofort ein.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "hoppla",
+      "expr": "shock"
+     }
+    ],
+    "focus": 0,
+    "ereignis": "umfallen",
+    "licht": "gefahr",
+    "overlay": null
+   }
+  },
+  {
+   "say": "Der Fehler sitzt im gesamten Stand.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Ein falscher Druck und alles kippt.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "sad",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Jetzt kommt der echte Fix.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Schraub die Füße fest in den Boden.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "expr": "neutral",
+      "muskel": "knie",
+      "art": "falsch"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Dreh die Zehenspitzen leicht nach außen.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Hier siehst du den direkten Vergleich.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "whip",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "kniebeuge",
+      "expr": "happy"
+     }
+    ],
+    "focus": 0,
+    "overlay": null,
+    "vergleich": {
+     "id": "kniebeuge_knie",
+     "ansicht": "ganz",
+     "falsch": {
+      "who": "angeber",
+      "pose": "vgl_kniebeuge_knie_falsch",
+      "muskel": "knie",
+      "text": "Knie fallen ein"
+     },
+     "richtig": {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_richtig",
+      "muskel": "knie",
+      "text": "Knie nach außen"
+     }
+    }
+   }
+  },
+  {
+   "say": "Spüre den Druck auf der ganzen Sohle.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "So bleibt das Knie stabil.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_richtig",
+      "expr": "happy",
+      "muskel": "knie",
+      "art": "gut"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Achte darauf niemals die Fersen abzuheben.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Halte die Spannung im oberen Rücken.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_richtig",
+      "expr": "neutral",
+      "muskel": "knie",
+      "art": "gut"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Atme tief in den Bauch ein.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Kontrolliere die Bewegung bei jeder Wiederholung.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_richtig",
+      "expr": "happy",
+      "muskel": "knie",
+      "art": "gut"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Merke dir diesen festen Stand für immer.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Trainiere stets sauber ohne falsche Kompromisse.",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "think",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Verankere deine Füße fest im Untergrund.",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "erklaeren",
+      "expr": "neutral"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Lass dich von kleinen Fehlern nicht stoppen.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "trainer",
+      "pose": "think",
+      "expr": "happy"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Der Angeber staunt nicht schlecht.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "angeber",
+      "pose": "stand",
+      "expr": "shock"
+     },
+     {
+      "who": "mentor",
+      "pose": "vgl_kniebeuge_knie_richtig",
+      "expr": "happy",
+      "muskel": "knie",
+      "art": "gut"
+     }
+    ],
+    "focus": 0,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Probiere das heute im Training aus.",
+   "visual": {
+    "loc": "gym",
+    "shot": "medium",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "erklaeren",
+      "expr": "happy"
+     }
+    ],
+    "focus": 1,
+    "overlay": null
+   }
+  },
+  {
+   "say": "Welchen Fehler machen wir als Nächstes?",
+   "visual": {
+    "loc": "gym",
+    "shot": "close",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "shrug",
+      "expr": "think"
+     }
+    ],
+    "focus": 1,
+    "overlay": {
+     "kind": "choice",
+     "a": "Bankdrücken",
+     "b": "Kreuzheben"
+    }
+   }
+  },
+  {
+   "say": "Die Hantel drückt nach unten, weil",
+   "visual": {
+    "loc": "gym",
+    "shot": "wide",
+    "trans": "cut",
+    "chars": [
+     {
+      "who": "mentor",
+      "pose": "mach:zeigen:🏋️",
+      "expr": "shock"
+     }
+    ],
+    "focus": 1,
+    "licht": "gefahr",
+    "overlay": null
+   }
+  }
+ ],
+ "caption": "Kniebeuge Fehler: Warum deine Knie beim Hochkommen nach innen fallen und wie du es sofort behebst. Worauf achtest du bei deinen Beinen im Gym?",
+ "hashtags": [
+  "#Kniebeuge",
+  "#GymFehler",
+  "#Beintraining",
+  "#FitnessTipps",
+  "#Krafttraining"
+ ]
+}

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T21:31+01:00",
+  "generated_at": "2026-12-29T03:19+01:00",
   "platforms": {
     "youtube": {
       "followers": 13,
-      "followers_7d": 2,
-      "views_7d": 2367,
-      "views_prev_7d": 3957,
+      "followers_7d": 1,
+      "views_7d": 2146,
+      "views_prev_7d": 4113,
       "posts": 91
     },
     "tiktok": {
       "followers": 12,
-      "followers_7d": 6,
-      "views_7d": 1935,
-      "views_prev_7d": 2363,
+      "followers_7d": 5,
+      "views_7d": 1418,
+      "views_prev_7d": 2878,
       "posts": 80
     },
     "instagram": {
@@ -24,12 +24,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-29",
-      "youtube": 0,
-      "tiktok": 0,
-      "instagram": 0
-    },
     {
       "date": "2026-11-30",
       "youtube": 0,
@@ -202,6 +196,12 @@
       "date": "2026-12-28",
       "youtube": 328,
       "tiktok": 289,
+      "instagram": 0
+    },
+    {
+      "date": "2026-12-29",
+      "youtube": 0,
+      "tiktok": 0,
       "instagram": 0
     }
   ],
@@ -4125,47 +4125,47 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 4302,
-      "reachDelta": "−32 % zur Vorwoche",
-      "eng": 163,
-      "engDelta": "−10 % zur Vorwoche",
+      "reach": 3564,
+      "reachDelta": "−49 % zur Vorwoche",
+      "eng": 114,
+      "engDelta": "−50 % zur Vorwoche",
       "followers": 25,
-      "followersDelta": "+8 diese Woche",
-      "planned": 3
+      "followersDelta": "+6 diese Woche",
+      "planned": 6
     },
     "trend": {
       "labels": [
-        "Di",
         "Mi",
         "Do",
         "Fr",
         "Sa",
         "So",
-        "Mo"
+        "Mo",
+        "Di"
       ],
       "series": [
         {
           "name": "YouTube",
           "values": [
-            221,
             134,
             126,
             145,
             259,
             1154,
-            328
+            328,
+            0
           ]
         },
         {
           "name": "TikTok",
           "values": [
-            517,
             163,
             252,
             239,
             220,
             255,
-            289
+            289,
+            0
           ]
         }
       ]
@@ -4253,6 +4253,36 @@
         "body": "Richtiger Griff beim Bankdrücken für schmerzfreie Handgelenke im Gym. Wie hältst du die Stange?\n#bankdrücken #krafttraining #fitness #technik #muskelaufbau",
         "status": "freigegeben",
         "at": "2026-12-29T20:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-leg-extension-fehler",
+        "title": "Der Leg Extension Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 30.12. 12:30",
+        "body": "Beinstrecker richtig ausführen ohne Knieschmerzen! Wo hattest du bisher das Polster?\n#beinstrecker #gymfails #fitnesstipps #beinトレーニング #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-30T12:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-fehler-beim-schragbankdrucken",
+        "title": "Der Fehler beim Schrägbankdrücken",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 30.12. 17:30",
+        "body": "Schrägbankdrücken Fehler beim Winkel zerstört das Brustwachstum. Welchen Winkel nutzt du bisher im Training?\n#brusttraining #schrägbankdrücken #gymfehler #muskelaufbau #fitnessfakten",
+        "status": "freigegeben",
+        "at": "2026-12-30T17:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-griff-fehler-beim-latziehen",
+        "title": "Der Griff-Fehler beim Latziehen",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 30.12. 20:30",
+        "body": "Schluss mit brennenden Unterarmen beim Latzug! Mach diesen einfachen Griff-Fehler nicht länger. Wie greifst du bei Zugübungen?\n#latzug #rücken #gym #fitness #training",
+        "status": "freigegeben",
+        "at": "2026-12-30T20:30:00+01:00",
         "video": null
       }
     ],
@@ -4376,32 +4406,32 @@
           "posted_at": "2026-12-28T21:31:37.779445+01:00"
         },
         "followers": 13,
-        "followersDelta": "+2 diese Woche",
-        "views7": 2367,
-        "views7Delta": "−40 % zur Vorwoche",
-        "eng7": 18,
-        "eng7Delta": "−36 % zur Vorwoche",
+        "followersDelta": "+1 diese Woche",
+        "views7": 2146,
+        "views7Delta": "−48 % zur Vorwoche",
+        "eng7": 12,
+        "eng7Delta": "−62 % zur Vorwoche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
               "name": "YouTube",
               "values": [
-                221,
                 134,
                 126,
                 145,
                 259,
                 1154,
-                328
+                328,
+                0
               ]
             }
           ]
@@ -4441,32 +4471,32 @@
           "posted_at": "2026-12-27T12:31:52.855190+01:00"
         },
         "followers": 12,
-        "followersDelta": "+6 diese Woche",
-        "views7": 1935,
-        "views7Delta": "−18 % zur Vorwoche",
-        "eng7": 145,
-        "eng7Delta": "−6 % zur Vorwoche",
+        "followersDelta": "+5 diese Woche",
+        "views7": 1418,
+        "views7Delta": "−51 % zur Vorwoche",
+        "eng7": 102,
+        "eng7Delta": "−48 % zur Vorwoche",
         "trend": {
           "labels": [
-            "Di",
             "Mi",
             "Do",
             "Fr",
             "Sa",
             "So",
-            "Mo"
+            "Mo",
+            "Di"
           ],
           "series": [
             {
               "name": "TikTok",
               "values": [
-                517,
                 163,
                 252,
                 239,
                 220,
                 255,
-                289
+                289,
+                0
               ]
             }
           ]
@@ -4496,7 +4526,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-28T21:31+01:00"
+    "updated": "2026-12-29T03:19+01:00"
   },
   "errors": [
     {

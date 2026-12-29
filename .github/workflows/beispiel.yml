@@ -11,6 +11,9 @@ on:
       topic:
         description: "Thema"
         default: "Der Schulterdrücken Fehler"
+      koerper:
+        description: "athletisch = neuer Figurenstil, leer = alter Stil"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -19,6 +22,8 @@ jobs:
     timeout-minutes: 120
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      KOERPER: ${{ inputs.koerper }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

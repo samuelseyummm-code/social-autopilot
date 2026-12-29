@@ -140,6 +140,9 @@ VOICE = os.environ.get('TTS_VOICE', 'Algenib')  # tiefe, raue Erzählerstimme (v
 STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'story')  # 'story' = Zeichentrick-Geschichte
 STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
 STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer', 'athlet', 'mentor', 'charmeur', 'angeber']
+# Neuer Figurenstil (30.12.): muskulöse Körper, leuchtender Muskel, "Falsch gegen richtig". '' = alter Stil
+KOERPER = os.environ.get('KOERPER', '')
+FEHLER = json.load(open(os.path.join(DIR, 'fehler.json'), encoding='utf8'))
 HEROES = ['athlet', 'mentor', 'charmeur']  # Hauptfigur im Wechsel – nie dieselbe zweimal hintereinander
 STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', 'pray', 'phone', 'cheer', 'walk', 'sit', 'pockets', 'hoppla', 'lachen']
 EREIGNISSE, LICHT = ('absturz', 'umfallen', 'schmerz'), ('gefahr', 'spannung', 'sieg')
@@ -163,6 +166,57 @@ def apply_hero(script, hero):
         for c in sc['visual'].get('chars') or []:
             if c.get('who') == 'du':
                 c['who'] = hero
+    return script
+
+
+def vergleich_regel():
+    return ('- FALSCH GEGEN RICHTIG: Feld "vergleich":"<id>" in "visual" zeigt zwei Figuren, die dieselbe Übung gleichzeitig falsch und richtig machen. '
+            'Nimm es bei der AUFLÖSUNG (Szene "payoff") und höchstens einmal kurz danach, NIE vorher (es verrät die Antwort). '
+            'Nur wenn der Fehler im Text GENAU dieser ist, sonst weglassen. Baue das Skript am besten gleich um einen dieser Fehler:\n'
+            + '\n'.join(f'  {k}: {f["uebung"]} – {f["fehler"]} (richtig: {f["richtig"]["text"]})' for k, f in FEHLER.items()) +
+            '\n- Es wird fast durchgehend TRAINIERT: mindestens die Hälfte der Szenen zeigt die Übung, nicht nur Reden.')
+
+
+def vergleich_waehlen(script):
+    """Hat das Skript keinen brauchbaren Vergleich, sucht Gemini den passenden aus der Liste (oder keinen)."""
+    S, thema = script['scenes'], uebung(script)
+    liste = {k: f['fehler'] for k, f in FEHLER.items() if f['uebung'] == thema}
+    if not liste or any(isinstance(sc['visual'].get('vergleich'), str) and sc['visual']['vergleich'] in liste for sc in S[int(len(S) * .55):]):
+        return script
+    try:
+        r = gemini_json(f"""Skript eines Trainingsvideos, Satz für Satz mit Nummer: {json.dumps(dict(enumerate(sc['say'] for sc in S)), ensure_ascii=False)}
+Welcher dieser Fehler ist GENAU der, um den es geht? {json.dumps(liste, ensure_ascii=False)}
+Und in welchem Satz (Nummer ab {int(len(S) * .55)}) wird die Lösung verraten?
+Antworte NUR mit JSON: {{"id":"<Fehler oder null>","satz":<Nummer>}}""", temperature=0.1)
+        if r.get('id') in liste and int(len(S) * .55) <= int(r['satz']) < len(S) - 1:
+            S[int(r['satz'])]['visual']['vergleich'] = r['id']
+            print(f"Vergleich ergänzt: {r['id']} in Szene {r['satz']}", file=sys.stderr)
+    except (Exception, SystemExit) as e:
+        print('  Vergleich nicht ergänzt:', e, file=sys.stderr)
+    return script
+
+
+def vergleiche_bauen(script, hero):
+    """Aus der Fehler-Nummer werden zwei fertige Posen; nur ab der Auflösung, höchstens 2 Szenen, passend zur Übung im Text."""
+    S, thema, n = script['scenes'], uebung(script), 0
+    ab = int(len(S) * .55)  # nie vor der Auflösung zeigen
+    for i, sc in enumerate(S):
+        v = sc['visual']
+        k = v.pop('vergleich', None)
+        if isinstance(k, dict):
+            k = k.get('id')
+        f = FEHLER.get(k) if KOERPER and isinstance(k, str) else None
+        if not f or i < ab or i >= len(S) - 1 or n >= 2 or f['uebung'] != thema:
+            continue
+        basis, bild = posen.specs()[f['uebung']], {'id': k, 'ansicht': f['ansicht']}
+        for seite, wer in (('falsch', 'angeber'), ('richtig', hero or 'athlet')):
+            name = f'vgl_{k}_{seite}'
+            posen.FERTIG[name] = {**basis, **f[seite].get('c', {})}
+            bild[seite] = {'who': wer, 'pose': name, 'muskel': f[seite].get('muskel', basis.get('muskel')), 'text': f[seite]['text']}
+        v['vergleich'], v['overlay'], n = bild, None, n + 1
+        v.pop('ereignis', None)
+        v.pop('licht', None)
+        v['chars'], v['focus'], v['shot'] = [{'who': hero or 'athlet', 'pose': f['uebung'], 'expr': 'happy'}], 0, 'wide'
     return script
 
 
@@ -437,6 +491,7 @@ Regeln:
 - Gesprochene Länge 62–70 Sekunden (165–180 Wörter insgesamt, NICHT kürzer – das Video muss über 60 Sekunden lang sein, aber KEIN Satz Füllstoff: jeder Satz bringt Info, Spannung oder einen Witz), Du-Form, Alltagssprache, kurze Sätze. Baue Spannungsbögen ein: Hook, Problem, 3–5 Schritte/Argumente mit je einem konkreten Beispiel, kurze Wendung, Auflösung. Zwischendurch alle ~15 Sekunden eine neue Mini-Frage oder Überraschung, damit niemand abspringt.
 - Szene 1 = Hook (max. 8 Wörter, unter 2,5 Sekunden): überraschend, widerspricht einer Erwartung oder spricht den Zuschauer direkt an. Das WICHTIGSTE Wort (Problem, Gegenstand oder Ergebnis) kommt in den ersten 3 Wörtern. VERBOTEN als Anfang: "Das ist der Grund", "Du stehst", "Stell dir vor", "Heute", "Viele Leute", "Wusstest du". Danach sofort Spannung halten.
 {DRAMA_GYM if niche == 'gym' and style == 'story' else ''}
+{vergleich_regel() if KOERPER and niche == 'gym' and style == 'story' else ''}
 - ERSTES BILD (die meisten wischen nach 1 Sekunde weg!){' – im Gym IMMER mit "ereignis" statt nur mit Symbol' if niche == 'gym' and style == 'story' else ''}: Szene 1 zeigt SOFORT das Problem oder das Ergebnis groß, NICHT nur eine stehende Figur. Pflicht: ein "ereignis" ODER "overlay" vom Typ "item" (der Gegenstand, um den es geht, mit 1–2 Wörtern, z. B. 👕 "ZU KLEIN") oder "number" (die Schock-Zahl). Pose und Mimik der Figur zeigen das Problem, nicht "stand". Szene 2 hat eine andere Einstellung als Szene 1.
 - 20–26 Szenen (alle 2,5–3,5 Sekunden ein Bildwechsel, nie länger als 5 Sekunden dieselbe Szene). "say" = was gesprochen wird (EIN Satz, höchstens 10 Wörter), "visual" = was man sieht.
 {verse_rule}
@@ -542,7 +597,7 @@ def zeig_uebung(script):
     for i in range(4, len(S) - 1):
         if i in da:
             letzte = i
-        elif i - letzte >= 3 and (i + 1) not in da and len(da) < 7 and setze(i):
+        elif i - letzte >= (2 if KOERPER else 3) and (KOERPER or (i + 1) not in da) and len(da) < (11 if KOERPER else 7) and setze(i):
             da.append(i); letzte = i
     print(f'  Übung „{pose}“ zu sehen in Szene {sorted(x + 1 for x in da)}', file=sys.stderr)
     return script
@@ -958,6 +1013,9 @@ def frame_jpg_big(video, t):
                            '-vf', 'scale=540:-1', '-q:v', '4', '-f', 'image2', '-'], capture_output=True).stdout
 
 
+STIL_HINWEIS = '''ABSICHT, KEIN FEHLER: Orange, grün oder rot leuchtende Muskeln (arbeitender Muskel). Szenen mit "vergleich" sind zwei Felder übereinander: oben "FALSCH", unten "RICHTIG", mit Untertitel in der Mitte; bewerte nur, ob der gezeigte Fehler und die Lösung zum Satz passen.'''
+
+
 def visual_check_story(video, scenes, script, only=None):
     """Regie-Kontrolle: Pakete zu 6 Szenen, je 2 große Bilder (früh + Mitte), feste Fehler-Checkliste,
     Punktzahl je Szene. Alles unter 8/10 bekommt ein verbessertes "visual". only = nur diese Szenen prüfen.
@@ -985,6 +1043,7 @@ Ziel: nahezu fehlerfrei. Im Zweifel ist es ein Fehler. Du bekommst {len(imgs)} B
 in dieser Reihenfolge: {json.dumps(info, ensure_ascii=False)}
 {STORY_CHECKLIST}
 {regie_lehren()}
+{STIL_HINWEIS if KOERPER else ''}
 Erlaubte Werte: loc {STORY_LOCS}, who {STORY_WHO}, pose {STORY_POSES} oder eigene Posen ({posen.liste()}) oder am besten "mach:<bewegung>:<ding>" bzw. "mach:<bewegung>:<ding>><ziel>" (Figur tut es wirklich; Bewegungen: {posen.bau_liste()}; Ding/Ziel: 1 Emoji oder {', '.join(posen.DINGE)}; dann overlay null), expr {STORY_EXPR}, shot wide|medium|close,
 ereignis absturz|umfallen|schmerz oder weglassen, licht gefahr|spannung|sieg oder weglassen, overlay kind bubble|doc|phone|number|choice|countdown|item (item = Gegenstand groß als farbiges Emoji) oder null.
 Gib JEDER Szene eine Punktzahl 1–10 (10 = man versteht den Satz sofort am Bild, nichts stört).
@@ -1051,6 +1110,9 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
         only = set()
         for i, f in fixes.items():
             print(f"Regie-Kontrolle Szene {i}: {f.get('problem', '')}", file=sys.stderr)
+            if best[i][1].get('vergleich'):
+                continue  # fertig gebaute Vergleichs-Szene, die Posen sind geprüft
+            f['visual'].pop('vergleich', None)
             old_ov, new = best[i][1].get('overlay'), f['visual']
             if isinstance(old_ov, dict) and old_ov.get('kind') == 'verse':
                 new['overlay'] = old_ov  # Verstext nie ändern
@@ -1338,6 +1400,8 @@ def main():
         script = beleben(apply_hero(script, hero), a.niche)
         if a.niche == 'gym':
             script = zeig_uebung(script)
+            if KOERPER:
+                script = vergleiche_bauen(vergleich_waehlen(script), hero)
             kurzhantel = any(d.get('emoji') == 'kurzhantel' for d in (posen.specs().get(uebung(script)) or {}).get('dinge', []))
             for sc in script['scenes']:
                 if sc['visual'].get('ereignis') == 'absturz' and (kurzhantel or 'kurzhantel' in sc['say'].lower()):
@@ -1376,7 +1440,7 @@ def main():
         payoff = -1
     if not 2 <= payoff < len(scenes) - 1:
         payoff = round(len(scenes) * 0.75)
-    json.dump({'theme': n['theme'], 'music': track, 'payoff': payoff, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur, 'poses': posen.specs() if style == 'story' else {}, 'halle': HALLEN[len(history()) % len(HALLEN)]},
+    json.dump({'theme': n['theme'], 'music': track, 'payoff': payoff, 'style': style, 'scenes': scenes, 'captions': caps, 'duration': dur, 'poses': posen.specs() if style == 'story' else {}, 'koerper': KOERPER if a.niche == 'gym' else '', 'halle': HALLEN[len(history()) % len(HALLEN)]},
               open(os.path.join(job, 'timeline.json'), 'w', encoding='utf8'), ensure_ascii=False)
 
     cmd = ['node', os.path.join(DIR, 'render_auto.mjs'), job] + (['--no-music'] if a.no_music else [])

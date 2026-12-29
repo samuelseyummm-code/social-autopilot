@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:31+01:00",
+  "generated_at": "2026-12-29T23:09+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1654,
       "views_prev_7d": 2878,
-      "posts": 83
+      "posts": 84
     },
     "instagram": {
       "followers": null,
@@ -2506,6 +2506,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "kniebeuge-fix",
+      "title": "Kniebeuge Fix",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-29T23:09:31.164627+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2588,6 +2601,11 @@
       "hour": 22,
       "avg_views": 4,
       "posts": 2
+    },
+    {
+      "hour": 23,
+      "avg_views": 0,
+      "posts": 1
     }
   ],
   "report": {
@@ -4252,7 +4270,7 @@
       "engDelta": "−40 % zur Vorwoche",
       "followers": 26,
       "followersDelta": "+7 diese Woche",
-      "planned": 2
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4346,6 +4364,16 @@
     ],
     "approvals": [],
     "scheduled": [
+      {
+        "id": "kniebeuge-fix",
+        "title": "Kniebeuge Fix",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Mi 30.12. 12:30",
+        "body": "Kniebeuge Technik verbessern und nie wieder nach vorne kippen. Welchen Fehler machst du im Gym noch?\n#kniebeuge #gym #fitness #krafttraining #muskelaufbau",
+        "status": "freigegeben",
+        "at": "2026-12-30T12:30:00+01:00",
+        "video": null
+      },
       {
         "id": "der-fehler-beim-schragbankdrucken",
         "title": "Der Fehler beim Schrägbankdrücken",
@@ -4607,7 +4635,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-29T21:31+01:00"
+    "updated": "2026-12-29T23:09+01:00"
   },
   "errors": [
     {

@@ -196,6 +196,28 @@ Antworte NUR mit JSON: {{"id":"<Fehler oder null>","satz":<Nummer>}}""", tempera
     return script
 
 
+def uebung_faerben(scenes, thema):
+    """Neuer Stil: Bis zur Auflösung wird die Übung FALSCH gemacht (Muskel rot), danach richtig (grün). Fremde Hantel-Posen werden zur Übung des Videos."""
+    v0 = next((i for i, sc in enumerate(scenes) if sc['visual'].get('vergleich')), None)
+    if not KOERPER or not thema:
+        return scenes
+    k = scenes[v0]['visual']['vergleich']['id'] if v0 is not None else None
+    for i, sc in enumerate(scenes):
+        if sc['visual'].get('vergleich'):
+            continue
+        for c in sc['visual'].get('chars', []):
+            if c['pose'] not in (thema, 'lift', 'curl') and not str(c['pose']).startswith('vgl_'):
+                continue
+            c.pop('muskel', None); c.pop('art', None)
+            c['pose'] = thema
+            if k is None:
+                continue
+            seite = 'falsch' if i < v0 or c['who'] == 'angeber' else 'richtig'
+            c['pose'], f = f'vgl_{k}_{seite}', FEHLER[k][seite]
+            c['muskel'], c['art'] = f.get('muskel', posen.specs()[thema].get('muskel')), 'falsch' if seite == 'falsch' else 'gut'
+    return scenes
+
+
 def vergleiche_bauen(script, hero):
     """Aus der Fehler-Nummer werden zwei fertige Posen; nur ab der Auflösung, höchstens 2 Szenen, passend zur Übung im Text."""
     S, thema, n = script['scenes'], uebung(script), 0
@@ -1089,6 +1111,7 @@ def regie(cmd, job, scenes, script, niche, hero, werkstatt):
 
     def rendern():
         scenes[-1]['visual'] = schlussbild(scenes[0]['visual'])  # Loop: Schlussbild = Hook-Bild
+        uebung_faerben(scenes, uebung(script) if niche == 'gym' else None)
         tl = json.load(open(tl_path, encoding='utf8'))
         tl['scenes'], tl['poses'] = scenes, posen.specs()
         json.dump(tl, open(tl_path, 'w', encoding='utf8'), ensure_ascii=False)
@@ -1402,6 +1425,7 @@ def main():
             script = zeig_uebung(script)
             if KOERPER:
                 script = vergleiche_bauen(vergleich_waehlen(script), hero)
+                uebung_faerben(script['scenes'], uebung(script))
             kurzhantel = any(d.get('emoji') == 'kurzhantel' for d in (posen.specs().get(uebung(script)) or {}).get('dinge', []))
             for sc in script['scenes']:
                 if sc['visual'].get('ereignis') == 'absturz' and (kurzhantel or 'kurzhantel' in sc['say'].lower()):

@@ -91,13 +91,16 @@ def netz() -> list[dict]:
     if os.environ.get("GROQ_API_KEY"):
         try:
             d = _post("https://api.groq.com/openai/v1/chat/completions",
-                      {"model": "groq/compound", "messages": [{"role": "user", "content": FRAGE.format(wo="TikTok, Instagram und Reddit")}]},
+                      {"model": "openai/gpt-oss-120b", "tools": [{"type": "browser_search"}], "tool_choice": "required", "reasoning_effort": "low",
+                       "messages": [{"role": "user", "content": FRAGE.format(wo="TikTok, Instagram und Reddit")}]},
                       {"Authorization": "Bearer " + os.environ["GROQ_API_KEY"].strip()})
             m = d["choices"][0]["message"]
             f = _zeilen(m.get("content") or "", "Netz")
             print(f"[ideen] Netz über Groq: {len(f)} Themen, gesucht: {bool(m.get('executed_tools'))}", flush=True)
             if f and m.get("executed_tools"):
                 return f
+        except urllib.error.HTTPError as e:
+            print(f"[ideen] Netz über Groq fällt aus: {e.code} {e.read().decode()[:300]}", flush=True)
         except Exception as e:  # noqa: BLE001
             print(f"[ideen] Netz über Groq fällt aus: {str(e)[:150]}", flush=True)
     for model in ("gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"):

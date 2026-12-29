@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:20+01:00",
+  "generated_at": "2026-12-29T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1654,
       "views_prev_7d": 2878,
-      "posts": 82
+      "posts": 83
     },
     "instagram": {
       "followers": null,
@@ -2467,6 +2467,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-griff-fehler-beim-latziehen",
+      "title": "Der Griff-Fehler beim Latziehen",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-29T15:31:41.437162+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2517,8 +2530,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 76,
-      "posts": 25
+      "avg_views": 74,
+      "posts": 26
     },
     {
       "hour": 18,
@@ -4593,7 +4606,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-29T14:20+01:00"
+    "updated": "2026-12-29T15:31+01:00"
   },
   "errors": [
     {

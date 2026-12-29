@@ -5,8 +5,8 @@ from pathlib import Path
 import yaml
 os.environ.setdefault('GEMINI_API_KEY', 'nicht-gebraucht')
 W = Path(__file__).resolve().parent.parent
-sys.path[:0] = [str(W), str(W / 'generator')]
-from src import drive
+sys.path[:0] = [str(W), str(W / 'src'), str(W / 'generator')]
+import drive
 import make_video
 
 ids = [x for x in (sys.argv[1] if len(sys.argv) > 1 else '').split(',') if x]

@@ -86,6 +86,9 @@ def yaml_q(s: str) -> str:
 def make_one(posts: list, when: str) -> bool:
     niche = pick_niche(posts)
     hints = learn.hints_for(niche)
+    if niche == "gym" and not os.environ.get("TOPIC"):
+        import ideen
+        hints = " ".join(x for x in (hints, ideen.hinweise()) if x)
     print(f"[bot] Neues {niche}-Video für {when}" + (f" | Hinweise: {hints[:200]}" if hints else ""), flush=True)
 
     out = ROOT / "tmp" / "gen"

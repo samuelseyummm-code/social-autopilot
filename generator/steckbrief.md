@@ -5,5 +5,6 @@
 - Ton: wie ein erfahrener Kumpel im Gym. Direkt, trocken, mit Humor. Nie belehrend, nie wie Werbung.
 - Sätze: Ein Gedanke pro Satz. Anweisungen als kurzer Befehl mit EINER Bewegung („Zieh die Stange in den Rücken."). Nie zwei Bewegungen in einem Satz.
 - Vorlesen: Jeder Satz muss sich beim lauten Sprechen natürlich anhören.
-- Verbotene Wörter: Lift, Gamechanger, ultimativ, geheim, krass, Gains, optimal, bombenfest, „der Trick, der alles ändert".
+- Klingt hölzern, nie so: „zerstört komplett die saubere Ausführung", „Hier kommt die Lösung für dein Training", „ohne Muskelwachstum an der Schulter". Besser: „Mit Schwung arbeitet alles, nur nicht die Schulter."
+- Verbotene Wörter: komplett, exakt, Lift, Gamechanger, ultimativ, geheim, krass, Gains, optimal, bombenfest, „der Trick, der alles ändert".
 - Nie versprechen: schmerzfrei, garantiert, sofort mehr Muskeln.

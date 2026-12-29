@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T11:01+01:00",
+  "generated_at": "2026-12-29T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 2341,
       "views_prev_7d": 4113,
-      "posts": 91
+      "posts": 92
     },
     "tiktok": {
       "followers": 12,
       "followers_7d": 5,
       "views_7d": 1598,
       "views_prev_7d": 2878,
-      "posts": 81
+      "posts": 82
     },
     "instagram": {
       "followers": null,
@@ -2441,6 +2441,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-entscheidungen",
+      "title": "Die Last der Entscheidungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/JRUh4dorPTQ",
+      "remote_id": "JRUh4dorPTQ",
+      "posted_at": "2026-12-29T12:31:41.882336+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-fehler-beim-schragbankdrucken",
+      "title": "Der Fehler beim Schrägbankdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-29T12:31:41.882336+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2476,8 +2502,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 135,
-      "posts": 31
+      "avg_views": 127,
+      "posts": 33
     },
     {
       "hour": 13,
@@ -4182,7 +4208,7 @@
       "engDelta": "−41 % zur Vorwoche",
       "followers": 26,
       "followersDelta": "+7 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4276,16 +4302,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "die-last-der-entscheidungen",
-        "title": "Die Last der Entscheidungen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 29.12. 12:30",
-        "body": "Wie triffst du wichtige Entscheidungen, wenn du Angst vor Fehlern hast? Schreib es in die Kommentare.\n#glaube #vertrauen #zweifel #hoffnung #alltag",
-        "status": "freigegeben",
-        "at": "2026-12-29T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "harte-kekse-retten",
         "title": "Harte Kekse retten",
@@ -4448,13 +4464,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Langhantel-Rudern Fehler",
-          "views": 99,
-          "likes": 1,
+          "title": "Die Last der Entscheidungen",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/a7-iQz1oOdU",
-          "posted_at": "2026-12-28T21:31:37.779445+01:00"
+          "url": "https://youtu.be/JRUh4dorPTQ",
+          "posted_at": "2026-12-29T12:31:41.882336+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4577,7 +4593,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-29T11:01+01:00"
+    "updated": "2026-12-29T12:31+01:00"
   },
   "errors": [
     {

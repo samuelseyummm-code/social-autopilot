@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T17:01+01:00",
+  "generated_at": "2026-12-29T17:45+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 2362,
       "views_prev_7d": 4113,
-      "posts": 92
+      "posts": 93
     },
     "tiktok": {
       "followers": 12,
@@ -2480,6 +2480,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "harte-kekse-retten",
+      "title": "Harte Kekse retten",
+      "platform": "youtube",
+      "url": "https://youtu.be/ElMhPRUGLG4",
+      "remote_id": "ElMhPRUGLG4",
+      "posted_at": "2026-12-29T17:45:00.901643+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2532,6 +2545,11 @@
       "hour": 15,
       "avg_views": 74,
       "posts": 26
+    },
+    {
+      "hour": 17,
+      "avg_views": 0,
+      "posts": 1
     },
     {
       "hour": 18,
@@ -4221,7 +4239,7 @@
       "engDelta": "−40 % zur Vorwoche",
       "followers": 26,
       "followersDelta": "+7 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -4315,16 +4333,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "harte-kekse-retten",
-        "title": "Harte Kekse retten",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Di 29.12. 17:30",
-        "body": "Wie du harte Kekse mit einem einfachen Apfel blitzschnell wieder weich machst. Kanntest du diesen cleveren Haushaltstrick schon?\n#lifehack #küche #haushalt #essen #trick",
-        "status": "freigegeben",
-        "at": "2026-12-29T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-griff-fehler-beim-bankdrucken",
         "title": "Der Griff-Fehler beim Bankdrücken",
@@ -4477,13 +4485,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Die Last der Entscheidungen",
-          "views": 1,
+          "title": "Harte Kekse retten",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/JRUh4dorPTQ",
-          "posted_at": "2026-12-29T12:31:41.882336+01:00"
+          "url": "https://youtu.be/ElMhPRUGLG4",
+          "posted_at": "2026-12-29T17:45:00.901643+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4606,7 +4614,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-29T17:01+01:00"
+    "updated": "2026-12-29T17:45+01:00"
   },
   "errors": [
     {

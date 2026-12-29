@@ -34,7 +34,7 @@ def clean_hashtags(raw: list) -> list[str]:
     for item in raw:
         for t in re.findall(r"[\wäöüÄÖÜß]+", str(item)):
             tag = "#" + t.lower()
-            if 3 <= len(tag) <= 30 and tag not in out:
+            if 3 <= len(tag) <= 30 and tag not in out and re.fullmatch(r"#[a-z0-9_äöüß]+", tag):  # keine fremden Schriften
                 out.append(tag)
     return out[:6]
 

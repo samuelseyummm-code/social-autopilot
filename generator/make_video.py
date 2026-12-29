@@ -448,7 +448,8 @@ Hashtags: 5 Stück, jeder als eigener Eintrag, ein Wort ohne Leerzeichen, nur ec
     return gemini_json(prompt)
 
 
-DRAMA_GYM = """- DRAMATURGIE (Skills viral-hooks + viral-short-form + story-loop; WICHTIGER als alles andere außer Fakten):
+DRAMA_GYM = """- ÜBUNG: Geht es um eine Übung, dann NUR um eine von diesen (nur dafür gibt es Animationen): Bankdrücken (flach), Schulterdrücken, Kniebeuge, Kreuzheben, Klimmzug, Latzug, Seitheben, Bizepscurl, Dips. Themen ohne Übung (Pausen, Schlaf, Protein, Trainingsplan) sind auch erlaubt.
+- DRAMATURGIE (Skills viral-hooks + viral-short-form + story-loop; WICHTIGER als alles andere außer Fakten):
   Neugier entsteht beim WARTEN auf die Antwort, nicht bei der Antwort. Deshalb ist jedes Video eine kleine Geschichte mit Einsatz:
   1) KNALL (Szene 1): mitten im Missgeschick starten, "ereignis" Pflicht. Der Satz nennt konkret, was gerade schiefgeht – kein Thema, keine Frage nach dem Muster "Machst du auch …?". Gut: "Die Hantel kracht runter – 3. Mal diese Woche."
   2) EINSATZ (Szene 2–4): Was steht auf dem Spiel? Eine Wette, ein Gegner ("angeber"), eine Blamage oder ein Zeitlimit. Dabei sieht man SOFORT die Übung, um die es geht (passende Pose, nicht nur reden). Über Technik wird nie nur geredet: Fehler und Lösung werden an der Übung GEZEIGT.
@@ -464,6 +465,11 @@ DRAMA_GYM = """- DRAMATURGIE (Skills viral-hooks + viral-short-form + story-loop
 VERBOTEN_START = ('das ist der grund', 'du stehst', 'stell dir vor', 'heute', 'viele leute', 'wusstest du', 'machst du', 'kennst du')
 
 
+# Geräte/Übungen, für die es (noch) keine Bewegung gibt: Dann würde nur darüber geredet oder die falsche Übung gezeigt
+NICHT_ZEIGBAR = re.compile(r'schr(ä|ae)g|leg.?extension|beinstreck|beinbeug|leg.?curl|beinpresse|leg.?press|t-?bar|rudern|trizeps|pushdown|butterfly|fliegende|crossover|hip.?thrust|ausfallschritt|lunge|wadenheb|face.?pull|plank|liegest(ü|ue)tz|crunch|bulgarian', re.I)
+ZEIGBAR = 'Bankdrücken (flach), Schulterdrücken, Kniebeuge, Kreuzheben, Klimmzug, Latzug, Seitheben, Bizepscurl, Dips'
+
+
 def langweilig(script):
     """Harte Spannungs-Regeln fürs Gym: gibt die Gründe zurück, warum ein Skript langweilig wäre."""
     S, g = script['scenes'], []
@@ -473,6 +479,8 @@ def langweilig(script):
         g.append('Szene 1 hat kein "ereignis" – in den ersten 3 Sekunden passiert nichts')
     if len(S[0]['say'].split()) > 10 or start.startswith(VERBOTEN_START):
         g.append('Szene 1 ist zu lang oder beginnt mit einer verbotenen Floskel')
+    if NICHT_ZEIGBAR.search(str(script.get('title', ''))):
+        g.insert(0, f'diese Übung kann das Video nicht zeigen – nimm genau eine von: {ZEIGBAR}')
     if len(ev) < 3:
         g.append(f'nur {len(ev)} "ereignis" im ganzen Video, es müssen 3–5 sein (auch die falsche Fährte scheitert sichtbar)')
     if sum(len(sc['visual'].get('chars') or []) > 1 or any(c.get('who') in ('angeber', 'freund', 'trainer') for c in sc['visual'].get('chars') or [] if isinstance(c, dict)) for sc in S) < 3:
@@ -707,13 +715,14 @@ def review(niche, script):
 3) theologisch unpassende Deutung eines Bibelverses (der Verstext selbst ist korrekt und darf nicht beanstandet werden),
 4) erfundene Belege: Studien, Umfragen, Experten, Institute, Prozentwerte oder genaue Messwerte, die nicht allgemein bekannt und sicher belegt sind – auch in den Einblendungen (doc, number),
 4b) INNERE WIDERSPRÜCHE: Beschreibt der Text als FEHLER dieselbe Technik, die er am Ende als LÖSUNG empfiehlt (z. B. "Daumen nach oben" falsch, aber "leichte Außenrotation" richtig – das ist dasselbe)? Schreibe für dich Fehler und Lösung in je einem Satz auf und vergleiche sie Bewegung für Bewegung. Passt der letzte Satz logisch zum ersten?
+4a) Erklärt der Text Hebel, Winkel oder Kräfte, muss die Physik stimmen (Beispiel: Ein Polster näher am Fuß macht den Hebel LÄNGER, nicht kürzer).
 4c) Übertreibungen, die wörtlich falsch sind ("reißt dir die Schulter ab", "zerstört den Muskel") und erfundene Zahlen in Einblendungen ("3 Monate verschwendet"),
 5) einen schwachen Hook in Szene 1 (macht nicht neugierig),
 6) den letzten Satz: Er soll in den Hook übergehen (Loop) und darf KEIN Abschied/Speichern/Folgen enthalten. Ein nur thematischer Übergang ist in Ordnung. Ein offener Schluss ("…, denn:", "…, weil") ist ABSICHT und KEIN Fehler – er wird durch den Hook vollendet.
 Die Rahmenhandlung ist erfunden und das ist ERLAUBT (Wette, Angeber, herunterfallende Hantel, Comic-Sturz, Kilo-Angaben der Figur) – prüfe nur die Trainings-Aussagen.
 Nenne nur echte Fehler, keine Geschmacksfragen. Ob ein Bild zum Satz passt, prüft später jemand anderes – das ist hier KEIN Grund.
 Skript: {json.dumps(script, ensure_ascii=False)}
-Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 samt 4b und 4c oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
+Antworte NUR mit JSON: {{"ok": true/false, "problems": ["<was genau falsch ist und wie es richtig heißt>"]}}  (ok=false nur bei Punkt 1–5 samt 4a, 4b und 4c oder einem Abschied/Folgen-Aufruf im letzten Satz)"""
     r = gemini_json(prompt, temperature=0.2)
     return r if isinstance(r, dict) else {'ok': False, 'problems': ['Prüfung unlesbar']}
 
@@ -1246,7 +1255,7 @@ def main():
                 print('  zu lang, neuer Versuch', file=sys.stderr)
                 continue
             fad = langweilig(script) if a.niche == 'gym' and style == 'story' else []
-            if fad and zu_fad < 3 and time.time() - t_start < SCRIPT_BUDGET:  # höchstens 3-mal zurückschicken, danach hilft aufpeppen()
+            if fad and (zu_fad < 3 or 'nicht zeigen' in fad[0]) and time.time() - t_start < SCRIPT_BUDGET:  # höchstens 3-mal zurückschicken, danach hilft aufpeppen()
                 zu_fad += 1
                 feedback = 'Zu langweilig! ' + '; '.join(fad) + '. Halte die DRAMATURGIE genau ein.'
                 print('  zu langweilig:', '; '.join(fad), file=sys.stderr)

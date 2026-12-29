@@ -80,6 +80,11 @@
       "datum": "2026-12-28",
       "fehler": "Testvideo Seitheben: Text beschrieb Kurzhanteln, im Bild fiel eine Langhantel; die Übung kam erst nach 42 Sekunden; Figur stand in 10 von 21 Szenen nur redend da.",
       "regel": "Gerät im Bild = Gerät im Satz (Fehler 1). Übung früh und regelmäßig in Bewegung zeigen, höchstens 5 reine Rede-Szenen (Fehler 8)."
+    },
+    {
+      "datum": "2026-12-29",
+      "fehler": "Leg Extension: Es gibt keine Beinstrecker-Animation, deshalb redete die Figur nur oder machte Schulterdrücken. Schrägbank: die Bank war flach gezeichnet.",
+      "regel": "Zeigt das Bild eine andere Übung oder ein anderes Gerät als der Satz, höchstens 4 Punkte (Fehler 2)."
     }
   ]
 }

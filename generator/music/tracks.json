@@ -4,7 +4,32 @@
       "key": "trap",
       "file": "solarflex-banger-trap-beat-trap-music-639961.mp3",
       "default": true,
-      "wann": "harter, treibender Trap: alle Gym-Videos (vom Nutzer ausgesucht am 29.12.2026)"
+      "wann": "treibender Trap: Technikfehler, Übungen richtig machen, Erklärvideos"
+    },
+    {
+      "key": "brachial",
+      "file": "poulj-revenant-469432.mp3",
+      "wann": "brachialer Rage-Trap: schwere Gewichte, Rekordversuche, Kraft, Wettkampf"
+    },
+    {
+      "key": "aggressiv",
+      "file": "poulj-smoke-and-mirrors-626456.mp3",
+      "wann": "aggressiv, Phonk-ähnlich: Mythen, Lügen, harte Wahrheiten, Ausreden"
+    },
+    {
+      "key": "hart",
+      "file": "poulj-soul-breaker-616944.mp3",
+      "wann": "hart, schwer: letzter Satz, Schmerz, Durchhalten, Disziplin"
+    },
+    {
+      "key": "dunkel",
+      "file": "poulj-nightfall-465091.mp3",
+      "wann": "dunkler Trap mit Gitarre: Rückschläge, Verletzung, Comeback, ernste Geschichten"
+    },
+    {
+      "key": "spannung",
+      "file": "poulj-enigma-495014.mp3",
+      "wann": "dunkel, geheimnisvoll: Körper-Wissen, 'das weiß fast keiner', Ernährung, Schlaf"
     }
   ],
   "lifehack": [

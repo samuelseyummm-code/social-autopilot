@@ -6,8 +6,18 @@ Lizenz: Pixabay Content License (kostenlos, auch monetarisiert, keine Namensnenn
 | Bereich | Titel | Künstler | Länge | Geprüft | Link |
 |---|---|---|---|---|---|
 | gym | Banger Trap Beat - Trap Music | SolarFLEX | 1:21 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-banger-trap-beat-trap-music-639961/ |
+| gym | Revenant | poulj | 2:22 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-revenant-469432/ |
+| gym | Smoke and Mirrors | poulj | 2:02 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/dubstep-smoke-and-mirrors-626456/ |
+| gym | Soul breaker | poulj | 2:13 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-soul-breaker-616944/ |
+| gym | Nightfall | poulj | 2:03 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-nightfall-465091/ |
+| gym | Enigma | poulj | 2:04 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-enigma-495014/ |
 
 Nur Tracks ohne "Content ID Registered" nehmen (diese Markierung hatten "Up From Ash" und "Phonk", die Sperren vom Dezember). Die Markierung kann sich ändern.
+Die Markierung allein reicht nicht: Auch den Künstler prüfen (wie viele seiner Songs angemeldet sind, Kommentare über Ansprüche).
+poulj: 92 Songs geprüft, 0 angemeldet; ein Nutzer berichtet bei "Journey Inward" (nicht benutzt) von einem Hinweis.
+Gemieden: Sub_Clair, moodmode-studio (melden fast alles an), Kulakovka, prettyjohn1, BombinSound, AtlasAudio (Hinweise auf Ansprüche trotz fehlender Markierung).
+SolarFLEX meldet viele Songs an (33 von 37), "Banger Trap Beat" am 29.12.2026 nicht: im Auge behalten.
+Die poulj-Songs sind gekürzt (Start kurz vor dem Drop) und in der Lautstärke angeglichen.
 
 ## Selbst erzeugt (bei gym nur noch Reserve, falls der Tresor nicht lädt)
 Alle Tracks dieser Tabelle sind selbst erzeugt (Skript tools/musik_erzeugen.py, 2026-12-21).

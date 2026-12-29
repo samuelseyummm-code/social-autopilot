@@ -1,0 +1,40 @@
+name: KI-Test (welche Modelle sind gratis erreichbar)
+on: { workflow_dispatch: {} }
+permissions: { contents: read, models: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, urllib.parse
+          def call(url, data=None, head=None):
+              r = urllib.request.Request(url, data=json.dumps(data).encode() if isinstance(data, dict) else data, headers=head or {})
+              try:
+                  with urllib.request.urlopen(r, timeout=90) as x: return x.status, x.read().decode()
+              except urllib.error.HTTPError as e: return e.code, e.read().decode()[:400]
+              except Exception as e: return 0, str(e)[:200]
+          h = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Content-Type': 'application/json', 'Accept': 'application/vnd.github+json'}
+          s, b = call('https://models.github.ai/catalog/models', head=h)
+          ids = [m['id'] for m in json.loads(b)] if s == 200 else []
+          print('KATALOG', s, ids or b[:300])
+          want = [i for i in ids if any(k in i for k in ('gpt-4.1', 'gpt-5', 'gpt-6', 'grok', 'claude'))] or ['openai/gpt-4.1', 'xai/grok-3']
+          for m in want[:14]:
+              s, b = call('https://models.github.ai/inference/chat/completions', {'model': m, 'messages': [{'role': 'user', 'content': 'Antworte nur mit: ok'}]}, h)
+              print('MODELL', m, s, (json.loads(b)['choices'][0]['message']['content'] if s == 200 else b)[:200])
+          tok = urllib.parse.urlencode({'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET'], 'refresh_token': os.environ['YT_REFRESH_TOKEN'], 'grant_type': 'refresh_token'}).encode()
+          s, b = call('https://oauth2.googleapis.com/token', tok)
+          t = json.loads(b) if s == 200 else {}
+          print('YT-RECHTE', s, t.get('scope'))
+          if t:
+              q = urllib.parse.urlencode({'part': 'snippet', 'q': 'Kniebeuge Fehler', 'type': 'video', 'videoDuration': 'short', 'order': 'viewCount', 'maxResults': 3, 'relevanceLanguage': 'de'})
+              s, b = call('https://www.googleapis.com/youtube/v3/search?' + q, head={'Authorization': 'Bearer ' + t['access_token']})
+              print('YT-SUCHE', s, [i['snippet']['title'] for i in json.loads(b)['items']] if s == 200 else b[:300])
+          PY

@@ -80,7 +80,7 @@ def _post(url: str, body: dict, head: dict) -> dict:
 
 def _zeilen(text: str, quelle: str) -> list[dict]:
     out = []
-    for thema, warum in re.findall(r"IDEE:\**\s*(.+?)\s*\|\s*\**WARUM:\**\s*(.+)", text):
+    for thema, warum in re.findall(r"IDEE:\**\s*(.+?)\s*\|\s*\**WARUM:\**\s*([^|\n]+)", text):
         if not UNPASSEND.search(thema):
             out.append({"quelle": quelle, "thema": re.sub(r"\[[\d, ]+\]|\*", "", thema)[:110], "warum": re.sub(r"\[[\d, ]+\]|\*", "", warum)[:140]})
     return out[:6]

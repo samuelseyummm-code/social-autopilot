@@ -99,6 +99,7 @@ def netz() -> list[dict]:
             print(f"[ideen] Netz über Groq: {len(f)} Themen, gesucht: {bool(m.get('executed_tools'))}", flush=True)
             if f and m.get("executed_tools"):
                 return f
+            print("[ideen] Groq-Antwort: " + re.sub(r"\s+", " ", m.get("content") or "")[:700], flush=True)
         except urllib.error.HTTPError as e:
             print(f"[ideen] Netz über Groq fällt aus: {e.code} {e.read().decode()[:300]}", flush=True)
         except Exception as e:  # noqa: BLE001

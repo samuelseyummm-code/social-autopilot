@@ -88,7 +88,7 @@ def _zeilen(text: str, quelle: str) -> list[dict]:
 
 def netz() -> list[dict]:
     """TikTok/Instagram/Reddit über die Google-Suche von Gemini (Gratis-Kontingent)."""
-    for model in ("gemini-2.5-flash-lite", "gemini-2.5-flash"):
+    for model in ("gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"):
         try:
             d = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                       {"contents": [{"parts": [{"text": FRAGE.format(wo="TikTok, Instagram und Reddit")}]}], "tools": [{"google_search": {}}]},
@@ -100,7 +100,7 @@ def netz() -> list[dict]:
             if f and belege:  # ohne echte Suchtreffer wäre es geraten
                 return f
         except urllib.error.HTTPError as e:
-            print(f"[ideen] Netz über {model} fällt aus: {e.code} {e.read().decode()[:160]}", flush=True)
+            print(f"[ideen] Netz über {model} fällt aus: {e.code} {re.sub(r'\s+', ' ', e.read().decode())[:900]}", flush=True)
         except Exception as e:  # noqa: BLE001
             print(f"[ideen] Netz über {model} fällt aus: {type(e).__name__}", flush=True)
     return []

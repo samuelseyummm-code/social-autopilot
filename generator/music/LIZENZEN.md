@@ -1,9 +1,19 @@
 # Musik – Quellen und Lizenzen
 
-Alle Tracks sind selbst erzeugt (Skript tools/musik_erzeugen.py, 2026-12-21).
+## Pixabay (vom Nutzer ausgesucht, nur verschlüsselt im Repo, siehe src/musik_tresor.py)
+Lizenz: Pixabay Content License (kostenlos, auch monetarisiert, keine Namensnennung nötig, keine offene Weitergabe der Datei).
+
+| Bereich | Titel | Künstler | Länge | Geprüft | Link |
+|---|---|---|---|---|---|
+| gym | Banger Trap Beat - Trap Music | SolarFLEX | 1:21 | 29.12.2026: nicht "Content ID Registered", nicht KI-generiert | https://pixabay.com/music/trap-banger-trap-beat-trap-music-639961/ |
+
+Nur Tracks ohne "Content ID Registered" nehmen (diese Markierung hatten "Up From Ash" und "Phonk", die Sperren vom Dezember). Die Markierung kann sich ändern.
+
+## Selbst erzeugt (bei gym nur noch Reserve, falls der Tresor nicht lädt)
+Alle Tracks dieser Tabelle sind selbst erzeugt (Skript tools/musik_erzeugen.py, 2026-12-21).
 Eigene Melodien und Akkordfolgen; nur Tempo, Tonart und Stimmung sind an Vorbildern orientiert.
 Sie stehen in keiner Content-ID-Datenbank, also keine Urheberrechts-Sperren.
-Die Pixabay-Tracks wurden entfernt, weil sie Sperren ausgelöst haben.
+Die alten Pixabay-Tracks wurden am 21.12. entfernt, weil sie Sperren ausgelöst haben.
 
 | Bereich | Datei | Stil |
 |---|---|---|

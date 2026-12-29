@@ -61,6 +61,8 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small-v1
+      - name: Lizenzierte Musik entschlüsseln
+        run: python src/musik_tresor.py laden || echo "::warning::Musik-Tresor nicht geladen, nutze Reserve-Musik"
       - name: Video erstellen und einplanen
         run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python src/daily_video.py
       - name: Speichern

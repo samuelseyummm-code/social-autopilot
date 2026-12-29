@@ -40,6 +40,12 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small-v1
+      - name: Lizenzierte Musik entschlüsseln
+        run: python src/musik_tresor.py laden || echo "::warning::Musik-Tresor nicht geladen, nutze Reserve-Musik"
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
       - name: Video bauen
         run: CHROME_PATH="$(command -v google-chrome || command -v chromium)" python generator/make_video.py "${{ inputs.niche }}" --topic "${{ inputs.topic }}" --style "${{ inputs.style }}"
       - name: Standbilder

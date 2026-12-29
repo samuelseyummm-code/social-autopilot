@@ -18,6 +18,11 @@ jobs:
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt && pip install -q numpy soundfile demucs torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: python src/musik_tresor.py laden
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
       - run: python tools/musik_tauschen.py
         env:
           IDS: ${{ inputs.ids }}

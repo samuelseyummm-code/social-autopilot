@@ -202,7 +202,7 @@ function solvePose(c, t, l = 9) {
   const h = (a, b, sd) => { const x = mix(a[0], b && b[0]), y = mix(a[1], b && b[1]) + zitter, e = frei ? einnehmen(l, sd > 0 ? .04 : .1, .42) : 1, bogen = frei ? Math.sin(Math.PI * clamp(e)) * 5 * sd : 0; return { x: (lerp(sd * 22, x, .55 + .45 * e) + bogen) * U, y: -lerp(36, y, .55 + .45 * e) * U }; };
   const low = { knien: 165, sitzen: 60 }[c.beine] || 0;
   const ath = ATHL() && STEHT(c), extra = ath && c.tief2 > 4 ? q * 58 : 0;
-  return { c, t, l, legs: c.beine || 'stehen', drop: low + mix(c.tief || 0, c.tief2) * U + extra - (ath ? HOCH : 0), lean: mix(c.neigung || 0, c.neigung2) * Math.PI / 180, hand: { 1: h(c.hand_r, c.hand_r2, 1), [-1]: h(c.hand_l, c.hand_l2, -1) }, last, q, hoch: mix(c.hoch || 0, c.hoch2) * U, vor: mix(c.vor || 0, c.vor2), knie: mix(c.knie || 0, c.knie2) * U };
+  return { c, t, l, legs: c.beine || 'stehen', drop: low + mix(c.tief || 0, c.tief2) * U + extra - (ath ? HOCH : ATHL() && c.geraet === 'stange' ? 90 : 0), lean: mix(c.neigung || 0, c.neigung2) * Math.PI / 180, hand: { 1: h(c.hand_r, c.hand_r2, 1), [-1]: h(c.hand_l, c.hand_l2, -1) }, last, q, hoch: mix(c.hoch || 0, c.hoch2) * U, vor: mix(c.vor || 0, c.vor2), knie: mix(c.knie || 0, c.knie2) * U };
 }
 function limb(g, x1, y1, x2, y2, w, col, ext = 15) { g.save(); g.translate(x1, y1); g.rotate(Math.atan2(-(x2 - x1), y2 - y1)); g.fillStyle = col; rr(g, -w / 2, 0, w, Math.hypot(x2 - x1, y2 - y1) + ext, Math.min(w / 2, 34)); g.fill(); g.stroke(); g.restore(); }
 function joint(ax, ay, bx, by, l1, l2, better) { // Gelenk zwischen a und b; Ziel wird auf erreichbare Länge begrenzt
@@ -345,7 +345,7 @@ function vergleich(v, l, dur, t) { const V = v.vergleich, [s, fy] = ANSICHT[V.an
     const q = ctx.createRadialGradient(540, y0 + 470, 80, 540, y0 + 470, 640); q.addColorStop(0, 'rgba(255,255,255,.12)'); q.addColorStop(1, 'rgba(0,0,0,.24)'); ctx.fillStyle = q; ctx.fillRect(0, y0, W, 960);
     ctx.translate((1 - ein) * (i ? 1 : -1) * 900, 0); ctx.fillStyle = 'rgba(0,0,0,.3)'; ctx.beginPath(); ctx.ellipse(540, y0 + fy, 200 * s, 28 * s, 0, 0, 7); ctx.fill();
     person(F.who, 540, y0 + fy, s, t, { pose: F.pose, expr: i ? 'happy' : 'worried', gleich: true, l: 9, mu });
-    schildV(40, y0 + (i ? 150 : 112), i ? 'RICHTIG' : 'FALSCH', i); hinweisV(y0 + (i ? 150 : 112), F.text, mu.ort, i ? '#0c8f47' : '#d42a32', sm(prog(l, .45 + i * .2, .8 + i * .2))); ctx.restore(); }
+    schildV(40, y0 + (i ? 124 : 112), i ? 'RICHTIG' : 'FALSCH', i); hinweisV(y0 + (i ? 124 : 112), F.text, mu.ort, i ? '#0c8f47' : '#d42a32', sm(prog(l, .45 + i * .2, .8 + i * .2))); ctx.restore(); }
   ctx.fillStyle = OL; ctx.fillRect(0, 949, W, 22); ctx.fillStyle = '#fff'; ctx.fillRect(0, 955, W, 10); }
 function person(id, x, y, s, t, o) {
   const ath = ATHL(), l = o.l ?? 9, C0 = CAST[id] || CAST.du, zusatz = ath && APOSE[o.pose], C = ath ? { ...C0, coat: (AK[id] || AK.du)[0], coatDk: (AK[id] || AK.du)[1], aermel: ['du', 'freund', 'opa', 'frau'].includes(id) } : C0, P = zusatz || POSE[o.pose] || POSE.stand, g = ctx, K = P.c ? solvePose(P.c, t, o.gleich ? 9 : l) : null, sd0 = x * .013 + 1; g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round';

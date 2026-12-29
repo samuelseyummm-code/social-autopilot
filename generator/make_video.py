@@ -141,7 +141,9 @@ STYLE_DEFAULT = os.environ.get('VIDEO_STYLE', 'story')  # 'story' = Zeichentrick
 STORY_LOCS = ['street_night', 'gym', 'kitchen', 'bedroom', 'office', 'church', 'park']
 STORY_WHO = ['du', 'freund', 'opa', 'frau', 'trainer', 'athlet', 'mentor', 'charmeur', 'angeber']
 # Neuer Figurenstil (30.12.): muskulöse Körper, leuchtender Muskel, "Falsch gegen richtig". '' = alter Stil
-KOERPER = os.environ.get('KOERPER', '')
+KOERPER = os.environ.get('KOERPER') or 'athletisch'  # Standard seit 30.12.; KOERPER=alt = alter Stil
+if KOERPER == 'alt':
+    KOERPER = ''
 FEHLER = json.load(open(os.path.join(DIR, 'fehler.json'), encoding='utf8'))
 HEROES = ['athlet', 'mentor', 'charmeur']  # Hauptfigur im Wechsel – nie dieselbe zweimal hintereinander
 STORY_POSES = ['stand', 'point', 'facepalm', 'shrug', 'think', 'lift', 'curl', 'pray', 'phone', 'cheer', 'walk', 'sit', 'pockets', 'hoppla', 'lachen']

@@ -12,7 +12,7 @@ on:
         description: "Thema"
         default: "Der Schulterdrücken Fehler"
       koerper:
-        description: "athletisch = neuer Figurenstil, leer = alter Stil"
+        description: "leer = neuer Figurenstil, alt = alter Stil"
         default: ""
 permissions:
   contents: write

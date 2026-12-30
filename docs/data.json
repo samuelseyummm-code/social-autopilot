@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T17:27+01:00",
+  "generated_at": "2026-12-30T18:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 2395,
       "views_prev_7d": 3954,
-      "posts": 95
+      "posts": 96
     },
     "tiktok": {
       "followers": 13,
@@ -2571,6 +2571,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-fehler-beim-schragbankdrucken",
+      "title": "Der Fehler beim Schrägbankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/1uobN4JEBgI",
+      "remote_id": "1uobN4JEBgI",
+      "posted_at": "2026-12-30T18:31:39.268983+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2631,8 +2644,8 @@
     },
     {
       "hour": 18,
-      "avg_views": 198,
-      "posts": 20
+      "avg_views": 188,
+      "posts": 21
     },
     {
       "hour": 19,
@@ -4379,7 +4392,7 @@
       "engDelta": "−37 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+7 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -4473,16 +4486,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-fehler-beim-schragbankdrucken",
-        "title": "Der Fehler beim Schrägbankdrücken",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 30.12. 17:30",
-        "body": "Schrägbankdrücken Fehler beim Winkel zerstört das Brustwachstum. Welchen Winkel nutzt du bisher im Training?\n#brusttraining #schrägbankdrücken #gymfehler #muskelaufbau #fitnessfakten",
-        "status": "freigegeben",
-        "at": "2026-12-30T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-griff-fehler-beim-latziehen",
         "title": "Der Griff-Fehler beim Latziehen",
@@ -4635,13 +4638,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Kniebeuge Fix",
-          "views": 1,
+          "title": "Der Fehler beim Schrägbankdrücken",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Y2nvtR5uOao",
-          "posted_at": "2026-12-30T12:31:37.426882+01:00"
+          "url": "https://youtu.be/1uobN4JEBgI",
+          "posted_at": "2026-12-30T18:31:39.268983+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4764,7 +4767,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T17:27+01:00"
+    "updated": "2026-12-30T18:31+01:00"
   },
   "errors": [
     {

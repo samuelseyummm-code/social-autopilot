@@ -2026,5 +2026,14 @@
     "scheduled": true,
     "scheduled_for": "2026-12-31T19:30:00.000Z",
     "url": null
+  },
+  {
+    "id": "der-fehler-beim-schragbankdrucken",
+    "platform": "youtube",
+    "title": "Der Fehler beim Schrägbankdrücken",
+    "at": "2026-12-30T18:31:39.268983+01:00",
+    "status": "ok",
+    "remote_id": "1uobN4JEBgI",
+    "url": "https://youtu.be/1uobN4JEBgI"
   }
 ]

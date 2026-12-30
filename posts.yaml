@@ -1205,3 +1205,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-31 17:30"
   approved: true
+
+- id: der-bankdrucken-fang-fehler
+  drive_id: 1xmF7lgq31khI9rtA2aAd3fKEC-i3k0yI
+  niche: gym
+  style: story
+  title: "Der Bankdrücken Fang-Fehler"
+  description: "Bankdrücken richtig ausführen ohne gefährliche Rutschpartie. Welchen Griff nutzt du im Gym?"
+  hashtags: ["#bankdrücken", "#krafttraining", "#gymfehler", "#brusttraining", "#fitness", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-31 20:30"
+  approved: true

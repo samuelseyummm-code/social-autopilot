@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:01+01:00",
+  "generated_at": "2026-12-30T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1667,
       "views_prev_7d": 2449,
-      "posts": 84
+      "posts": 85
     },
     "instagram": {
       "followers": null,
@@ -2519,6 +2519,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-bankdrucken",
+      "title": "Der Irrtum beim Bankdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-30T08:01:36.636944+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2539,8 +2552,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 67,
-      "posts": 17
+      "avg_views": 64,
+      "posts": 18
     },
     {
       "hour": 9,
@@ -4327,7 +4340,7 @@
       "engDelta": "−38 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+7 diese Woche",
-      "planned": 5
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -4469,6 +4482,16 @@
         "body": "Kreuzheben richtig ausführen ohne Rückenschmerzen. Welches Gewicht ziehst du aktuell?\n#kreuzheben #gym #fitness #krafttraining #technik",
         "status": "freigegeben",
         "at": "2026-12-31T17:30:00+01:00",
+        "video": null
+      },
+      {
+        "id": "der-bankdrucken-fang-fehler",
+        "title": "Der Bankdrücken Fang-Fehler",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Do 31.12. 20:30",
+        "body": "Bankdrücken richtig ausführen ohne gefährliche Rutschpartie. Welchen Griff nutzt du im Gym?\n#bankdrücken #krafttraining #gymfehler #brusttraining #fitness",
+        "status": "freigegeben",
+        "at": "2026-12-31T20:30:00+01:00",
         "video": null
       }
     ],
@@ -4712,7 +4735,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T06:01+01:00"
+    "updated": "2026-12-30T08:01+01:00"
   },
   "errors": [
     {

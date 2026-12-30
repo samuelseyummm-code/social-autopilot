@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:01+01:00",
+  "generated_at": "2026-12-30T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 5,
       "views_7d": 1695,
       "views_prev_7d": 2449,
-      "posts": 86
+      "posts": 87
     },
     "instagram": {
       "followers": null,
@@ -2558,6 +2558,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-bankdrucken-fang-fehler",
+      "title": "Der Bankdrücken Fang-Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-30T15:31:38.696525+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2608,8 +2621,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 79,
-      "posts": 25
+      "avg_views": 76,
+      "posts": 26
     },
     {
       "hour": 17,
@@ -4751,7 +4764,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T14:01+01:00"
+    "updated": "2026-12-30T15:31+01:00"
   },
   "errors": [
     {

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T11:01+01:00",
+  "generated_at": "2026-12-30T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 2380,
       "views_prev_7d": 3954,
-      "posts": 94
+      "posts": 95
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 5,
       "views_7d": 1667,
       "views_prev_7d": 2449,
-      "posts": 85
+      "posts": 86
     },
     "instagram": {
       "followers": null,
@@ -2532,6 +2532,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "kniebeuge-fix",
+      "title": "Kniebeuge Fix",
+      "platform": "youtube",
+      "url": "https://youtu.be/Y2nvtR5uOao",
+      "remote_id": "Y2nvtR5uOao",
+      "posted_at": "2026-12-30T12:31:37.426882+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-kreuzheben-rundrucken",
+      "title": "Der Kreuzheben Rundrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-30T12:31:37.426882+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2567,8 +2593,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 134,
-      "posts": 32
+      "avg_views": 126,
+      "posts": 34
     },
     {
       "hour": 13,
@@ -4340,7 +4366,7 @@
       "engDelta": "−38 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+7 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4434,16 +4460,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "kniebeuge-fix",
-        "title": "Kniebeuge Fix",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 30.12. 12:30",
-        "body": "Kniebeuge Technik verbessern und nie wieder nach vorne kippen. Welchen Fehler machst du im Gym noch?\n#kniebeuge #gym #fitness #krafttraining #muskelaufbau",
-        "status": "freigegeben",
-        "at": "2026-12-30T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-fehler-beim-schragbankdrucken",
         "title": "Der Fehler beim Schrägbankdrücken",
@@ -4606,13 +4622,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Griff-Fehler beim Bankdrücken",
-          "views": 93,
-          "likes": 1,
+          "title": "Kniebeuge Fix",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/iIYmtlyk7jo",
-          "posted_at": "2026-12-29T21:31:34.373636+01:00"
+          "url": "https://youtu.be/Y2nvtR5uOao",
+          "posted_at": "2026-12-30T12:31:37.426882+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4735,7 +4751,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T11:01+01:00"
+    "updated": "2026-12-30T12:31+01:00"
   },
   "errors": [
     {

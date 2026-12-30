@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T12:31+01:00",
+  "generated_at": "2026-12-30T13:35+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
-      "views_7d": 2380,
+      "views_7d": 2395,
       "views_prev_7d": 3954,
       "posts": 95
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 5,
-      "views_7d": 1667,
+      "views_7d": 1695,
       "views_prev_7d": 2449,
       "posts": 86
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-30",
-      "youtube": 152,
-      "tiktok": 176,
+      "youtube": 167,
+      "tiktok": 204,
       "instagram": 0
     }
   ],
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/s7_Ztaghw-I",
       "remote_id": "s7_Ztaghw-I",
       "posted_at": "2026-12-12T21:31:29.927641+01:00",
-      "views": 1044,
+      "views": 1045,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -571,25 +571,25 @@
       "engagement": 0.9
     },
     {
-      "id": "der-geheime-glasdeckel-trick",
-      "title": "Der geheime Glasdeckel-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7721486411643227425",
-      "remote_id": "7721486411643227425",
-      "posted_at": "2026-12-19T15:31:38.774568+01:00",
-      "views": 105,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.0
-    },
-    {
       "id": "der-langhantel-rudern-fehler",
       "title": "Der Langhantel-Rudern Fehler",
       "platform": "youtube",
       "url": "https://youtu.be/a7-iQz1oOdU",
       "remote_id": "a7-iQz1oOdU",
       "posted_at": "2026-12-28T21:31:37.779445+01:00",
+      "views": 107,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.9
+    },
+    {
+      "id": "der-geheime-glasdeckel-trick",
+      "title": "Der geheime Glasdeckel-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7721486411643227425",
+      "remote_id": "7721486411643227425",
+      "posted_at": "2026-12-19T15:31:38.774568+01:00",
       "views": 105,
       "likes": 1,
       "comments": 0,
@@ -636,6 +636,19 @@
       "engagement": 20.8
     },
     {
+      "id": "der-griff-fehler-beim-bankdrucken",
+      "title": "Der Griff-Fehler beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/iIYmtlyk7jo",
+      "remote_id": "iIYmtlyk7jo",
+      "posted_at": "2026-12-29T21:31:34.373636+01:00",
+      "views": 97,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.1
+    },
+    {
       "id": "der-bauchpressen-fehler",
       "title": "Der Bauchpressen Fehler",
       "platform": "tiktok",
@@ -660,19 +673,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
-    },
-    {
-      "id": "der-griff-fehler-beim-bankdrucken",
-      "title": "Der Griff-Fehler beim Bankdrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/iIYmtlyk7jo",
-      "remote_id": "iIYmtlyk7jo",
-      "posted_at": "2026-12-29T21:31:34.373636+01:00",
-      "views": 93,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.1
     },
     {
       "id": "der-kreuzheben-fehler",
@@ -1825,7 +1825,7 @@
       "url": "https://youtu.be/QiARYS3TqI4",
       "remote_id": "QiARYS3TqI4",
       "posted_at": "2026-12-25T18:31:35.715660+01:00",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1839,6 +1839,19 @@
       "remote_id": "m09wTrrY6DU",
       "posted_at": "2026-12-23T12:31:40.576419+01:00",
       "views": 33,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "kniebeuge-fix",
+      "title": "Kniebeuge Fix",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7725058181591862561",
+      "remote_id": "7725058181591862561",
+      "posted_at": "2026-12-29T23:48:22.233918+01:00",
+      "views": 28,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1884,6 +1897,19 @@
       "engagement": 0.0
     },
     {
+      "id": "harte-kekse-retten",
+      "title": "Harte Kekse retten",
+      "platform": "youtube",
+      "url": "https://youtu.be/ElMhPRUGLG4",
+      "remote_id": "ElMhPRUGLG4",
+      "posted_at": "2026-12-29T17:45:00.901643+01:00",
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "kaffee-trick-fur-frische-bohnen",
       "title": "Kaffee-Trick für frische Bohnen",
       "platform": "youtube",
@@ -1921,19 +1947,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 4.2
-    },
-    {
-      "id": "harte-kekse-retten",
-      "title": "Harte Kekse retten",
-      "platform": "youtube",
-      "url": "https://youtu.be/ElMhPRUGLG4",
-      "remote_id": "ElMhPRUGLG4",
-      "posted_at": "2026-12-29T17:45:00.901643+01:00",
-      "views": 24,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
     },
     {
       "id": "das-geheimnis-fur-dickere-arme",
@@ -2020,6 +2033,19 @@
       "url": "https://youtu.be/b-RrHw0QEEA",
       "remote_id": "b-RrHw0QEEA",
       "posted_at": "2026-12-18T18:31:38.973271+01:00",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "die-last-der-entscheidungen",
+      "title": "Die Last der Entscheidungen",
+      "platform": "youtube",
+      "url": "https://youtu.be/JRUh4dorPTQ",
+      "remote_id": "JRUh4dorPTQ",
+      "posted_at": "2026-12-29T12:31:41.882336+01:00",
       "views": 12,
       "likes": 0,
       "comments": 0,
@@ -2118,19 +2144,6 @@
       "engagement": 0.0
     },
     {
-      "id": "die-last-der-entscheidungen",
-      "title": "Die Last der Entscheidungen",
-      "platform": "youtube",
-      "url": "https://youtu.be/JRUh4dorPTQ",
-      "remote_id": "JRUh4dorPTQ",
-      "posted_at": "2026-12-29T12:31:41.882336+01:00",
-      "views": 8,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-spulmaschinen-trick",
       "title": "Der geheime Spülmaschinen-Trick",
       "platform": "youtube",
@@ -2183,25 +2196,25 @@
       "engagement": 0.0
     },
     {
-      "id": "keine-angst-im-dunkeln",
-      "title": "Keine Angst im Dunkeln",
-      "platform": "youtube",
-      "url": "https://youtu.be/-HKYm2w_uQI",
-      "remote_id": "-HKYm2w_uQI",
-      "posted_at": "2026-12-09T20:50:28.878102+01:00",
-      "views": 3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "koffer-schneller-packen",
       "title": "Koffer schneller packen",
       "platform": "youtube",
       "url": "https://youtu.be/R-wlfvWAF10",
       "remote_id": "R-wlfvWAF10",
       "posted_at": "2026-12-28T18:31:32.916232+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "keine-angst-im-dunkeln",
+      "title": "Keine Angst im Dunkeln",
+      "platform": "youtube",
+      "url": "https://youtu.be/-HKYm2w_uQI",
+      "remote_id": "-HKYm2w_uQI",
+      "posted_at": "2026-12-09T20:50:28.878102+01:00",
       "views": 3,
       "likes": 0,
       "comments": 0,
@@ -2332,6 +2345,19 @@
       "url": "https://youtu.be/0AVJckqU4y4",
       "remote_id": "0AVJckqU4y4",
       "posted_at": "2026-12-21T12:31:41.628541+01:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "kniebeuge-fix",
+      "title": "Kniebeuge Fix",
+      "platform": "youtube",
+      "url": "https://youtu.be/Y2nvtR5uOao",
+      "remote_id": "Y2nvtR5uOao",
+      "posted_at": "2026-12-30T12:31:37.426882+01:00",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -2508,38 +2534,12 @@
       "engagement": 0.0
     },
     {
-      "id": "kniebeuge-fix",
-      "title": "Kniebeuge Fix",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-29T23:48:22.233918+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-irrtum-beim-bankdrucken",
       "title": "Der Irrtum beim Bankdrücken",
       "platform": "tiktok",
       "url": null,
       "remote_id": null,
       "posted_at": "2026-12-30T08:01:36.636944+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
-      "id": "kniebeuge-fix",
-      "title": "Kniebeuge Fix",
-      "platform": "youtube",
-      "url": "https://youtu.be/Y2nvtR5uOao",
-      "remote_id": "Y2nvtR5uOao",
-      "posted_at": "2026-12-30T12:31:37.426882+01:00",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -2613,7 +2613,7 @@
     },
     {
       "hour": 17,
-      "avg_views": 24,
+      "avg_views": 25,
       "posts": 1
     },
     {
@@ -2633,7 +2633,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 158,
+      "avg_views": 159,
       "posts": 30
     },
     {
@@ -2643,7 +2643,7 @@
     },
     {
       "hour": 23,
-      "avg_views": 0,
+      "avg_views": 9,
       "posts": 3
     }
   ],
@@ -2652,7 +2652,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 2367 Aufrufe in 7 Tagen (Vorwoche 3957), Follower 13\n- **tiktok**: 1935 Aufrufe in 7 Tagen (Vorwoche 2363), Follower 12\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Der Klimmzug Fehler“ (youtube, 1059 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-30T06:01+01:00",
+    "updated": "2026-12-30T13:35+01:00",
     "platforms": {
       "youtube": {
         "rated": 88,
@@ -4360,10 +4360,10 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 4047,
-      "reachDelta": "−37 % zur Vorwoche",
-      "eng": 123,
-      "engDelta": "−38 % zur Vorwoche",
+      "reach": 4090,
+      "reachDelta": "−36 % zur Vorwoche",
+      "eng": 124,
+      "engDelta": "−37 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+7 diese Woche",
       "planned": 5
@@ -4388,7 +4388,7 @@
             1154,
             328,
             216,
-            152
+            167
           ]
         },
         {
@@ -4400,7 +4400,7 @@
             255,
             289,
             236,
-            176
+            204
           ]
         }
       ]
@@ -4427,7 +4427,7 @@
       },
       {
         "title": "Klamotten ohne Bügeleisen glätten (YouTube)",
-        "value": 1044
+        "value": 1045
       },
       {
         "title": "Der Latzug Fehler (YouTube)",
@@ -4623,7 +4623,7 @@
         "label": "YouTube",
         "last": {
           "title": "Kniebeuge Fix",
-          "views": 0,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -4632,10 +4632,10 @@
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
-        "views7": 2380,
-        "views7Delta": "−40 % zur Vorwoche",
-        "eng7": 15,
-        "eng7Delta": "−50 % zur Vorwoche",
+        "views7": 2395,
+        "views7Delta": "−39 % zur Vorwoche",
+        "eng7": 16,
+        "eng7Delta": "−47 % zur Vorwoche",
         "trend": {
           "labels": [
             "Do",
@@ -4656,7 +4656,7 @@
                 1154,
                 328,
                 216,
-                152
+                167
               ]
             }
           ]
@@ -4672,7 +4672,7 @@
           },
           {
             "title": "Klamotten ohne Bügeleisen glätten",
-            "value": 1044
+            "value": 1045
           },
           {
             "title": "Der Latzug Fehler",
@@ -4687,18 +4687,18 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Griff-Fehler beim Bankdrücken",
-          "views": 66,
-          "likes": 1,
+          "title": "Kniebeuge Fix",
+          "views": 28,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7724810824048446753",
-          "posted_at": "2026-12-28T15:31:35.783013+01:00"
+          "url": "https://www.tiktok.com/video/7725058181591862561",
+          "posted_at": "2026-12-29T23:48:22.233918+01:00"
         },
         "followers": 13,
         "followersDelta": "+5 diese Woche",
-        "views7": 1667,
-        "views7Delta": "−32 % zur Vorwoche",
+        "views7": 1695,
+        "views7Delta": "−31 % zur Vorwoche",
         "eng7": 108,
         "eng7Delta": "−35 % zur Vorwoche",
         "trend": {
@@ -4721,7 +4721,7 @@
                 255,
                 289,
                 236,
-                176
+                204
               ]
             }
           ]
@@ -4751,7 +4751,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T12:31+01:00"
+    "updated": "2026-12-30T13:35+01:00"
   },
   "errors": [
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T20:01+01:00",
+  "generated_at": "2026-12-30T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 2395,
       "views_prev_7d": 3954,
-      "posts": 96
+      "posts": 97
     },
     "tiktok": {
       "followers": 13,
@@ -2584,6 +2584,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-griff-fehler-beim-latziehen",
+      "title": "Der Griff-Fehler beim Latziehen",
+      "platform": "youtube",
+      "url": "https://youtu.be/VMA0hQrLTpc",
+      "remote_id": "VMA0hQrLTpc",
+      "posted_at": "2026-12-30T21:31:41.082710+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2659,8 +2672,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 159,
-      "posts": 30
+      "avg_views": 154,
+      "posts": 31
     },
     {
       "hour": 22,
@@ -4392,7 +4405,7 @@
       "engDelta": "−37 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+7 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4486,16 +4499,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-griff-fehler-beim-latziehen",
-        "title": "Der Griff-Fehler beim Latziehen",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Mi 30.12. 20:30",
-        "body": "Schluss mit brennenden Unterarmen beim Latzug! Mach diesen einfachen Griff-Fehler nicht länger. Wie greifst du bei Zugübungen?\n#latzug #rücken #gym #fitness #training",
-        "status": "freigegeben",
-        "at": "2026-12-30T20:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-irrtum-beim-bankdrucken",
         "title": "Der Irrtum beim Bankdrücken",
@@ -4638,13 +4641,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Fehler beim Schrägbankdrücken",
+          "title": "Der Griff-Fehler beim Latziehen",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/1uobN4JEBgI",
-          "posted_at": "2026-12-30T18:31:39.268983+01:00"
+          "url": "https://youtu.be/VMA0hQrLTpc",
+          "posted_at": "2026-12-30T21:31:41.082710+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4767,7 +4770,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-30T20:01+01:00"
+    "updated": "2026-12-30T21:31+01:00"
   },
   "errors": [
     {

@@ -1194,3 +1194,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2026-12-31 12:30"
   approved: true
+
+- id: der-kreuzheben-rundrucken
+  drive_id: 1626gqiqTDTyVsPfd1Nc7l1QnDgJDsq0l
+  niche: gym
+  style: story
+  title: "Der Kreuzheben Rundrücken"
+  description: "Kreuzheben richtig ausführen ohne Rückenschmerzen. Welches Gewicht ziehst du aktuell?"
+  hashtags: ["#kreuzheben", "#gym", "#fitness", "#krafttraining", "#technik", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2026-12-31 17:30"
+  approved: true

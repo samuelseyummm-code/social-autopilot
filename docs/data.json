@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T20:01+01:00",
+  "generated_at": "2026-12-31T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 3151,
       "views_prev_7d": 3969,
-      "posts": 99
+      "posts": 100
     },
     "tiktok": {
       "followers": 13,
@@ -2662,6 +2662,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-bankdrucken-fang-fehler",
+      "title": "Der Bankdrücken Fang-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/Es2argcZZZ8",
+      "remote_id": "Es2argcZZZ8",
+      "posted_at": "2026-12-31T21:31:35.357720+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2737,8 +2750,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 170,
-      "posts": 31
+      "avg_views": 165,
+      "posts": 32
     },
     {
       "hour": 22,
@@ -4508,7 +4521,7 @@
       "engDelta": "−43 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4602,16 +4615,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-bankdrucken-fang-fehler",
-        "title": "Der Bankdrücken Fang-Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 31.12. 20:30",
-        "body": "Bankdrücken richtig ausführen ohne gefährliche Rutschpartie. Welchen Griff nutzt du im Gym?\n#bankdrücken #krafttraining #gymfehler #brusttraining #fitness",
-        "status": "freigegeben",
-        "at": "2026-12-31T20:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-seitheben-nacken-fehler",
         "title": "Der Seitheben Nacken-Fehler",
@@ -4754,13 +4757,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Kreuzheben Rundrücken",
+          "title": "Der Bankdrücken Fang-Fehler",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/UPjbygr2YEQ",
-          "posted_at": "2026-12-31T17:42:12.730991+01:00"
+          "url": "https://youtu.be/Es2argcZZZ8",
+          "posted_at": "2026-12-31T21:31:35.357720+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4883,7 +4886,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-31T20:01+01:00"
+    "updated": "2026-12-31T21:31+01:00"
   },
   "errors": [
     {

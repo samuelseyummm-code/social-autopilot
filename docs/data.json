@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T11:01+01:00",
+  "generated_at": "2026-12-31T12:32+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 3121,
       "views_prev_7d": 3969,
-      "posts": 97
+      "posts": 98
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 3,
       "views_7d": 1646,
       "views_prev_7d": 2490,
-      "posts": 88
+      "posts": 89
     },
     "instagram": {
       "followers": null,
@@ -2610,6 +2610,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-bankdrucken",
+      "title": "Der Irrtum beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/L0T6v60EALs",
+      "remote_id": "L0T6v60EALs",
+      "posted_at": "2026-12-31T12:32:00.883378+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-seitheben-nacken-fehler-12310555",
+      "title": "Der Seitheben Nacken-Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-31T12:32:00.883378+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2645,8 +2671,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 132,
-      "posts": 34
+      "avg_views": 124,
+      "posts": 36
     },
     {
       "hour": 13,
@@ -4456,7 +4482,7 @@
       "engDelta": "−43 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4550,16 +4576,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-irrtum-beim-bankdrucken",
-        "title": "Der Irrtum beim Bankdrücken",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 31.12. 12:30",
-        "body": "Bankdrücken ohne Schulterschmerzen funktioniert nur mit der richtigen Stangenführung. Wie drückst du am liebsten?\n#bankdruecken #krafttraining #gymfails #muskelaufbau #fitness",
-        "status": "freigegeben",
-        "at": "2026-12-31T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-kreuzheben-rundrucken",
         "title": "Der Kreuzheben Rundrücken",
@@ -4722,13 +4738,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Griff-Fehler beim Latziehen",
-          "views": 477,
-          "likes": 4,
+          "title": "Der Irrtum beim Bankdrücken",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/VMA0hQrLTpc",
-          "posted_at": "2026-12-30T21:31:41.082710+01:00"
+          "url": "https://youtu.be/L0T6v60EALs",
+          "posted_at": "2026-12-31T12:32:00.883378+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4851,7 +4867,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-31T11:01+01:00"
+    "updated": "2026-12-31T12:32+01:00"
   },
   "errors": [
     {

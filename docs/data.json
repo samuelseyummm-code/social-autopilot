@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T17:01+01:00",
+  "generated_at": "2026-12-31T17:42+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 3151,
       "views_prev_7d": 3969,
-      "posts": 98
+      "posts": 99
     },
     "tiktok": {
       "followers": 13,
@@ -2649,6 +2649,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-kreuzheben-rundrucken",
+      "title": "Der Kreuzheben Rundrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/UPjbygr2YEQ",
+      "remote_id": "UPjbygr2YEQ",
+      "posted_at": "2026-12-31T17:42:12.730991+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2704,8 +2717,8 @@
     },
     {
       "hour": 17,
-      "avg_views": 28,
-      "posts": 1
+      "avg_views": 14,
+      "posts": 2
     },
     {
       "hour": 18,
@@ -4495,7 +4508,7 @@
       "engDelta": "−43 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 5
+      "planned": 4
     },
     "trend": {
       "labels": [
@@ -4589,16 +4602,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-kreuzheben-rundrucken",
-        "title": "Der Kreuzheben Rundrücken",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Do 31.12. 17:30",
-        "body": "Kreuzheben richtig ausführen ohne Rückenschmerzen. Welches Gewicht ziehst du aktuell?\n#kreuzheben #gym #fitness #krafttraining #technik",
-        "status": "freigegeben",
-        "at": "2026-12-31T17:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-bankdrucken-fang-fehler",
         "title": "Der Bankdrücken Fang-Fehler",
@@ -4751,13 +4754,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Irrtum beim Bankdrücken",
-          "views": 4,
+          "title": "Der Kreuzheben Rundrücken",
+          "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/L0T6v60EALs",
-          "posted_at": "2026-12-31T12:32:00.883378+01:00"
+          "url": "https://youtu.be/UPjbygr2YEQ",
+          "posted_at": "2026-12-31T17:42:12.730991+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4880,7 +4883,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-31T17:01+01:00"
+    "updated": "2026-12-31T17:42+01:00"
   },
   "errors": [
     {

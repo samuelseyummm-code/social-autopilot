@@ -1238,3 +1238,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2027-01-01 17:30"
   approved: true
+
+- id: der-nacken-schwindel-beim-seitheben
+  video: videos/der-nacken-schwindel-beim-seitheben.mp4
+  niche: gym
+  style: story
+  title: "Der Nacken-Schwindel beim Seitheben"
+  description: "Seitheben Fehler: Wenn der Nacken brennt statt der Schulter, machst du diesen einen Griff- oder Bewegungsfehler. Wie viel Gewicht nimmst du beim Seitheben?"
+  hashtags: ["#seitheben", "#gymfehler", "#schultertraining", "#muskelaufbau", "#fitnessweisheiten", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2027-01-01 20:30"
+  approved: true

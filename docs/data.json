@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T12:32+01:00",
+  "generated_at": "2026-12-31T13:53+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
-      "views_7d": 3121,
+      "views_7d": 3151,
       "views_prev_7d": 3969,
       "posts": 98
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 3,
-      "views_7d": 1646,
+      "views_7d": 1682,
       "views_prev_7d": 2490,
       "posts": 89
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-31",
-      "youtube": 852,
-      "tiktok": 203,
+      "youtube": 882,
+      "tiktok": 239,
       "instagram": 0
     }
   ],
@@ -317,7 +317,7 @@
       "url": "https://youtu.be/VMA0hQrLTpc",
       "remote_id": "VMA0hQrLTpc",
       "posted_at": "2026-12-30T21:31:41.082710+01:00",
-      "views": 477,
+      "views": 495,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -486,7 +486,7 @@
       "url": "https://youtu.be/Y2nvtR5uOao",
       "remote_id": "Y2nvtR5uOao",
       "posted_at": "2026-12-30T12:31:37.426882+01:00",
-      "views": 185,
+      "views": 186,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -506,6 +506,19 @@
       "engagement": 1.2
     },
     {
+      "id": "der-fehler-beim-schragbankdrucken",
+      "title": "Der Fehler beim Schrägbankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/1uobN4JEBgI",
+      "remote_id": "1uobN4JEBgI",
+      "posted_at": "2026-12-30T18:31:39.268983+01:00",
+      "views": 168,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.4
+    },
+    {
       "id": "der-butterfly-maschine-fehler",
       "title": "Der Butterfly-Maschine Fehler",
       "platform": "youtube",
@@ -517,19 +530,6 @@
       "comments": 1,
       "shares": 0,
       "engagement": 0.6
-    },
-    {
-      "id": "der-fehler-beim-schragbankdrucken",
-      "title": "Der Fehler beim Schrägbankdrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/1uobN4JEBgI",
-      "remote_id": "1uobN4JEBgI",
-      "posted_at": "2026-12-30T18:31:39.268983+01:00",
-      "views": 163,
-      "likes": 4,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.5
     },
     {
       "id": "wenn-dir-alles-zu-viel-wird",
@@ -636,6 +636,32 @@
       "engagement": 0.9
     },
     {
+      "id": "der-geheime-etiketten-trick",
+      "title": "Der geheime Etiketten-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720234214649515303",
+      "remote_id": "7720234214649515303",
+      "posted_at": "2026-12-16T08:01:32.588115+01:00",
+      "views": 105,
+      "likes": 12,
+      "comments": 0,
+      "shares": 4,
+      "engagement": 15.2
+    },
+    {
+      "id": "der-geheime-staubsauger-trick",
+      "title": "Der geheime Staubsauger-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720280498253155623",
+      "remote_id": "7720280498253155623",
+      "posted_at": "2026-12-16T09:31:40.835729+01:00",
+      "views": 105,
+      "likes": 20,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 20.0
+    },
+    {
       "id": "der-griff-fehler-beim-bankdrucken",
       "title": "Der Griff-Fehler beim Bankdrücken",
       "platform": "youtube",
@@ -647,32 +673,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 1.9
-    },
-    {
-      "id": "der-geheime-etiketten-trick",
-      "title": "Der geheime Etiketten-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720234214649515303",
-      "remote_id": "7720234214649515303",
-      "posted_at": "2026-12-16T08:01:32.588115+01:00",
-      "views": 104,
-      "likes": 12,
-      "comments": 0,
-      "shares": 4,
-      "engagement": 15.4
-    },
-    {
-      "id": "der-geheime-staubsauger-trick",
-      "title": "Der geheime Staubsauger-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720280498253155623",
-      "remote_id": "7720280498253155623",
-      "posted_at": "2026-12-16T09:31:40.835729+01:00",
-      "views": 102,
-      "likes": 20,
-      "comments": 0,
-      "shares": 1,
-      "engagement": 20.6
     },
     {
       "id": "der-geheime-backofen-trick",
@@ -974,6 +974,19 @@
       "engagement": 2.4
     },
     {
+      "id": "koffer-schneller-packen",
+      "title": "Koffer schneller packen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7724393363717311777",
+      "remote_id": "7724393363717311777",
+      "posted_at": "2026-12-27T14:01:35.350946+01:00",
+      "views": 82,
+      "likes": 14,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 17.1
+    },
+    {
       "id": "der-wadenheben-fehler-im-gym",
       "title": "Der Wadenheben Fehler im Gym",
       "platform": "youtube",
@@ -1052,6 +1065,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-geheime-display-trick",
+      "title": "Der geheime Display-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720651573684161825",
+      "remote_id": "7720651573684161825",
+      "posted_at": "2026-12-17T15:12:46.219552+01:00",
+      "views": 80,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 3.8
+    },
+    {
       "id": "der-wasser-vakuum-trick",
       "title": "Der Wasser-Vakuum-Trick",
       "platform": "tiktok",
@@ -1065,19 +1091,6 @@
       "engagement": 1.2
     },
     {
-      "id": "koffer-schneller-packen",
-      "title": "Koffer schneller packen",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7724393363717311777",
-      "remote_id": "7724393363717311777",
-      "posted_at": "2026-12-27T14:01:35.350946+01:00",
-      "views": 80,
-      "likes": 14,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 17.5
-    },
-    {
       "id": "protein-marchen-im-gym",
       "title": "Protein-Märchen im Gym",
       "platform": "tiktok",
@@ -1089,19 +1102,6 @@
       "comments": 0,
       "shares": 1,
       "engagement": 5.1
-    },
-    {
-      "id": "der-geheime-display-trick",
-      "title": "Der geheime Display-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720651573684161825",
-      "remote_id": "7720651573684161825",
-      "posted_at": "2026-12-17T15:12:46.219552+01:00",
-      "views": 79,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 3.8
     },
     {
       "id": "umgang-mit-unbezahlter-arbeit",
@@ -1468,6 +1468,19 @@
       "engagement": 2.9
     },
     {
+      "id": "die-last-der-entscheidungen",
+      "title": "Die Last der Entscheidungen",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7724687147873111329",
+      "remote_id": "7724687147873111329",
+      "posted_at": "2026-12-28T08:01:38.576246+01:00",
+      "views": 69,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 5.8
+    },
+    {
       "id": "die-last-der-erwartungen",
       "title": "Die Last der Erwartungen",
       "platform": "tiktok",
@@ -1505,19 +1518,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 17.6
-    },
-    {
-      "id": "die-last-der-entscheidungen",
-      "title": "Die Last der Entscheidungen",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7724687147873111329",
-      "remote_id": "7724687147873111329",
-      "posted_at": "2026-12-28T08:01:38.576246+01:00",
-      "views": 68,
-      "likes": 3,
-      "comments": 0,
-      "shares": 1,
-      "engagement": 5.9
     },
     {
       "id": "wenn-das-warten-zermurbt",
@@ -1845,6 +1845,19 @@
       "engagement": 5.3
     },
     {
+      "id": "der-geheime-wisch-trick",
+      "title": "Der geheime Wisch-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720558618835291431",
+      "remote_id": "7720558618835291431",
+      "posted_at": "2026-12-17T08:01:31.138286+01:00",
+      "views": 37,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.7
+    },
+    {
       "id": "der-geheime-koffer-pack-trick",
       "title": "Der geheime Koffer-Pack-Trick",
       "platform": "youtube",
@@ -1856,19 +1869,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
-    },
-    {
-      "id": "der-geheime-wisch-trick",
-      "title": "Der geheime Wisch-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720558618835291431",
-      "remote_id": "7720558618835291431",
-      "posted_at": "2026-12-17T08:01:31.138286+01:00",
-      "views": 36,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.8
     },
     {
       "id": "der-geheime-pfannen-trick",
@@ -1943,6 +1943,19 @@
       "remote_id": "ElMhPRUGLG4",
       "posted_at": "2026-12-29T17:45:00.901643+01:00",
       "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-bankdrucken",
+      "title": "Der Irrtum beim Bankdrücken",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7725429345057049895",
+      "remote_id": "7725429345057049895",
+      "posted_at": "2026-12-30T08:01:36.636944+01:00",
+      "views": 27,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2072,7 +2085,7 @@
       "url": "https://youtu.be/VTKBeZZAoeg",
       "remote_id": "VTKBeZZAoeg",
       "posted_at": "2026-12-23T18:32:00.304487+01:00",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2209,6 +2222,19 @@
       "engagement": 0.0
     },
     {
+      "id": "koffer-schneller-packen",
+      "title": "Koffer schneller packen",
+      "platform": "youtube",
+      "url": "https://youtu.be/R-wlfvWAF10",
+      "remote_id": "R-wlfvWAF10",
+      "posted_at": "2026-12-28T18:31:32.916232+01:00",
+      "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-spulmaschinen-trick",
       "title": "Der geheime Spülmaschinen-Trick",
       "platform": "youtube",
@@ -2235,19 +2261,6 @@
       "engagement": 0.0
     },
     {
-      "id": "koffer-schneller-packen",
-      "title": "Koffer schneller packen",
-      "platform": "youtube",
-      "url": "https://youtu.be/R-wlfvWAF10",
-      "remote_id": "R-wlfvWAF10",
-      "posted_at": "2026-12-28T18:31:32.916232+01:00",
-      "views": 7,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-geheime-screenshot-trick",
       "title": "Der geheime Screenshot-Trick",
       "platform": "youtube",
@@ -2267,6 +2280,19 @@
       "url": "https://youtu.be/BtO6hykiO1U",
       "remote_id": "BtO6hykiO1U",
       "posted_at": "2026-12-16T21:31:35.453320+01:00",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-bankdrucken",
+      "title": "Der Irrtum beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/L0T6v60EALs",
+      "remote_id": "L0T6v60EALs",
+      "posted_at": "2026-12-31T12:32:00.883378+01:00",
       "views": 4,
       "likes": 0,
       "comments": 0,
@@ -2560,19 +2586,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-irrtum-beim-bankdrucken",
-      "title": "Der Irrtum beim Bankdrücken",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-30T08:01:36.636944+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-kreuzheben-rundrucken",
       "title": "Der Kreuzheben Rundrücken",
       "platform": "tiktok",
@@ -2612,19 +2625,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-irrtum-beim-bankdrucken",
-      "title": "Der Irrtum beim Bankdrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/L0T6v60EALs",
-      "remote_id": "L0T6v60EALs",
-      "posted_at": "2026-12-31T12:32:00.883378+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-seitheben-nacken-fehler-12310555",
       "title": "Der Seitheben Nacken-Fehler",
       "platform": "tiktok",
@@ -2656,7 +2656,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 61,
+      "avg_views": 62,
       "posts": 19
     },
     {
@@ -2681,7 +2681,7 @@
     },
     {
       "hour": 14,
-      "avg_views": 69,
+      "avg_views": 70,
       "posts": 8
     },
     {
@@ -2696,7 +2696,7 @@
     },
     {
       "hour": 18,
-      "avg_views": 196,
+      "avg_views": 197,
       "posts": 21
     },
     {
@@ -2730,7 +2730,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 2367 Aufrufe in 7 Tagen (Vorwoche 3957), Follower 13\n- **tiktok**: 1935 Aufrufe in 7 Tagen (Vorwoche 2363), Follower 12\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Der Klimmzug Fehler“ (youtube, 1059 Aufrufe)"
   },
   "insights": {
-    "updated": "2026-12-31T06:01+01:00",
+    "updated": "2026-12-31T13:53+01:00",
     "platforms": {
       "youtube": {
         "rated": 91,
@@ -4153,10 +4153,10 @@
               "#organisation"
             ],
             "title_len": 23,
-            "views": 7,
+            "views": 8,
             "niche": "lifehack",
             "style": "story",
-            "score": 0.17
+            "score": 0.2
           }
         ]
       },
@@ -4476,8 +4476,8 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 4767,
-      "reachDelta": "−26 % zur Vorwoche",
+      "reach": 4833,
+      "reachDelta": "−25 % zur Vorwoche",
       "eng": 116,
       "engDelta": "−43 % zur Vorwoche",
       "followers": 27,
@@ -4504,7 +4504,7 @@
             328,
             216,
             167,
-            852
+            882
           ]
         },
         {
@@ -4516,7 +4516,7 @@
             289,
             236,
             204,
-            203
+            239
           ]
         }
       ]
@@ -4739,7 +4739,7 @@
         "label": "YouTube",
         "last": {
           "title": "Der Irrtum beim Bankdrücken",
-          "views": 0,
+          "views": 4,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -4748,7 +4748,7 @@
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
-        "views7": 3121,
+        "views7": 3151,
         "views7Delta": "−21 % zur Vorwoche",
         "eng7": 27,
         "eng7Delta": "−7 % zur Vorwoche",
@@ -4772,7 +4772,7 @@
                 328,
                 216,
                 167,
-                852
+                882
               ]
             }
           ]
@@ -4803,18 +4803,18 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Kniebeuge Fix",
-          "views": 77,
+          "title": "Der Irrtum beim Bankdrücken",
+          "views": 27,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7725058181591862561",
-          "posted_at": "2026-12-29T23:48:22.233918+01:00"
+          "url": "https://www.tiktok.com/video/7725429345057049895",
+          "posted_at": "2026-12-30T08:01:36.636944+01:00"
         },
         "followers": 13,
         "followersDelta": "+3 diese Woche",
-        "views7": 1646,
-        "views7Delta": "−34 % zur Vorwoche",
+        "views7": 1682,
+        "views7Delta": "−32 % zur Vorwoche",
         "eng7": 89,
         "eng7Delta": "−49 % zur Vorwoche",
         "trend": {
@@ -4837,7 +4837,7 @@
                 289,
                 236,
                 204,
-                203
+                239
               ]
             }
           ]
@@ -4853,11 +4853,11 @@
           },
           {
             "title": "Der geheime Etiketten-Trick",
-            "value": 104
+            "value": 105
           },
           {
             "title": "Der geheime Staubsauger-Trick",
-            "value": 102
+            "value": 105
           },
           {
             "title": "Der geheime Backofen-Trick",
@@ -4867,7 +4867,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-31T12:32+01:00"
+    "updated": "2026-12-31T13:53+01:00"
   },
   "errors": [
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:01+01:00",
+  "generated_at": "2026-12-31T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 1682,
       "views_prev_7d": 2490,
-      "posts": 89
+      "posts": 90
     },
     "instagram": {
       "followers": null,
@@ -2636,6 +2636,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-nacken-schwindel-beim-seitheben",
+      "title": "Der Nacken-Schwindel beim Seitheben",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2026-12-31T15:31:36.299524+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2686,8 +2699,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 76,
-      "posts": 26
+      "avg_views": 74,
+      "posts": 27
     },
     {
       "hour": 17,
@@ -4867,7 +4880,7 @@
       }
     },
     "learned": [],
-    "updated": "2026-12-31T14:01+01:00"
+    "updated": "2026-12-31T15:31+01:00"
   },
   "errors": [
     {

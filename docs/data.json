@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:01+01:00",
+  "generated_at": "2027-01-01T08:01+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 1620,
       "views_prev_7d": 2333,
-      "posts": 90
+      "posts": 91
     },
     "instagram": {
       "followers": null,
@@ -2675,6 +2675,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-schulterdrucken",
+      "title": "Der Irrtum beim Schulterdrücken",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2027-01-01T08:01:45.798953+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2695,8 +2708,8 @@
     },
     {
       "hour": 8,
-      "avg_views": 65,
-      "posts": 19
+      "avg_views": 61,
+      "posts": 20
     },
     {
       "hour": 9,
@@ -4578,7 +4591,7 @@
       "engDelta": "−32 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 5
+      "planned": 6
     },
     "trend": {
       "labels": [
@@ -4721,6 +4734,16 @@
         "status": "freigegeben",
         "at": "2027-01-02T17:30:00+01:00",
         "video": "videos/der-seitheben-nacken-fehler-01010549.mp4"
+      },
+      {
+        "id": "der-latzug-griff-irrtum",
+        "title": "Der Latzug Griff-Irrtum",
+        "type": "Post · YouTube + TikTok",
+        "meta": "Geplant für Sa 02.01. 20:30",
+        "body": "Der Latzug Fehler, den fast jeder im Gym macht! Greifst du auch zu breit oder zieht dein Bizeps die ganze Arbeit? Schreib es in die Kommentare.\n#latzug #rücken #gymfehler #muskelaufbau #krafttraining",
+        "status": "freigegeben",
+        "at": "2027-01-02T20:30:00+01:00",
+        "video": "videos/der-latzug-griff-irrtum.mp4"
       }
     ],
     "tiktok_drafts": [
@@ -4963,7 +4986,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-01T06:01+01:00"
+    "updated": "2027-01-01T08:01+01:00"
   },
   "errors": [
     {

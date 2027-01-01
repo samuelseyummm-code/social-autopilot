@@ -1249,3 +1249,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2027-01-01 20:30"
   approved: true
+
+- id: der-irrtum-beim-schulterdrucken
+  drive_id: 149VqWzwQVQvxoMRsmFK4bHaO1PFdlvzB
+  niche: gym
+  style: story
+  title: "Der Irrtum beim Schulterdrücken"
+  description: "Schulterdrücken richtig ausführen ohne schiefe Haltung. Welcher Fehler passiert dir im Training immer wieder? Schreib es in die Kommentare!"
+  hashtags: ["#gym", "#schulterdrücken", "#fitness", "#krafttraining", "#fehler", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2027-01-02 12:30"
+  approved: true

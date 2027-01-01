@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:01+01:00",
+  "generated_at": "2027-01-01T21:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 3659,
       "views_prev_7d": 3178,
-      "posts": 102
+      "posts": 103
     },
     "tiktok": {
       "followers": 13,
@@ -2740,6 +2740,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-nacken-schwindel-beim-seitheben",
+      "title": "Der Nacken-Schwindel beim Seitheben",
+      "platform": "youtube",
+      "url": "https://youtu.be/VONIFV_9UAY",
+      "remote_id": "VONIFV_9UAY",
+      "posted_at": "2027-01-01T21:31:35.158765+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2815,8 +2828,8 @@
     },
     {
       "hour": 21,
-      "avg_views": 177,
-      "posts": 32
+      "avg_views": 171,
+      "posts": 33
     },
     {
       "hour": 22,
@@ -4643,7 +4656,7 @@
       "engDelta": "−31 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 4
+      "planned": 3
     },
     "trend": {
       "labels": [
@@ -4737,16 +4750,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-nacken-schwindel-beim-seitheben",
-        "title": "Der Nacken-Schwindel beim Seitheben",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 01.01. 20:30",
-        "body": "Seitheben Fehler: Wenn der Nacken brennt statt der Schulter, machst du diesen einen Griff- oder Bewegungsfehler. Wie viel Gewicht nimmst du beim Seitheben?\n#seitheben #gymfehler #schultertraining #muskelaufbau #fitnessweisheiten",
-        "status": "freigegeben",
-        "at": "2027-01-01T20:30:00+01:00",
-        "video": "videos/der-nacken-schwindel-beim-seitheben.mp4"
-      },
       {
         "id": "der-irrtum-beim-schulterdrucken",
         "title": "Der Irrtum beim Schulterdrücken",
@@ -4889,13 +4892,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Seitheben Nacken-Fehler",
+          "title": "Der Nacken-Schwindel beim Seitheben",
           "views": 0,
           "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/7nfQEOsj8NI",
-          "posted_at": "2027-01-01T17:54:16.110130+01:00"
+          "url": "https://youtu.be/VONIFV_9UAY",
+          "posted_at": "2027-01-01T21:31:35.158765+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -5018,7 +5021,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-01T20:01+01:00"
+    "updated": "2027-01-01T21:31+01:00"
   },
   "errors": [
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:26+01:00",
+  "generated_at": "2027-01-01T15:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
@@ -13,7 +13,7 @@
       "followers_7d": 3,
       "views_7d": 1667,
       "views_prev_7d": 2333,
-      "posts": 92
+      "posts": 93
     },
     "instagram": {
       "followers": null,
@@ -2714,6 +2714,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-latzug-griff-irrtum",
+      "title": "Der Latzug Griff-Irrtum",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2027-01-01T15:31:35.921632+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2764,8 +2777,8 @@
     },
     {
       "hour": 15,
-      "avg_views": 76,
-      "posts": 27
+      "avg_views": 73,
+      "posts": 28
     },
     {
       "hour": 17,
@@ -5002,7 +5015,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-01T14:26+01:00"
+    "updated": "2027-01-01T15:31+01:00"
   },
   "errors": [
     {

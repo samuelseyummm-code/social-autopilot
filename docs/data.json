@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-01T11:01+01:00",
+  "generated_at": "2027-01-01T12:31+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
       "views_7d": 3600,
       "views_prev_7d": 3178,
-      "posts": 100
+      "posts": 101
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 3,
       "views_7d": 1620,
       "views_prev_7d": 2333,
-      "posts": 91
+      "posts": 92
     },
     "instagram": {
       "followers": null,
@@ -2688,6 +2688,32 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-seitheben-nacken-fehler",
+      "title": "Der Seitheben Nacken-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/_j4aTr2tpaw",
+      "remote_id": "_j4aTr2tpaw",
+      "posted_at": "2027-01-01T12:31:35.097861+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-seitheben-nacken-fehler-01010549",
+      "title": "Der Seitheben Nacken Fehler",
+      "platform": "tiktok",
+      "url": null,
+      "remote_id": null,
+      "posted_at": "2027-01-01T12:31:35.097861+01:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
     }
   ],
   "hours": [
@@ -2723,8 +2749,8 @@
     },
     {
       "hour": 12,
-      "avg_views": 130,
-      "posts": 36
+      "avg_views": 123,
+      "posts": 38
     },
     {
       "hour": 13,
@@ -4591,7 +4617,7 @@
       "engDelta": "−32 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
-      "planned": 6
+      "planned": 5
     },
     "trend": {
       "labels": [
@@ -4685,16 +4711,6 @@
     ],
     "approvals": [],
     "scheduled": [
-      {
-        "id": "der-seitheben-nacken-fehler",
-        "title": "Der Seitheben Nacken-Fehler",
-        "type": "Post · YouTube + TikTok",
-        "meta": "Geplant für Fr 01.01. 12:30",
-        "body": "Seitheben im Gym richtig machen. Machst du diesen Nacken-Fehler auch im Training? #fitness #gym #schultern #muskelaufbau #trainingstipps\n#fitness #gym #schultern #muskelaufbau #trainingstipps",
-        "status": "freigegeben",
-        "at": "2027-01-01T12:30:00+01:00",
-        "video": null
-      },
       {
         "id": "der-seitheben-nacken-fehler-12310555",
         "title": "Der Seitheben Nacken-Fehler",
@@ -4857,13 +4873,13 @@
       "youtube": {
         "label": "YouTube",
         "last": {
-          "title": "Der Bankdrücken Fang-Fehler",
-          "views": 350,
-          "likes": 1,
+          "title": "Der Seitheben Nacken-Fehler",
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "shares": 0,
-          "url": "https://youtu.be/Es2argcZZZ8",
-          "posted_at": "2026-12-31T21:31:35.357720+01:00"
+          "url": "https://youtu.be/_j4aTr2tpaw",
+          "posted_at": "2027-01-01T12:31:35.097861+01:00"
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
@@ -4986,7 +5002,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-01T11:01+01:00"
+    "updated": "2027-01-01T12:31+01:00"
   },
   "errors": [
     {

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T14:01+01:00",
+  "generated_at": "2027-01-01T14:26+01:00",
   "platforms": {
     "youtube": {
       "followers": 14,
       "followers_7d": 2,
-      "views_7d": 3600,
+      "views_7d": 3659,
       "views_prev_7d": 3178,
       "posts": 101
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 3,
-      "views_7d": 1620,
+      "views_7d": 1667,
       "views_prev_7d": 2333,
       "posts": 92
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2027-01-01",
-      "youtube": 594,
-      "tiktok": 177,
+      "youtube": 653,
+      "tiktok": 224,
       "instagram": 0
     }
   ],
@@ -220,6 +220,19 @@
       "engagement": 0.8
     },
     {
+      "id": "der-geheime-etiketten-trick",
+      "title": "Der geheime Etiketten-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/XX4vvXS6pE8",
+      "remote_id": "XX4vvXS6pE8",
+      "posted_at": "2026-12-17T12:31:33.706118+01:00",
+      "views": 1049,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.2
+    },
+    {
       "id": "klamotten-ohne-bugeleisen-glatten",
       "title": "Klamotten ohne Bügeleisen glätten",
       "platform": "youtube",
@@ -231,19 +244,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.3
-    },
-    {
-      "id": "der-geheime-etiketten-trick",
-      "title": "Der geheime Etiketten-Trick",
-      "platform": "youtube",
-      "url": "https://youtu.be/XX4vvXS6pE8",
-      "remote_id": "XX4vvXS6pE8",
-      "posted_at": "2026-12-17T12:31:33.706118+01:00",
-      "views": 1048,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.2
     },
     {
       "id": "der-latzug-fehler",
@@ -317,7 +317,7 @@
       "url": "https://youtu.be/VMA0hQrLTpc",
       "remote_id": "VMA0hQrLTpc",
       "posted_at": "2026-12-30T21:31:41.082710+01:00",
-      "views": 501,
+      "views": 502,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -389,6 +389,19 @@
       "engagement": 1.1
     },
     {
+      "id": "der-bankdrucken-fang-fehler",
+      "title": "Der Bankdrücken Fang-Fehler",
+      "platform": "youtube",
+      "url": "https://youtu.be/Es2argcZZZ8",
+      "remote_id": "Es2argcZZZ8",
+      "posted_at": "2026-12-31T21:31:35.357720+01:00",
+      "views": 359,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.3
+    },
+    {
       "id": "das-geheimnis-fur-eine-massive-brust",
       "title": "Das Geheimnis für eine massive Brust",
       "platform": "youtube",
@@ -396,19 +409,6 @@
       "remote_id": "CTZWQrC5_Bg",
       "posted_at": "2026-12-14T12:31:30.069162+01:00",
       "views": 355,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.3
-    },
-    {
-      "id": "der-bankdrucken-fang-fehler",
-      "title": "Der Bankdrücken Fang-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/Es2argcZZZ8",
-      "remote_id": "Es2argcZZZ8",
-      "posted_at": "2026-12-31T21:31:35.357720+01:00",
-      "views": 350,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -512,11 +512,11 @@
       "url": "https://youtu.be/1uobN4JEBgI",
       "remote_id": "1uobN4JEBgI",
       "posted_at": "2026-12-30T18:31:39.268983+01:00",
-      "views": 177,
+      "views": 179,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 2.3
+      "engagement": 2.2
     },
     {
       "id": "stark-bei-kritik",
@@ -597,6 +597,19 @@
       "engagement": 0.0
     },
     {
+      "id": "der-irrtum-beim-bankdrucken",
+      "title": "Der Irrtum beim Bankdrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/L0T6v60EALs",
+      "remote_id": "L0T6v60EALs",
+      "posted_at": "2026-12-31T12:32:00.883378+01:00",
+      "views": 120,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.8
+    },
+    {
       "id": "der-geheime-reiverschluss-trick",
       "title": "Der geheime Reißverschluss-Trick",
       "platform": "tiktok",
@@ -608,19 +621,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 3.4
-    },
-    {
-      "id": "der-irrtum-beim-bankdrucken",
-      "title": "Der Irrtum beim Bankdrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/L0T6v60EALs",
-      "remote_id": "L0T6v60EALs",
-      "posted_at": "2026-12-31T12:32:00.883378+01:00",
-      "views": 117,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.9
     },
     {
       "id": "der-geheime-mikrowellen-trick",
@@ -649,6 +649,19 @@
       "engagement": 1.8
     },
     {
+      "id": "der-geheime-staubsauger-trick",
+      "title": "Der geheime Staubsauger-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7720280498253155623",
+      "remote_id": "7720280498253155623",
+      "posted_at": "2026-12-16T09:31:40.835729+01:00",
+      "views": 107,
+      "likes": 20,
+      "comments": 0,
+      "shares": 1,
+      "engagement": 19.6
+    },
+    {
       "id": "der-geheime-glasdeckel-trick",
       "title": "Der geheime Glasdeckel-Trick",
       "platform": "tiktok",
@@ -673,19 +686,6 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.9
-    },
-    {
-      "id": "der-geheime-staubsauger-trick",
-      "title": "Der geheime Staubsauger-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7720280498253155623",
-      "remote_id": "7720280498253155623",
-      "posted_at": "2026-12-16T09:31:40.835729+01:00",
-      "views": 106,
-      "likes": 20,
-      "comments": 0,
-      "shares": 1,
-      "engagement": 19.8
     },
     {
       "id": "der-geheime-etiketten-trick",
@@ -753,6 +753,19 @@
       "engagement": 3.3
     },
     {
+      "id": "der-kreuzheben-rundrucken",
+      "title": "Der Kreuzheben Rundrücken",
+      "platform": "youtube",
+      "url": "https://youtu.be/UPjbygr2YEQ",
+      "remote_id": "UPjbygr2YEQ",
+      "posted_at": "2026-12-31T17:42:12.730991+01:00",
+      "views": 89,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
       "id": "der-geheime-schuh-trick",
       "title": "Der geheime Schuh-Trick",
       "platform": "tiktok",
@@ -779,6 +792,19 @@
       "engagement": 4.5
     },
     {
+      "id": "eingelaufene-kleidung-retten",
+      "title": "Eingelaufene Kleidung retten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7721811213855903015",
+      "remote_id": "7721811213855903015",
+      "posted_at": "2026-12-21T13:18:50.269934+01:00",
+      "views": 88,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.3
+    },
+    {
       "id": "der-geheime-krawatten-trick",
       "title": "Der geheime Krawatten-Trick",
       "platform": "youtube",
@@ -792,17 +818,17 @@
       "engagement": 0.0
     },
     {
-      "id": "der-kreuzheben-rundrucken",
-      "title": "Der Kreuzheben Rundrücken",
-      "platform": "youtube",
-      "url": "https://youtu.be/UPjbygr2YEQ",
-      "remote_id": "UPjbygr2YEQ",
-      "posted_at": "2026-12-31T17:42:12.730991+01:00",
+      "id": "der-klimmzug-fehler",
+      "title": "Der Klimmzug Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7723697654806449441",
+      "remote_id": "7723697654806449441",
+      "posted_at": "2026-12-25T15:31:30.477924+01:00",
       "views": 88,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.0
+      "engagement": 1.1
     },
     {
       "id": "mehr-saft-aus-zitrusfruchten",
@@ -818,38 +844,12 @@
       "engagement": 1.1
     },
     {
-      "id": "eingelaufene-kleidung-retten",
-      "title": "Eingelaufene Kleidung retten",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7721811213855903015",
-      "remote_id": "7721811213855903015",
-      "posted_at": "2026-12-21T13:18:50.269934+01:00",
-      "views": 87,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.3
-    },
-    {
       "id": "der-drop-set-fehler-im-gym",
       "title": "Der Drop-Set Fehler im Gym",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/video/7723573776960539937",
       "remote_id": "7723573776960539937",
       "posted_at": "2026-12-25T08:01:36.869134+01:00",
-      "views": 87,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.1
-    },
-    {
-      "id": "der-klimmzug-fehler",
-      "title": "Der Klimmzug Fehler",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7723697654806449441",
-      "remote_id": "7723697654806449441",
-      "posted_at": "2026-12-25T15:31:30.477924+01:00",
       "views": 87,
       "likes": 1,
       "comments": 0,
@@ -961,6 +961,19 @@
       "engagement": 18.1
     },
     {
+      "id": "der-geheime-krawatten-trick",
+      "title": "Der geheime Krawatten-Trick",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7722909121049021735",
+      "remote_id": "7722909121049021735",
+      "posted_at": "2026-12-23T14:01:36.955791+01:00",
+      "views": 83,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 2.4
+    },
+    {
       "id": "der-geheime-display-trick",
       "title": "Der geheime Display-Trick",
       "platform": "tiktok",
@@ -1024,19 +1037,6 @@
       "comments": 0,
       "shares": 2,
       "engagement": 20.7
-    },
-    {
-      "id": "der-geheime-krawatten-trick",
-      "title": "Der geheime Krawatten-Trick",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7722909121049021735",
-      "remote_id": "7722909121049021735",
-      "posted_at": "2026-12-23T14:01:36.955791+01:00",
-      "views": 82,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 2.4
     },
     {
       "id": "der-wadenheben-fehler-im-gym",
@@ -1871,6 +1871,32 @@
       "engagement": 2.1
     },
     {
+      "id": "der-geheime-schrank-trick",
+      "title": "Der geheime Schrank-Trick",
+      "platform": "youtube",
+      "url": "https://youtu.be/aTnNe5sh4kM",
+      "remote_id": "aTnNe5sh4kM",
+      "posted_at": "2026-12-22T12:31:36.314856+01:00",
+      "views": 43,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0.0
+    },
+    {
+      "id": "der-seitheben-nacken-fehler",
+      "title": "Der Seitheben Nacken-Fehler",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7725800318973381921",
+      "remote_id": "7725800318973381921",
+      "posted_at": "2026-12-31T08:01:41.917501+01:00",
+      "views": 43,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 7.0
+    },
+    {
       "id": "der-geheime-router-trick",
       "title": "Der geheime Router-Trick",
       "platform": "youtube",
@@ -1897,13 +1923,13 @@
       "engagement": 0.0
     },
     {
-      "id": "der-geheime-schrank-trick",
-      "title": "Der geheime Schrank-Trick",
+      "id": "der-seitheben-nacken-fehler",
+      "title": "Der Seitheben Nacken-Fehler",
       "platform": "youtube",
-      "url": "https://youtu.be/aTnNe5sh4kM",
-      "remote_id": "aTnNe5sh4kM",
-      "posted_at": "2026-12-22T12:31:36.314856+01:00",
-      "views": 42,
+      "url": "https://youtu.be/_j4aTr2tpaw",
+      "remote_id": "_j4aTr2tpaw",
+      "posted_at": "2027-01-01T12:31:35.097861+01:00",
+      "views": 40,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1942,7 +1968,7 @@
       "url": "https://youtu.be/nntgINg_JoE",
       "remote_id": "nntgINg_JoE",
       "posted_at": "2026-12-15T21:31:31.388390+01:00",
-      "views": 36,
+      "views": 37,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2638,19 +2664,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-seitheben-nacken-fehler",
-      "title": "Der Seitheben Nacken-Fehler",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2026-12-31T08:01:41.917501+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-seitheben-nacken-fehler-12310555",
       "title": "Der Seitheben Nacken-Fehler",
       "platform": "tiktok",
@@ -2690,19 +2703,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-seitheben-nacken-fehler",
-      "title": "Der Seitheben Nacken-Fehler",
-      "platform": "youtube",
-      "url": "https://youtu.be/_j4aTr2tpaw",
-      "remote_id": "_j4aTr2tpaw",
-      "posted_at": "2027-01-01T12:31:35.097861+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-seitheben-nacken-fehler-01010549",
       "title": "Der Seitheben Nacken Fehler",
       "platform": "tiktok",
@@ -2734,7 +2734,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 61,
+      "avg_views": 63,
       "posts": 20
     },
     {
@@ -2749,12 +2749,12 @@
     },
     {
       "hour": 12,
-      "avg_views": 123,
+      "avg_views": 124,
       "posts": 38
     },
     {
       "hour": 13,
-      "avg_views": 84,
+      "avg_views": 85,
       "posts": 2
     },
     {
@@ -2789,7 +2789,7 @@
     },
     {
       "hour": 21,
-      "avg_views": 176,
+      "avg_views": 177,
       "posts": 32
     },
     {
@@ -2808,7 +2808,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 2367 Aufrufe in 7 Tagen (Vorwoche 3957), Follower 13\n- **tiktok**: 1935 Aufrufe in 7 Tagen (Vorwoche 2363), Follower 12\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Der Klimmzug Fehler“ (youtube, 1059 Aufrufe)"
   },
   "insights": {
-    "updated": "2027-01-01T06:01+01:00",
+    "updated": "2027-01-01T14:26+01:00",
     "platforms": {
       "youtube": {
         "rated": 94,
@@ -4611,10 +4611,10 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 5220,
-      "reachDelta": "−5 % zur Vorwoche",
-      "eng": 115,
-      "engDelta": "−32 % zur Vorwoche",
+      "reach": 5326,
+      "reachDelta": "−3 % zur Vorwoche",
+      "eng": 118,
+      "engDelta": "−31 % zur Vorwoche",
       "followers": 27,
       "followersDelta": "+5 diese Woche",
       "planned": 5
@@ -4639,7 +4639,7 @@
             216,
             167,
             882,
-            594
+            653
           ]
         },
         {
@@ -4651,7 +4651,7 @@
             236,
             204,
             239,
-            177
+            224
           ]
         }
       ]
@@ -4673,11 +4673,11 @@
         "value": 1062
       },
       {
-        "title": "Klamotten ohne Bügeleisen glätten (YouTube)",
-        "value": 1048
+        "title": "Der geheime Etiketten-Trick (YouTube)",
+        "value": 1049
       },
       {
-        "title": "Der geheime Etiketten-Trick (YouTube)",
+        "title": "Klamotten ohne Bügeleisen glätten (YouTube)",
         "value": 1048
       },
       {
@@ -4874,7 +4874,7 @@
         "label": "YouTube",
         "last": {
           "title": "Der Seitheben Nacken-Fehler",
-          "views": 0,
+          "views": 40,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -4883,8 +4883,8 @@
         },
         "followers": 14,
         "followersDelta": "+2 diese Woche",
-        "views7": 3600,
-        "views7Delta": "+13 % zur Vorwoche",
+        "views7": 3659,
+        "views7Delta": "+15 % zur Vorwoche",
         "eng7": 28,
         "eng7Delta": "+0 % zur Vorwoche",
         "trend": {
@@ -4907,7 +4907,7 @@
                 216,
                 167,
                 882,
-                594
+                653
               ]
             }
           ]
@@ -4918,11 +4918,11 @@
             "value": 1062
           },
           {
-            "title": "Klamotten ohne Bügeleisen glätten",
-            "value": 1048
+            "title": "Der geheime Etiketten-Trick",
+            "value": 1049
           },
           {
-            "title": "Der geheime Etiketten-Trick",
+            "title": "Klamotten ohne Bügeleisen glätten",
             "value": 1048
           },
           {
@@ -4938,20 +4938,20 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Bankdrücken Fang-Fehler",
-          "views": 63,
-          "likes": 1,
+          "title": "Der Seitheben Nacken-Fehler",
+          "views": 43,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7725553063943064871",
-          "posted_at": "2026-12-30T15:31:38.696525+01:00"
+          "url": "https://www.tiktok.com/video/7725800318973381921",
+          "posted_at": "2026-12-31T08:01:41.917501+01:00"
         },
         "followers": 13,
         "followersDelta": "+3 diese Woche",
-        "views7": 1620,
-        "views7Delta": "−31 % zur Vorwoche",
-        "eng7": 87,
-        "eng7Delta": "−39 % zur Vorwoche",
+        "views7": 1667,
+        "views7Delta": "−29 % zur Vorwoche",
+        "eng7": 90,
+        "eng7Delta": "−37 % zur Vorwoche",
         "trend": {
           "labels": [
             "Sa",
@@ -4972,7 +4972,7 @@
                 236,
                 204,
                 239,
-                177
+                224
               ]
             }
           ]
@@ -4983,12 +4983,12 @@
             "value": 118
           },
           {
-            "title": "Der geheime Glasdeckel-Trick",
+            "title": "Der geheime Staubsauger-Trick",
             "value": 107
           },
           {
-            "title": "Der geheime Staubsauger-Trick",
-            "value": 106
+            "title": "Der geheime Glasdeckel-Trick",
+            "value": 107
           },
           {
             "title": "Der geheime Etiketten-Trick",
@@ -5002,7 +5002,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-01T14:01+01:00"
+    "updated": "2027-01-01T14:26+01:00"
   },
   "errors": [
     {

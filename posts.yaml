@@ -1260,3 +1260,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2027-01-02 12:30"
   approved: true
+
+- id: der-seitheben-nacken-fehler-01010549
+  video: videos/der-seitheben-nacken-fehler-01010549.mp4
+  niche: gym
+  style: story
+  title: "Der Seitheben Nacken Fehler"
+  description: "Seitheben richtig ausführen ohne den Nacken zu belasten. Welchen Fehler machst du im Gym noch?"
+  hashtags: ["#seitheben", "#schultertraining", "#gymmythen", "#fitnesstipps", "#muskelaufbau", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2027-01-02 17:30"
+  approved: true

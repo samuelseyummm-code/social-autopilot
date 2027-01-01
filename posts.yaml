@@ -1271,3 +1271,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2027-01-02 17:30"
   approved: true
+
+- id: der-latzug-griff-irrtum
+  video: videos/der-latzug-griff-irrtum.mp4
+  niche: gym
+  style: story
+  title: "Der Latzug Griff-Irrtum"
+  description: "Der Latzug Fehler, den fast jeder im Gym macht! Greifst du auch zu breit oder zieht dein Bizeps die ganze Arbeit? Schreib es in die Kommentare."
+  hashtags: ["#latzug", "#rücken", "#gymfehler", "#muskelaufbau", "#krafttraining", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2027-01-02 20:30"
+  approved: true

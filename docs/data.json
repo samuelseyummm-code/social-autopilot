@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-02T12:31+01:00",
+  "generated_at": "2027-01-02T12:58+01:00",
   "platforms": {
     "youtube": {
       "followers": 16,
       "followers_7d": 4,
-      "views_7d": 4371,
+      "views_7d": 4383,
       "views_prev_7d": 2874,
       "posts": 104
     },
     "tiktok": {
       "followers": 13,
       "followers_7d": 3,
-      "views_7d": 1622,
+      "views_7d": 1653,
       "views_prev_7d": 2197,
       "posts": 95
     },
@@ -200,8 +200,8 @@
     },
     {
       "date": "2027-01-02",
-      "youtube": 971,
-      "tiktok": 175,
+      "youtube": 983,
+      "tiktok": 206,
       "instagram": 0
     }
   ],
@@ -304,11 +304,11 @@
       "url": "https://youtu.be/7nfQEOsj8NI",
       "remote_id": "7nfQEOsj8NI",
       "posted_at": "2027-01-01T17:54:16.110130+01:00",
-      "views": 562,
-      "likes": 3,
+      "views": 565,
+      "likes": 4,
       "comments": 0,
       "shares": 0,
-      "engagement": 0.5
+      "engagement": 0.7
     },
     {
       "id": "der-geheime-backofen-trick",
@@ -395,7 +395,7 @@
       "url": "https://youtu.be/Es2argcZZZ8",
       "remote_id": "Es2argcZZZ8",
       "posted_at": "2026-12-31T21:31:35.357720+01:00",
-      "views": 370,
+      "views": 373,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -512,7 +512,7 @@
       "url": "https://youtu.be/VONIFV_9UAY",
       "remote_id": "VONIFV_9UAY",
       "posted_at": "2027-01-01T21:31:35.158765+01:00",
-      "views": 245,
+      "views": 248,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -681,7 +681,7 @@
       "url": "https://youtu.be/_j4aTr2tpaw",
       "remote_id": "_j4aTr2tpaw",
       "posted_at": "2027-01-01T12:31:35.097861+01:00",
-      "views": 112,
+      "views": 114,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -1663,6 +1663,19 @@
       "engagement": 1.5
     },
     {
+      "id": "bananen-langer-frisch-halten",
+      "title": "Bananen länger frisch halten",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7717795265888931105",
+      "remote_id": "7717795265888931105",
+      "posted_at": "2026-12-09T20:28:56.068885+01:00",
+      "views": 66,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 1.5
+    },
+    {
       "id": "angst-vor-der-zukunft",
       "title": "Angst vor der Zukunft",
       "platform": "tiktok",
@@ -1696,19 +1709,6 @@
       "remote_id": "7725553063943064871",
       "posted_at": "2026-12-30T15:31:38.696525+01:00",
       "views": 66,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 1.5
-    },
-    {
-      "id": "bananen-langer-frisch-halten",
-      "title": "Bananen länger frisch halten",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/video/7717795265888931105",
-      "remote_id": "7717795265888931105",
-      "posted_at": "2026-12-09T20:28:56.068885+01:00",
-      "views": 65,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -1955,7 +1955,7 @@
       "url": "https://youtu.be/aTnNe5sh4kM",
       "remote_id": "aTnNe5sh4kM",
       "posted_at": "2026-12-22T12:31:36.314856+01:00",
-      "views": 45,
+      "views": 46,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -2090,6 +2090,19 @@
       "comments": 0,
       "shares": 0,
       "engagement": 0.0
+    },
+    {
+      "id": "der-irrtum-beim-schulterdrucken",
+      "title": "Der Irrtum beim Schulterdrücken",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/video/7726171489342377255",
+      "remote_id": "7726171489342377255",
+      "posted_at": "2027-01-01T08:01:45.798953+01:00",
+      "views": 30,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 3.3
     },
     {
       "id": "harte-kekse-retten",
@@ -2716,19 +2729,6 @@
       "engagement": 0.0
     },
     {
-      "id": "der-irrtum-beim-schulterdrucken",
-      "title": "Der Irrtum beim Schulterdrücken",
-      "platform": "tiktok",
-      "url": null,
-      "remote_id": null,
-      "posted_at": "2027-01-01T08:01:45.798953+01:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagement": 0.0
-    },
-    {
       "id": "der-seitheben-nacken-fehler-01010549",
       "title": "Der Seitheben Nacken Fehler",
       "platform": "tiktok",
@@ -2812,7 +2812,7 @@
     },
     {
       "hour": 8,
-      "avg_views": 62,
+      "avg_views": 63,
       "posts": 21
     },
     {
@@ -2847,7 +2847,7 @@
     },
     {
       "hour": 17,
-      "avg_views": 235,
+      "avg_views": 236,
       "posts": 3
     },
     {
@@ -2886,7 +2886,7 @@
     "text": "## Kurz gesagt\nAutomatischer Bericht ohne KI (ANTHROPIC_API_KEY fehlt).\n## Zahlen\n- **youtube**: 2367 Aufrufe in 7 Tagen (Vorwoche 3957), Follower 13\n- **tiktok**: 1935 Aufrufe in 7 Tagen (Vorwoche 2363), Follower 12\n- **instagram**: 0 Aufrufe in 7 Tagen (Vorwoche 0), Follower None\n\nBestes Video: „Der Klimmzug Fehler“ (youtube, 1059 Aufrufe)"
   },
   "insights": {
-    "updated": "2027-01-02T06:01+01:00",
+    "updated": "2027-01-02T12:58+01:00",
     "platforms": {
       "youtube": {
         "rated": 97,
@@ -4707,10 +4707,10 @@
   "app": {
     "demo": false,
     "kpis": {
-      "reach": 5993,
-      "reachDelta": "+18 % zur Vorwoche",
-      "eng": 113,
-      "engDelta": "−37 % zur Vorwoche",
+      "reach": 6036,
+      "reachDelta": "+19 % zur Vorwoche",
+      "eng": 115,
+      "engDelta": "−36 % zur Vorwoche",
       "followers": 29,
       "followersDelta": "+7 diese Woche",
       "planned": 5
@@ -4735,7 +4735,7 @@
             167,
             882,
             653,
-            971
+            983
           ]
         },
         {
@@ -4747,7 +4747,7 @@
             204,
             239,
             224,
-            175
+            206
           ]
         }
       ]
@@ -4979,10 +4979,10 @@
         },
         "followers": 16,
         "followersDelta": "+4 diese Woche",
-        "views7": 4371,
-        "views7Delta": "+52 % zur Vorwoche",
-        "eng7": 33,
-        "eng7Delta": "+22 % zur Vorwoche",
+        "views7": 4383,
+        "views7Delta": "+53 % zur Vorwoche",
+        "eng7": 34,
+        "eng7Delta": "+26 % zur Vorwoche",
         "trend": {
           "labels": [
             "So",
@@ -5003,7 +5003,7 @@
                 167,
                 882,
                 653,
-                971
+                983
               ]
             }
           ]
@@ -5034,19 +5034,19 @@
       "tiktok": {
         "label": "TikTok",
         "last": {
-          "title": "Der Nacken-Schwindel beim Seitheben",
-          "views": 63,
+          "title": "Der Irrtum beim Schulterdrücken",
+          "views": 30,
           "likes": 1,
           "comments": 0,
           "shares": 0,
-          "url": "https://www.tiktok.com/video/7725924212354845985",
-          "posted_at": "2026-12-31T15:31:36.299524+01:00"
+          "url": "https://www.tiktok.com/video/7726171489342377255",
+          "posted_at": "2027-01-01T08:01:45.798953+01:00"
         },
         "followers": 13,
         "followersDelta": "+3 diese Woche",
-        "views7": 1622,
-        "views7Delta": "−26 % zur Vorwoche",
-        "eng7": 80,
+        "views7": 1653,
+        "views7Delta": "−25 % zur Vorwoche",
+        "eng7": 81,
         "eng7Delta": "−47 % zur Vorwoche",
         "trend": {
           "labels": [
@@ -5068,7 +5068,7 @@
                 204,
                 239,
                 224,
-                175
+                206
               ]
             }
           ]
@@ -5098,7 +5098,7 @@
       }
     },
     "learned": [],
-    "updated": "2027-01-02T12:31+01:00"
+    "updated": "2027-01-02T12:58+01:00"
   },
   "errors": [
     {

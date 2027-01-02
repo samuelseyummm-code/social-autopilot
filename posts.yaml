@@ -1293,3 +1293,14 @@
   platforms: [youtube, tiktok]
   publish_at: "2027-01-03 12:30"
   approved: true
+
+- id: der-bizepscurl-schwung-fehler
+  drive_id: 1xaRBJQJuJxcS37zHy_vYb621WcsxkDES
+  niche: gym
+  style: story
+  title: "Der Bizepscurl Schwung-Fehler"
+  description: "Bizepscurls richtig ausführen ohne Schwung. Machst du diesen Fehler im Gym auch noch?"
+  hashtags: ["#bizeps", "#fitness", "#gym", "#muskelaufbau", "#training", "auto"]
+  platforms: [youtube, tiktok]
+  publish_at: "2027-01-03 17:30"
+  approved: true
